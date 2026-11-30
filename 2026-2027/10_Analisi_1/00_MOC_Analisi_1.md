@@ -469,7 +469,7 @@ flowchart TD
 > Sai dimostrare con lo teorema degli zeri che $x^3+x-1=0$ ha una soluzione in $[0,1]$ e spiegare perché Weierstrass fallisce su $(0,1]$ per $1/x$?
 
 - [x] [[111_Teorema_degli_Zeri]] — zeri (D15) *(L15)*
-- [ ] [[113_Teorema_dei_Valori_Intermedi]] — valori intermedi (D16) *(L16)*
+- [x] [[113_Teorema_dei_Valori_Intermedi]] — valori intermedi (D16) *(L16)*
 - [ ] [[112_Teorema_di_Weierstrass]] — Weierstrass (D17) *(L15, L16)*
 - [ ] [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]] — immagine $[\min,\max]$ *(L16)*
 - [ ] [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]] — limiti di monotone *(L16)*
