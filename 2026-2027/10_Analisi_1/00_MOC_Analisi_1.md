@@ -445,9 +445,9 @@ flowchart TD
 - [x] [[97_Discontinuita_di_Prima_Specie_a_Salto]] — salto *(L14)*
 - [x] [[98_Discontinuita_di_Seconda_Specie]] — seconda specie *(L14)*
 - [x] [[103_Algebra_delle_Funzioni_Continue]] — algebra *(L15)*
-- [ ] [[105_Continuita_della_Funzione_Composta]] — composta *(L15)*
-- [ ] [[117_Continuita_delle_Funzioni_Elementari]] — elementari *(L16)*
-- [ ] [[116_Continuita_e_Invertibilita]] — continuità e inversa *(L16)*
+- [x] [[105_Continuita_della_Funzione_Composta]] — composta *(L15)*
+- [x] [[117_Continuita_delle_Funzioni_Elementari]] — elementari *(L16)*
+- [x] [[116_Continuita_e_Invertibilita]] — continuità e inversa *(L16)*
 
 ---
 
