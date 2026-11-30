@@ -440,7 +440,7 @@ flowchart TD
 
 - [x] [[93_Continuita_in_un_Punto]] — definizione *(L14)*
 - [x] [[94_Esempio_Continuita_di_e_alla_x]] — esempio *(L14)*
-- [ ] [[95_Funzione_di_Dirichlet]] — Dirichlet (mai continua) *(L14)*
+- [x] [[95_Funzione_di_Dirichlet]] — Dirichlet (mai continua) *(L14)*
 - [ ] [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita]] — eliminabile *(L14)*
 - [ ] [[97_Discontinuita_di_Prima_Specie_a_Salto]] — salto *(L14)*
 - [ ] [[98_Discontinuita_di_Seconda_Specie]] — seconda specie *(L14)*
