@@ -38,7 +38,7 @@ quindi $\displaystyle\lim_{x\to0^+}f(x)=\lim_{x\to0^-}f(x)$ ed è sufficiente st
 ![[dimostrazioneLimNotB.png]]
 
 $$A(\text{triangolo }OAB)<A(\text{settore }OAB)<A(\text{triangolo }OBC)$$
-$$\tfrac12\,\overline{OA}\cdot\overline{OB}\cdot\sin x<\tfrac12\,\overline{OA}^{\,2}\cdot x<\tfrac12\,\overline{OB}\tan x\cdot\overline{OA}$$
+$$\tfrac12\,\overline{OA}\cdot\overline{OB}\cdot\sin x<\tfrac12\,\overline{OA}^{\,2}\cdot x<\tfrac12\,\overline{OB}\tan x$$
 Con $\overline{OA}=\overline{OB}=1$:
 $$\sin x<x<\tan x\ \Rightarrow\ \sin x<x<\frac{\sin x}{\cos x}\ \Rightarrow\ 1<\frac{x}{\sin x}<\frac1{\cos x}\ \Rightarrow\ \cos x<\frac{\sin x}{x}<1$$
 Passando al limite per $x\to0^+$ e per il teorema del confronto
