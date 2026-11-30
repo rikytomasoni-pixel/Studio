@@ -34,6 +34,7 @@ fonte: "AM1 L14 26-27.pdf (pag. 15-16)"
 > Nell'ultimo esempio $f(a)=0=\displaystyle\lim_{x\to a^-}f(x)$ e $f(b)=0=\displaystyle\lim_{x\to b^+}f(x)$: $f$ è quindi continua da sinistra in $a$ e continua da destra in $b$.
 
 ## Note collegate
+- [[182_Funzione_a_Salto_senza_Primitive]]
 - [[93_Continuita_in_un_Punto]]
 - [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]]
 - [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita]]
@@ -41,5 +42,6 @@ fonte: "AM1 L14 26-27.pdf (pag. 15-16)"
 - [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]] (le funzioni monotone hanno solo discontinuità a salto)
 - [[00_MOC_Analisi_1]]
 - [[125_Derivata_Infinita_e_Tangente_Verticale]] (esempio $\operatorname{sgn}x$ e derivata)
+- [[151_Discontinuita_della_Funzione_Derivata]]
 
 #AM1/continuita/discontinuita-a-salto

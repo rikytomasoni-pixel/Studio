@@ -4,7 +4,7 @@ tags:
   - MOC
   - indice
   - guida-studio
-date: 2026-11-16
+date: 2026-11-26
 materia: Fondamenti di Informatica
 ---
 
@@ -66,6 +66,19 @@ flowchart LR
     C6 --> C9
     C8 --> C10["10 · Ricorsione"]
     C9 --> C10
+    C9 --> C11["11 · Gestione dei file"]
+    C5 --> C11
+    C6 --> C11
+    C9 --> C12["12 · Allocazione dinamica"]
+    C5 --> C12
+    C8 --> C13["13 · Argomenti da riga di comando"]
+    C9 --> C13
+    C5 --> C13
+    C12 --> C14["14 · Liste"]
+    C6 --> C14
+    C10 --> C14
+    C14 --> C15["15 · Programmazione modulare"]
+    C14 --> C16["16 · Altre strutture dinamiche"]
 
     classDef fatto fill:#c8e6c9,stroke:#2e7d32,color:#000
     classDef corso fill:#fff3cd,stroke:#b8860b,color:#000
@@ -269,6 +282,106 @@ flowchart LR
 
 ---
 
+## 11 · Gestione dei file
+
+> [!abstract] Stai per affrontare
+> Come far sopravvivere i dati alla fine del programma: lettura e scrittura su memoria di massa con file di testo e file binari.
+
+> [!important] Da imparare
+> - Memoria di massa vs memoria centrale (persistenza, velocità, accesso sequenziale/diretto).
+> - `FILE *fp`, `fopen` e **modalità d'accesso** (`r`, `w`, `a`, `r+`, `w+`, `a+`, varianti `b`); controllo di `fopen` e `fclose`.
+> - File di testo: `fprintf`, `fscanf` (valore di ritorno ed `EOF`), `fgets`.
+> - File binari: `fread`, `fwrite`, `ftell`, `fseek` (`SEEK_SET`, `SEEK_CUR`, `SEEK_END`).
+
+> [!question] Checkpoint
+> Sai scrivere un programma che salva su file i numeri da 0 a 10 e li rilegge fino a `EOF`, controllando che `fopen` sia riuscita?
+
+- [ ] [[25_Gestione_File]] — file di testo e binari, `fopen`, `fprintf`, `fscanf`, `fread`, `fwrite`
+
+---
+
+## 12 · Allocazione dinamica della memoria
+
+> [!abstract] Stai per affrontare
+> Come chiedere memoria al sistema mentre il programma gira, per array e matrici la cui dimensione si conosce solo a runtime.
+
+> [!important] Da imparare
+> - **`malloc`** e controllo del `NULL`; **`free`** per ogni blocco allocato.
+> - Array dinamici e **matrici dinamiche** (array di puntatori, allocazione e deallocazione riga per riga).
+> - **`calloc`** (azzera) e **`realloc`** (ridimensiona, può spostare il blocco e può fallire: usare un puntatore d'appoggio).
+
+> [!question] Checkpoint
+> Sai allocare una matrice $r \times c$ letta da tastiera, usarla e liberarla senza perdite di memoria?
+
+- [ ] [[26_Allocazione_Dinamica_della_Memoria]] — `malloc`, `calloc`, `realloc`, `free`, matrici dinamiche
+
+---
+
+## 13 · Argomenti da riga di comando
+
+> [!abstract] Stai per affrontare
+> Dare dati al programma al momento dell'esecuzione tramite i parametri del `main`.
+
+> [!important] Da imparare
+> - `argc` (numero di argomenti) e `argv` (vettore di stringhe).
+> - Conversione delle stringhe con `atoi` e `atof`.
+
+> [!question] Checkpoint
+> Sai scrivere un programma che somma due numeri passati da riga di comando?
+
+- [ ] [[27_Argomenti_da_Riga_di_Comando]] — `argc`, `argv`, `atoi`, `atof`
+
+---
+
+## 14 · Liste
+
+> [!abstract] Stai per affrontare
+> La prima struttura dati dinamica: una sequenza di nodi allocati sull'heap e collegati da puntatori, che cresce e si accorcia a runtime.
+
+> [!important] Da imparare
+> - **Nodo** = informazione + puntatore al nodo successivo (`struct` autoreferenziale, `typedef` di `nodo_t` e `lista_t`).
+> - Inserimento in **testa** e in **coda** (iterativo e ricorsivo); perché serve `lista_t*` per modificare la testa.
+> - **Stampa**, **ricerca** (`cerca`) e **cancellazione** della lista con `free`.
+
+> [!question] Checkpoint
+> Sai scrivere inserimento in testa, stampa e cancellazione di una lista di interi, liberando tutti i nodi?
+
+- [ ] [[28_Liste]] — nodi, inserimento in testa/coda, stampa, ricerca, cancellazione
+
+---
+
+## 15 · Programmazione modulare
+
+> [!abstract] Stai per affrontare
+> Come spezzare un programma in più file (`.h` e `.c`) e ottenere l'eseguibile con compilazione separata e linking.
+
+> [!important] Da imparare
+> - Header: definizioni, tipi, variabili globali, prototipi; file `.c`: implementazione.
+> - `gcc -c` (file oggetto `.o`) e linking con `gcc liste.o main.o -o main`.
+
+> [!question] Checkpoint
+> Sai dividere il programma sulle liste in `liste.h`, `liste.c`, `main.c` e compilarlo in due modi?
+
+- [ ] [[29_Programmazione_Modulare]] — header, file oggetto, linking
+
+---
+
+## 16 · Altre strutture dinamiche
+
+> [!abstract] Stai per affrontare
+> Uno sguardo alle strutture dati oltre le liste semplici.
+
+> [!important] Da imparare
+> - Liste doppiamente concatenate (`next` e `prev`), liste circolari.
+> - Alberi e grafi (panoramica).
+
+> [!question] Checkpoint
+> Sai dichiarare il nodo di una lista doppia e dire quando serve un albero o un grafo?
+
+- [ ] [[30_Altre_Strutture_Dinamiche]] — liste doppie, circolari, alberi, grafi
+
+---
+
 ## Disegni
 
 - [[Disegni FI]]
@@ -280,6 +393,14 @@ flowchart LR
 | Blocco | Cartella | Note |
 |---|---|---|
 | 1-2 · Introduzione e codifica | `30_Fondamenti_Informatica/01_Introduzione_e_Codifica` | 2 (file Excalidraw, non modificati) |
-| 3-10 · Linguaggio C | `30_Fondamenti_Informatica/02_Linguaggio_C` | 24 |
+| 3 · Fondamenti del linguaggio | `30_Fondamenti_Informatica/02_Linguaggio_C/01_Fondamenti_del_Linguaggio` | 4 |
+| 4 · Tipi di dato | `30_Fondamenti_Informatica/02_Linguaggio_C/02_Tipi_di_Dato` | 4 |
+| 5-6 · Array, stringhe, typedef e struct | `30_Fondamenti_Informatica/02_Linguaggio_C/03_Array_Stringhe_e_Strutture` | 6 |
+| 7 · Controllo del flusso | `30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso` | 4 |
+| 8 e 10 · Funzioni, visibilità, ricorsione | `30_Fondamenti_Informatica/02_Linguaggio_C/05_Funzioni_e_Ricorsione` | 3 |
+| 9 e 12 · Puntatori e allocazione dinamica | `30_Fondamenti_Informatica/02_Linguaggio_C/06_Puntatori_e_Memoria_Dinamica` | 4 |
+| 11 e 13 · File e riga di comando | `30_Fondamenti_Informatica/02_Linguaggio_C/07_File_e_Riga_di_Comando` | 2 |
+| 14 e 16 · Liste e strutture dinamiche | `30_Fondamenti_Informatica/02_Linguaggio_C/08_Liste_e_Strutture_Dinamiche` | 2 (+ PDF slide) |
+| 15 · Programmazione modulare | `30_Fondamenti_Informatica/02_Linguaggio_C/09_Programmazione_Modulare` | 1 |
 
 #FdI/moc

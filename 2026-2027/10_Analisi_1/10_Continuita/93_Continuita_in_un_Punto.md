@@ -17,11 +17,11 @@ fonte: "AM1 L14 26-27.pdf (pag. 8-9, 13)"
 >
 > Diremo che $f$ è **continua in $I$** se essa è continua in $x_0$, $\forall x_0\in I$. Scriveremo in tal caso $f\in C^0(I)$.
 
-> [!note] Osservazione — definizione metrica
-> Secondo la definizione metrica, $f$ continua in $x_0$ se e solo se $\forall\varepsilon>0\ \exists\delta>0$ tale che
-> $$x_0-\delta<x<x_0+\delta\ \Rightarrow\ f(x_0)-\varepsilon<f(x)<f(x_0)+\varepsilon\qquad\text{cioè}\qquad|x-x_0|<\delta\ \Rightarrow\ |f(x)-f(x_0)|<\varepsilon$$
-> (vedi [[92_Limite_Finito_in_un_Punto_Finito]]; qui $x=x_0$ è ammesso perché $f(x_0)$ è definito).
-
+> [!NOTE] Osservazione — definizione metrica
+>Secondo la definizione metrica, $f$ continua in $x_0$ se e solo se $\forall\varepsilon>0\ \exists\delta>0$ tale che
+ $$\displaylines{x_0-\delta<x<x_0+\delta\ \Rightarrow\ f(x_0)-\varepsilon<f(x)<f(x_0)+\varepsilon\qquad\\ \text{cioè }\\ |x-x_0|<\delta\ \Rightarrow\ |f(x)-f(x_0)|<\varepsilon}$$
+(vedi [[92_Limite_Finito_in_un_Punto_Finito]]; qui $x=x_0$ è ammesso perché $f(x_0)$ è definito).
+ 
 > [!note] Osservazione — definizione successionale
 > Secondo la definizione successionale ([[84_Definizione_Successionale_di_Limite]]): per ogni successione $\{x_n\}\subset I$ tale che $\displaystyle\lim_{n\to\infty}x_n=x_0$ vale
 > $$\lim_{n\to\infty}f(x_n)=f(x_0)=f\Big(\lim_{n\to\infty}x_n\Big)$$
@@ -39,6 +39,7 @@ fonte: "AM1 L14 26-27.pdf (pag. 8-9, 13)"
 - [[84_Definizione_Successionale_di_Limite]]
 - [[103_Algebra_delle_Funzioni_Continue]]
 - [[117_Continuita_delle_Funzioni_Elementari]]
+- [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse]]
 - [[00_MOC_Analisi_1]]
 - [[129_Derivabilita_e_Continuita]] (derivabile $\Rightarrow$ continua)
 

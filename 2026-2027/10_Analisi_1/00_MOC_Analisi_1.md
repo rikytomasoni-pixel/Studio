@@ -4,9 +4,9 @@ tags:
   - MOC
   - indice
   - guida-studio
-data: 2026-11-16
+data: 2026-11-26
 corso: Analisi Matematica 1
-ultima_lezione: 18
+ultima_lezione: 21
 ---
 
 # Analisi Matematica 1 — MOC e guida allo studio
@@ -23,7 +23,9 @@ Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Dimostra
 > - Le dimostrazioni segnate **(D#)** sono nell'elenco delle dimostrazioni richieste allo scritto.
 
 > [!info] Stato del corso
-> Ultima lezione integrata: **L18** (13-11-2026). I blocchi 1-13 hanno note; i blocchi 14-15 sono ricavati dal programma 25-26 e vanno confermati a lezione.
+> **Prima prova in itinere superata (voto 23):** i blocchi 1-8 e le dimostrazioni D1-D14 sono segnati come svolti; lo studio riparte dagli argomenti del secondo compitino (dal blocco 9).
+>
+> Ultima lezione integrata: **L21** (25-11-2026). I blocchi 1-14 hanno note (il 14 è quasi completo: de l'Hôpital, convessità e flessi, Taylor con resto di Peano (dimostrato) e di Lagrange, sviluppi notevoli, serie di Taylor, esponenziale complesso; resta lo studio completo di funzione); il **blocco 15 (integrali) è appena iniziato** con le primitive. Il resto del blocco 15 è ricavato dal programma 25-26 e va confermato a lezione.
 
 ## Dashboard
 
@@ -77,7 +79,8 @@ flowchart TD
     classDef fatto fill:#c8e6c9,stroke:#2e7d32,color:#000
     classDef corso fill:#fff3cd,stroke:#b8860b,color:#000
     classDef futuro stroke-dasharray: 5 5
-    class B14,B15 futuro
+    class B15 corso
+    class B1,B2,B3,B4,B5,B6,B7,B8 fatto
     %% class B1,B2 fatto
     %% class B3 corso
 ```
@@ -155,8 +158,8 @@ flowchart TD
 - [x] [[13_Numeri_Complessi]] — forma algebrica, operazioni *(L3)* ✅ 2026-11-13
 - [x] [[14_Piano_di_Argand_Gauss]] — interpretazione geometrica *(L3)* ✅ 2026-11-13
 - [x] [[15_Forma_Trigonometrica_Esponenziale]] — modulo, argomento, Eulero *(L3, L4)* ✅ 2026-11-13
-- [ ] [[16_Formule_di_De_Moivre]] — prodotti e potenze (D3) *(L4)*
-- [ ] [[17_Radici_Complesse]] — radici $n$-esime (D4) *(L4)*
+- [x] [[16_Formule_di_De_Moivre]] — prodotti e potenze (D3) *(L4)* ✅ 2026-11-19
+- [x] [[17_Radici_Complesse]] — radici $n$-esime (D4) *(L4)*
 - [x] [[18_Equazioni_in_C]] — equazioni in $\mathbb{C}$ *(L3, L4)* ✅ 2026-11-13
 
 ---
@@ -212,12 +215,12 @@ flowchart TD
 > Sai verificare un limite con la definizione e dimostrare che una successione convergente è limitata?
 
 - [x] [[29_Successioni_Definizioni_Base]] — successioni, grafico *(L6)* ✅ 2026-11-13
-- [ ] [[30_Limiti_di_Successioni]] — definizione di limite, unicità (D5) *(L6)*
-- [ ] [[31_Successioni_Monotone]] — regolarità (D9) *(L6, L7)*
-- [ ] [[32_Successione_Convergente_e_Limitata]] — (D6) *(L7)*
-- [ ] [[33_Teorema_Permanenza_del_Segno]] — (D7) *(L7)*
+- [x] [[30_Limiti_di_Successioni]] — definizione di limite, unicità (D5) *(L6)*
+- [x] [[31_Successioni_Monotone]] — regolarità (D9) *(L6, L7)*
+- [x] [[32_Successione_Convergente_e_Limitata]] — (D6) *(L7)*
+- [x] [[33_Teorema_Permanenza_del_Segno]] — (D7) *(L7)*
 - [x] [[34_Algebra_dei_Limiti]] — somma, prodotto, quoziente *(L7)* ✅ 2026-11-13
-- [ ] [[35_Teoremi_del_Confronto]] — carabinieri (D8) *(L7)*
+- [x] [[35_Teoremi_del_Confronto]] — carabinieri (D8) *(L7)*
 
 ### 5.2 · Infiniti, forme indeterminate, numero di Nepero
 
@@ -247,14 +250,14 @@ flowchart TD
 > [!question] Checkpoint
 > Sai calcolare $\lim n\sin(1/n)$ e $\lim n^2\bigl(\sqrt{1+1/n^2}-1\bigr)$ con gli asintotici?
 
-- [ ] [[40_Confronti_Asintotici]] — definizione di $\sim$ *(L8)*
-- [ ] [[41_o_piccolo_e_Asintotico]] — $o$-piccolo *(L8)*
-- [ ] [[42_Confronti_Asintotici_Proprieta_e_Notevoli]] — proprietà e notevoli *(L9)*
-- [ ] [[43_Asintotici_con_Funzioni_Composte]] — composizione con funzioni *(L10)*
+- [x] [[40_Confronti_Asintotici]] — definizione di $\sim$ *(L8)* ✅ 2026-11-19
+- [x] [[41_o_piccolo_e_Asintotico]] — $o$-piccolo *(L8)* ✅ 2026-11-19
+- [x] [[42_Confronti_Asintotici_Proprieta_e_Notevoli]] — proprietà e notevoli *(L9)*
+- [x] [[43_Asintotici_con_Funzioni_Composte]] — composizione con funzioni *(L10)* ✅ 2026-11-19
 - [x] [[44_Esempio_Asintotici_con_Logaritmo_e_Arctan]] — esempio guidato *(L10)* ✅ 2026-11-13
 - [x] [[45_Esercizio_Asintotici_Limite_21]] — esercizio *(L10)* ✅ 2026-11-13
-- [ ] [[46_Asintotici_Notevoli_e_Limiti_Notevoli]] — raccolta *(L10)*
-- [ ] [[68_Formula_di_Stirling]] — $n!\sim\sqrt{2\pi n}(n/e)^n$ *(L11)*
+- [x] [[46_Asintotici_Notevoli_e_Limiti_Notevoli]] — raccolta *(L10)* ✅ 2026-11-19
+- [x] [[68_Formula_di_Stirling]] — $n!\sim\sqrt{2\pi n}(n/e)^n$ *(L11)*
 
 ---
 
@@ -275,16 +278,16 @@ flowchart TD
 > [!question] Checkpoint
 > Perché $\sum 1/n$ diverge anche se $1/n\to0$? Sai calcolare $\sum\frac1{n(n+1)}$?
 
-- [ ] [[47_Serie_Introduzione_e_Somme_Parziali]] — definizione *(L10)*
-- [ ] [[48_Studio_del_Carattere_di_una_Serie]] — carattere *(L10)*
+- [x] [[47_Serie_Introduzione_e_Somme_Parziali]] — definizione *(L10)* ✅ 2026-11-19
+- [x] [[48_Studio_del_Carattere_di_una_Serie]] — carattere *(L10)* ✅ 2026-11-19
 - [x] [[49_Esempi_Elementari_di_Serie]] — esempi *(L10)* ✅ 2026-11-13
-- [ ] [[50_Serie_Geometrica]] — geometrica *(L10)*
-- [ ] [[51_Rappresentazione_Decimale_e_Serie]] — $0{,}\overline9=1$ *(L10)*
-- [ ] [[52_Linearita_delle_Serie]] — linearità *(L10)*
-- [ ] [[53_Serie_Telescopiche_e_Mengoli]] — telescopiche, Mengoli *(L10)*
-- [ ] [[54_Condizione_Necessaria_di_Convergenza]] — $a_n\to0$ (D10) *(L10)*
-- [ ] [[55_Serie_Armonica]] — armonica *(L10)*
-- [ ] [[56_Resto_N-esimo_della_Serie]] — resto *(L11)*
+- [x] [[50_Serie_Geometrica]] — geometrica *(L10)* ✅ 2026-11-19
+- [x] [[51_Rappresentazione_Decimale_e_Serie]] — $0{,}\overline9=1$ *(L10)* ✅ 2026-11-19
+- [x] [[52_Linearita_delle_Serie]] — linearità *(L10)* ✅ 2026-11-19
+- [x] [[53_Serie_Telescopiche_e_Mengoli]] — telescopiche, Mengoli *(L10)* ✅ 2026-11-19
+- [x] [[54_Condizione_Necessaria_di_Convergenza]] — $a_n\to0$ (D10) *(L10)*
+- [x] [[55_Serie_Armonica]] — armonica *(L10)* ✅ 2026-11-19
+- [x] [[56_Resto_N-esimo_della_Serie]] — resto *(L11)* ✅ 2026-11-19
 
 ---
 
@@ -305,16 +308,16 @@ flowchart TD
 > [!question] Checkpoint
 > Dato $\sum\frac{n^a}{b^n}$ o $\sum\frac{\log^b n}{n^a}$, sai dire per quali parametri converge e con quale criterio?
 
-- [ ] [[57_Serie_a_Termini_Positivi]] — regolarità *(L11)*
-- [ ] [[58_Criterio_del_Confronto_per_Serie]] — confronto (D11) *(L11)*
+- [x] [[57_Serie_a_Termini_Positivi]] — regolarità *(L11)* ✅ 2026-11-19
+- [x] [[58_Criterio_del_Confronto_per_Serie]] — confronto (D11) *(L11)*
 - [x] [[59_Esempio_Confronto_Serie_18_cos_n]] — esempio *(L11)* ✅ 2026-11-13
-- [ ] [[60_Serie_Armonica_Generalizzata]] — $\sum n^{-\alpha}$ *(L11)*
-- [ ] [[61_Serie_di_Bertrand_Generalizzata]] — Bertrand *(L11)*
-- [ ] [[62_Criterio_del_Confronto_Asintotico_per_Serie]] — (D12) *(L11)*
+- [x] [[60_Serie_Armonica_Generalizzata]] — $\sum n^{-\alpha}$ *(L11)* ✅ 2026-11-19
+- [x] [[61_Serie_di_Bertrand_Generalizzata]] — Bertrand *(L11)* ✅ 2026-11-19
+- [x] [[62_Criterio_del_Confronto_Asintotico_per_Serie]] — (D12) *(L11)*
 - [x] [[63_Esempio_Confronto_Asintotico_con_Parametro]] — esempio con parametro *(L11)* ✅ 2026-11-13
-- [ ] [[81_Esempio_Confronto_Asintotico_con_Bertrand]] — esempio con Bertrand *(L12)*
-- [ ] [[64_Criterio_del_Rapporto_per_Serie]] — rapporto *(L11)*
-- [ ] [[69_Dimostrazione_del_Criterio_del_Rapporto_per_Serie]] — dimostrazione (D13) *(L12)*
+- [x] [[81_Esempio_Confronto_Asintotico_con_Bertrand]] — esempio con Bertrand *(L12)* ✅ 2026-11-19
+- [x] [[64_Criterio_del_Rapporto_per_Serie]] — rapporto *(L11)* ✅ 2026-11-19
+- [x] [[69_Dimostrazione_del_Criterio_del_Rapporto_per_Serie]] — dimostrazione (D13) *(L12)*
 - [x] [[65_Criterio_della_Radice_per_Serie]] — radice *(L11)* ✅ 2026-11-13
 - [x] [[66_Esempio_Rapporto_e_Radice_su_Armonica_Generalizzata]] — esempio *(L11)* ✅ 2026-11-13
 - [x] [[67_Esempio_Serie_n_Fattoriale_su_n_alla_n]] — esempio *(L11)* ✅ 2026-11-13
@@ -339,14 +342,14 @@ flowchart TD
 > [!question] Checkpoint
 > Sai distinguere "converge assolutamente", "converge solo semplicemente" e "non converge" per $\sum\frac{(-1)^n}{n^\alpha}$ al variare di $\alpha$?
 
-- [ ] [[73_Convergenza_Assoluta_e_Semplice]] — assoluta e semplice *(L12)*
-- [ ] [[74_Criterio_di_Convergenza_Assoluta]] — assoluta ⇒ semplice (D14) *(L12)*
-- [ ] [[75_Esempio_Convergenza_Assoluta_sin_n_su_n_alla_3_su_2]] — esempio *(L12)*
-- [ ] [[76_Serie_a_Segno_Alterno_e_Criterio_di_Leibniz]] — Leibniz *(L12)*
-- [ ] [[77_Esempio_Serie_Alternata_con_Parametro_alpha]] — esempio con $\alpha$ *(L12)*
-- [ ] [[78_Osservazioni_sul_Criterio_di_Leibniz]] — osservazioni *(L12)*
-- [ ] [[79_Esempio_Serie_Alternata_log_n_su_n]] — esempio *(L12)*
-- [ ] [[80_Esempio_Serie_alpha_meno_1_alla_n_su_n_2_alla_n]] — esempio *(L12)*
+- [x] [[73_Convergenza_Assoluta_e_Semplice]] — assoluta e semplice *(L12)* ✅ 2026-11-19
+- [x] [[74_Criterio_di_Convergenza_Assoluta]] — assoluta ⇒ semplice (D14) *(L12)*
+- [x] [[75_Esempio_Convergenza_Assoluta_sin_n_su_n_alla_3_su_2]] — esempio *(L12)* ✅ 2026-11-19
+- [x] [[76_Serie_a_Segno_Alterno_e_Criterio_di_Leibniz]] — Leibniz *(L12)* ✅ 2026-11-19
+- [x] [[77_Esempio_Serie_Alternata_con_Parametro_alpha]] — esempio con $\alpha$ *(L12)* ✅ 2026-11-19
+- [x] [[78_Osservazioni_sul_Criterio_di_Leibniz]] — osservazioni *(L12)* ✅ 2026-11-19
+- [x] [[79_Esempio_Serie_Alternata_log_n_su_n]] — esempio *(L12)* ✅ 2026-11-19
+- [x] [[80_Esempio_Serie_alpha_meno_1_alla_n_su_n_2_alla_n]] — esempio *(L12)* ✅ 2026-11-19
 
 ---
 
@@ -370,10 +373,10 @@ flowchart TD
 
 - [x] [[82_Intorni_di_un_Punto_e_di_Infinito]] — intorni *(L13)* ✅ 2026-11-13
 - [x] [[83_Punti_di_Accumulazione]] — punti di accumulazione *(L13)* ✅ 2026-11-13
-- [ ] [[84_Definizione_Successionale_di_Limite]] — def. successionale *(L13)*
+- [x] [[84_Definizione_Successionale_di_Limite]] — def. successionale *(L13)* ✅ 2026-11-27
 - [x] [[85_Teorema_di_Unicita_del_Limite]] — unicità *(L13)* ✅ 2026-11-13
-- [ ] [[86_Definizione_Topologica_di_Limite]] — def. topologica *(L13)*
-- [ ] [[87_Definizioni_Metriche_di_Limite_all_Infinito]] — def. metriche *(L13)*
+- [x] [[86_Definizione_Topologica_di_Limite]] — def. topologica *(L13)* ✅ 2026-11-27
+- [x] [[87_Definizioni_Metriche_di_Limite_all_Infinito]] — def. metriche *(L13)* ✅ 2026-11-27
 - [x] [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]] — asintoto orizzontale *(L13)* ✅ 2026-11-13
 - [x] [[89_Asintoto_Obliquo]] — asintoto obliquo *(L13)* ✅ 2026-11-13
 - [x] [[90_Limite_Infinito_in_un_Punto_Finito]] — limite infinito in un punto *(L14)* ✅ 2026-11-16
@@ -392,7 +395,7 @@ flowchart TD
 - [x] [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]] — confronto *(L14)* ✅ 2026-11-16
 - [x] [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]] — permanenza del segno *(L14)* ✅ 2026-11-16
 - [x] [[102_Algebra_dei_Limiti_di_Funzioni]] — algebra dei limiti *(L14)* ✅ 2026-11-16
-- [ ] [[104_Cambio_di_Variabile_nei_Limiti]] — cambio di variabile *(L15)*
+- [x] [[104_Cambio_di_Variabile_nei_Limiti]] — cambio di variabile *(L15)* ✅ 2026-11-27
 
 ### 9.3 · Asintotici, limiti notevoli e grafici
 
@@ -407,14 +410,14 @@ flowchart TD
 > [!question] Checkpoint
 > Sai calcolare $\lim_{x\to0}\frac{\sin x-x\cos x}{x^3}$ ragionando con asintotici e $o$-piccolo?
 
-- [ ] [[106_Asintotico_e_o_piccolo_per_Funzioni]] — $\sim$ e $o$ per funzioni *(L15)*
-- [ ] [[107_Proprieta_degli_Asintotici_per_Funzioni]] — proprietà *(L15)*
-- [ ] [[108_Limiti_Notevoli_di_Funzioni]] — limiti notevoli *(L15)*
-- [ ] [[109_Gerarchia_degli_Infiniti_per_Funzioni]] — gerarchia *(L15)*
-- [ ] [[110_Grafici_Locali_e_Grafici_Probabili]] — grafici locali *(L15)*
-- [ ] [[118_Dimostrazione_dei_Limiti_Notevoli]] — log, esp, potenza *(L16)*
-- [ ] [[119_Dimostrazione_del_Limite_Notevole_sin_x_su_x]] — $\sin x/x$ *(L17)*
-- [ ] [[120_Dimostrazione_del_Limite_Notevole_1_meno_cos_x_su_x_quadro]] — $(1-\cos x)/x^2$ *(L17)*
+- [x] [[106_Asintotico_e_o_piccolo_per_Funzioni]] — $\sim$ e $o$ per funzioni *(L15)* ✅ 2026-11-27
+- [x] [[107_Proprieta_degli_Asintotici_per_Funzioni]] — proprietà *(L15)* ✅ 2026-11-27
+- [x] [[108_Limiti_Notevoli_di_Funzioni]] — limiti notevoli *(L15)*
+- [x] [[109_Gerarchia_degli_Infiniti_per_Funzioni]] — gerarchia *(L15)*
+- [x] [[110_Grafici_Locali_e_Grafici_Probabili]] — grafici locali *(L15)*
+- [x] [[118_Dimostrazione_dei_Limiti_Notevoli]] — log, esp, potenza *(L16)*
+- [x] [[119_Dimostrazione_del_Limite_Notevole_sin_x_su_x]] — $\sin x/x$ *(L17)*
+- [x] [[120_Dimostrazione_del_Limite_Notevole_1_meno_cos_x_su_x_quadro]] — $(1-\cos x)/x^2$ *(L17)*
 
 ---
 
@@ -435,8 +438,8 @@ flowchart TD
 > [!question] Checkpoint
 > Data $f$ definita a tratti con un parametro, sai trovare i valori che la rendono continua e classificare le discontinuità restanti?
 
-- [ ] [[93_Continuita_in_un_Punto]] — definizione *(L14)*
-- [ ] [[94_Esempio_Continuita_di_e_alla_x]] — esempio *(L14)*
+- [x] [[93_Continuita_in_un_Punto]] — definizione *(L14)*
+- [x] [[94_Esempio_Continuita_di_e_alla_x]] — esempio *(L14)*
 - [ ] [[95_Funzione_di_Dirichlet]] — Dirichlet (mai continua) *(L14)*
 - [ ] [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita]] — eliminabile *(L14)*
 - [ ] [[97_Discontinuita_di_Prima_Specie_a_Salto]] — salto *(L14)*
@@ -511,7 +514,7 @@ flowchart TD
 
 ## 13 · Teoremi del calcolo differenziale
 
-*Lezione 18 (13-11)*
+*Lezioni 18 → 19 (13-11 → 18-11)*
 
 > [!abstract] Stai per affrontare
 > Dalla derivata alle sue conseguenze globali: derivata della funzione inversa, punti stazionari e i teoremi di Fermat, Rolle e Lagrange. Da qui si ricava il legame tra **segno della derivata e monotonia**.
@@ -520,11 +523,13 @@ flowchart TD
 > - Derivata della **funzione inversa**.
 > - Punti stazionari, massimi/minimi locali; **teorema di Fermat** (D20).
 > - **Rolle** (D21) → **Lagrange** (D22): la catena logica e le ipotesi.
-> - Funzioni a derivata nulla ⇒ costanti; **test di monotonia** (D23): $f'>0\Rightarrow$ strettamente crescente (il viceversa è falso).
+> - Funzioni a derivata nulla ⇒ costanti; **test di monotonia** (D23) con dimostrazione: $f'\ge0\iff$ crescente, $f'>0\Rightarrow$ strettamente crescente (il viceversa è falso: $x^3$).
+> - **Teorema di prolungamento della derivata** (con dimostrazione via Lagrange) e corollario: $f'$ non può avere discontinuità eliminabili né a salto.
+> - Monotonia di una successione tramite una funzione derivabile che la interpola (utile per Leibniz).
 > - Massimi e minimi assoluti di continue su $[a,b]$; derivabilità di funzioni definite a tratti.
 
 > [!info] Nota
-> Lezione 18 (13-11-2026) integrata. Ancora da fare: derivabilità di funzioni definite a tratti. Le dimostrazioni di derivata dell'inversa e del test di monotonia non sono negli appunti.
+> Lezioni 18 (13-11-2026) e 19 (18-11-2026) integrate. La dimostrazione del test di monotonia è stata data a L19; resta senza dimostrazione la derivata della funzione inversa. Ancora da fare: derivabilità di funzioni definite a tratti.
 
 - [ ] [[134_Teorema_della_Derivata_della_Funzione_Inversa]] — derivata della funzione inversa *(L18)*
 - [ ] [[136_Massimi_e_Minimi_Locali_e_Globali]] — estremi locali/globali *(L18)*
@@ -533,36 +538,69 @@ flowchart TD
 - [ ] [[141_Teorema_di_Rolle]] — Rolle (D21) *(L18)*
 - [ ] [[142_Teorema_di_Lagrange]] — Lagrange (D22) *(L18)*
 - [ ] [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]] — funzioni costanti (D23) *(L18)*
-- [ ] [[140_Test_di_Monotonia]] — test di monotonia (D23, solo enunciato) *(L18)*
+- [ ] [[140_Test_di_Monotonia]] — test di monotonia (D23, enunciato) *(L18)*
+- [ ] [[144_Dimostrazione_del_Test_di_Monotonia]] — dimostrazione del test (D23) *(L19)*
+- [ ] [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]] — $x^3$, $\frac1x$, invertibilità *(L19)*
+- [ ] [[146_Test_di_Monotonia_e_Estremi_Locali]] — estremi locali dal cambio di monotonia *(L19)*
+- [ ] [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili]] — successioni via $f$ interpolante, $\frac{\log n}{n}$ *(L19)*
 - [ ] [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso]] — max/min assoluti su $[a,b]$ *(L18)*
+- [ ] [[148_Teorema_di_Prolungamento_della_Derivata_Prima]] — prolungamento della derivata prima *(L19)*
+- [ ] [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]] — dimostrazione (via Lagrange) *(L19)*
+- [ ] [[150_Osservazioni_sul_Prolungamento_della_Derivata]] — controesempi e versioni *(L19)*
+- [ ] [[151_Discontinuita_della_Funzione_Derivata]] — $f'$ solo discontinuità di II specie *(L19)*
 
 ---
 
-## 14 · Taylor e studio di funzione *(prossimamente)*
+## 14 · Derivate successive: de l'Hôpital, convessità, Taylor e studio di funzione
 
-*Non ancora trattato a lezione*
+*Lezioni 19 (18-11), 20 (20-11) e 21 (25-11) — blocco quasi completo*
 
 > [!abstract] Stai per affrontare
 > Derivate successive: convessità, flessi, De L'Hospital e soprattutto la **formula di Taylor**, che unifica asintotici, $o$-piccolo e derivate e permette di calcolare limiti difficili.
 
 > [!important] Da imparare
-> - Convessità/concavità e derivata seconda; **punti di flesso**.
-> - **De L'Hospital**: quando si può applicare.
-> - **Polinomio di Taylor**; resto di **Peano** (D24) e di Lagrange.
-> - Taylor delle funzioni elementari ($e^x,\sin x,\cos x,\log(1+x),\dots$) e calcolo di limiti.
+> - Convessità/concavità e derivata seconda; **punti di flesso**, cambio di concavità e $f''$ (L20).
+> - **De L'Hôpital**: ipotesi, forme $\frac00$ e $\frac\infty\infty$, perché non si inverte.
+> - **Polinomio di Taylor**; resto di **Peano** (D24, con dimostrazione per induzione e de l'Hôpital) e di **Lagrange**.
+> - Sviluppi di Taylor delle funzioni elementari ($e^x,\sin x,\cos x,\log(1+x),\dots$), algebra degli $o$-piccoli e **calcolo di limiti**.
+> - **Serie di Taylor** (non sempre converge, non sempre a $f$); $e^z$ in $\mathbb{C}$ e formula di Eulero.
 > - **Studio completo del grafico** di una funzione.
 
-- [ ] Convessità e flessi *(nota da creare)*
-- [ ] De L'Hospital *(nota da creare)*
-- [ ] Polinomio di Taylor, resto di Peano (D24) *(nota da creare)*
-- [ ] Taylor delle funzioni elementari e limiti *(nota da creare)*
-- [ ] Studio del grafico di una funzione *(nota da creare)*
+- [ ] [[156_Funzioni_Convesse_e_Concave]] — definizione di convessa/concava *(L19)*
+- [ ] [[158_Segmento_e_Retta_per_due_Punti]] — preliminare: segmento e retta per due punti *(L20)*
+- [ ] [[159_Interpretazione_Geometrica_della_Convessita]] — corde sopra il grafico *(L20)*
+- [ ] [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse]] — continuità e derivate laterali *(L20)*
+- [ ] [[161_Convessita_e_Rette_Tangenti]] — grafico sopra le tangenti *(L20)*
+- [ ] [[162_Test_di_Convessita]] — $f'$ monotona, segno di $f''$, $\log_a x$ *(L20)*
+- [ ] [[163_Punti_di_Flesso]] — definizione di flesso *(L20)*
+- [ ] [[164_Punti_di_Cambio_di_Concavita]] — cambio di concavità vs flesso *(L20)*
+- [ ] [[165_Flessi_e_Derivata_Seconda]] — $f''(x_0)=0$, $x^4$, $x^{5/3}$ *(L20)*
+- [ ] [[152_Teorema_di_de_l_Hopital]] — de l'Hôpital *(L19)*
+- [ ] [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]] — quando $\nexists\lim\frac{f'}{g'}$ *(L19)*
+- [ ] [[154_Esempi_di_Applicazione_de_l_Hopital]] — esempi *(L19)*
+- [ ] [[155_Dimostrazione_della_Gerarchia_degli_Infiniti_con_de_l_Hopital]] — gerarchia degli infiniti per funzioni *(L19)*
+- [ ] [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]] — da $\sin x=x+o(x)$ a $x-\frac{x^3}{6}+o(x^3)$ *(L20)*
+- [ ] [[167_Polinomio_di_Taylor]] — definizione, Maclaurin *(L20)*
+- [ ] [[168_Teorema_di_Taylor_con_Resto_di_Peano]] — resto di Peano, enunciato (D24) *(L20)*
+- [ ] [[169_Derivata_del_Polinomio_di_Taylor]] — $P_n'$ è il polinomio di Taylor di $f'$ *(L21)*
+- [ ] [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]] — dimostrazione (D24) *(L21)*
+- [ ] [[171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore]] — flessi e estremi con le derivate successive *(L21)*
+- [ ] [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos]] — sviluppi di $e^x,\sin x,\cos x$ *(L21)*
+- [ ] [[173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive]] — unicità e controesempio $x^2+x^3\sin\frac1x$ *(L21)*
+- [ ] [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]] — resto di Lagrange, $n=0$ *(L21)*
+- [ ] [[175_Esempio_Stima_del_Resto_di_e_alla_x]] — stima dell'errore per $e^x$ *(L21)*
+- [ ] [[178_Algebra_degli_o_piccoli]] — richiamo sulle proprietà *(L21)*
+- [ ] [[176_Esempio_Limite_con_Sviluppi_di_Taylor]] — limite $\frac00$ risolto con Taylor ($-\frac{80}{3\pi}$) *(L21)*
+- [ ] [[177_Esempio_Sviluppo_di_e_alla_x_quadro]] — sviluppo composto di $e^{x^2}$ *(L21)*
+- [ ] [[179_Serie_di_Taylor]] — definizione e osservazioni *(L21)*
+- [ ] [[180_Esponenziale_Complesso_e_Formula_di_Eulero]] — $e^z$ e $e^{i\theta}$ *(L21)*
+- [ ] [[157_Studio_del_Grafico_di_una_Funzione]] — schema in 10 punti *(L19)*
 
 ---
 
-## 15 · Integrali *(prossimamente)*
+## 15 · Integrali *(in corso)*
 
-*Non ancora trattato a lezione*
+*Lezione 21 (25-11): inizio con le primitive; il resto del blocco non è ancora stato trattato*
 
 > [!abstract] Stai per affrontare
 > L'operazione inversa della derivata (primitive) e l'integrale di Riemann come limite di somme, collegati dal teorema fondamentale del calcolo.
@@ -573,7 +611,10 @@ flowchart TD
 > - **Teoremi fondamentali del calcolo integrale** (D27); funzione integrale.
 > - **Integrali impropri**, criteri del confronto (D28) e confronto asintotico, assoluta integrabilità.
 
-- [ ] Primitive e integrale indefinito (D25) *(nota da creare)*
+- [ ] [[181_Primitiva_di_una_Funzione]] — definizione di primitiva *(L21)*
+- [ ] [[182_Funzione_a_Salto_senza_Primitive]] — controesempio con salto *(L21)*
+- [ ] [[183_Funzione_Discontinua_con_Primitiva]] — $x^2\sin\frac1x$ *(L21)*
+- [ ] Struttura dell'integrale indefinito (D25) *(nota da creare)*
 - [ ] Metodi di integrazione *(nota da creare)*
 - [ ] Integrale di Riemann e proprietà *(nota da creare)*
 - [ ] Teorema della media integrale (D26) *(nota da creare)*
@@ -587,20 +628,20 @@ flowchart TD
 > [!warning] Priorità alta
 > Elenco ufficiale dal regolamento AM1 26-27. Le altre dimostrazioni del corso possono comparire solo all'orale. La seconda parte dell'esame (10 punti, soglia 5) è di **teoria**: queste dimostrazioni sono lì.
 
-- [ ] **D1** Irrazionalità di $\sqrt2$ → [[04_Dimostrazione_per_Assurdo]]
-- [ ] **D2** Disuguaglianza di Bernoulli → [[05_Dimostrazione_per_Induzione]]
-- [ ] **D3** Formule di De Moivre → [[16_Formule_di_De_Moivre]]
-- [ ] **D4** Radici $n$-esime di un numero complesso → [[17_Radici_Complesse]]
-- [ ] **D5** Unicità del limite → [[30_Limiti_di_Successioni]]
-- [ ] **D6** Limitatezza delle successioni convergenti → [[32_Successione_Convergente_e_Limitata]]
-- [ ] **D7** Permanenza del segno → [[33_Teorema_Permanenza_del_Segno]]
-- [ ] **D8** Due carabinieri → [[35_Teoremi_del_Confronto]]
-- [ ] **D9** Regolarità delle successioni monotone → [[31_Successioni_Monotone]]
-- [ ] **D10** Condizione necessaria di convergenza di una serie → [[54_Condizione_Necessaria_di_Convergenza]]
-- [ ] **D11** Criterio del confronto → [[58_Criterio_del_Confronto_per_Serie]]
-- [ ] **D12** Criterio del confronto asintotico → [[62_Criterio_del_Confronto_Asintotico_per_Serie]]
-- [ ] **D13** Criterio del rapporto per le serie → [[69_Dimostrazione_del_Criterio_del_Rapporto_per_Serie]]
-- [ ] **D14** Convergenza assoluta ⇒ semplice → [[74_Criterio_di_Convergenza_Assoluta]]
+- [x] **D1** Irrazionalità di $\sqrt2$ → [[04_Dimostrazione_per_Assurdo]]
+- [x] **D2** Disuguaglianza di Bernoulli → [[05_Dimostrazione_per_Induzione]]
+- [x] **D3** Formule di De Moivre → [[16_Formule_di_De_Moivre]]
+- [x] **D4** Radici $n$-esime di un numero complesso → [[17_Radici_Complesse]]
+- [x] **D5** Unicità del limite → [[30_Limiti_di_Successioni]]
+- [x] **D6** Limitatezza delle successioni convergenti → [[32_Successione_Convergente_e_Limitata]]
+- [x] **D7** Permanenza del segno → [[33_Teorema_Permanenza_del_Segno]]
+- [x] **D8** Due carabinieri → [[35_Teoremi_del_Confronto]]
+- [x] **D9** Regolarità delle successioni monotone → [[31_Successioni_Monotone]]
+- [x] **D10** Condizione necessaria di convergenza di una serie → [[54_Condizione_Necessaria_di_Convergenza]]
+- [x] **D11** Criterio del confronto → [[58_Criterio_del_Confronto_per_Serie]]
+- [x] **D12** Criterio del confronto asintotico → [[62_Criterio_del_Confronto_Asintotico_per_Serie]]
+- [x] **D13** Criterio del rapporto per le serie → [[69_Dimostrazione_del_Criterio_del_Rapporto_per_Serie]]
+- [x] **D14** Convergenza assoluta ⇒ semplice → [[74_Criterio_di_Convergenza_Assoluta]]
 - [ ] **D15** Teorema di esistenza degli zeri → [[111_Teorema_degli_Zeri]]
 - [ ] **D16** Teorema dei valori intermedi → [[113_Teorema_dei_Valori_Intermedi]]
 - [ ] **D17** Teorema di Weierstrass → [[112_Teorema_di_Weierstrass]]
@@ -609,8 +650,8 @@ flowchart TD
 - [ ] **D20** Teorema di Fermat → [[137_Teorema_di_Fermat]]
 - [ ] **D21** Teorema di Rolle → [[141_Teorema_di_Rolle]]
 - [ ] **D22** Teorema di Lagrange → [[142_Teorema_di_Lagrange]]
-- [ ] **D23** Test di monotonia e caratterizzazione delle costanti → [[140_Test_di_Monotonia]], [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
-- [ ] **D24** Formula di Taylor con resto di Peano *(nota da creare)*
+- [ ] **D23** Test di monotonia e caratterizzazione delle costanti → [[144_Dimostrazione_del_Test_di_Monotonia]], [[140_Test_di_Monotonia]], [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
+- [ ] **D24** Formula di Taylor con resto di Peano → [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]], [[168_Teorema_di_Taylor_con_Resto_di_Peano]]
 - [ ] **D25** Struttura dell'integrale indefinito *(nota da creare)*
 - [ ] **D26** Teorema della media integrale *(nota da creare)*
 - [ ] **D27** Primo e secondo teorema fondamentale del calcolo integrale *(nota da creare)*
@@ -642,6 +683,9 @@ flowchart TD
 | Lezione 16 | 06-11-2026 | [[112_Teorema_di_Weierstrass]] (dimostrazione), [[113_Teorema_dei_Valori_Intermedi]], [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]], [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]], [[116_Continuita_e_Invertibilita]], [[117_Continuita_delle_Funzioni_Elementari]], [[118_Dimostrazione_dei_Limiti_Notevoli]] |
 | Lezione 17 | 11-11-2026 | [[119_Dimostrazione_del_Limite_Notevole_sin_x_su_x]], [[120_Dimostrazione_del_Limite_Notevole_1_meno_cos_x_su_x_quadro]], [[121_Problemi_Motivanti_delle_Derivate]], [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]], [[123_Esempi_di_Derivata_e_Retta_Tangente]], [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]], [[125_Derivata_Infinita_e_Tangente_Verticale]], [[126_Interpretazione_della_Derivata_nelle_Applicazioni]], [[127_Differenziabilita_e_Approssimazione_Lineare]], [[128_Derivate_delle_Funzioni_Elementari]], [[129_Derivabilita_e_Continuita]], [[130_Classificazione_dei_Punti_di_Non_Derivabilita]], [[131_Algebra_delle_Derivate]], [[132_Regola_della_Catena]] |
 | Lezione 18 | 13-11-2026 | [[133_Derivate_con_Valore_Assoluto_e_Segno]], [[134_Teorema_della_Derivata_della_Funzione_Inversa]], [[135_Derivate_di_arctan_log_arcsin]], [[136_Massimi_e_Minimi_Locali_e_Globali]], [[137_Teorema_di_Fermat]], [[138_Punti_Stazionari_e_Punti_Critici]], [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso]], [[140_Test_di_Monotonia]], [[141_Teorema_di_Rolle]], [[142_Teorema_di_Lagrange]], [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]] |
+| Lezione 19 | 18-11-2026 | [[144_Dimostrazione_del_Test_di_Monotonia]], [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]], [[146_Test_di_Monotonia_e_Estremi_Locali]], [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili]], [[157_Studio_del_Grafico_di_una_Funzione]], [[152_Teorema_di_de_l_Hopital]], [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]], [[154_Esempi_di_Applicazione_de_l_Hopital]], [[155_Dimostrazione_della_Gerarchia_degli_Infiniti_con_de_l_Hopital]], [[148_Teorema_di_Prolungamento_della_Derivata_Prima]], [[150_Osservazioni_sul_Prolungamento_della_Derivata]], [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]], [[151_Discontinuita_della_Funzione_Derivata]], [[156_Funzioni_Convesse_e_Concave]] |
+| Lezione 20 | 20-11-2026 | [[158_Segmento_e_Retta_per_due_Punti]], [[159_Interpretazione_Geometrica_della_Convessita]], [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse]], [[161_Convessita_e_Rette_Tangenti]], [[162_Test_di_Convessita]], [[163_Punti_di_Flesso]], [[164_Punti_di_Cambio_di_Concavita]], [[165_Flessi_e_Derivata_Seconda]], [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]], [[167_Polinomio_di_Taylor]], [[168_Teorema_di_Taylor_con_Resto_di_Peano]] |
+| Lezione 21 | 25-11-2026 | [[169_Derivata_del_Polinomio_di_Taylor]], [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]], [[171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore]], [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos]], [[173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive]], [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]], [[175_Esempio_Stima_del_Resto_di_e_alla_x]], [[176_Esempio_Limite_con_Sviluppi_di_Taylor]], [[177_Esempio_Sviluppo_di_e_alla_x_quadro]], [[178_Algebra_degli_o_piccoli]], [[179_Serie_di_Taylor]], [[180_Esponenziale_Complesso_e_Formula_di_Eulero]], [[181_Primitiva_di_una_Funzione]], [[182_Funzione_a_Salto_senza_Primitive]], [[183_Funzione_Discontinua_con_Primitiva]] |
 
 ## Struttura delle cartelle
 
@@ -659,7 +703,8 @@ flowchart TD
 | 10 · Continuità | `10_Analisi_1/10_Continuita` | 10 |  |
 | 11 · Proprietà globali | `10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue` | 5 |  |
 | 12 · Derivate | `10_Analisi_1/12_Derivate` | 15 | 134 (derivata dell'inversa) è anche nel blocco 13 |
-| 13 · Teoremi del calcolo differenziale | `10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale` | 8 | prossime note su convessità, de l'Hôpital, Taylor: qui o in cartella nuova |
-| 14-15 · Taylor, integrali | *(da creare)* | — | blocchi futuri |
+| 13 · Teoremi del calcolo differenziale | `10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale` | 16 | include 147 (monotonia di successioni, collegata ai blocchi 5 e 8) e 148-151 (prolungamento della derivata) |
+| 14 · Derivate successive, de l'Hôpital, studio di funzione | `10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione` | 29 | include 169-180 (Taylor Peano/Lagrange, sviluppi, serie di Taylor, esponenziale complesso); restano Taylor di $\log(1+x)$ e altre funzioni elementari |
+| 15 · Integrali | `10_Analisi_1/15_Integrali_Indefiniti` | 3 | blocco avviato (181-183); prossimi: struttura dell'integrale indefinito, metodi di integrazione |
 
 #AM1/moc

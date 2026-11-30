@@ -35,10 +35,13 @@ Estensione ai limiti di funzioni di quanto visto per le successioni ([[40_Confro
 > (tutti i limiti per $x\to x_0$).
 
 ## Note collegate
+- [[178_Algebra_degli_o_piccoli]]
 - [[107_Proprieta_degli_Asintotici_per_Funzioni]]
 - [[108_Limiti_Notevoli_di_Funzioni]]
 - [[40_Confronti_Asintotici]]
 - [[41_o_piccolo_e_Asintotico]]
+- [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]]
+- [[168_Teorema_di_Taylor_con_Resto_di_Peano]]
 - [[00_MOC_Analisi_1]]
 - [[127_Differenziabilita_e_Approssimazione_Lineare]] (derivabilità riscritta con l'o piccolo)
 
