@@ -497,9 +497,9 @@ flowchart TD
 - [x] [[121_Problemi_Motivanti_delle_Derivate]] — tangente e velocità *(L17)*
 - [x] [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]] — definizione *(L17)*
 - [x] [[123_Esempi_di_Derivata_e_Retta_Tangente]] — esempi *(L17)*
-- [ ] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)*
-- [ ] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)*
-- [ ] [[126_Interpretazione_della_Derivata_nelle_Applicazioni]] — interpretazioni *(L17)*
+- [x] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)*
+- [x] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)*
+- [x] [[126_Interpretazione_della_Derivata_nelle_Applicazioni]] — interpretazioni *(L17)*
 - [ ] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)*
 - [ ] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)*
 - [ ] [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] — angoli, cuspidi, flessi *(L17)*

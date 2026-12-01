@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore.md",
+                "file": "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore"
+              "title": "127_Differenziabilita_e_Approssimazione_Lineare"
             }
           }
         ]
@@ -205,7 +205,11 @@
   },
   "active": "f1c2a1a146f93399",
   "lastOpenFiles": [
+    "90_Lezioni_pdf/A1/AM1 L22 26-27.pdf",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/12_Derivate/126_Interpretazione_della_Derivata_nelle_Applicazioni.md",
+    "10_Analisi_1/12_Derivate/125_Derivata_Infinita_e_Tangente_Verticale.md",
+    "10_Analisi_1/12_Derivate/124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore.md",
     "10_Analisi_1/12_Derivate/123_Esempi_di_Derivata_e_Retta_Tangente.md",
     "10_Analisi_1/12_Derivate/122_Rapporto_Incrementale_e_Derivata_in_un_Punto.md",
     "10_Analisi_1/12_Derivate/121_Problemi_Motivanti_delle_Derivate.md",
@@ -227,10 +231,6 @@
     "10_Analisi_1/09_Limiti_di_Funzioni/120_Dimostrazione_del_Limite_Notevole_1_meno_cos_x_su_x_quadro.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/119_Dimostrazione_del_Limite_Notevole_sin_x_su_x.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/118_Dimostrazione_dei_Limiti_Notevoli.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/110_Grafici_Locali_e_Grafici_Probabili.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/109_Gerarchia_degli_Infiniti_per_Funzioni.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/104_Cambio_di_Variabile_nei_Limiti.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/155_Dimostrazione_della_Gerarchia_degli_Infiniti_con_de_l_Hopital.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
     "30_Fondamenti_Informatica/02_Linguaggio_C/03_Array_Stringhe_e_Strutture",
