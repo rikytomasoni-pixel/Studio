@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/112_Teorema_di_Weierstrass.md",
+                "file": "10_Analisi_1/12_Derivate/122_Rapporto_Incrementale_e_Derivata_in_un_Punto.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "112_Teorema_di_Weierstrass"
+              "title": "122_Rapporto_Incrementale_e_Derivata_in_un_Punto"
             }
           }
         ]
@@ -206,6 +206,9 @@
   "active": "f1c2a1a146f93399",
   "lastOpenFiles": [
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/12_Derivate/121_Problemi_Motivanti_delle_Derivate.md",
+    "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/115_Teorema_sui_Limiti_di_Funzioni_Monotone.md",
+    "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso.md",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/112_Teorema_di_Weierstrass.md",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/113_Teorema_dei_Valori_Intermedi.md",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/111_Teorema_degli_Zeri.md",
@@ -228,9 +231,6 @@
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/155_Dimostrazione_della_Gerarchia_degli_Infiniti_con_de_l_Hopital.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/108_Limiti_Notevoli_di_Funzioni.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/107_Proprieta_degli_Asintotici_per_Funzioni.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/106_Asintotico_e_o_piccolo_per_Funzioni.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/102_Algebra_dei_Limiti_di_Funzioni.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/101_Teorema_di_Permanenza_del_Segno_per_Funzioni.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
     "30_Fondamenti_Informatica/02_Linguaggio_C/03_Array_Stringhe_e_Strutture",

@@ -471,8 +471,8 @@ flowchart TD
 - [x] [[111_Teorema_degli_Zeri]] — zeri (D15) *(L15)*
 - [x] [[113_Teorema_dei_Valori_Intermedi]] — valori intermedi (D16) *(L16)*
 - [ ] [[112_Teorema_di_Weierstrass]] — Weierstrass (D17) *(L15, L16)*
-- [ ] [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]] — immagine $[\min,\max]$ *(L16)*
-- [ ] [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]] — limiti di monotone *(L16)*
+- [x] [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]] — immagine $[\min,\max]$ *(L16)*
+- [x] [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]] — limiti di monotone *(L16)*
 
 ---
 
@@ -494,7 +494,7 @@ flowchart TD
 > [!question] Checkpoint
 > Sai derivare $e^{\sin(x^2)}$ e dire in quali punti $\sqrt[3]{x}$ o $|x^2-1|$ non sono derivabili, classificandoli?
 
-- [ ] [[121_Problemi_Motivanti_delle_Derivate]] — tangente e velocità *(L17)*
+- [x] [[121_Problemi_Motivanti_delle_Derivate]] — tangente e velocità *(L17)*
 - [ ] [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]] — definizione *(L17)*
 - [ ] [[123_Esempi_di_Derivata_e_Retta_Tangente]] — esempi *(L17)*
 - [ ] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)*
