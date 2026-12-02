@@ -41,5 +41,6 @@ $$f'(x)=\lim_{h\to0}\frac{e^{x+h}-e^x}{h}=\lim_{h\to0}\underbrace{e^x}_{\in\math
 - [[132_Regola_della_Catena]]
 - [[135_Derivate_di_arctan_log_arcsin]]
 - [[00_MOC_Analisi_1]]
+- [[186_Primitive_delle_Funzioni_Elementari]]
 
 #AM1/derivate/funzioni-elementari

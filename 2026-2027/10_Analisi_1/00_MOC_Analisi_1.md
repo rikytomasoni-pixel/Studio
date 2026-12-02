@@ -4,9 +4,9 @@ tags:
   - MOC
   - indice
   - guida-studio
-data: 2026-11-26
+data: 2026-11-27
 corso: Analisi Matematica 1
-ultima_lezione: 21
+ultima_lezione: 22
 ---
 
 # Analisi Matematica 1 — MOC e guida allo studio
@@ -25,7 +25,7 @@ Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Dimostra
 > [!info] Stato del corso
 > **Prima prova in itinere superata (voto 23):** i blocchi 1-8 e le dimostrazioni D1-D14 sono segnati come svolti; lo studio riparte dagli argomenti del secondo compitino (dal blocco 9).
 >
-> Ultima lezione integrata: **L21** (25-11-2026). I blocchi 1-14 hanno note (il 14 è quasi completo: de l'Hôpital, convessità e flessi, Taylor con resto di Peano (dimostrato) e di Lagrange, sviluppi notevoli, serie di Taylor, esponenziale complesso; resta lo studio completo di funzione); il **blocco 15 (integrali) è appena iniziato** con le primitive. Il resto del blocco 15 è ricavato dal programma 25-26 e va confermato a lezione.
+> Ultima lezione integrata: **L22** (27-11-2026). I blocchi 1-14 hanno note (il 14 è quasi completo: de l'Hôpital, convessità e flessi, Taylor con resto di Peano (dimostrato) e di Lagrange, sviluppi notevoli, serie di Taylor, esponenziale complesso; resta lo studio completo di funzione); il **blocco 15 (integrali)** è in corso: primitive, struttura dell'integrale indefinito (D25), metodi di integrazione (linearità, parti, sostituzione, fratti semplici) e avvio dell'integrale di Riemann (somma di Cauchy-Riemann). Il resto del blocco 15 è ricavato dal programma 25-26 e va confermato a lezione.
 
 ## Dashboard
 
@@ -600,7 +600,7 @@ flowchart TD
 
 ## 15 · Integrali *(in corso)*
 
-*Lezione 21 (25-11): inizio con le primitive; il resto del blocco non è ancora stato trattato*
+*Lezioni 21 → 22 (25-11 → 27-11): primitive, integrale indefinito e metodi, inizio dell'integrale di Riemann*
 
 > [!abstract] Stai per affrontare
 > L'operazione inversa della derivata (primitive) e l'integrale di Riemann come limite di somme, collegati dal teorema fondamentale del calcolo.
@@ -614,9 +614,21 @@ flowchart TD
 - [ ] [[181_Primitiva_di_una_Funzione]] — definizione di primitiva *(L21)*
 - [ ] [[182_Funzione_a_Salto_senza_Primitive]] — controesempio con salto *(L21)*
 - [ ] [[183_Funzione_Discontinua_con_Primitiva]] — $x^2\sin\frac1x$ *(L21)*
-- [ ] Struttura dell'integrale indefinito (D25) *(nota da creare)*
-- [ ] Metodi di integrazione *(nota da creare)*
-- [ ] Integrale di Riemann e proprietà *(nota da creare)*
+- [ ] [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]] — primitive in un intervallo: $F+c$, tutte e sole *(L22)*
+- [ ] [[185_Dimostrazione_Struttura_dell_Integrale_Indefinito]] — dimostrazione (D25) *(L22)*
+- [ ] [[186_Primitive_delle_Funzioni_Elementari]] — tabella delle primitive *(L22)*
+- [ ] [[187_Integrale_Indefinito]] — definizione e notazione $\int f\,dx$ *(L22)*
+- [ ] [[188_Linearita_dell_Integrale_Indefinito]] — linearità *(L22)*
+- [ ] [[189_Integrazione_per_Parti]] — per parti, con dimostrazione *(L22)*
+- [ ] [[190_Integrazione_per_Sostituzione]] — per sostituzione, con dimostrazione *(L22)*
+- [ ] [[191_Esempi_Integrali_con_Linearita_e_per_Parti]] — $\int x^2e^x\,dx$ e altri *(L22)*
+- [ ] [[192_Esempi_di_Integrazione_per_Sostituzione]] — $\frac{t}{1+t^2}$, $\frac1{e^x+e^{-x}}$ *(L22)*
+- [ ] [[193_Integrali_di_Funzioni_Razionali_Fratti_Semplici]] — fratti semplici, $\Delta>0$ *(L22)*
+- [ ] [[194_Fratti_Semplici_Radice_Doppia]] — $\Delta=0$ *(L22)*
+- [ ] [[195_Fratti_Semplici_Denominatore_Irriducibile]] — $\Delta<0$ e arcotangente *(L22)*
+- [ ] [[196_Problema_dell_Area_Sottesa_al_Grafico]] — integrale definito: problema dell'area *(L22)*
+- [ ] [[197_Somma_di_Cauchy_Riemann]] — somma di Cauchy-Riemann *(L22)*
+- [ ] Integrale di Riemann: definizione e proprietà *(nota da creare)*
 - [ ] Teorema della media integrale (D26) *(nota da creare)*
 - [ ] Teoremi fondamentali del calcolo integrale (D27) *(nota da creare)*
 - [ ] Integrali impropri e confronto (D28) *(nota da creare)*
@@ -652,7 +664,7 @@ flowchart TD
 - [ ] **D22** Teorema di Lagrange → [[142_Teorema_di_Lagrange]]
 - [ ] **D23** Test di monotonia e caratterizzazione delle costanti → [[144_Dimostrazione_del_Test_di_Monotonia]], [[140_Test_di_Monotonia]], [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
 - [ ] **D24** Formula di Taylor con resto di Peano → [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]], [[168_Teorema_di_Taylor_con_Resto_di_Peano]]
-- [ ] **D25** Struttura dell'integrale indefinito *(nota da creare)*
+- [ ] **D25** Struttura dell'integrale indefinito → [[185_Dimostrazione_Struttura_dell_Integrale_Indefinito]], [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]]
 - [ ] **D26** Teorema della media integrale *(nota da creare)*
 - [ ] **D27** Primo e secondo teorema fondamentale del calcolo integrale *(nota da creare)*
 - [ ] **D28** Teorema del confronto per integrali impropri *(nota da creare)*
@@ -686,6 +698,7 @@ flowchart TD
 | Lezione 19 | 18-11-2026 | [[144_Dimostrazione_del_Test_di_Monotonia]], [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]], [[146_Test_di_Monotonia_e_Estremi_Locali]], [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili]], [[157_Studio_del_Grafico_di_una_Funzione]], [[152_Teorema_di_de_l_Hopital]], [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]], [[154_Esempi_di_Applicazione_de_l_Hopital]], [[155_Dimostrazione_della_Gerarchia_degli_Infiniti_con_de_l_Hopital]], [[148_Teorema_di_Prolungamento_della_Derivata_Prima]], [[150_Osservazioni_sul_Prolungamento_della_Derivata]], [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]], [[151_Discontinuita_della_Funzione_Derivata]], [[156_Funzioni_Convesse_e_Concave]] |
 | Lezione 20 | 20-11-2026 | [[158_Segmento_e_Retta_per_due_Punti]], [[159_Interpretazione_Geometrica_della_Convessita]], [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse]], [[161_Convessita_e_Rette_Tangenti]], [[162_Test_di_Convessita]], [[163_Punti_di_Flesso]], [[164_Punti_di_Cambio_di_Concavita]], [[165_Flessi_e_Derivata_Seconda]], [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]], [[167_Polinomio_di_Taylor]], [[168_Teorema_di_Taylor_con_Resto_di_Peano]] |
 | Lezione 21 | 25-11-2026 | [[169_Derivata_del_Polinomio_di_Taylor]], [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]], [[171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore]], [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos]], [[173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive]], [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]], [[175_Esempio_Stima_del_Resto_di_e_alla_x]], [[176_Esempio_Limite_con_Sviluppi_di_Taylor]], [[177_Esempio_Sviluppo_di_e_alla_x_quadro]], [[178_Algebra_degli_o_piccoli]], [[179_Serie_di_Taylor]], [[180_Esponenziale_Complesso_e_Formula_di_Eulero]], [[181_Primitiva_di_una_Funzione]], [[182_Funzione_a_Salto_senza_Primitive]], [[183_Funzione_Discontinua_con_Primitiva]] |
+| Lezione 22 | 27-11-2026 | [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]], [[185_Dimostrazione_Struttura_dell_Integrale_Indefinito]], [[186_Primitive_delle_Funzioni_Elementari]], [[187_Integrale_Indefinito]], [[188_Linearita_dell_Integrale_Indefinito]], [[189_Integrazione_per_Parti]], [[190_Integrazione_per_Sostituzione]], [[191_Esempi_Integrali_con_Linearita_e_per_Parti]], [[192_Esempi_di_Integrazione_per_Sostituzione]], [[193_Integrali_di_Funzioni_Razionali_Fratti_Semplici]], [[194_Fratti_Semplici_Radice_Doppia]], [[195_Fratti_Semplici_Denominatore_Irriducibile]], [[196_Problema_dell_Area_Sottesa_al_Grafico]], [[197_Somma_di_Cauchy_Riemann]] |
 
 ## Struttura delle cartelle
 
@@ -705,6 +718,7 @@ flowchart TD
 | 12 · Derivate | `10_Analisi_1/12_Derivate` | 15 | 134 (derivata dell'inversa) è anche nel blocco 13 |
 | 13 · Teoremi del calcolo differenziale | `10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale` | 16 | include 147 (monotonia di successioni, collegata ai blocchi 5 e 8) e 148-151 (prolungamento della derivata) |
 | 14 · Derivate successive, de l'Hôpital, studio di funzione | `10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione` | 29 | include 169-180 (Taylor Peano/Lagrange, sviluppi, serie di Taylor, esponenziale complesso); restano Taylor di $\log(1+x)$ e altre funzioni elementari |
-| 15 · Integrali | `10_Analisi_1/15_Integrali_Indefiniti` | 3 | blocco avviato (181-183); prossimi: struttura dell'integrale indefinito, metodi di integrazione |
+| 15 · Integrali: indefiniti | `10_Analisi_1/15_Integrali_Indefiniti` | 15 | 181-195 (primitive, D25, metodi di integrazione, fratti semplici) |
+| 15 · Integrali: Riemann | `10_Analisi_1/16_Integrale_di_Riemann` | 2 | 196-197 (area sottesa, somma di Cauchy-Riemann); prossimi: definizione di integrale, proprietà, teoremi fondamentali |
 
 #AM1/moc

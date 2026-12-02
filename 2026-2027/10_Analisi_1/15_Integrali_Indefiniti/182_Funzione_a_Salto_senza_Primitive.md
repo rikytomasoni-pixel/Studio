@@ -26,5 +26,6 @@ Per i teoremi visti sui punti di discontinuità delle funzioni che sono derivate
 - [[151_Discontinuita_della_Funzione_Derivata]]
 - [[97_Discontinuita_di_Prima_Specie_a_Salto]]
 - [[00_MOC_Analisi_1]]
+- [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]]
 
 #AM1/integrali/senza-primitive

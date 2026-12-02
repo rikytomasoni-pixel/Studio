@@ -31,5 +31,8 @@ $F(x)=\sin x$ è una primitiva di $f(x)=\cos x$ in $\mathbb{R}$.
 - [[128_Derivate_delle_Funzioni_Elementari]]
 - [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]]
 - [[00_MOC_Analisi_1]]
+- [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]]
+- [[186_Primitive_delle_Funzioni_Elementari]]
+- [[187_Integrale_Indefinito]]
 
 #AM1/integrali/primitive

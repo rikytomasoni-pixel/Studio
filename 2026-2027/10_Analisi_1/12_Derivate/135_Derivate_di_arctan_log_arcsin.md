@@ -35,5 +35,6 @@ $$(\arcsin)'(y)=\frac1{(\sin)'(x)}=\frac1{\cos x}=\frac1{+\sqrt{1-\sin^2x}}=\fra
 - [[28_Esempi_Funzioni_Inverse]]
 - [[12_Logaritmi]]
 - [[00_MOC_Analisi_1]]
+- [[186_Primitive_delle_Funzioni_Elementari]]
 
 #AM1/derivate/funzione-inversa
