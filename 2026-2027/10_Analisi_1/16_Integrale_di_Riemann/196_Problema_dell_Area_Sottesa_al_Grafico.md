@@ -15,8 +15,7 @@ fonte: "AM1 L22 26-27.pdf (pag. 19-20)"
 > Data $f:[a,b]\to\mathbb{R}$ **limitata** in $[a,b]$, come definire e come calcolare l'**area sottesa al grafico**?
 > $$D=\{(x,y)\in\mathbb{R}^2:\ a\le x\le b,\ 0\le y\le f(x)\}\qquad\text{Area}(D)=\,?$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 19: grafico di una funzione $f$ positiva su $[a,b]$ (cresce verso destra, con una lieve ondulazione), con i segmenti verticali tratteggiati in $x=a$ e $x=b$; la regione tra il grafico e l'asse $x$ è tratteggiata in rosso ed etichettata $D$. Da inserire in questa nota.
+![[Pasted image 20261202102739.png]]
 
 L'integrale definisce più in generale la **somma di infiniti contributi infinitesimi** e viene impiegato nella definizione e nel calcolo di aree, volumi, spostamenti, lunghezze, lavori, energie, ... nelle applicazioni.
 
