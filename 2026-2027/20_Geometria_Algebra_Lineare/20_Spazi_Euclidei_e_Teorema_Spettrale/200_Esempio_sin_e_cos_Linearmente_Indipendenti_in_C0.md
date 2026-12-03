@@ -19,7 +19,7 @@ $$\langle\sin(x),\cos(x)\rangle=\int_0^{2\pi}\sin(x)\cos(x)\,dx\overset{t=\sin x
 **Alternativa.** $\sin x\cos x=\frac12\sin(2x)$:
 $$\int_0^{2\pi}\frac12\sin(2x)\,dx=\frac12\left[-\frac{\cos2x}2\right]_0^{2\pi}=0$$
 
-![[GAL_L29_sinCos.png]]
+![[Pasted image 20261203184700.png]]
 
 ## Note collegate
 - [[199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato]]

@@ -18,7 +18,7 @@ e
 $$f(x)=\begin{cases}f_1(x)&x\in[a,r_1)\\f_2(x)&x\in(r_1,r_2)\\\ \vdots\\f_{N+1}(x)&x\in(r_N,b]\end{cases}$$
 con $f_k:[r_{k-1},r_k]\to\mathbb{R}$, $k=1,\dots,N+1$, **Riemann integrabili** in $[r_{k-1},r_k]$ ($f$ può essere definita arbitrariamente in $r_1,r_2,\dots,r_N$).
 
-![[AM1_L23_funzioneATratti.png]]
+![[Pasted image 20261203184339.png]]
 
 > [!abstract] Risultato
 > Allora $f$ è Riemann integrabile in $[a,b]$ e

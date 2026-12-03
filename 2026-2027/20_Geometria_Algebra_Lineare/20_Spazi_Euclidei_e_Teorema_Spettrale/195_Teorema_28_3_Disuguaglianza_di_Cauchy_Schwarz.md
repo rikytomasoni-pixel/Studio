@@ -25,7 +25,7 @@ Devo evitare che abbia $2$ zeri distinti: $f(x)=0$ implica $\Delta\le0$:
 $$\Delta=(2\langle\underline v,\underline w\rangle)^2-4\|\underline w\|^2\|\underline v\|^2\le0\ \Rightarrow\ \langle\underline v,\underline w\rangle^2\le\|\underline w\|^2\|\underline v\|^2$$
 $$|\langle\underline v,\underline w\rangle|=\sqrt{\langle\underline v,\underline w\rangle^2}\le\sqrt{\|\underline w\|^2\|\underline v\|^2}=\|\underline w\|\cdot\|\underline v\|\qquad\blacksquare$$
 
-![[GAL_L28_parabolaCauchySchwarz.png]]
+![[Pasted image 20261203184558.png]]
 
 ## Note collegate
 - [[194_Definizione_28_2_Norma]]

@@ -3,24 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' file:; style-src 'self' 'unsafe-inline' file:; font-src 'self' file:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
 <title>Palestra dei Teoremi</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&family=IBM+Plex+Serif:wght@500;600&display=swap">
-<script>
-window.MathJax = {
-  tex: { inlineMath: [['$','$']], displayMath: [['$$','$$']], processEscapes: true },
-  svg: { fontCache: 'global' },
-  options: { skipHtmlTags: ['script','noscript','style','textarea','pre','code'] }
-};
-</script>
-<script async src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-svg.js" id="mj"></script>
+<link rel="stylesheet" href="vendor/katex/katex.min.css">
 <style>
 /* Direzione: quaderno di studio, griglia pulita; blu per AM1, verde per GAL; layout a due colonne (elenco | lavagna). */
 :root{
   --bg:#f3f5f9; --panel:#ffffff; --ink:#18202e; --muted:#5d6779; --line:#d9dfea;
   --am:#2f4fc4; --am-soft:#e4e9fb; --gal:#0f7a63; --gal-soft:#dcf1ea;
   --warn:#b3261e; --warn-soft:#fbe4e2; --ok:#1c7a3b; --hint:#f3d36b;
-  --font-body:'IBM Plex Sans',system-ui,sans-serif; --font-title:'IBM Plex Serif',Georgia,serif; --font-mono:'IBM Plex Mono',ui-monospace,monospace;
+  --font-body:system-ui,'Segoe UI',Roboto,sans-serif; --font-title:Georgia,'Times New Roman',serif; --font-mono:ui-monospace,'Cascadia Mono',Consolas,monospace;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){
@@ -119,7 +111,7 @@ svg text{font-family:var(--font-body);fill:var(--ink)}
 .edge.on{stroke:var(--ink);stroke-width:2.4;opacity:1}
 .dim{opacity:.25}
 .foot{font-size:13px;color:var(--muted);margin-top:16px}
-mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
+.katex-display{overflow-x:auto;overflow-y:hidden;max-width:100%;margin:.6em 0}
 </style>
 </head>
 <body>
@@ -135,6 +127,8 @@ mjx-container{overflow-x:auto;overflow-y:hidden;max-width:100%}
   <aside class="list" id="list" aria-label="Elenco teoremi"></aside>
   <main class="main" id="main"></main>
 </div>
+<script src="vendor/katex/katex.min.js"></script>
+<script src="vendor/katex/auto-render.min.js"></script>
 <script src="data_am1.js"></script>
 <script src="data_gal.js"></script>
 <script>
@@ -160,7 +154,7 @@ function saveUi(){ store.ui={filter:ui.filter,cur:ui.cur,level:ui.level}; save()
 function mj(s){ return String(s).replace(/<(?!\/?(b|i)>)/g,"&lt;"); }
 function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
 function $(id){ return document.getElementById(id); }
-function typeset(el){ try{ if(window.MathJax && MathJax.typesetPromise){ MathJax.typesetPromise([el]).catch(function(){}); } }catch(e){} }
+function typeset(el){ try{ if(window.renderMathInElement){ renderMathInElement(el,{delimiters:[{left:"$$",right:"$$",display:true},{left:"$",right:"$",display:false}],throwOnError:false,trust:false}); } }catch(e){} }
 function shuffle(n){
   var a=[],i; for(i=0;i<n;i++)a.push(i);
   var tries=0;

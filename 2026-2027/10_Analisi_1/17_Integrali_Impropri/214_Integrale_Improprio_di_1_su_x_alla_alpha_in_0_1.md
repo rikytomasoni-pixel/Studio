@@ -15,7 +15,7 @@ fonte: "AM1 L23 26-27.pdf (pag. 24-26)"
 $$\int_0^1\frac1{x^\alpha}\,dx\qquad\alpha\in\mathbb{R}$$
 $f(x)=\frac1{x^\alpha}$, $f:(0,1]\to\mathbb{R}$. $f$ è continua in $(0,1]$, quindi Riemann integrabile in $[h,1]$ per ogni $h\in(0,1)$ (estremo sinistro "problematico", [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro]]).
 
-![[AM1_L23_unoSuXAlfa.png]]
+![[Pasted image 20261203184457.png]]
 
 **$\alpha=1$.**
 $$\int_h^1\frac1x\,dx=\big[\log x\big]_h^1=-\log h\ \Rightarrow\ \int_0^1\frac1x\,dx=\lim_{h\to0^+}(-\log h)=+\infty\quad\text{diverge}$$

@@ -13,7 +13,7 @@ fonte: "AM1 L23 26-27.pdf (pag. 5-6)"
 
 Sia $f:[a,b]\to\mathbb{R}$, $f(x)=c$ per ogni $x\in[a,b]$.
 
-![[AM1_L23_funzioneCostante.png]]
+![[Pasted image 20261203184240.png]]
 
 Allora
 $$\int_a^bc\,dx=c(b-a)$$
