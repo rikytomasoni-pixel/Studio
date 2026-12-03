@@ -69,7 +69,7 @@ fprintf(stdout, "...");
 printf("...");
 ```
 ## Lettura File di Testo
-**fscanf**(*file pointer*, ...);
+**fscanf**(*file pointer*, *tipo di carattere letto*,*indirizzo di dove salvare*);
 Funzione che restituisce:
 - il numero di elementi effettivamente letti (1 se il carattere di formattazione corrisponde, 0 altrimenti)
 - la costante **EOF** "end of file" = -1 se non legge nulla perché il file è finito
