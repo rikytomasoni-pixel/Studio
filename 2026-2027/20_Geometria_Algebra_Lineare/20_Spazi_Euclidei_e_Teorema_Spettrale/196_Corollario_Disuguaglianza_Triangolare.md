@@ -15,8 +15,7 @@ $$\|\underline v+\underline w\|^2=\langle\underline v+\underline w,\underline v+
 $$\le\|\underline v\|^2+2|\langle\underline v,\underline w\rangle|+\|\underline w\|^2\overset{\text{Cauchy-Schwarz}}\le\|\underline v\|^2+2\|\underline v\|\|\underline w\|+\|\underline w\|^2=(\|\underline v\|+\|\underline w\|)^2$$
 Quindi $\|\underline v+\underline w\|^2\le(\|\underline v\|+\|\underline w\|)^2$ e, passando alla radice, $\|\underline v+\underline w\|\le\|\underline v\|+\|\underline w\|$. $\blacksquare$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 221: triangolo con vertici nell'origine $O$, nell'estremo di $\underline v$ e nell'estremo di $\underline v+\underline w$; il lato da $O$ a $\underline v$ è $\underline v$, quello successivo è $\underline w$, la diagonale da $O$ è $\underline v+\underline w$. Da inserire in questa nota.
+![[GAL_L28_triangoloDisuguaglianza.png]]
 
 ## Note collegate
 - [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz]]

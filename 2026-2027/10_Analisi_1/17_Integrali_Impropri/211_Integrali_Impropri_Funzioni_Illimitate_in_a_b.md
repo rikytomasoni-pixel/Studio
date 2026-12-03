@@ -17,8 +17,7 @@ Vogliamo definire l'integrale di Riemann anche per funzioni $f:I\subseteq\mathbb
 > Sia $f:[a,b)\to\mathbb{R}$ con $a\in\mathbb{R}$, $b\in\mathbb{R}\cup\{+\infty\}$, $a<b$, $f$ possibilmente illimitata in $[a,b)$ (per $x\to b^-$). Sia $f$ Riemann integrabile in $[a,k]$ per ogni $k\in(a,b)$. Definiamo
 > $$\int_a^bf(x)\,dx=\lim_{k\to b^-}\int_a^kf(x)\,dx\quad\text{se tale limite esiste in }\overline{\mathbb{R}}$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 20: due grafici. Primo, $b\in\mathbb{R}$: funzione che parte da $a$, oscilla e poi sale verticalmente verso $+\infty$ in prossimità di $b$ (asintoto verticale tratteggiato in $x=b$), con regione tratteggiata in rosso tra $a$ e un punto $k$ (linea verticale blu) etichettato $k\to b^-$. Secondo, $b=+\infty$: funzione oscillante che decresce verso destra, regione rossa tra $a$ e $k$, con $k\to+\infty$ indicato in blu. Da inserire in questa nota.
+![[AM1_L23_impropriEstremoDestro.png]]
 
 - Se tale limite esiste **finito**: $f$ è Riemann integrabile in $[a,b)$ **in senso improprio o generalizzato** e l'integrale $\int_a^bf(x)\,dx$ **converge**.
 - Se tale limite esiste **infinito**: $f$ **non** è Riemann integrabile in $[a,b)$ in senso improprio e l'integrale **diverge**.

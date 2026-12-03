@@ -13,16 +13,37 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/17_Integrali_Impropri/214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1.md",
+                "file": "00_Claude_Workspace/Recap_2026-12-03_AM1_L23.md",
                 "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "Recap_2026-12-03_AM1_L23"
+            }
+          },
+          {
+            "id": "3cfcd7c0489b14b3",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10_Analisi_1/17_Integrali_Impropri/214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
               "title": "214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1"
             }
-          },
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "cc9fad2e80df879e",
+        "type": "tabs",
+        "children": [
           {
-            "id": "95174e590da5f340",
+            "id": "4a7f3cad5619cbd9",
             "type": "leaf",
             "state": {
               "type": "pdf",
@@ -31,16 +52,6 @@
               },
               "icon": "lucide-file-text",
               "title": "AM1 L23 26-27"
-            }
-          },
-          {
-            "id": "6b2449429add1aeb",
-            "type": "leaf",
-            "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "Nuova scheda"
             }
           }
         ]
@@ -225,8 +236,32 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "216adf2d465de36a",
+  "active": "3cfcd7c0489b14b3",
   "lastOpenFiles": [
+    "10_Analisi_1/17_Integrali_Impropri/213_Esempio_Integrale_Improprio_di_sin_x_su_0_Infinito.md",
+    "10_Analisi_1/17_Integrali_Impropri/212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro.md",
+    "10_Analisi_1/17_Integrali_Impropri/211_Integrali_Impropri_Funzioni_Illimitate_in_a_b.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/210_Integrale_di_Funzioni_Continue_a_Tratti.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/209_Integrale_per_Sostituzione_per_l_Integrale_Definito.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/208_Integrale_per_Parti_per_l_Integrale_Definito.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/207_Teorema_Fondamentale_del_Calcolo_Integrale_I.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/206_Teorema_della_Media_Integrale.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/205_Positivita_e_Monotonia_dell_Integrale.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/204_Composizione_e_Prodotto_di_Funzioni_Integrabili.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/203_Linearita_e_Additivita_dell_Integrale_di_Riemann.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/202_Classi_di_Funzioni_Integrabili.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/201_Funzioni_non_Integrabili_secondo_Riemann.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/200_Integrale_della_Funzione_Costante.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/199_Area_Sottesa_e_Area_con_Segno.md",
+    "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/16_Integrale_di_Riemann/200_Integrale_della_Funzione_Costante.md",
+    "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/16_Integrale_di_Riemann/199_Area_Sottesa_e_Area_con_Segno.md",
+    "00_Claude_Workspace/Recap_2026-12-03_AM1_L23.md",
+    "90_Lezioni_pdf/A1/AM1 L23 26-27.pdf",
+    "99_Tools/Screenshots/Analisi1/Funzioni/AM1_L23_areaConSegno.png",
+    "99_Tools/Screenshots/Analisi1/Funzioni/AM1_L23_areaSottesa.png",
+    "00_Claude_Workspace/_backup_pre_disegni/RIPRISTINO.md",
+    "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/17_Integrali_Impropri/214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1.md",
+    "99_Tools/Screenshots/Analisi1/Funzioni/AM1_L23_unoSuXAlfa.png",
     "99_Tools/Screenshots/Analisi1/Funzioni/AM1_L23_impropriEstremoSinistro.png",
     "99_Tools/Screenshots/Analisi1/Funzioni/AM1_L23_impropriEstremoDestro.png",
     "99_Tools/Screenshots/Analisi1/Funzioni/AM1_L23_funzioneATratti.png",
@@ -234,45 +269,21 @@
     "99_Tools/Screenshots/Analisi1/Funzioni/AM1_L23_funzioneCostante.png",
     "99_Tools/Screenshots/GAL/GAL_L29_matriceSimmetrica.png",
     "99_Tools/Screenshots/GAL/GAL_L29_sinCos.png",
-    "99_Tools/Screenshots/GAL/GAL_L28_triangoloDisuguaglianza.png",
-    "99_Tools/Screenshots/GAL/GAL_L28_parabolaCauchySchwarz.png",
-    "00_Claude_Workspace/Recap_2026-12-03_AM1_L23.md",
     "10_Analisi_1/16_Integrale_di_Riemann/197_Somma_di_Cauchy_Riemann.md",
     "10_Analisi_1/16_Integrale_di_Riemann/198_Definizione_di_Integrale_di_Riemann.md",
-    "00_Claude_Workspace/Disegni_Ricostruiti_AM1_L22/AM1_L22_areaSottesa_ricostruito.png",
-    "00_Claude_Workspace/Disegni_Ricostruiti_AM1_L22/AM1_L22_partizione_ricostruito.png",
-    "10_Analisi_1/16_Integrale_di_Riemann/199_Area_Sottesa_e_Area_con_Segno.md",
-    "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/17_Integrali_Impropri/214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1.md",
     "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/17_Integrali_Impropri/212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro.md",
     "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/17_Integrali_Impropri/211_Integrali_Impropri_Funzioni_Illimitate_in_a_b.md",
     "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/17_Integrali_Impropri",
     "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/16_Integrale_di_Riemann/210_Integrale_di_Funzioni_Continue_a_Tratti.md",
     "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/16_Integrale_di_Riemann/201_Funzioni_non_Integrabili_secondo_Riemann.md",
-    "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/16_Integrale_di_Riemann/200_Integrale_della_Funzione_Costante.md",
-    "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/16_Integrale_di_Riemann/199_Area_Sottesa_e_Area_con_Segno.md",
     "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1/16_Integrale_di_Riemann",
     "00_Claude_Workspace/_backup_pre_disegni/10_Analisi_1",
-    "00_Claude_Workspace/_backup_pre_disegni/20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche.md",
-    "00_Claude_Workspace/_backup_pre_disegni/20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/204_Definizione_29_5_Matrice_Ortogonalmente_Diagonalizzabile.md",
-    "00_Claude_Workspace/_backup_pre_disegni/20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/200_Esempio_sin_e_cos_Linearmente_Indipendenti_in_C0.md",
-    "00_Claude_Workspace/_backup_pre_disegni/20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/196_Corollario_Disuguaglianza_Triangolare.md",
-    "00_Claude_Workspace/_backup_pre_disegni/20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz.md",
     "00_Claude_Workspace/_backup_pre_disegni/20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale",
     "00_Claude_Workspace/_backup_pre_disegni/20_Geometria_Algebra_Lineare",
     "00_Claude_Workspace/_backup_pre_disegni",
-    "90_Lezioni_pdf/A1/AM1 L23 26-27.pdf",
     "Claude outputs",
     "00_Claude_Workspace/Disegni_Ricostruiti_AM1_L22",
-    "00_Claude_Workspace/Palestra_Teoremi/LEGGIMI.md",
-    "00_Claude_Workspace/Recap_2026-12-03_GAL_L28-L29.md",
     "00_Claude_Workspace/Palestra_Teoremi/data_gal.js",
-    "30_Fondamenti_Informatica/02_Linguaggio_C/06_Puntatori_e_Memoria_Dinamica/22_Puntatori_a_Array.md",
-    "00_Claude_Workspace/Recap_2026-12-03_GAL_L28-L29_AM1_L23.md",
-    "10_Analisi_1/17_Integrali_Impropri/214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1.md",
-    "10_Analisi_1/17_Integrali_Impropri/213_Esempio_Integrale_Improprio_di_sin_x_su_0_Infinito.md",
-    "10_Analisi_1/17_Integrali_Impropri/212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro.md",
-    "10_Analisi_1/17_Integrali_Impropri/211_Integrali_Impropri_Funzioni_Illimitate_in_a_b.md",
-    "10_Analisi_1/16_Integrale_di_Riemann/210_Integrale_di_Funzioni_Continue_a_Tratti.md",
     "Senza nome.canvas"
   ]
 }

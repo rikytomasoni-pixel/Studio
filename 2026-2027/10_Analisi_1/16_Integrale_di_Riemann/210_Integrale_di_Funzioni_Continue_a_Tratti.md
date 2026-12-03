@@ -18,8 +18,7 @@ e
 $$f(x)=\begin{cases}f_1(x)&x\in[a,r_1)\\f_2(x)&x\in(r_1,r_2)\\\ \vdots\\f_{N+1}(x)&x\in(r_N,b]\end{cases}$$
 con $f_k:[r_{k-1},r_k]\to\mathbb{R}$, $k=1,\dots,N+1$, **Riemann integrabili** in $[r_{k-1},r_k]$ ($f$ può essere definita arbitrariamente in $r_1,r_2,\dots,r_N$).
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 18: grafico di una funzione a tratti su $[a,b]$ con punti $a,r_1,r_2,r_N,b$ sull'asse $x$: un primo tratto $f_1$ decrescente e ondulato fino a $r_1$, un secondo tratto $f_2$ crescente (rettilineo) da $r_1$ a $r_2$, e un ultimo tratto $f_{N+1}$ ondulato tra $r_N$ e $b$ (con un buco tra $r_2$ e $r_N$ nel disegno); le regioni sotto i tratti sono tratteggiate in rosso, con linee verticali tratteggiate nei punti di salto. Da inserire in questa nota.
+![[AM1_L23_funzioneATratti.png]]
 
 > [!abstract] Risultato
 > Allora $f$ è Riemann integrabile in $[a,b]$ e

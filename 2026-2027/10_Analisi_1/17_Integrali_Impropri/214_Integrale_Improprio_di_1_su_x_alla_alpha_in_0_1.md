@@ -15,8 +15,7 @@ fonte: "AM1 L23 26-27.pdf (pag. 24-26)"
 $$\int_0^1\frac1{x^\alpha}\,dx\qquad\alpha\in\mathbb{R}$$
 $f(x)=\frac1{x^\alpha}$, $f:(0,1]\to\mathbb{R}$. $f$ è continua in $(0,1]$, quindi Riemann integrabile in $[h,1]$ per ogni $h\in(0,1)$ (estremo sinistro "problematico", [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro]]).
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 24: grafico di $y=1/x^\alpha$ con $\alpha>0$ su $(0,1]$: curva decrescente con asintoto verticale in $x=0$ e regione sotto il grafico tratteggiata in rosso tra $h$ (linea verticale blu, $h\to0^+$) e $1$. Da inserire in questa nota.
+![[AM1_L23_unoSuXAlfa.png]]
 
 **$\alpha=1$.**
 $$\int_h^1\frac1x\,dx=\big[\log x\big]_h^1=-\log h\ \Rightarrow\ \int_0^1\frac1x\,dx=\lim_{h\to0^+}(-\log h)=+\infty\quad\text{diverge}$$
