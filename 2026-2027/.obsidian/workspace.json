@@ -11,14 +11,12 @@
             "id": "216adf2d465de36a",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "30_Fondamenti_Informatica/02_Linguaggio_C/06_Puntatori_e_Memoria_Dinamica/22_Puntatori_a_Array.md",
-                "mode": "source",
-                "source": false
+                "file": "90_Lezioni_pdf/A1/AM1 L23 26-27.pdf"
               },
-              "icon": "lucide-file",
-              "title": "22_Puntatori_a_Array"
+              "icon": "lucide-file-text",
+              "title": "AM1 L23 26-27"
             }
           }
         ]
@@ -203,8 +201,15 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "0ba7c57d61bd7477",
+  "active": "216adf2d465de36a",
   "lastOpenFiles": [
+    "00_Claude_Workspace/Palestra_Teoremi/LEGGIMI.md",
+    "00_Claude_Workspace/Palestra_Teoremi/data_gal.js",
+    "00_Claude_Workspace/Palestra_Teoremi/data_am1.js",
+    "00_Claude_Workspace/Palestra_Teoremi/index.html",
+    "00_Claude_Workspace/Palestra_Teoremi/vendor",
+    "00_Claude_Workspace/Palestra_Teoremi",
+    "30_Fondamenti_Informatica/02_Linguaggio_C/06_Puntatori_e_Memoria_Dinamica/22_Puntatori_a_Array.md",
     "00_Claude_Workspace/Recap_2026-12-03_GAL_L28-L29_AM1_L23.md",
     "10_Analisi_1/16_Integrale_di_Riemann/sedTy5934",
     "10_Analisi_1/17_Integrali_Impropri/214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1.md",
@@ -231,19 +236,12 @@
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/206_Teorema_29_6_Teorema_Spettrale.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/204_Definizione_29_5_Matrice_Ortogonalmente_Diagonalizzabile.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/203_Esempio_Coefficienti_di_Fourier_in_R2_e_Esercizio_per_Casa.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/tmp",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale",
     "90_Lezioni_pdf/A1/AM1 L23 26-27.pdf",
-    "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261203 - LEZIONE 29.pdf",
-    "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261202 - LEZIONE 28.pdf",
-    "90_Lezioni_pdf/A1/AM1 L22 26-27.pdf",
     "99_Tools/Screenshots/Analisi1/Funzioni/areasottesa.png",
     "99_Tools/Screenshots/Analisi1/Funzioni/rettangoliRieman.png",
     "Pasted image 20261202102739.png",
-    "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
-    "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
     "99_Tools/Screenshots/GAL/DisegnoNota183.png",
     "99_Tools/Screenshots/FI/CompilazioneFile.png",
     "99_Tools/Screenshots/FI/compilazione librerie.png",
