@@ -1,8 +1,8 @@
 ---
 tags: [GAL, MOC, indice-generale, guida-studio]
-data: 2026-11-26
-lezione: 0-26
-fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22-26)"
+data: 2026-12-03
+lezione: 0-29
+fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22-26, 28-29)"
 ---
 
 # Geometria e Algebra Lineare — MOC e guida allo studio
@@ -19,7 +19,7 @@ Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Linea cr
 > - Le note segnate *(esercizio)* sono esercizi svolti: provali prima da solo, poi confronta.
 
 > [!info] Stato del corso
-> Ultima lezione integrata: **L26** (26-11-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21 e 24 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L23 termina a 194 e L25 inizia a 195). Il corso è ora su **autovalori, autovettori, polinomio caratteristico e criteri di diagonalizzabilità**.
+> Ultima lezione integrata: **L29** (03-12-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21, 24 e 27 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L26 termina a 214 e L28 inizia a 215). Il corso è ora su **spazi euclidei, basi ortonormali e teorema spettrale**.
 
 ## Dashboard
 
@@ -69,6 +69,7 @@ flowchart TD
     G13 --> G14["14 · Matrice rappresentativa e cambio di base"]
     G14 --> G15["15 · Endomorfismi, similitudine, diagonalizzabilità"]
     G15 --> G16["16 · Autovalori, autovettori e criteri di diagonalizzabilità"]
+    G16 --> G17["17 · Spazi euclidei e teorema spettrale"]
 
     classDef fatto fill:#c8e6c9,stroke:#2e7d32,color:#000
     classDef corso fill:#fff3cd,stroke:#b8860b,color:#000
@@ -609,6 +610,49 @@ flowchart TD
 
 ---
 
+## 17 · Spazi euclidei e teorema spettrale
+
+*Lezioni 28 → 29 (02-12 → 03-12)*
+
+> [!abstract] Stai per affrontare
+> Si arricchisce lo spazio vettoriale reale con un **prodotto scalare**: nascono norma, angoli e ortogonalità. Le basi **ortogonali/ortonormali** semplificano il calcolo delle coordinate e il cambio di base ($P^{-1}=P^T$); si arriva al **teorema spettrale**: le matrici simmetriche reali sono ortogonalmente diagonalizzabili.
+
+> [!important] Da imparare
+> - **Def. 28.1**: spazio euclideo (commutatività, bilinearità, positività); esempi: $\mathbb{R}^n$, $\mathcal{C}^0([a,b])$, $M_{\mathbb{R}}(n,n)$ con $\mathrm{tr}(B^TA)$.
+> - **Norma** $\|\underline v\|=\sqrt{\langle\underline v,\underline v\rangle}$; **Cauchy-Schwarz** (con dimostrazione) e disuguaglianza triangolare.
+> - **Angolo** tra vettori e **ortogonalità**.
+> - **Pitagora generalizzato** (ortogonali $\Rightarrow$ indipendenti); basi ortogonali/ortonormali; **coefficienti di Fourier**.
+> - **Matrici ortogonalmente diagonalizzabili**, $P^{-1}=P^T$, $A=A^T$; **teorema spettrale**; autovettori di autovalori distinti ortogonali.
+
+> [!question] Checkpoint
+> Sai verificare che un prodotto è scalare, calcolare norma e angolo, trovare le coordinate rispetto a una base ortogonale con i coefficienti di Fourier, e spiegare perché una matrice ortogonalmente diagonalizzabile è simmetrica?
+
+*Lezione 28 (02-12)*
+
+- [ ] [[191_Definizione_28_1_Spazio_Euclideo]] — Def. 28.1 *(L28)*
+- [ ] [[192_Esempi_di_Spazi_Euclidei_R_n_e_Funzioni_Continue]] — *(esempi)* $\mathbb{R}^n$, $\mathcal{C}^0$ *(L28)*
+- [ ] [[193_Prodotto_Scalare_tra_Matrici_e_Traccia]] — $\mathrm{tr}(B^TA)$ *(L28)*
+- [ ] [[194_Definizione_28_2_Norma]] — Def. 28.2 *(L28)*
+- [ ] [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz]] — Teo. 28.3 con dimostrazione *(L28)*
+- [ ] [[196_Corollario_Disuguaglianza_Triangolare]] — corollario *(L28)*
+- [ ] [[197_Definizione_28_4_Angolo_tra_Vettori]] — Def. 28.4 *(L28)*
+- [ ] [[198_Definizione_28_5_Vettori_Ortogonali]] — Def. 28.5 ed esempio *(L28)*
+
+*Lezione 29 (03-12)*
+
+- [ ] [[199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato]] — Teo. 29.1 *(L29)*
+- [ ] [[200_Esempio_sin_e_cos_Linearmente_Indipendenti_in_C0]] — *(esempio)* *(L29)*
+- [ ] [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale]] — Def. 29.2 *(L29)*
+- [ ] [[202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale]] — Teo. 29.3, coefficienti di Fourier *(L29)*
+- [ ] [[203_Esempio_Coefficienti_di_Fourier_in_R2_e_Esercizio_per_Casa]] — *(esempio)* + per casa *(L29)*
+- [ ] [[204_Definizione_29_5_Matrice_Ortogonalmente_Diagonalizzabile]] — Def. 29.5, $P^{-1}=P^T$ *(L29)*
+- [ ] [[205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche]] — $A=A^T$ *(L29)*
+- [ ] [[206_Teorema_29_6_Teorema_Spettrale]] — Teo. 29.6 *(L29)*
+- [ ] [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali]] — proposizione con dimostrazione *(L29)*
+- [ ] [[208_Obiettivo_Algoritmo_di_Gram_Schmidt]] — anticipazione *(L29)*
+
+---
+
 ## Linea cronologica
 
 | Lezione | Data | Argomenti principali | Link |
@@ -642,6 +686,9 @@ flowchart TD
 | 24 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L23 termina a 194 e L25 inizia a 195) | — |
 | 25 | 2026-11-25 | Dipendenza dal campo; autovettore e autovalore; primo criterio di diagonalizzabilità; ricerca degli autovettori | [[26_Indice_Lezione_25]] |
 | 26 | 2026-11-26 | Rotazione su $\mathbb{Q},\mathbb{R},\mathbb{C}$; polinomio caratteristico; molteplicità algebrica/geometrica, autospazi; secondo criterio; autovalori semplici/regolari; proprietà della similitudine | [[27_Indice_Lezione_26]] |
+| 27 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L26 termina a 214 e L28 inizia a 215) | — |
+| 28 | 2026-12-02 | Spazio euclideo; norma; Cauchy-Schwarz e disuguaglianza triangolare; angolo; vettori ortogonali | [[29_Indice_Lezione_28]] |
+| 29 | 2026-12-03 | Pitagora generalizzato; basi ortogonali/ortonormali; decomposizione; ortogonale diagonalizzazione; teorema spettrale | [[30_Indice_Lezione_29]] |
 
 ## Organizzazione del corso
 - [[10_Organizzazione_del_Corso]]
@@ -668,5 +715,6 @@ flowchart TD
 | 14 · Matrice rappresentativa e cambio di base | `20_Geometria_Algebra_Lineare/17_Matrice_Rappresentativa_e_Cambio_di_Base` | 9 | 164 è in `16_Applicazioni_Lineari` |
 | 15 · Endomorfismi, simili, diagonalizzabilità | `20_Geometria_Algebra_Lineare/18_Endomorfismi_Similitudine_e_Diagonalizzazione` | 4 |  |
 | 16 · Autovalori, autovettori, criteri di diagonalizzabilità | `20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita` | 16 |  |
+| 17 · Spazi euclidei e teorema spettrale | `20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale` | 18 | 191-208 (L28-L29) |
 
 #GAL/moc

@@ -29,5 +29,6 @@ fonte: "GAL 2026-2027 - 20261119 - LEZIONE 23.pdf (slide 194)"
 - [[167_Simmetria_Assiale_Base_Adattata_e_Matrice_Diagonale]]
 - [[45_Matrice_Identita_e_Matrici_Diagonali]]
 - Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
+- [[204_Definizione_29_5_Matrice_Ortogonalmente_Diagonalizzabile]]
 
 #GAL/matrici/diagonalizzabilita

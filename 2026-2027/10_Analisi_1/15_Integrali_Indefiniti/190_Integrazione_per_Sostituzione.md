@@ -44,5 +44,6 @@ Esempi in [[192_Esempi_di_Integrazione_per_Sostituzione]].
 - [[189_Integrazione_per_Parti]]
 - [[192_Esempi_di_Integrazione_per_Sostituzione]]
 - [[00_MOC_Analisi_1]]
+- [[209_Integrale_per_Sostituzione_per_l_Integrale_Definito]]
 
 #AM1/integrali/sostituzione

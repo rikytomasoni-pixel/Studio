@@ -35,5 +35,6 @@ Ogni riga si verifica derivando la primitiva (vedi [[128_Derivate_delle_Funzioni
 - [[187_Integrale_Indefinito]]
 - [[128_Derivate_delle_Funzioni_Elementari]]
 - [[00_MOC_Analisi_1]]
+- [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1]]
 
 #AM1/integrali/primitive

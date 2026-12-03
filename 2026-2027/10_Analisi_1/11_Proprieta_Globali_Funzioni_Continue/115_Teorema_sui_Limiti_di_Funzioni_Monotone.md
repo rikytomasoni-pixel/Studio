@@ -40,5 +40,6 @@ Infine esistono, eventualmente infiniti,
 - [[31_Successioni_Monotone]]
 - [[116_Continuita_e_Invertibilita]]
 - [[00_MOC_Analisi_1]]
+- [[202_Classi_di_Funzioni_Integrabili]]
 
 #AM1/proprieta-globali/limiti-funzioni-monotone

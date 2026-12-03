@@ -32,5 +32,6 @@ Ad ogni passo della costruzione variano, in generale, sia i punti $x_0,\dots,x_n
 ## Note collegate
 - [[196_Problema_dell_Area_Sottesa_al_Grafico]]
 - [[00_MOC_Analisi_1]]
+- [[198_Definizione_di_Integrale_di_Riemann]]
 
 #AM1/integrali/riemann

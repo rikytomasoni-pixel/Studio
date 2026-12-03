@@ -36,5 +36,6 @@ Esempi: [[92_Esempi_di_Spazi_Vettoriali]]. Conseguenze delle proprietà: [[93_Pr
 - [[31_Il_Campo_F2]] (esempio di campo $\mathbb{K}$)
 - [[35_Somma_tra_Matrici]] · [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
 - Indice: [[12_Indice_Lezione_11]] · [[00_MOC_GAL]]
+- [[191_Definizione_28_1_Spazio_Euclideo]]
 
 #GAL/spazi-vettoriali/definizione

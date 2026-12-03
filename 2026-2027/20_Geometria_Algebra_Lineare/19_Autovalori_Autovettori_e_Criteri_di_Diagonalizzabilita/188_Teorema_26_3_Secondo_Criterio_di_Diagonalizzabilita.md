@@ -41,5 +41,6 @@ Quindi (II) $\iff g_{\lambda_1}+\dots+g_{\lambda_s}=n\iff$ (I). $\square$
 - [[187_Autospazi_di_Autovalori_Distinti_e_Somma_Diretta]]
 - [[189_Autovalori_Semplici_e_Regolari]]
 - Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
+- [[206_Teorema_29_6_Teorema_Spettrale]]
 
 #GAL/diagonalizzabilita/secondo-criterio

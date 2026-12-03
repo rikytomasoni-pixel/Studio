@@ -38,5 +38,6 @@ Spazi vettoriali contenuti in altri spazi: vedi [[94_Sottospazi_Vettoriali]].
 - [[29_Successioni_Definizioni_Base]] (Analisi 1: successioni)
 - [[19_Funzioni_Generalità]] (Analisi 1: funzioni)
 - Indice: [[12_Indice_Lezione_11]] · [[00_MOC_GAL]]
+- [[192_Esempi_di_Spazi_Euclidei_R_n_e_Funzioni_Continue]]
 
 #GAL/spazi-vettoriali/esempi

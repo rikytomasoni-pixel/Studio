@@ -30,5 +30,6 @@ Per definizione $f\cdot g-H$ è primitiva di $f'g$ in $I$. $\square$
 - [[190_Integrazione_per_Sostituzione]]
 - [[191_Esempi_Integrali_con_Linearita_e_per_Parti]]
 - [[00_MOC_Analisi_1]]
+- [[208_Integrale_per_Parti_per_l_Integrale_Definito]]
 
 #AM1/integrali/per-parti

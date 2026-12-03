@@ -27,5 +27,7 @@ L'integrale definisce più in generale la **somma di infiniti contributi infinit
 - [[181_Primitiva_di_una_Funzione]]
 - [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]]
 - [[00_MOC_Analisi_1]]
+- [[198_Definizione_di_Integrale_di_Riemann]]
+- [[199_Area_Sottesa_e_Area_con_Segno]]
 
 #AM1/integrali/riemann

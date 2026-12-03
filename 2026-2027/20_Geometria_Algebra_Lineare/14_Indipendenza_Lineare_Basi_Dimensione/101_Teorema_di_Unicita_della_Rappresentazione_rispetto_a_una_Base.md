@@ -37,5 +37,6 @@ I coefficienti $\lambda_1,\dots,\lambda_n$ sono quindi univocamente determinati 
 - [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]]
 - Successiva: [[102_Dimensione_di_uno_Spazio_Vettoriale]]
 - Indice: [[14_Indice_Lezione_13]] · [[00_MOC_GAL]]
+- [[202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale]]
 
 #GAL/base/unicita-rappresentazione

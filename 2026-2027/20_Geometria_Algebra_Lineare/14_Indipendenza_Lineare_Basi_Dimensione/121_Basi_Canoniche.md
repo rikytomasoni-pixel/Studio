@@ -36,5 +36,6 @@ $$\dim\mathbb{K}[t]_{\le d}=d+1.$$
 - [[32_Definizione_di_Matrice]]
 - Successiva: [[122_Estrazione_e_Completamento_Due_Problemi_Classici]]
 - Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale]]
 
 #GAL/base/basi-canoniche
