@@ -38,9 +38,6 @@ perché $\langle\underline b_i,\underline b_i\rangle=1$ e $\langle\underline b_i
 
 Conseguenza: [[205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche]].
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 231: il quadrato commutativo $\mathbb{R}^n\xrightarrow{A}\mathbb{R}^n$ (in alto, base canonica $\mathcal{E}$) e $\mathbb{R}^n\xrightarrow{D}\mathbb{R}^n$ (in basso, base di autovettori $\mathcal{B}$), con $P$ verso l'alto e $P^{-1}$ verso il basso. Reso qui con un diagramma Mermaid; da sostituire con il disegno se si preferisce.
-
 ## Note collegate
 - [[174_Matrici_Diagonalizzabili_Definizione_23_3]]
 - [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale]]
