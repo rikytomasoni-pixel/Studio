@@ -501,7 +501,7 @@ flowchart TD
 - [x] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)*
 - [x] [[126_Interpretazione_della_Derivata_nelle_Applicazioni]] — interpretazioni *(L17)*
 - [x] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)*
-- [ ] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)*
+- [x] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)*
 - [ ] [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] — angoli, cuspidi, flessi *(L17)*
 - [ ] [[128_Derivate_delle_Funzioni_Elementari]] — derivate elementari *(L17)*
 - [ ] [[131_Algebra_delle_Derivate]] — algebra *(L17)*
@@ -655,24 +655,24 @@ flowchart TD
 > [!warning] Priorità alta
 > Elenco ufficiale dal regolamento AM1 26-27. Le altre dimostrazioni del corso possono comparire solo all'orale. La seconda parte dell'esame (10 punti, soglia 5) è di **teoria**: queste dimostrazioni sono lì.
 
-- [x] **D1** Irrazionalità di $\sqrt2$ → [[04_Dimostrazione_per_Assurdo]]
-- [x] **D2** Disuguaglianza di Bernoulli → [[05_Dimostrazione_per_Induzione]]
-- [x] **D3** Formule di De Moivre → [[16_Formule_di_De_Moivre]]
-- [x] **D4** Radici $n$-esime di un numero complesso → [[17_Radici_Complesse]]
-- [x] **D5** Unicità del limite → [[30_Limiti_di_Successioni]]
-- [x] **D6** Limitatezza delle successioni convergenti → [[32_Successione_Convergente_e_Limitata]]
-- [x] **D7** Permanenza del segno → [[33_Teorema_Permanenza_del_Segno]]
-- [x] **D8** Due carabinieri → [[35_Teoremi_del_Confronto]]
-- [x] **D9** Regolarità delle successioni monotone → [[31_Successioni_Monotone]]
-- [x] **D10** Condizione necessaria di convergenza di una serie → [[54_Condizione_Necessaria_di_Convergenza]]
-- [x] **D11** Criterio del confronto → [[58_Criterio_del_Confronto_per_Serie]]
-- [x] **D12** Criterio del confronto asintotico → [[62_Criterio_del_Confronto_Asintotico_per_Serie]]
-- [x] **D13** Criterio del rapporto per le serie → [[69_Dimostrazione_del_Criterio_del_Rapporto_per_Serie]]
-- [x] **D14** Convergenza assoluta ⇒ semplice → [[74_Criterio_di_Convergenza_Assoluta]]
+- [x] **D1** Irrazionalità di $\sqrt2$ → [[04_Dimostrazione_per_Assurdo]] ✅ 2026-12-04
+- [x] **D2** Disuguaglianza di Bernoulli → [[05_Dimostrazione_per_Induzione]] ✅ 2026-12-04
+- [x] **D3** Formule di De Moivre → [[16_Formule_di_De_Moivre]] ✅ 2026-12-04
+- [x] **D4** Radici $n$-esime di un numero complesso → [[17_Radici_Complesse]] ✅ 2026-12-04
+- [x] **D5** Unicità del limite → [[30_Limiti_di_Successioni]] ✅ 2026-12-04
+- [x] **D6** Limitatezza delle successioni convergenti → [[32_Successione_Convergente_e_Limitata]] ✅ 2026-12-04
+- [x] **D7** Permanenza del segno → [[33_Teorema_Permanenza_del_Segno]] ✅ 2026-12-04
+- [x] **D8** Due carabinieri → [[35_Teoremi_del_Confronto]] ✅ 2026-12-04
+- [x] **D9** Regolarità delle successioni monotone → [[31_Successioni_Monotone]] ✅ 2026-12-04
+- [x] **D10** Condizione necessaria di convergenza di una serie → [[54_Condizione_Necessaria_di_Convergenza]] ✅ 2026-12-04
+- [x] **D11** Criterio del confronto → [[58_Criterio_del_Confronto_per_Serie]] ✅ 2026-12-04
+- [x] **D12** Criterio del confronto asintotico → [[62_Criterio_del_Confronto_Asintotico_per_Serie]] ✅ 2026-12-04
+- [x] **D13** Criterio del rapporto per le serie → [[69_Dimostrazione_del_Criterio_del_Rapporto_per_Serie]] ✅ 2026-12-04
+- [x] **D14** Convergenza assoluta ⇒ semplice → [[74_Criterio_di_Convergenza_Assoluta]] ✅ 2026-12-04
 - [ ] **D15** Teorema di esistenza degli zeri → [[111_Teorema_degli_Zeri]]
 - [ ] **D16** Teorema dei valori intermedi → [[113_Teorema_dei_Valori_Intermedi]]
 - [ ] **D17** Teorema di Weierstrass → [[112_Teorema_di_Weierstrass]]
-- [ ] **D18** Derivabilità ⇒ continuità → [[129_Derivabilita_e_Continuita]]
+- [x] **D18** Derivabilità ⇒ continuità → [[129_Derivabilita_e_Continuita]] ✅ 2026-12-04
 - [ ] **D19** Derivabilità ⇔ differenziabilità → [[127_Differenziabilita_e_Approssimazione_Lineare]]
 - [ ] **D20** Teorema di Fermat → [[137_Teorema_di_Fermat]]
 - [ ] **D21** Teorema di Rolle → [[141_Teorema_di_Rolle]]

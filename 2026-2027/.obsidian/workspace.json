@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/129_Derivabilita_e_Continuita.md",
-                "mode": "preview",
+                "file": "10_Analisi_1/12_Derivate/130_Classificazione_dei_Punti_di_Non_Derivabilita.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "129_Derivabilita_e_Continuita"
+              "title": "130_Classificazione_dei_Punti_di_Non_Derivabilita"
             }
           }
         ]
@@ -206,6 +206,7 @@
   "active": "cf0c211b06b51916",
   "lastOpenFiles": [
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/12_Derivate/130_Classificazione_dei_Punti_di_Non_Derivabilita.md",
     "10_Analisi_1/12_Derivate/129_Derivabilita_e_Continuita.md",
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/62_Non_Commutativita_del_Prodotto_Matriciale.md",
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/88_Teorema_sull_Invertibilita_della_Matrice.md",
@@ -222,7 +223,6 @@
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/164_Punti_di_Cambio_di_Concavita.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/151_Discontinuita_della_Funzione_Derivata.md",
-    "10_Analisi_1/12_Derivate/130_Classificazione_dei_Punti_di_Non_Derivabilita.md",
     "10_Analisi_1/16_Integrale_di_Riemann/205_Positivita_e_Monotonia_dell_Integrale.md",
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/93_Proprieta_Fondamentali_degli_Spazi_Vettoriali.md",
     "20_Geometria_Algebra_Lineare/06_Rango/64_Rango_e_Matrice_di_Probabilita_Congiunta.md",
