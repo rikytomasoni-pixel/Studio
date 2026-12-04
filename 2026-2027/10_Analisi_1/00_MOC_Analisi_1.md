@@ -468,8 +468,8 @@ flowchart TD
 > [!question] Checkpoint
 > Sai dimostrare con lo teorema degli zeri che $x^3+x-1=0$ ha una soluzione in $[0,1]$ e spiegare perché Weierstrass fallisce su $(0,1]$ per $1/x$?
 
-- [x] [[111_Teorema_degli_Zeri]] — zeri (D15) *(L15)*
-- [x] [[113_Teorema_dei_Valori_Intermedi]] — valori intermedi (D16) *(L16)*
+- [ ] [[111_Teorema_degli_Zeri]] — zeri (D15) *(L15)*
+- [ ] [[113_Teorema_dei_Valori_Intermedi]] — valori intermedi (D16) *(L16)*
 - [ ] [[112_Teorema_di_Weierstrass]] — Weierstrass (D17) *(L15, L16)*
 - [x] [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]] — immagine $[\min,\max]$ *(L16)*
 - [x] [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]] — limiti di monotone *(L16)*
@@ -501,7 +501,7 @@ flowchart TD
 - [x] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)*
 - [x] [[126_Interpretazione_della_Derivata_nelle_Applicazioni]] — interpretazioni *(L17)*
 - [x] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)*
-- [ ] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)*
+- [ ] [[129_Derivabilita_e_Continuità]] — derivabile ⇒ continua (D18) *(L17)*
 - [ ] [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] — angoli, cuspidi, flessi *(L17)*
 - [ ] [[128_Derivate_delle_Funzioni_Elementari]] — derivate elementari *(L17)*
 - [ ] [[131_Algebra_delle_Derivate]] — algebra *(L17)*

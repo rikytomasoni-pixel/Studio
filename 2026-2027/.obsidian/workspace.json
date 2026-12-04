@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "10_Analisi_1/00_MOC_Analisi_1.md",
-                "mode": "preview",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
@@ -205,8 +205,9 @@
   },
   "active": "cf0c211b06b51916",
   "lastOpenFiles": [
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/141_Teorema_di_Rolle.md",
+    "129_Derivabilita_e_Continuità.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/141_Teorema_di_Rolle.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/30_Indice_Lezione_29.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/204_Definizione_29_5_Matrice_Ortogonalmente_Diagonalizzabile.md",
@@ -230,7 +231,6 @@
     "00_Claude_Workspace/NotebookLM/GAL/GAL_L10_2026-10-14.md",
     "00_Claude_Workspace/NotebookLM/GAL/GAL_L09_2026-10-12.md",
     "00_Claude_Workspace/NotebookLM/GAL/GAL_L07_2026-10-08.md",
-    "00_Claude_Workspace/NotebookLM/GAL/GAL_L06_2026-10-07.md",
     "00_Claude_Workspace/NotebookLM/GAL",
     "00_Claude_Workspace/NotebookLM/AM1",
     "00_Claude_Workspace/NotebookLM",
