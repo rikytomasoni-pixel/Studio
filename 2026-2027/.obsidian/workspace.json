@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/132_Regola_della_Catena.md",
+                "file": "00_Claude_Workspace/Esercizi_Derivata_Funzione_Inversa.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "132_Regola_della_Catena"
+              "title": "Esercizi_Derivata_Funzione_Inversa"
             }
           }
         ]
@@ -205,7 +205,10 @@
   },
   "active": "cf0c211b06b51916",
   "lastOpenFiles": [
+    "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
+    "00_Claude_Workspace/Esercizi_Derivata_Funzione_Inversa.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/12_Derivate/133_Derivate_con_Valore_Assoluto_e_Segno.md",
     "10_Analisi_1/12_Derivate/132_Regola_della_Catena.md",
     "10_Analisi_1/12_Derivate/131_Algebra_delle_Derivate.md",
     "10_Analisi_1/12_Derivate/128_Derivate_delle_Funzioni_Elementari.md",
@@ -228,9 +231,6 @@
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/151_Discontinuita_della_Funzione_Derivata.md",
     "10_Analisi_1/16_Integrale_di_Riemann/205_Positivita_e_Monotonia_dell_Integrale.md",
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/93_Proprieta_Fondamentali_degli_Spazi_Vettoriali.md",
-    "20_Geometria_Algebra_Lineare/06_Rango/64_Rango_e_Matrice_di_Probabilita_Congiunta.md",
-    "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/70_Reversibilita_del_MEG.md",
-    "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita/189_Autovalori_Semplici_e_Regolari.md",
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue",
     "10_Analisi_1/10_Continuita",
