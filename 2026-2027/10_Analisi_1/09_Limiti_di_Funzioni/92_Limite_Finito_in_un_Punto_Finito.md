@@ -35,7 +35,7 @@ Quarto caso delle [[87_Definizioni_Metriche_di_Limite_all_Infinito|definizioni m
 ## Note collegate
 - [[90_Limite_Infinito_in_un_Punto_Finito]]
 - [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]]
-- [[93_Continuita_in_un_Punto]]
+- [[93_Continuità_in_un_Punto]]
 - [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]]
 - [[86_Definizione_Topologica_di_Limite]]
 - [[00_MOC_Analisi_1]]

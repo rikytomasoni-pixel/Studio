@@ -37,8 +37,8 @@ fonte: "GAL_2026-2027_-_20261001_-_LEZIONE_4.pdf (slide 36-38)"
 
 ## Note collegate
 - [[42_Prodotto_e_Composizione_di_Funzioni]]
-- [[44_Proprieta_del_Prodotto_Matriciale]]
-- [[45_Matrice_Identita_e_Matrici_Diagonali]]
+- [[44_Proprietà_del_Prodotto_Matriciale]]
+- [[45_Matrice_Identità_e_Matrici_Diagonali]]
 - [[32_Definizione_di_Matrice]]
 - [[60_Matrice_Invertibile]]
 - Indice: [[05_Indice_Lezione_4]] · [[00_MOC_GAL]]

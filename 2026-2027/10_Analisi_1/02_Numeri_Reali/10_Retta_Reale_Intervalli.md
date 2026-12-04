@@ -3,7 +3,7 @@ tags:
   - AM1
   - retta-reale
   - intervalli
-  - densita
+  - densità
   - numeri-reali
 data: 2026-09-16
 fonte: Lezione 2

@@ -13,7 +13,7 @@ fonte: "GAL_2026-2027_-_20261008_-_LEZIONE_7.pdf (slide 68-69)"
 > [annotazioni: $\det(AB)$ — prodotto matriciale; $\det(A)\det(B)$ — prodotto tra numeri di $\mathbb{K}$]
 
 ## Conseguenze
-- In generale $AB \neq BA$ (prodotto NON è commutativo, vedi [[62_Non_Commutativita_del_Prodotto_Matriciale]]):
+- In generale $AB \neq BA$ (prodotto NON è commutativo, vedi [[62_Non_Commutatività_del_Prodotto_Matriciale]]):
 $$\det(AB) \overset{\text{TEO. BINET}}{=} \det(A)\det(B) \overset{\text{prodotto in } \mathbb{K} \text{ è commutativo}}{=} \det(B)\det(A) \overset{\text{TEO. BINET}}{=} \det(BA)$$
 
 - $A \in M_{\mathbb{K}}(n,n)$, $B \in M_{\mathbb{K}}(n,n)$ ottenuta da $A$ con una sequenza di operazioni elementari ([[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]]):
@@ -34,7 +34,7 @@ Applicazione al calcolo con il MEG: [[75_Calcolo_del_Determinante_con_il_MEG]].
 ## Note collegate
 - [[170_Determinante_e_Matrici_Rappresentative_della_Stessa_Applicazione_Lineare]]
 - [[65_Determinante_Sviluppo_di_Laplace]]
-- [[62_Non_Commutativita_del_Prodotto_Matriciale]]
+- [[62_Non_Commutatività_del_Prodotto_Matriciale]]
 - [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]]
 - [[75_Calcolo_del_Determinante_con_il_MEG]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]

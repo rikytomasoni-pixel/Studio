@@ -94,7 +94,7 @@ $$h(n) = \log(n-5), \quad \forall\, n\geq 6$$
 - [[21_Campo_di_Esistenza]] — dominio assegnato tramite espressione analitica
 - [[23_Monotonia]]
 - [[25_Composizione_di_Funzioni]]
-- [[26_Iniettivita_Suriettivita_Inversa]] — suriettività, iniettività, inversa
+- [[26_Iniettività_Suriettività_Inversa]] — suriettività, iniettività, inversa
 - [[29_Successioni_Definizioni_Base]] — ulteriori esempi e definizione di limitatezza
 - [[01_Insiemi_Numerici]] — $\mathbb{N}$, $\mathbb{R}$
 

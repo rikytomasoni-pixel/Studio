@@ -37,13 +37,13 @@ $$\frac{\Delta f}{\Delta t}=\frac{f(t_0+T)-f(t_0)}{T}$$
 Come trovare/definire il **tasso di variazione istantaneo** di $f$ rispetto a $t$ per $t=t_0$?
 
 ## Problema 3 — approssimazione lineare
-Data $f:(a,b)\to\mathbb{R}$, $x_0\in(a,b)$. È possibile (in qualche senso da precisare) approssimare $f$ con un polinomio di grado al più $1$ in $x$, vicino a $x_0$? (Risposta: [[127_Differenziabilita_e_Approssimazione_Lineare]].)
+Data $f:(a,b)\to\mathbb{R}$, $x_0\in(a,b)$. È possibile (in qualche senso da precisare) approssimare $f$ con un polinomio di grado al più $1$ in $x$, vicino a $x_0$? (Risposta: [[127_Differenziabilità_e_Approssimazione_Lineare]].)
 
 ## Note collegate
 - [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]]
 - [[123_Esempi_di_Derivata_e_Retta_Tangente]]
 - [[126_Interpretazione_della_Derivata_nelle_Applicazioni]]
-- [[127_Differenziabilita_e_Approssimazione_Lineare]]
+- [[127_Differenziabilità_e_Approssimazione_Lineare]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/derivate/motivazione

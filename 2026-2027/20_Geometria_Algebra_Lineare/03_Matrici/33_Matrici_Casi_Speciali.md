@@ -11,13 +11,13 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 27-28)"
 > $M_{\mathbb{K}}(m,n) = \{\text{matrici di tipo } (m,n) \text{ (}m\text{ righe e }n\text{ colonne) con valori in } \mathbb{K}\}$ ([[32_Definizione_di_Matrice]]).
 
 - **$m = 1,\ n = 1$:** $M_{\mathbb{K}}(1,1) = \{[a_{11}] \mid a_{11} \in \mathbb{K}\}$.
-  $M_{\mathbb{K}}(1,1) \overset{1:1}{\longleftrightarrow} \mathbb{K}$, con $[a_{11}] \mapsto a_{11}$ e $[k] \leftarrow k$ — **funzione biettiva** ([[18_Iniettivita_Suriettivita_Biettivita]]).
+  $M_{\mathbb{K}}(1,1) \overset{1:1}{\longleftrightarrow} \mathbb{K}$, con $[a_{11}] \mapsto a_{11}$ e $[k] \leftarrow k$ — **funzione biettiva** ([[18_Iniettività_Suriettività_Biettività]]).
 
 - **$m = 1,\ n > 1$:**
   $M_{\mathbb{K}}(1,n) = \{[a_{11}\ a_{12}\ \dots\ a_{1n}] \mid a_{1j} \in \mathbb{K}\ \forall j\} = \{\text{vettori riga di lunghezza } n\}$
 
 > [!note] Osservazione
-> N.B. $M_{\mathbb{K}}(1,n) \overset{1:1}{\longleftrightarrow} \underbrace{\mathbb{K} \times \mathbb{K} \times \cdots \times \mathbb{K}}_{n \text{ volte}}$: vettori riga di lunghezza $n$ $\leftrightarrow$ lista ordinata di lunghezza $n$ ([[19_Prodotto_Cartesiano_di_Piu_Insiemi]]).
+> N.B. $M_{\mathbb{K}}(1,n) \overset{1:1}{\longleftrightarrow} \underbrace{\mathbb{K} \times \mathbb{K} \times \cdots \times \mathbb{K}}_{n \text{ volte}}$: vettori riga di lunghezza $n$ $\leftrightarrow$ lista ordinata di lunghezza $n$ ([[19_Prodotto_Cartesiano_di_Più_Insiemi]]).
 > $[a_{11}\ \dots\ a_{1n}] \mapsto (a_{11}, \dots, a_{1n})$, $\quad [k_1\ k_2\ \dots\ k_n] \leftarrow (k_1, k_2, \dots, k_n)$
 > $M_{\mathbb{K}}(1,n) = \mathbb{K}^n$, $\quad M_{\mathbb{K}}(1,n) \cong \mathbb{K}^n$
 
@@ -30,8 +30,8 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 27-28)"
 
 ## Note collegate
 - [[32_Definizione_di_Matrice]]
-- [[19_Prodotto_Cartesiano_di_Piu_Insiemi]]
-- [[18_Iniettivita_Suriettivita_Biettivita]]
+- [[19_Prodotto_Cartesiano_di_Più_Insiemi]]
+- [[18_Iniettività_Suriettività_Biettività]]
 - [[34_Confronto_e_Uguaglianza_tra_Matrici]]
 - Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
 

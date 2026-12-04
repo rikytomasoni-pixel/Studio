@@ -28,7 +28,7 @@ Fac-simile di prova scritta (Scuola di Ingegneria Industriale e dell'Informazion
 |---|---|---|
 | (i) | $V$ è sottospazio (due strategie: definizione, oppure insieme delle soluzioni di un sistema omogeneo) | [[127_Fac_simile_i_V_e_un_Sottospazio_Due_Strategie]] |
 | (ii) | $\dim V=2$, base $\left\{\begin{bmatrix}-2&0\\1&0\end{bmatrix},\begin{bmatrix}0&-2\\0&1\end{bmatrix}\right\}$; $\dim W=2$, base $\left\{\begin{bmatrix}1&0\\3&0\end{bmatrix},\begin{bmatrix}0&1\\0&3\end{bmatrix}\right\}$ | [[128_Fac_simile_ii_Dimensione_e_Basi_di_V_e_W]] |
-| (iii) | Sì: $A_1=-\tfrac37\begin{bmatrix}-2&0\\1&0\end{bmatrix}+\tfrac17\begin{bmatrix}0&-2\\0&1\end{bmatrix}\in V$, $A_2=\tfrac17\begin{bmatrix}1&0\\3&0\end{bmatrix}+\tfrac27\begin{bmatrix}0&1\\0&3\end{bmatrix}\in W$ | [[129_Fac_simile_iii_Identita_come_Somma_di_un_Elemento_di_V_e_di_W]] |
+| (iii) | Sì: $A_1=-\tfrac37\begin{bmatrix}-2&0\\1&0\end{bmatrix}+\tfrac17\begin{bmatrix}0&-2\\0&1\end{bmatrix}\in V$, $A_2=\tfrac17\begin{bmatrix}1&0\\3&0\end{bmatrix}+\tfrac27\begin{bmatrix}0&1\\0&3\end{bmatrix}\in W$ | [[129_Fac_simile_iii_Identità_come_Somma_di_un_Elemento_di_V_e_di_W]] |
 
 ## Note collegate
 - [[94_Sottospazi_Vettoriali]]

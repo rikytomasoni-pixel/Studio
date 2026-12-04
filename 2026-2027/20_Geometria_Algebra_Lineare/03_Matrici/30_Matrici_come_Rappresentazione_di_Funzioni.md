@@ -59,7 +59,7 @@ Ora definiamo le matrici in generale → [[32_Definizione_di_Matrice]].
 - [[11_Prodotto_Cartesiano]]
 - [[16_Funzioni]]
 - [[32_Definizione_di_Matrice]]
-- [[64_Rango_e_Matrice_di_Probabilita_Congiunta]]
+- [[64_Rango_e_Matrice_di_Probabilità_Congiunta]]
 - [[10_Organizzazione_del_Corso]]
 - Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
 

@@ -24,7 +24,7 @@ fonte: "AM1 L20 26-27.pdf (pag. 13-15)"
 
 ## Controesempio: $f(x)=x^4$
 
-$f'(x)=4x^3$, $f''(x)=12x^2$ per ogni $x\in\mathbb{R}$. Quindi $f''(0)=0$, ma $f''(x)\ge0$ per ogni $x\in\mathbb{R}$, dunque (per il [[162_Test_di_Convessita|test di convessità]]) $f$ è **convessa** in $\mathbb{R}$ e ha **minimo stretto** in $x_0=0$ con $f(0)=0$: $x_0$ **non è punto di flesso**.
+$f'(x)=4x^3$, $f''(x)=12x^2$ per ogni $x\in\mathbb{R}$. Quindi $f''(0)=0$, ma $f''(x)\ge0$ per ogni $x\in\mathbb{R}$, dunque (per il [[162_Test_di_Convessità|test di convessità]]) $f$ è **convessa** in $\mathbb{R}$ e ha **minimo stretto** in $x_0=0$ con $f(0)=0$: $x_0$ **non è punto di flesso**.
 
 ![[ControesempioFlessoX4.png]]
 
@@ -46,8 +46,8 @@ Tuttavia $x_0=0$ è un punto di flesso: $f$ ha retta tangente $y=0$ in $(0,0)$ e
 ## Note collegate
 - [[171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore]]
 - [[163_Punti_di_Flesso]]
-- [[164_Punti_di_Cambio_di_Concavita]]
-- [[162_Test_di_Convessita]]
+- [[164_Punti_di_Cambio_di_Concavità]]
+- [[162_Test_di_Convessità]]
 - [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]]
 - [[138_Punti_Stazionari_e_Punti_Critici]]
 - [[157_Studio_del_Grafico_di_una_Funzione]]

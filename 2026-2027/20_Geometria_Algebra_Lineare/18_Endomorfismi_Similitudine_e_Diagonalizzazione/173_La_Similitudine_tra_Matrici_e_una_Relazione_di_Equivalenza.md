@@ -32,7 +32,7 @@ $$[A]=\{B\in M_{\mathbb{K}}(n,n)\mid A,B\text{ sono simili}\}.$$
 ## Note collegate
 - [[172_Matrici_Simili_Definizione_23_2]]
 - [[14_Relazione_di_Equivalenza]]
-- [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]]
+- [[13_Proprietà_Riflessiva_Simmetrica_Transitiva]]
 - [[174_Matrici_Diagonalizzabili_Definizione_23_3]]
 - Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
 

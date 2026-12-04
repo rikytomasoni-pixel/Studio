@@ -14,10 +14,10 @@ PDF: slide 156 (copertina) - 164 (9 pagine); le slide 157-159 (analisi degli esi
 | Ordine | Slide | Nota |
 |---|---|---|
 | 1 | slide 160 | [[146_Immagine_e_Controimmagine_di_Sottospazi_Vettoriali]] |
-| 2 | slide 161 | [[147_Immagine_di_una_Applicazione_Lineare_e_Suriettivita]] |
+| 2 | slide 161 | [[147_Immagine_di_una_Applicazione_Lineare_e_Suriettività]] |
 | 3 | slide 161-162 | [[148_Proposizione_19_1_Immagine_dei_Generatori]] |
-| 4 | slide 162-163 | [[149_Conseguenze_della_Suriettivita_Generatori_e_Dimensione]] |
-| 5 | slide 163-164 | [[150_Suriettivita_di_L_A_e_Spazio_delle_Colonne]] |
+| 4 | slide 162-163 | [[149_Conseguenze_della_Suriettività_Generatori_e_Dimensione]] |
+| 5 | slide 163-164 | [[150_Suriettività_di_L_A_e_Spazio_delle_Colonne]] |
 
 ## Note collegate
 - [[00_MOC_GAL]]

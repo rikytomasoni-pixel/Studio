@@ -24,7 +24,7 @@ fonte: "AM1 L22 26-27.pdf (pag. 6)"
 - [[181_Primitiva_di_una_Funzione]]
 - [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]]
 - [[186_Primitive_delle_Funzioni_Elementari]]
-- [[188_Linearita_dell_Integrale_Indefinito]]
+- [[188_Linearità_dell_Integrale_Indefinito]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/integrale-indefinito

@@ -57,7 +57,7 @@
       }
     },
     {
-      "query": "(path:\"10_Analisi_1/10_Continuita\" OR path:\"10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue\")",
+      "query": "(path:\"10_Analisi_1/10_Continuità\" OR path:\"10_Analisi_1/11_Proprietà_Globali_Funzioni_Continue\")",
       "color": {
         "a": 1,
         "rgb": 16749099

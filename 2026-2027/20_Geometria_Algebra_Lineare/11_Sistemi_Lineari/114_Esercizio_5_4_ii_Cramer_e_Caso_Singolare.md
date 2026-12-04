@@ -15,7 +15,7 @@ Sviluppo lungo la prima riga:
 $$\det A=(a+5)(2a-2a)-1\cdot(2+a)=-(a+2)$$
 
 ## 2. Caso $a\neq-2$
-$\det A\neq0\Rightarrow r(A)=3$ ([[88_Teorema_sull_Invertibilita_della_Matrice]]) $\Rightarrow$ per il [[86_Teorema_di_Cramer]] esiste **un'unica** soluzione per ogni termine noto.
+$\det A\neq0\Rightarrow r(A)=3$ ([[88_Teorema_sull_Invertibilità_della_Matrice]]) $\Rightarrow$ per il [[86_Teorema_di_Cramer]] esiste **un'unica** soluzione per ogni termine noto.
 
 ## 3. Caso $a=-2$
 $$\begin{cases}3x+y=1\\ 2x-4y-2z=4\\ -x+2y+z=-2\end{cases}$$

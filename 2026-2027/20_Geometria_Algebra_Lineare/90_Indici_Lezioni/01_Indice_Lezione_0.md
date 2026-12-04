@@ -13,7 +13,7 @@ fonte: "GAL_2026-2027_-_20260916_-_LEZIONE_0.pdf"
 |---|---|---|
 | 1 | slide 6-8 | [[11_Prodotto_Cartesiano]] |
 | 2 | slide 8-9 | [[12_Relazione_Binaria]] |
-| 3 | slide 9-10 | [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]] |
+| 3 | slide 9-10 | [[13_Proprietà_Riflessiva_Simmetrica_Transitiva]] |
 | 4 | slide 10 | [[14_Relazione_di_Equivalenza]] |
 
 ## Note collegate

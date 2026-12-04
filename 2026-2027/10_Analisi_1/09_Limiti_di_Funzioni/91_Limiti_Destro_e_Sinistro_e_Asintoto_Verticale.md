@@ -57,7 +57,7 @@ Talvolta è necessario distinguere il comportamento al limite di $f$ a seconda c
 - [[92_Limite_Finito_in_un_Punto_Finito]]
 - [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]]
 - [[89_Asintoto_Obliquo]]
-- [[97_Discontinuita_di_Prima_Specie_a_Salto]]
+- [[97_Discontinuità_di_Prima_Specie_a_Salto]]
 - [[00_MOC_Analisi_1]]
 - [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]] (derivata destra e sinistra)
 - [[125_Derivata_Infinita_e_Tangente_Verticale]]

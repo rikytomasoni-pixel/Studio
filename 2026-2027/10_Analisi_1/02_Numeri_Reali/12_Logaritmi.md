@@ -26,7 +26,7 @@ $$a^{\log_a y} = y \qquad \forall\, y>0,\ \forall\, a>0,\ a\neq 1$$
 ### Note collegate
 - [[00_MOC_Analisi_1]]
 - [[11_Radici_e_Potenze]] — definizione di $a^b$
-- [[26_Iniettivita_Suriettivita_Inversa]] — funzione inversa
+- [[26_Iniettività_Suriettività_Inversa]] — funzione inversa
 - [[27_Teorema_Monotone_Invertibili]] — le funzioni strettamente monotone sono invertibili
 - [[21_Campo_di_Esistenza]] — esempio $g(x)=\log(x-7)$
 - [[25_Composizione_di_Funzioni]] — esempi con $\log$

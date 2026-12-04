@@ -27,7 +27,7 @@ Analogamente in base $8$: $\ 0,\overline7=1$.
 ## Note collegate
 - [[50_Serie_Geometrica]]
 - [[47_Serie_Introduzione_e_Somme_Parziali]]
-- [[52_Linearita_delle_Serie]]
+- [[52_Linearità_delle_Serie]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/serie/rappresentazione-decimale

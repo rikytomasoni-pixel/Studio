@@ -8,7 +8,7 @@ fonte: "GAL_2026-2027_-_20261008_-_LEZIONE_7.pdf (slide 65)"
 # Esistenza della matrice inversa
 
 Mettiamo insieme:
-- MEG reversibile ([[70_Reversibilita_del_MEG]])
+- MEG reversibile ([[70_Reversibilità_del_MEG]])
 - MEG si può codificare con il prodotto matriciale (a sinistra) ([[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]])
 
 $$A \overset{T}{\leadsto} U \overset{Z}{\leadsto} A, \qquad A, U \in M_{\mathbb{K}}(m,n), \qquad T, Z \in M_{\mathbb{K}}(m,m)$$
@@ -27,12 +27,12 @@ $T$ è l'inverso di $Z$ e viceversa:
 $$Z = T^{-1}, \qquad T = Z^{-1}$$
 
 > [!note] Osservazione
->ABBIAMO DIMOSTRATO CHE LE MATRICI INVERSE / INVERTIBILI ESISTONO. (Definizione: [[60_Matrice_Invertibile]]; unicità: [[61_Unicita_e_Bilateralita_dell_Inversa]].)
+>ABBIAMO DIMOSTRATO CHE LE MATRICI INVERSE / INVERTIBILI ESISTONO. (Definizione: [[60_Matrice_Invertibile]]; unicità: [[61_Unicità_e_Bilateralità_dell_Inversa]].)
 
 ## Note collegate
 - [[60_Matrice_Invertibile]]
-- [[61_Unicita_e_Bilateralita_dell_Inversa]]
-- [[70_Reversibilita_del_MEG]]
+- [[61_Unicità_e_Bilateralità_dell_Inversa]]
+- [[70_Reversibilità_del_MEG]]
 - [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]]
 - [[74_Teorema_di_Binet]]
 - Indice: [[08_Indice_Lezione_7]] · [[00_MOC_GAL]]

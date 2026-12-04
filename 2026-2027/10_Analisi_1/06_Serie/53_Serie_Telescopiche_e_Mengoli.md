@@ -30,7 +30,7 @@ $$\Rightarrow\sum_{n=1}^\infty\frac1{n(n+1)}=\lim_{N\to\infty}S_N=\lim_{N\to\inf
 (Un'altra applicazione della stessa idea telescopica: [[55_Serie_Armonica]].)
 
 ## Note collegate
-- [[52_Linearita_delle_Serie]]
+- [[52_Linearità_delle_Serie]]
 - [[54_Condizione_Necessaria_di_Convergenza]]
 - [[55_Serie_Armonica]]
 - [[47_Serie_Introduzione_e_Somme_Parziali]]

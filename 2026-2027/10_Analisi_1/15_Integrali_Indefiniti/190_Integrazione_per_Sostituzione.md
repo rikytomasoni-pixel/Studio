@@ -40,7 +40,7 @@ Esempi in [[192_Esempi_di_Integrazione_per_Sostituzione]].
 ## Note collegate
 - [[132_Regola_della_Catena]]
 - [[134_Teorema_della_Derivata_della_Funzione_Inversa]]
-- [[188_Linearita_dell_Integrale_Indefinito]]
+- [[188_Linearità_dell_Integrale_Indefinito]]
 - [[189_Integrazione_per_Parti]]
 - [[192_Esempi_di_Integrazione_per_Sostituzione]]
 - [[00_MOC_Analisi_1]]

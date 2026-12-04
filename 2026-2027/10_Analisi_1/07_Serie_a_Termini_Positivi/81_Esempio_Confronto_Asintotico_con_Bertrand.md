@@ -21,7 +21,7 @@ Sia
 $$b_n=\left(1+\sin\frac1n\right)^{\log n}-1=(1+\varepsilon_n)^{\alpha_n}-1,\qquad\varepsilon_n=\sin\frac1n,\quad\alpha_n=\log n$$
 
 > [!tip] Asintotico notevole
-> $(1+\varepsilon_n)^{\alpha_n}-1\sim\varepsilon_n\alpha_n$ se $\varepsilon_n\to0$ e $\alpha_n\varepsilon_n\to0$ (vedi [[42_Confronti_Asintotici_Proprieta_e_Notevoli]], [[43_Asintotici_con_Funzioni_Composte]]).
+> $(1+\varepsilon_n)^{\alpha_n}-1\sim\varepsilon_n\alpha_n$ se $\varepsilon_n\to0$ e $\alpha_n\varepsilon_n\to0$ (vedi [[42_Confronti_Asintotici_Proprietà_e_Notevoli]], [[43_Asintotici_con_Funzioni_Composte]]).
 
 Nel nostro caso $\varepsilon_n=\sin\frac1n\sim\frac1n\to0$ e
 $$\alpha_n\varepsilon_n=\sin\frac1n\log n\sim\frac{\log n}{n}\to0\quad\text{per gerarchia infiniti}$$
@@ -50,7 +50,7 @@ $$\sum_{n=2}^\infty\frac{1}{n^\alpha(\log n)^\beta}$$
 - [[62_Criterio_del_Confronto_Asintotico_per_Serie]]
 - [[63_Esempio_Confronto_Asintotico_con_Parametro]]
 - [[61_Serie_di_Bertrand_Generalizzata]]
-- [[42_Confronti_Asintotici_Proprieta_e_Notevoli]]
+- [[42_Confronti_Asintotici_Proprietà_e_Notevoli]]
 - [[43_Asintotici_con_Funzioni_Composte]]
 - [[36_Gerarchia_degli_Infiniti]]
 - [[00_MOC_Analisi_1]]

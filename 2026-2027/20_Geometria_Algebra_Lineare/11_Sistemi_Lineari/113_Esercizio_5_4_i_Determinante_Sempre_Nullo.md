@@ -13,7 +13,7 @@ fonte: "Esercizio 5.4 (i); svolgimento redatto da Claude, non presente negli app
 ## 1. Determinante
 Sviluppo lungo la prima riga ([[65_Determinante_Sviluppo_di_Laplace]]):
 $$\det A=-1\cdot\big(a(1+a)\big)+a\cdot\big(a+1\big)=0\qquad\forall a$$
-Per [[88_Teorema_sull_Invertibilita_della_Matrice]] $r(A)<3$ sempre: non c'è mai soluzione unica. Se esistono soluzioni sono infinite, e bisogna controllare la compatibilità.
+Per [[88_Teorema_sull_Invertibilità_della_Matrice]] $r(A)<3$ sempre: non c'è mai soluzione unica. Se esistono soluzioni sono infinite, e bisogna controllare la compatibilità.
 
 ## 2. Dipendenza tra le righe
 Cerco $\lambda_1R_1+\lambda_2R_2+\lambda_3R_3=\underline{0}$, colonna per colonna:

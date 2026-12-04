@@ -26,7 +26,7 @@ Cioè $L_A$ è l'applicazione $\mathbb{K}^n\to\mathbb{K}^m$ che "imita" $L$ pass
 - [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma]]
 - [[162_Matrice_Rappresentativa_Definizione_22_1]]
 - [[144_Applicazioni_Lineari_da_Kn_a_Km_e_Matrice_Associata]]
-- [[159_Esempio_Mappa_di_Parametrizzazione_Polinomi_di_Grado_al_piu_2]]
+- [[159_Esempio_Mappa_di_Parametrizzazione_Polinomi_di_Grado_al_più_2]]
 - [[157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Generati]]
 - Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]
 

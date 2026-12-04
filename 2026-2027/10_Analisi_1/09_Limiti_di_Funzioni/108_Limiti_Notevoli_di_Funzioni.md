@@ -41,7 +41,7 @@ $$\sin\varepsilon_n\sim\varepsilon_n,\quad1-\cos\varepsilon_n\sim\tfrac12\vareps
 ## Note collegate
 - [[46_Asintotici_Notevoli_e_Limiti_Notevoli]] (versione per successioni)
 - [[106_Asintotico_e_o_piccolo_per_Funzioni]]
-- [[107_Proprieta_degli_Asintotici_per_Funzioni]]
+- [[107_Proprietà_degli_Asintotici_per_Funzioni]]
 - [[118_Dimostrazione_dei_Limiti_Notevoli]]
 - [[38_Numero_di_Nepero]]
 - [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]]

@@ -30,7 +30,7 @@ fonte: "AM1 L15 26-27.pdf (pag. 3-4)"
 > L'ipotesi 3) **non serve** se $t_0=\pm\infty$ o se $f$ è continua in $t_0$, cioè $\ell=f(t_0)$.
 
 ## Note collegate
-- [[105_Continuita_della_Funzione_Composta]] (corollario)
+- [[105_Continuità_della_Funzione_Composta]] (corollario)
 - [[108_Limiti_Notevoli_di_Funzioni]]
 - [[109_Gerarchia_degli_Infiniti_per_Funzioni]]
 - [[118_Dimostrazione_dei_Limiti_Notevoli]]

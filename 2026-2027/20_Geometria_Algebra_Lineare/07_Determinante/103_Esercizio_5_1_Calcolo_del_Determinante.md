@@ -23,7 +23,7 @@ Negli appunti è svolta **solo la matrice $A$** (punto 1), e viene calcolata in 
 Confronto e osservazioni: [[107_Confronto_Metodi_Calcolo_Determinante]].
 
 > [!note] Osservazione
-> Poiché $\det(A)=-25\neq0$, per il [[88_Teorema_sull_Invertibilita_della_Matrice]] la matrice $A$ è invertibile e ha rango $3$.
+> Poiché $\det(A)=-25\neq0$, per il [[88_Teorema_sull_Invertibilità_della_Matrice]] la matrice $A$ è invertibile e ha rango $3$.
 
 ## Note collegate
 - [[65_Determinante_Sviluppo_di_Laplace]]

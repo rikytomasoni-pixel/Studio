@@ -32,7 +32,7 @@ $$h'(x)=e^{\sin x\log x}\Big(\cos x\log x+\sin x\cdot\frac1x\Big)=x^{\sin x}\Big
 ## Note collegate
 - [[131_Algebra_delle_Derivate]]
 - [[128_Derivate_delle_Funzioni_Elementari]]
-- [[105_Continuita_della_Funzione_Composta]]
+- [[105_Continuità_della_Funzione_Composta]]
 - [[25_Composizione_di_Funzioni]]
 - [[12_Logaritmi]]
 - [[134_Teorema_della_Derivata_della_Funzione_Inversa]]

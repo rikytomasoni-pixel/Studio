@@ -1,5 +1,5 @@
 ---
-tags: [GAL, dimensione, generatori, indipendenza-lineare, proprieta, lezione-15]
+tags: [GAL, dimensione, generatori, indipendenza-lineare, proprietà, lezione-15]
 data: 2026-10-28
 lezione: 15
 fonte: "GAL_2026-2027_-_20261028_-_LEZIONE_15.pdf (slide 122-123)"

@@ -46,7 +46,7 @@ fonte: "GAL_2026-2027_-_20260916_-_LEZIONE_0.pdf (slide 6-8)"
 ## Note collegate
 - [[12_Relazione_Binaria]]
 - [[16_Funzioni]]
-- [[19_Prodotto_Cartesiano_di_Piu_Insiemi]]
+- [[19_Prodotto_Cartesiano_di_Più_Insiemi]]
 - [[30_Matrici_come_Rappresentazione_di_Funzioni]]
 - Indice: [[01_Indice_Lezione_0]] · [[00_MOC_GAL]]
 

@@ -56,11 +56,11 @@ $$g\circ f(x) = (\sqrt{x})^2 = x$$
 $$\mathcal{D} = \{x\in[0,\infty) : \sqrt{x}\in\mathbb{R}\} = [0,\infty)$$
 
 ### Note collegate
-- [[104_Cambio_di_Variabile_nei_Limiti]] e [[105_Continuita_della_Funzione_Composta]] (L15)
+- [[104_Cambio_di_Variabile_nei_Limiti]] e [[105_Continuità_della_Funzione_Composta]] (L15)
 - [[00_MOC_Analisi_1]]
 - [[19_Funzioni_Generalità]] — dominio, codominio
 - [[21_Campo_di_Esistenza]] — dominio assegnato tramite espressione analitica
-- [[26_Iniettivita_Suriettivita_Inversa]] — $f^{-1}(f(x))=x$, $f(f^{-1}(y))=y$
+- [[26_Iniettività_Suriettività_Inversa]] — $f^{-1}(f(x))=x$, $f(f^{-1}(y))=y$
 - [[12_Logaritmi]]
 - [[11_Radici_e_Potenze]]
 

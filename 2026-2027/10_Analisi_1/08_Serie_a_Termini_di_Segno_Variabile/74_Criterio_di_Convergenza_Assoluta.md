@@ -25,7 +25,7 @@ Per ipotesi $\sum_{n=0}^\infty|a_n|$ è convergente, quindi anche $\sum_{n=0}^\i
 $$\sum_{n=0}^\infty(a_n+|a_n|)\in\mathbb{R}$$
 Inoltre
 $$\sum_{n=0}^\infty a_n=\sum_{n=0}^\infty\big(a_n+|a_n|-|a_n|\big)=\underbrace{\sum_{n=0}^\infty(a_n+|a_n|)}_{\in\mathbb{R}}-\underbrace{\sum_{n=0}^\infty|a_n|}_{\in\mathbb{R}}\in\mathbb{R}$$
-essendo le due serie a ultimo membro convergenti (linearità, [[52_Linearita_delle_Serie]]). $\Rightarrow$ converge anche $\sum_{n=0}^\infty a_n$.
+essendo le due serie a ultimo membro convergenti (linearità, [[52_Linearità_delle_Serie]]). $\Rightarrow$ converge anche $\sum_{n=0}^\infty a_n$.
 
 Sotto queste ipotesi, dalla disuguaglianza triangolare segue che
 $$\left|\sum_{n=0}^Na_n\right|\leq\sum_{n=0}^N|a_n|\qquad\forall N\in\mathbb{N}$$
@@ -40,7 +40,7 @@ Vedi [[75_Esempio_Convergenza_Assoluta_sin_n_su_n_alla_3_su_2]].
 - [[73_Convergenza_Assoluta_e_Semplice]]
 - [[75_Esempio_Convergenza_Assoluta_sin_n_su_n_alla_3_su_2]]
 - [[58_Criterio_del_Confronto_per_Serie]]
-- [[52_Linearita_delle_Serie]]
+- [[52_Linearità_delle_Serie]]
 - [[33_Teorema_Permanenza_del_Segno]]
 - [[00_MOC_Analisi_1]]
 

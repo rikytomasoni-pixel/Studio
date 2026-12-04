@@ -35,7 +35,7 @@ e per permanenza del segno da $(*)$ segue che $f'(x)\ge0$ per ogni $x\in(a,b)$.
 
 Se $f:(a,b)\to\mathbb{R}$ è derivabile in $(a,b)$ con $f'(x)\ge0$ per ogni $x\in(a,b)$, allora $f$ è crescente in $(a,b)$ (segue dal [[142_Teorema_di_Lagrange|teorema di Lagrange]]).
 
-Siano $x_1,x_2\in(a,b)$ con $x_1<x_2$. Vogliamo mostrare che $f(x_1)\le f(x_2)$. Poiché $[x_1,x_2]\subset(a,b)$ ed essendo $f$ derivabile (e quindi continua, [[129_Derivabilita_e_Continuita]]) in $(a,b)$, avremo che $f$ è continua e derivabile in $[x_1,x_2]$.
+Siano $x_1,x_2\in(a,b)$ con $x_1<x_2$. Vogliamo mostrare che $f(x_1)\le f(x_2)$. Poiché $[x_1,x_2]\subset(a,b)$ ed essendo $f$ derivabile (e quindi continua, [[129_Derivabilità_e_Continuità]]) in $(a,b)$, avremo che $f$ è continua e derivabile in $[x_1,x_2]$.
 
 Per il teorema del valor medio di Lagrange applicato a $f:[x_1,x_2]\to\mathbb{R}$ esiste $c\in(x_1,x_2)$ tale che
 $$\frac{f(x_2)-f(x_1)}{x_2-x_1}=f'(c)\ge0$$
@@ -64,7 +64,7 @@ Poiché ciò è vero per ogni $x_1,x_2\in(a,b)$ con $x_1<x_2$, per definizione $
 - [[142_Teorema_di_Lagrange]]
 - [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
 - [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]]
-- [[129_Derivabilita_e_Continuita]]
+- [[129_Derivabilità_e_Continuità]]
 - [[27_Teorema_Monotone_Invertibili]]
 - [[00_MOC_Analisi_1]]
 

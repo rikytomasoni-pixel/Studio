@@ -5,7 +5,7 @@ tags:
   - estremo-inferiore
   - maggioranti
   - minoranti
-  - assioma-di-continuita
+  - assioma-di-continuità
 data: 2026-09-16
 fonte: Lezione 2
 ---

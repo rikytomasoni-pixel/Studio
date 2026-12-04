@@ -32,7 +32,7 @@ Spazi vettoriali contenuti in altri spazi: vedi [[94_Sottospazi_Vettoriali]].
 ## Note collegate
 - [[138_Derivata_come_Applicazione_Lineare]] (spazi di funzioni, L17)
 - [[91_Spazio_Vettoriale_Definizione]]
-- [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]]
+- [[93_Proprietà_Fondamentali_degli_Spazi_Vettoriali]]
 - [[94_Sottospazi_Vettoriali]]
 - [[32_Definizione_di_Matrice]]
 - [[29_Successioni_Definizioni_Base]] (Analisi 1: successioni)

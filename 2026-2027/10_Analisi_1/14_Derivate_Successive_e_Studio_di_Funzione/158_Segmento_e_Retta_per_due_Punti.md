@@ -2,7 +2,7 @@
 tags:
   - AM1
   - derivate-successive
-  - convessita
+  - convessità
   - geometria-analitica
 data: 2026-11-20
 lezione: 20
@@ -11,7 +11,7 @@ fonte: "AM1 L20 26-27.pdf (pag. 2-5)"
 
 # Segmento e retta per due punti
 
-Preliminare geometrico alla [[159_Interpretazione_Geometrica_della_Convessita|interpretazione geometrica della convessità]]: i punti $tx_1+(1-t)x_0$ che compaiono nella definizione di [[156_Funzioni_Convesse_e_Concave|funzione convessa]] descrivono un segmento.
+Preliminare geometrico alla [[159_Interpretazione_Geometrica_della_Convessità|interpretazione geometrica della convessità]]: i punti $tx_1+(1-t)x_0$ che compaiono nella definizione di [[156_Funzioni_Convesse_e_Concave|funzione convessa]] descrivono un segmento.
 
 ## Retta per due punti di $\mathbb{R}^2$
 
@@ -41,8 +41,8 @@ $$P_t=(1-t)P_0+tP_1,\qquad t\in\mathbb{R}$$
 è la retta in $\mathbb{R}^n$ per $P_0,P_1$.
 
 ## Note collegate
-- [[159_Interpretazione_Geometrica_della_Convessita]]
+- [[159_Interpretazione_Geometrica_della_Convessità]]
 - [[156_Funzioni_Convesse_e_Concave]]
 - [[00_MOC_Analisi_1]]
 
-#AM1/derivate-successive/convessita
+#AM1/derivate-successive/convessità

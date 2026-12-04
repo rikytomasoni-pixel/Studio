@@ -21,8 +21,8 @@ fonte: "AM1 L18 26-27.pdf (pag. 3)"
 
 ## Note collegate
 - [[135_Derivate_di_arctan_log_arcsin]]
-- [[26_Iniettivita_Suriettivita_Inversa]]
-- [[116_Continuita_e_Invertibilita]]
+- [[26_Iniettività_Suriettività_Inversa]]
+- [[116_Continuità_e_Invertibilità]]
 - [[128_Derivate_delle_Funzioni_Elementari]]
 - [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]]
 - [[00_MOC_Analisi_1]]

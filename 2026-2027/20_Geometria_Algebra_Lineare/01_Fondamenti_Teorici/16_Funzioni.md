@@ -56,7 +56,7 @@ Notazione: $F \subseteq A \times B$, $(a,b) \in F$ — oppure — $F : A \to B$,
 ## Note collegate
 - [[12_Relazione_Binaria]]
 - [[17_Excursus_Logico_Negazione_Implicazione]]
-- [[18_Iniettivita_Suriettivita_Biettivita]]
+- [[18_Iniettività_Suriettività_Biettività]]
 - [[30_Matrici_come_Rappresentazione_di_Funzioni]]
 - Indice: [[02_Indice_Lezione_1]] · [[00_MOC_GAL]]
 

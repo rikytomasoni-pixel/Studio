@@ -35,7 +35,7 @@ $$\underline{v}_1-\underline{v}_0=\underline{v}_H\iff\underline{v}_1=\underline{
 ## Note collegate
 - [[85_Teorema_di_Struttura_delle_Soluzioni]]
 - [[151_Nucleo_di_una_Applicazione_Lineare]]
-- [[152_Teorema_20_1_Criterio_di_Iniettivita]]
+- [[152_Teorema_20_1_Criterio_di_Iniettività]]
 - [[146_Immagine_e_Controimmagine_di_Sottospazi_Vettoriali]]
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]

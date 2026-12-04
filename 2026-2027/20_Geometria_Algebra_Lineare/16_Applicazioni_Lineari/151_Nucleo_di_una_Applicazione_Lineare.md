@@ -1,5 +1,5 @@
 ---
-tags: [GAL, applicazioni-lineari, nucleo, iniettivita, lezione-20]
+tags: [GAL, applicazioni-lineari, nucleo, iniettività, lezione-20]
 data: 2026-11-12
 lezione: 20
 fonte: "GAL 2026-2027 - 20261112 - LEZIONE 20.pdf (slide 166)"
@@ -26,13 +26,13 @@ $$\ker(L_A)=\{\underline{v}\in\mathbb{K}^n\mid L_A(\underline{v})=\underline{0}\
 
 ## Note collegate
 - [[177_Definizione_25_1_Autovettore_e_Autovalore]]
-- [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilita]]
-- [[164_Teorema_22_2_Teorema_di_Nullita_piu_Rango]]
+- [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilità]]
+- [[164_Teorema_22_2_Teorema_di_Nullità_più_Rango]]
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
-- [[152_Teorema_20_1_Criterio_di_Iniettivita]]
+- [[152_Teorema_20_1_Criterio_di_Iniettività]]
 - [[146_Immagine_e_Controimmagine_di_Sottospazi_Vettoriali]]
-- [[18_Iniettivita_Suriettivita_Biettivita]]
-- [[139_Proprieta_delle_Applicazioni_Lineari]]
+- [[18_Iniettività_Suriettività_Biettività]]
+- [[139_Proprietà_delle_Applicazioni_Lineari]]
 - Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/nucleo

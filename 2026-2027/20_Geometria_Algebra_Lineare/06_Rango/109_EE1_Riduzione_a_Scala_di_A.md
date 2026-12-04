@@ -22,7 +22,7 @@ $U$ ha $3$ righe non nulle, cioè $3$ pivot, quindi per [[73_MEG_e_Rango]]
 $$r(A)=r(U)=3.$$
 
 > [!note] Osservazione (non presente negli appunti)
-> Si sono usati $s=2$ scambi di righe e solo operazioni di sostituzione. Il rango non cambia perché il MEG è reversibile ([[70_Reversibilita_del_MEG]]).
+> Si sono usati $s=2$ scambi di righe e solo operazioni di sostituzione. Il rango non cambia perché il MEG è reversibile ([[70_Reversibilità_del_MEG]]).
 
 ## Note collegate
 - [[108_Esercizio_EE1_Somma_di_Matrici_di_Rango_1]]

@@ -43,7 +43,7 @@ flowchart LR
 ```
 
 ## Due casi specifici
-- $V\subseteq V$: prendo tutto il dominio e calcolo $L(V)$ $\leadsto$ [[147_Immagine_di_una_Applicazione_Lineare_e_Suriettivita]].
+- $V\subseteq V$: prendo tutto il dominio e calcolo $L(V)$ $\leadsto$ [[147_Immagine_di_una_Applicazione_Lineare_e_Suriettività]].
 - $\{\underline{0}_W\}\subseteq W$: prendo il sottospazio più piccolo possibile e calcolo $L^{-1}(\{\underline{0}_W\})$ $\leadsto$ [[151_Nucleo_di_una_Applicazione_Lineare]].
 
 > [!note] Osservazione (non presente negli appunti)
@@ -52,7 +52,7 @@ flowchart LR
 ## Note collegate
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
 - [[94_Sottospazi_Vettoriali]]
-- [[139_Proprieta_delle_Applicazioni_Lineari]]
+- [[139_Proprietà_delle_Applicazioni_Lineari]]
 - Indice: [[20_Indice_Lezione_19]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/immagine-controimmagine

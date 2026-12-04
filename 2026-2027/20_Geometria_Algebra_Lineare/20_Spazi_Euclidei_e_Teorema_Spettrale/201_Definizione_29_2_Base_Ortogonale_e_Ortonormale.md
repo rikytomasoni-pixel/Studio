@@ -1,5 +1,5 @@
 ---
-tags: [GAL, spazi-euclidei, basi, ortogonalita, definizione, lezione-29]
+tags: [GAL, spazi-euclidei, basi, ortogonalità, definizione, lezione-29]
 data: 2026-12-03
 lezione: 29
 fonte: "GAL 2026-2027 - 20261203 - LEZIONE 29.pdf (slide 228)"

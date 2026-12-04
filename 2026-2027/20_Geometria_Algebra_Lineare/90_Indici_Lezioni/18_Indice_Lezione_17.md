@@ -16,7 +16,7 @@ PDF: slide 145 (copertina) - 155 (11 pagine). Copia in `90_Lezioni_pdf/GAL/`.
 | 1 | slide 146 | [[136_Applicazioni_Lineari_Definizione_17_1]] |
 | 2 | slide 147-148 | [[137_Esempi_di_Applicazioni_Lineari_Matrici_Trasposizione_Traccia]] |
 | 3 | slide 150 | [[138_Derivata_come_Applicazione_Lineare]] |
-| 4 | slide 148-149 | [[139_Proprieta_delle_Applicazioni_Lineari]] |
+| 4 | slide 148-149 | [[139_Proprietà_delle_Applicazioni_Lineari]] |
 | 5 | slide 149-150 | [[140_Esempi_e_Controesempi_di_Applicazioni_Lineari]] |
 | 6 | slide 151-152 | [[141_Composizione_e_Inversione_di_Applicazioni_Lineari]] |
 | 7 | slide 152-153 | [[142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2]] |

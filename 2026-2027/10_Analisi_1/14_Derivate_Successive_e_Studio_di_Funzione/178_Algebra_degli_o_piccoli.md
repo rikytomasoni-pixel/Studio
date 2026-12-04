@@ -12,7 +12,7 @@ fonte: "AM1 L21 26-27.pdf (pag. 15-16)"
 
 # Algebra degli $o$-piccoli (richiamo)
 
-Richiami per $x\to x_0$ ([[106_Asintotico_e_o_piccolo_per_Funzioni]], [[107_Proprieta_degli_Asintotici_per_Funzioni]]):
+Richiami per $x\to x_0$ ([[106_Asintotico_e_o_piccolo_per_Funzioni]], [[107_Proprietà_degli_Asintotici_per_Funzioni]]):
 
 - $f\sim g\iff\displaystyle\lim_{x\to x_0}\frac{f(x)}{g(x)}=1\iff f=g+o(g)$
 - $f=o(g)\iff\displaystyle\lim_{x\to x_0}\frac{f(x)}{g(x)}=0$
@@ -34,7 +34,7 @@ Inoltre:
 
 ## Note collegate
 - [[106_Asintotico_e_o_piccolo_per_Funzioni]]
-- [[107_Proprieta_degli_Asintotici_per_Funzioni]]
+- [[107_Proprietà_degli_Asintotici_per_Funzioni]]
 - [[41_o_piccolo_e_Asintotico]]
 - [[176_Esempio_Limite_con_Sviluppi_di_Taylor]]
 - [[00_MOC_Analisi_1]]

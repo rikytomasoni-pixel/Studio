@@ -43,7 +43,7 @@ fonte: "AM1 L14 26-27.pdf (pag. 19-21)"
 
 ## Note collegate
 - [[35_Teoremi_del_Confronto]] (versione per successioni)
-- [[99_Proprieta_Valida_Definitivamente]]
+- [[99_Proprietà_Valida_Definitivamente]]
 - [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]]
 - [[102_Algebra_dei_Limiti_di_Funzioni]]
 - [[00_MOC_Analisi_1]]

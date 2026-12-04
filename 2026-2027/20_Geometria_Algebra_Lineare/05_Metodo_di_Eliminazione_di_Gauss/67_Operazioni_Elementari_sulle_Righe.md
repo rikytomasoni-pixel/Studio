@@ -22,12 +22,12 @@ Per passare da INPUT a OUTPUT del [[68_Metodo_di_Eliminazione_di_Gauss]] posso u
 > $$\begin{bmatrix} 1 & 2 & 3 \\ 4 & 5 & 6 \end{bmatrix} \xrightarrow{\ \mathrm{II} - 4\,\mathrm{I} \to \mathrm{II}\ } \begin{bmatrix} 1 & 2 & 3 \\ 0 & -3 & -6 \end{bmatrix}$$
 > [annotazione: il coefficiente $4$ è ottenuto come $\frac{4}{1}$ (elemento $4$ della seconda riga fratto elemento $1$ della prima)]
 
-La reversibilità di queste operazioni è in [[70_Reversibilita_del_MEG]]; la loro codifica con il prodotto in [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]].
+La reversibilità di queste operazioni è in [[70_Reversibilità_del_MEG]]; la loro codifica con il prodotto in [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]].
 
 ## Note collegate
 - [[68_Metodo_di_Eliminazione_di_Gauss]]
 - [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]]
-- [[70_Reversibilita_del_MEG]]
+- [[70_Reversibilità_del_MEG]]
 - [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
 - Indice: [[07_Indice_Lezione_6]] · [[00_MOC_GAL]]
 

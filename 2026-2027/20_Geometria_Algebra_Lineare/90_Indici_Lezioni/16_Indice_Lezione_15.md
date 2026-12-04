@@ -25,7 +25,7 @@ fonte: "GAL_2026-2027_-_20261028_-_LEZIONE_15.pdf"
 - [[126_Fac_simile_28_10_Esercizio_su_Sottospazi_Dimensione_e_Basi]] (testo e risultati)
 - [[127_Fac_simile_i_V_e_un_Sottospazio_Due_Strategie]]
 - [[128_Fac_simile_ii_Dimensione_e_Basi_di_V_e_W]]
-- [[129_Fac_simile_iii_Identita_come_Somma_di_un_Elemento_di_V_e_di_W]]
+- [[129_Fac_simile_iii_Identità_come_Somma_di_un_Elemento_di_V_e_di_W]]
 
 ## Note collegate
 - [[17_Indice_Lezione_16]] (lezione successiva)

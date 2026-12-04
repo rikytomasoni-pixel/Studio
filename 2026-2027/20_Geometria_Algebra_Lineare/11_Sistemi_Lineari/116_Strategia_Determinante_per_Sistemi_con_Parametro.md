@@ -8,7 +8,7 @@ fonte: "Osservazione redatta da Claude, non presente negli appunti (collega le n
 # Strategia: determinante per sistemi quadrati con parametro
 
 > [!note] Osservazione (non presente negli appunti)
-> Negli appunti il [[86_Teorema_di_Cramer]] è formulato col **rango** ($r(A)=n$), e il [[88_Teorema_sull_Invertibilita_della_Matrice]] dice $r(A)=n\iff\det(A)\neq0$. Dalla loro combinazione ricavo una strategia, che **non è scritta** negli appunti come regola a sé.
+> Negli appunti il [[86_Teorema_di_Cramer]] è formulato col **rango** ($r(A)=n$), e il [[88_Teorema_sull_Invertibilità_della_Matrice]] dice $r(A)=n\iff\det(A)\neq0$. Dalla loro combinazione ricavo una strategia, che **non è scritta** negli appunti come regola a sé.
 
 ## Catena di implicazioni
 $$\det(A)\neq0\ \overset{88}{\Longrightarrow}\ r(A)=n\ \overset{86}{\Longrightarrow}\ \text{soluzione esiste ed è unica }\forall\underline{b}$$
@@ -26,7 +26,7 @@ $$\det(A)\neq0\ \overset{88}{\Longrightarrow}\ r(A)=n\ \overset{86}{\Longrightar
 ## Note collegate
 - [[112_Esercizio_5_4_Sistemi_con_Parametro]]
 - [[86_Teorema_di_Cramer]]
-- [[88_Teorema_sull_Invertibilita_della_Matrice]]
+- [[88_Teorema_sull_Invertibilità_della_Matrice]]
 - [[82_Teorema_di_Rouche_Capelli]]
 - [[83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli]]
 

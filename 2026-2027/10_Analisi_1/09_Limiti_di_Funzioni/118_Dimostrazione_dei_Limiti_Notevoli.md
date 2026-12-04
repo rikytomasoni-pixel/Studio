@@ -47,7 +47,7 @@ $$=\Big(\lim_{t\to0}\frac{e^t-1}{t}\Big)\cdot\alpha\cdot\Big(\lim_{x\to0}\frac{\
 - [[108_Limiti_Notevoli_di_Funzioni]]
 - [[38_Numero_di_Nepero]]
 - [[104_Cambio_di_Variabile_nei_Limiti]]
-- [[117_Continuita_delle_Funzioni_Elementari]]
+- [[117_Continuità_delle_Funzioni_Elementari]]
 - [[00_MOC_Analisi_1]]
 - [[119_Dimostrazione_del_Limite_Notevole_sin_x_su_x]]
 - [[120_Dimostrazione_del_Limite_Notevole_1_meno_cos_x_su_x_quadro]]
