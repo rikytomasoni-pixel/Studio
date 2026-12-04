@@ -15,7 +15,7 @@ fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf (p. 3-4)"
 Se i vettori $OB_1$, $OB_2$ e $OB_3$ sono ortogonali e i segmenti $OB_1$, $OB_2$ e $OB_3$ sono congruenti, diciamo che il riferimento è **cartesiano**.
 
 > [!note] Osservazione
-> Ogni riferimento affine induce una biiezione fra i punti di $\mathbb{E}^3$ e le terne di numeri reali (cioè gli elementi di $\mathbb{R}^3$, vedi [[19_Prodotto_Cartesiano_di_Più_Insiemi]]).
+> Ogni riferimento affine induce una biiezione fra i punti di $\mathbb{E}^3$ e le terne di numeri reali (cioè gli elementi di $\mathbb{R}^3$, vedi [[19_Prodotto_Cartesiano_di_Piu_Insiemi]]).
 >
 > Preso $X \in \mathbb{E}^3$ consideriamo il piano passante per $X$ e parallelo al piano coordinato $OB_2B_3$; detto $P_1$ l'intersezione di questo piano con l'asse coordinato $OB_1$, la lunghezza di $OP_1$, rispetto all'unità di misura $OB_1$, è l'**ascissa** di $X$. **Ordinata** e **quota** sono definite in modo simile.
 
@@ -32,8 +32,8 @@ Se i vettori $OB_1$, $OB_2$ e $OB_3$ sono ortogonali e i segmenti $OB_1$, $OB_2$
 
 ## Note collegate
 - [[22_Operazioni_tra_Vettori]]
-- [[24_Proprietà_delle_Operazioni_tra_Vettori]]
-- [[19_Prodotto_Cartesiano_di_Più_Insiemi]]
+- [[24_Proprieta_delle_Operazioni_tra_Vettori]]
+- [[19_Prodotto_Cartesiano_di_Piu_Insiemi]]
 - [[26_Prodotto_Interno_in_Coordinate]]
 - Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
 

@@ -15,7 +15,7 @@ fonte: "GAL_2026-2027_-_20261015_-_LEZIONE_11.pdf"
 | 2 | slide 99-101 | [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]] |
 | 3 | slide 102 | [[91_Spazio_Vettoriale_Definizione]] |
 | 4 | slide 103-104 | [[92_Esempi_di_Spazi_Vettoriali]] |
-| 5 | slide 104-105 | [[93_Proprietà_Fondamentali_degli_Spazi_Vettoriali]] |
+| 5 | slide 104-105 | [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] |
 | 6 | slide 106-107 | [[94_Sottospazi_Vettoriali]] |
 
 ## Note collegate

@@ -22,7 +22,7 @@ Fornisce un asintotico del fattoriale, utile nei confronti asintotici ([[40_Conf
 ## Note collegate
 - [[67_Esempio_Serie_n_Fattoriale_su_n_alla_n]]
 - [[40_Confronti_Asintotici]]
-- [[42_Confronti_Asintotici_Proprietà_e_Notevoli]]
+- [[42_Confronti_Asintotici_Proprieta_e_Notevoli]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/successioni/stirling

@@ -20,13 +20,13 @@ $$\mathrm{im}(L)=\mathrm{Span}\big(L(\underline{v}_1),\dots,L(\underline{v}_n)\b
 - ($\mathrm{im}(L)\subseteq\mathrm{Span}$) $\forall\,\underline{w}\in\mathrm{im}(L)$, cioè $\exists\,\underline{v}\in V$ t.c. $L(\underline{v})=\underline{w}$: poiché gli $\underline{v}_i$ generano $V$, esistono $\lambda_1,\dots,\lambda_n\in\mathbb{K}$ tali che $\underline{v}=\lambda_1\underline{v}_1+\dots+\lambda_n\underline{v}_n$. Allora
 $$\underline{w}=L(\underline{v})=L(\lambda_1\underline{v}_1+\dots+\lambda_n\underline{v}_n)\overset{\text{ADD, OMO}}{=}\lambda_1L(\underline{v}_1)+\dots+\lambda_nL(\underline{v}_n)\ \Rightarrow\ \underline{w}\in\mathrm{Span}\big(L(\underline{v}_1),\dots,L(\underline{v}_n)\big)\qquad\blacksquare$$
 
-Conseguenze: [[149_Conseguenze_della_Suriettività_Generatori_e_Dimensione]].
+Conseguenze: [[149_Conseguenze_della_Suriettivita_Generatori_e_Dimensione]].
 
 ## Note collegate
-- [[147_Immagine_di_una_Applicazione_Lineare_e_Suriettività]]
+- [[147_Immagine_di_una_Applicazione_Lineare_e_Suriettivita]]
 - [[96_Insieme_di_Generatori]]
 - [[95_Combinazioni_Lineari_e_Span]]
-- [[139_Proprietà_delle_Applicazioni_Lineari]]
+- [[139_Proprieta_delle_Applicazioni_Lineari]]
 - Indice: [[20_Indice_Lezione_19]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/immagine-generatori

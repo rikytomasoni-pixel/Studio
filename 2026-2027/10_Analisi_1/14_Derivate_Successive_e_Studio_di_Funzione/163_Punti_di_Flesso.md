@@ -21,15 +21,15 @@ In parole: la retta tangente in $x_0$ **attraversa** il grafico (da una parte st
 ![[puntiFlesso.png]]
 
 > [!note] Osservazione (abuso di notazione)
-> Per estensione, se $f$ è continua in $x_0$ e $f'(x_0)=\pm\infty$, con retta tangente verticale $x=x_0$, si dice ancora che $x_0$ è punto di flesso per $f$ (**a tangente verticale**): vedi [[125_Derivata_Infinita_e_Tangente_Verticale]] e [[130_Classificazione_dei_Punti_di_Non_Derivabilità]].
+> Per estensione, se $f$ è continua in $x_0$ e $f'(x_0)=\pm\infty$, con retta tangente verticale $x=x_0$, si dice ancora che $x_0$ è punto di flesso per $f$ (**a tangente verticale**): vedi [[125_Derivata_Infinita_e_Tangente_Verticale]] e [[130_Classificazione_dei_Punti_di_Non_Derivabilita]].
 
 ## Note collegate
-- [[164_Punti_di_Cambio_di_Concavità]]
+- [[164_Punti_di_Cambio_di_Concavita]]
 - [[165_Flessi_e_Derivata_Seconda]]
-- [[161_Convessità_e_Rette_Tangenti]]
+- [[161_Convessita_e_Rette_Tangenti]]
 - [[156_Funzioni_Convesse_e_Concave]]
 - [[125_Derivata_Infinita_e_Tangente_Verticale]]
-- [[130_Classificazione_dei_Punti_di_Non_Derivabilità]]
+- [[130_Classificazione_dei_Punti_di_Non_Derivabilita]]
 - [[157_Studio_del_Grafico_di_una_Funzione]]
 - [[00_MOC_Analisi_1]]
 

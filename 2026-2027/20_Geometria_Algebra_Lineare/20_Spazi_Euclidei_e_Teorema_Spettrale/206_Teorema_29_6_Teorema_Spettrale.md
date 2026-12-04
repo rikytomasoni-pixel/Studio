@@ -17,7 +17,7 @@ L'implicazione (I) $\Rightarrow$ (II) è in [[205_Matrici_Ortogonalmente_Diagona
 ## Cosa cambia rispetto alla diagonalizzazione classica?
 **Input:** $A=A^T\in M_{\mathbb{R}}(n,n)$.
 
-**Preliminare.** Il teorema spettrale garantisce la diagonalizzabilità (il [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilità|secondo criterio]] è verificato):
+**Preliminare.** Il teorema spettrale garantisce la diagonalizzabilità (il [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita|secondo criterio]] è verificato):
 - il polinomio caratteristico deve avere $n$ radici reali (con la loro molteplicità);
 - gli autovalori devono essere tutti regolari.
 
@@ -31,7 +31,7 @@ $$\mathcal{B}=\mathcal{B}_{V_{\lambda_1}}\cup\mathcal{B}_{V_{\lambda_2}}\cup\dot
 - [[204_Definizione_29_5_Matrice_Ortogonalmente_Diagonalizzabile]]
 - [[205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche]]
 - [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali]]
-- [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilità]]
+- [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita]]
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei/diagonalizzazione

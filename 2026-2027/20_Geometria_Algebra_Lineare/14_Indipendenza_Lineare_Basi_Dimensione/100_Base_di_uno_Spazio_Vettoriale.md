@@ -16,13 +16,13 @@ In altre parole, una base è:
 
 Esempio visto a lezione: $\left\{\begin{bmatrix}1\\0\\0\end{bmatrix},\begin{bmatrix}-2\\1\\0\end{bmatrix},\begin{bmatrix}0\\1\\1\end{bmatrix}\right\}$ è una base di $\mathbb{R}^3$ ([[99_Dipendenza_Lineare_e_Vettori_Ridondanti]]). Un altro esempio è la base canonica di $\mathbb{R}^2$ ([[102_Dimensione_di_uno_Spazio_Vettoriale]]).
 
-La proprietà che motiva la definizione (rappresentazione unica) è il [[101_Teorema_di_Unicità_della_Rappresentazione_rispetto_a_una_Base]].
+La proprietà che motiva la definizione (rappresentazione unica) è il [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]].
 
 ## Note collegate
 - [[156_Isomorfismi_Definizione_20_4_e_Conservazione_delle_Basi]] · [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]]
 - [[96_Insieme_di_Generatori]]
 - [[98_Vettori_Linearmente_Indipendenti]]
-- [[101_Teorema_di_Unicità_della_Rappresentazione_rispetto_a_una_Base]]
+- [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]]
 - [[102_Dimensione_di_uno_Spazio_Vettoriale]]
 - [[121_Basi_Canoniche]] · [[122_Estrazione_e_Completamento_Due_Problemi_Classici]] (lezione 15)
 - Indice: [[14_Indice_Lezione_13]] · [[00_MOC_GAL]]

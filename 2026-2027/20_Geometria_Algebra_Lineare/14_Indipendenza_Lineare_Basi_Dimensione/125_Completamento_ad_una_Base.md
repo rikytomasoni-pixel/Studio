@@ -26,7 +26,7 @@ $$\{\underline{v}_1,\underline{v}_2,\underline{e}_1\}.$$
 - [[122_Estrazione_e_Completamento_Due_Problemi_Classici]]
 - [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]]
 - [[121_Basi_Canoniche]]
-- [[88_Teorema_sull_Invertibilità_della_Matrice]]
+- [[88_Teorema_sull_Invertibilita_della_Matrice]]
 - Successiva: [[126_Fac_simile_28_10_Esercizio_su_Sottospazi_Dimensione_e_Basi]]
 - Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
 

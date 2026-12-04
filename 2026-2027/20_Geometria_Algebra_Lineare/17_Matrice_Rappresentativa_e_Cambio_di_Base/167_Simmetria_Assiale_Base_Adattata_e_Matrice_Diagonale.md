@@ -52,7 +52,7 @@ $$\mathcal{B}=\{\vec{i},\vec{j}\}:\ A=M_{\mathcal{B}}^{\mathcal{B}}(L)=\begin{bm
 - [[166_Esempio_Simmetria_Assiale_Matrice_nella_Base_Canonica]]
 - [[165_Dipendenza_della_Matrice_Rappresentativa_dalle_Basi]]
 - [[174_Matrici_Diagonalizzabili_Definizione_23_3]]
-- [[45_Matrice_Identità_e_Matrici_Diagonali]]
+- [[45_Matrice_Identita_e_Matrici_Diagonali]]
 - [[37_Efficienza_Computazionale]]
 - Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
 

@@ -13,7 +13,7 @@ fonte: "AM1 L10 26-27.pdf (pag. 2-4)"
 
 ## Richiamo
 $$a_n\sim b_n\iff\lim_{n\to\infty}\frac{a_n}{b_n}=1\qquad a_n=o(b_n)\iff\lim_{n\to\infty}\frac{a_n}{b_n}=0\qquad a_n\sim b_n\iff a_n=b_n+o(b_n)$$
-(vedi [[41_o_piccolo_e_Asintotico]] e [[42_Confronti_Asintotici_Proprietà_e_Notevoli]])
+(vedi [[41_o_piccolo_e_Asintotico]] e [[42_Confronti_Asintotici_Proprieta_e_Notevoli]])
 
 ## Osservazione: le tre scritture equivalenti per $e^{\varepsilon_n}$
 Se $\varepsilon_n\to0$:
@@ -46,7 +46,7 @@ $$a_n=\sin\Big(\underbrace{\log\big(\underbrace{\cos\tfrac1n}_{1+\varepsilon_n'}
 - [[45_Esercizio_Asintotici_Limite_21]]
 - [[46_Asintotici_Notevoli_e_Limiti_Notevoli]]
 - [[41_o_piccolo_e_Asintotico]]
-- [[42_Confronti_Asintotici_Proprietà_e_Notevoli]]
+- [[42_Confronti_Asintotici_Proprieta_e_Notevoli]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/successioni-e-limiti/asintotici-funzioni-composte

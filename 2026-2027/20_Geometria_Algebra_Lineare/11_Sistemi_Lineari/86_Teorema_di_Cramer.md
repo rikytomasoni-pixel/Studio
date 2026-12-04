@@ -17,13 +17,13 @@ fonte: "GAL_2026-2027_-_20261014_-_LEZIONE_10.pdf (slide 86)"
 > [!warning] N.B.
 > Rouché-Capelli ([[82_Teorema_di_Rouche_Capelli]]) dà $\underline{x}=\underline{v}_0+t_1\underline{v}_1+\dots+t_{n-r}\underline{v}_{n-r}$. Nelle ipotesi di Cramer $r=n\Rightarrow n-r=0$: **non ci sono parametri liberi**, quindi la soluzione è unica.
 
-Il teorema è la chiave per dimostrare l'invertibilità: vedi [[88_Teorema_sull_Invertibilità_della_Matrice]].
+Il teorema è la chiave per dimostrare l'invertibilità: vedi [[88_Teorema_sull_Invertibilita_della_Matrice]].
 
 ## Note collegate
 - [[82_Teorema_di_Rouche_Capelli]]
 - [[85_Teorema_di_Struttura_delle_Soluzioni]]
 - [[87_Ricerca_della_Matrice_Inversa]]
-- [[88_Teorema_sull_Invertibilità_della_Matrice]]
+- [[88_Teorema_sull_Invertibilita_della_Matrice]]
 - [[63_Rango_di_una_Matrice]]
 - [[116_Strategia_Determinante_per_Sistemi_con_Parametro]] — uso con parametri *(osservazione mia)*
 - [[112_Esercizio_5_4_Sistemi_con_Parametro]] — esercizio applicativo

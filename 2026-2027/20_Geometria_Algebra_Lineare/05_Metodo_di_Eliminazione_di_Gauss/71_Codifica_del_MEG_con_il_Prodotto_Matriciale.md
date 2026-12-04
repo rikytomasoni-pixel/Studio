@@ -35,7 +35,7 @@ Domani a esercitazione maggiori dettagli.
 Conseguenza (matrici inverse): [[72_Esistenza_della_Matrice_Inversa]].
 
 ## Note collegate
-- [[70_Reversibilità_del_MEG]]
+- [[70_Reversibilita_del_MEG]]
 - [[72_Esistenza_della_Matrice_Inversa]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
 - [[67_Operazioni_Elementari_sulle_Righe]]

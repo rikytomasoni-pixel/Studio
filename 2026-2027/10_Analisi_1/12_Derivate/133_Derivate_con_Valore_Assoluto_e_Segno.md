@@ -15,7 +15,7 @@ Esempi di calcolo della funzione derivata quando compare un [[09_Valore_Assoluto
 
 ## $f(x)=|x|$, $x\in\mathbb{R}$
 $$f(x)=\begin{cases}x&x\ge0\\-x&x<0\end{cases}$$
-In $x_0=0$ non esiste $f'(0)$, perché $f'_+(0)=1$ e $f'_-(0)=-1$ (vedi [[129_Derivabilità_e_Continuità]]). Per $x\neq0$:
+In $x_0=0$ non esiste $f'(0)$, perché $f'_+(0)=1$ e $f'_-(0)=-1$ (vedi [[129_Derivabilita_e_Continuita]]). Per $x\neq0$:
 $$f'(x)=\begin{cases}1&x>0\\-1&x<0\end{cases}=\operatorname{sgn}x\qquad x\neq0$$
 
 ## $f(x)=\log|x|$, $x\neq0$
@@ -32,7 +32,7 @@ $$|x^2-2|=\begin{cases}x^2-2&\text{se }x^2-2\ge0\\2-x^2&\text{se }x^2-2<0\end{ca
 
 ## Note collegate
 - [[123_Esempi_di_Derivata_e_Retta_Tangente]]
-- [[130_Classificazione_dei_Punti_di_Non_Derivabilità]]
+- [[130_Classificazione_dei_Punti_di_Non_Derivabilita]]
 - [[131_Algebra_delle_Derivate]]
 - [[132_Regola_della_Catena]]
 - [[128_Derivate_delle_Funzioni_Elementari]]

@@ -17,7 +17,7 @@ fonte: "GAL_2026-2027_-_20261019_-_LEZIONE_13.pdf"
 | 4 | slide 114 | [[98_Vettori_Linearmente_Indipendenti]] |
 | 5 | slide 114-117 | [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]] |
 | 6 | slide 117 | [[100_Base_di_uno_Spazio_Vettoriale]] |
-| 7 | slide 117-118 | [[101_Teorema_di_Unicità_della_Rappresentazione_rispetto_a_una_Base]] |
+| 7 | slide 117-118 | [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]] |
 | 8 | slide 118 | [[102_Dimensione_di_uno_Spazio_Vettoriale]] |
 
 ## Note collegate

@@ -45,7 +45,7 @@ $$T = \begin{bmatrix} 0 & 1 & 0 \\ \tfrac12 & 0 & 1 \\ \tfrac12 & 0 & 0 \end{bma
 - [[42_Prodotto_e_Composizione_di_Funzioni]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
 - [[30_Matrici_come_Rappresentazione_di_Funzioni]]
-- [[44_Proprietà_del_Prodotto_Matriciale]]
+- [[44_Proprieta_del_Prodotto_Matriciale]]
 - Indice: [[05_Indice_Lezione_4]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni/pagerank-e-matrice-di-google

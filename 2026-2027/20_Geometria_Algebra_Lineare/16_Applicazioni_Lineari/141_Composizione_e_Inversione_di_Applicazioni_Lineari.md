@@ -42,7 +42,7 @@ $$\begin{cases}L_A\circ L_{A^{-1}}=L_{AA^{-1}}=L_{\mathrm{Id}_n}=\mathrm{id}\\ L
 - [[42_Prodotto_e_Composizione_di_Funzioni]]
 - [[60_Matrice_Invertibile]]
 - [[87_Ricerca_della_Matrice_Inversa]]
-- [[88_Teorema_sull_Invertibilità_della_Matrice]]
+- [[88_Teorema_sull_Invertibilita_della_Matrice]]
 - [[137_Esempi_di_Applicazioni_Lineari_Matrici_Trasposizione_Traccia]]
 - Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
 

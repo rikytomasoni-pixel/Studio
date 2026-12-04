@@ -24,7 +24,7 @@ per ogni $x\in\mathbb{R}$, con $c\in\mathbb{R}$.
 
 ## Note collegate
 - [[190_Integrazione_per_Sostituzione]]
-- [[191_Esempi_Integrali_con_Linearità_e_per_Parti]]
+- [[191_Esempi_Integrali_con_Linearita_e_per_Parti]]
 - [[186_Primitive_delle_Funzioni_Elementari]]
 - [[00_MOC_Analisi_1]]
 

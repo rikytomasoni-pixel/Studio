@@ -23,11 +23,11 @@ Concentriamoci su relazioni binarie tra elementi dello stesso insieme: $R \subse
 > $A = \{\text{studenti / studentesse dell'aula}\}$
 > $R = \{\, a_1 \text{ è in relazione con } a_2 \text{ se il colore della maglia di } a_1 \text{ è uguale al colore della maglia di } a_2 \,\}$
 
-Le proprietà di queste relazioni sono in [[13_Proprietà_Riflessiva_Simmetrica_Transitiva]].
+Le proprietà di queste relazioni sono in [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]].
 
 ## Note collegate
 - [[11_Prodotto_Cartesiano]]
-- [[13_Proprietà_Riflessiva_Simmetrica_Transitiva]]
+- [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]]
 - [[14_Relazione_di_Equivalenza]]
 - [[16_Funzioni]]
 - Indice: [[01_Indice_Lezione_0]] · [[00_MOC_GAL]]

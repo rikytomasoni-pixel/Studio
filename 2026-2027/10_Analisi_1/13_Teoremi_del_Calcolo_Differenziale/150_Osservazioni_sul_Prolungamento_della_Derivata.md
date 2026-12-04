@@ -44,14 +44,14 @@ $$f'(x)=\begin{cases}2x\sin\frac1x-\cos\frac1x&x\ne0\\0&x=0\end{cases}$$
 
 **Esempio.** Serve che $f$ sia continua in $x_0$:
 $$f(x)=(\operatorname{sgn}x)^2=\begin{cases}1&x\ne0\\0&x=0\end{cases}$$
-$f'(x)=0$ per ogni $x\ne0$ $\Rightarrow\ \displaystyle\lim_{x\to0}f'(x)=0$. Tuttavia **non esiste** $f'(0)$, perché $f$ non è continua in $x=0$ ([[129_Derivabilità_e_Continuità]]).
+$f'(x)=0$ per ogni $x\ne0$ $\Rightarrow\ \displaystyle\lim_{x\to0}f'(x)=0$. Tuttavia **non esiste** $f'(0)$, perché $f$ non è continua in $x=0$ ([[129_Derivabilita_e_Continuita]]).
 
 ## Note collegate
 - [[148_Teorema_di_Prolungamento_della_Derivata_Prima]]
 - [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]]
-- [[151_Discontinuità_della_Funzione_Derivata]]
+- [[151_Discontinuita_della_Funzione_Derivata]]
 - [[138_Punti_Stazionari_e_Punti_Critici]]
-- [[129_Derivabilità_e_Continuità]]
+- [[129_Derivabilita_e_Continuita]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/derivate/prolungamento-derivata-osservazioni

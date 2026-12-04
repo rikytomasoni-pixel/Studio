@@ -12,10 +12,10 @@ fonte: "GAL_2026-2027_-_20261007_-_LEZIONE_6.pdf"
 | Ordine | Slide / pagine | Nota |
 |---|---|---|
 | 1 | slide 46 | [[60_Matrice_Invertibile]] |
-| 2 | slide 47 | [[61_Unicità_e_Bilateralità_dell_Inversa]] |
-| 3 | slide 48 | [[62_Non_Commutatività_del_Prodotto_Matriciale]] |
+| 2 | slide 47 | [[61_Unicita_e_Bilateralita_dell_Inversa]] |
+| 3 | slide 48 | [[62_Non_Commutativita_del_Prodotto_Matriciale]] |
 | 4 | slide 48-49 | [[63_Rango_di_una_Matrice]] |
-| 5 | slide 49-50 | [[64_Rango_e_Matrice_di_Probabilità_Congiunta]] |
+| 5 | slide 49-50 | [[64_Rango_e_Matrice_di_Probabilita_Congiunta]] |
 | 6 | slide 51-54 | [[65_Determinante_Sviluppo_di_Laplace]] |
 | 7 | slide 54-55 | [[66_Matrici_Triangolari]] |
 | 8 | slide 56-57 | [[67_Operazioni_Elementari_sulle_Righe]] |

@@ -34,7 +34,7 @@ $$\int_a^bf(x)\,dx=\text{Area}(D_1)-\text{Area}(D_2)+\text{Area}(D_3)$$
 ## Note collegate
 - [[198_Definizione_di_Integrale_di_Riemann]]
 - [[196_Problema_dell_Area_Sottesa_al_Grafico]]
-- [[205_Positività_e_Monotonia_dell_Integrale]]
+- [[205_Positivita_e_Monotonia_dell_Integrale]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/riemann

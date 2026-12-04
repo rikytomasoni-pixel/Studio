@@ -16,7 +16,7 @@ fonte: "GAL_2026-2027_-_20261014_-_LEZIONE_10.pdf"
 | 3 | slide 86 | [[85_Teorema_di_Struttura_delle_Soluzioni]] |
 | 4 | slide 86 | [[86_Teorema_di_Cramer]] |
 | 5 | slide 87-92 | [[87_Ricerca_della_Matrice_Inversa]] |
-| 6 | slide 93-95 | [[88_Teorema_sull_Invertibilità_della_Matrice]] |
+| 6 | slide 93-95 | [[88_Teorema_sull_Invertibilita_della_Matrice]] |
 
 ## Note collegate
 - [[00_MOC_GAL]]

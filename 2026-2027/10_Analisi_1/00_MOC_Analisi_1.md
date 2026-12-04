@@ -188,7 +188,7 @@ flowchart TD
 - [x] [[23_Monotonia]] — crescente/decrescente *(L5)* ✅ 2026-11-13
 - [x] [[24_Funzioni_Periodiche]] — periodicità *(L5)* ✅ 2026-11-13
 - [x] [[25_Composizione_di_Funzioni]] — $g\circ f$ *(L5)* ✅ 2026-11-13
-- [x] [[26_Iniettività_Suriettività_Inversa]] — funzione inversa *(L5)* ✅ 2026-11-13
+- [x] [[26_Iniettivita_Suriettivita_Inversa]] — funzione inversa *(L5)* ✅ 2026-11-13
 - [x] [[27_Teorema_Monotone_Invertibili]] — monotone ⇒ invertibili *(L5)* ✅ 2026-11-13
 - [x] [[28_Esempi_Funzioni_Inverse]] — esempi e grafici *(L6)* ✅ 2026-11-13
 
@@ -252,7 +252,7 @@ flowchart TD
 
 - [x] [[40_Confronti_Asintotici]] — definizione di $\sim$ *(L8)* ✅ 2026-11-19
 - [x] [[41_o_piccolo_e_Asintotico]] — $o$-piccolo *(L8)* ✅ 2026-11-19
-- [x] [[42_Confronti_Asintotici_Proprietà_e_Notevoli]] — proprietà e notevoli *(L9)*
+- [x] [[42_Confronti_Asintotici_Proprieta_e_Notevoli]] — proprietà e notevoli *(L9)*
 - [x] [[43_Asintotici_con_Funzioni_Composte]] — composizione con funzioni *(L10)* ✅ 2026-11-19
 - [x] [[44_Esempio_Asintotici_con_Logaritmo_e_Arctan]] — esempio guidato *(L10)* ✅ 2026-11-13
 - [x] [[45_Esercizio_Asintotici_Limite_21]] — esercizio *(L10)* ✅ 2026-11-13
@@ -283,7 +283,7 @@ flowchart TD
 - [x] [[49_Esempi_Elementari_di_Serie]] — esempi *(L10)* ✅ 2026-11-13
 - [x] [[50_Serie_Geometrica]] — geometrica *(L10)* ✅ 2026-11-19
 - [x] [[51_Rappresentazione_Decimale_e_Serie]] — $0{,}\overline9=1$ *(L10)* ✅ 2026-11-19
-- [x] [[52_Linearità_delle_Serie]] — linearità *(L10)* ✅ 2026-11-19
+- [x] [[52_Linearita_delle_Serie]] — linearità *(L10)* ✅ 2026-11-19
 - [x] [[53_Serie_Telescopiche_e_Mengoli]] — telescopiche, Mengoli *(L10)* ✅ 2026-11-19
 - [x] [[54_Condizione_Necessaria_di_Convergenza]] — $a_n\to0$ (D10) *(L10)*
 - [x] [[55_Serie_Armonica]] — armonica *(L10)* ✅ 2026-11-19
@@ -374,7 +374,7 @@ flowchart TD
 - [x] [[82_Intorni_di_un_Punto_e_di_Infinito]] — intorni *(L13)* ✅ 2026-11-13
 - [x] [[83_Punti_di_Accumulazione]] — punti di accumulazione *(L13)* ✅ 2026-11-13
 - [x] [[84_Definizione_Successionale_di_Limite]] — def. successionale *(L13)* ✅ 2026-11-27
-- [x] [[85_Teorema_di_Unicità_del_Limite]] — unicità *(L13)* ✅ 2026-11-13
+- [x] [[85_Teorema_di_Unicita_del_Limite]] — unicità *(L13)* ✅ 2026-11-13
 - [x] [[86_Definizione_Topologica_di_Limite]] — def. topologica *(L13)* ✅ 2026-11-27
 - [x] [[87_Definizioni_Metriche_di_Limite_all_Infinito]] — def. metriche *(L13)* ✅ 2026-11-27
 - [x] [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]] — asintoto orizzontale *(L13)* ✅ 2026-11-13
@@ -382,7 +382,7 @@ flowchart TD
 - [x] [[90_Limite_Infinito_in_un_Punto_Finito]] — limite infinito in un punto *(L14)* ✅ 2026-11-16
 - [x] [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]] — destro/sinistro, asintoto verticale *(L14)* ✅ 2026-11-16
 - [x] [[92_Limite_Finito_in_un_Punto_Finito]] — limite finito in un punto *(L14)* ✅ 2026-11-16
-- [x] [[99_Proprietà_Valida_Definitivamente]] — "definitivamente" per funzioni *(L14)* ✅ 2026-11-16
+- [x] [[99_Proprieta_Valida_Definitivamente]] — "definitivamente" per funzioni *(L14)* ✅ 2026-11-16
 
 ### 9.2 · Teoremi sui limiti
 
@@ -411,7 +411,7 @@ flowchart TD
 > Sai calcolare $\lim_{x\to0}\frac{\sin x-x\cos x}{x^3}$ ragionando con asintotici e $o$-piccolo?
 
 - [x] [[106_Asintotico_e_o_piccolo_per_Funzioni]] — $\sim$ e $o$ per funzioni *(L15)* ✅ 2026-11-27
-- [x] [[107_Proprietà_degli_Asintotici_per_Funzioni]] — proprietà *(L15)* ✅ 2026-11-27
+- [x] [[107_Proprieta_degli_Asintotici_per_Funzioni]] — proprietà *(L15)* ✅ 2026-11-27
 - [x] [[108_Limiti_Notevoli_di_Funzioni]] — limiti notevoli *(L15)*
 - [x] [[109_Gerarchia_degli_Infiniti_per_Funzioni]] — gerarchia *(L15)*
 - [x] [[110_Grafici_Locali_e_Grafici_Probabili]] — grafici locali *(L15)*
@@ -438,16 +438,16 @@ flowchart TD
 > [!question] Checkpoint
 > Data $f$ definita a tratti con un parametro, sai trovare i valori che la rendono continua e classificare le discontinuità restanti?
 
-- [x] [[93_Continuità_in_un_Punto]] — definizione *(L14)*
-- [x] [[94_Esempio_Continuità_di_e_alla_x]] — esempio *(L14)*
+- [x] [[93_Continuita_in_un_Punto]] — definizione *(L14)*
+- [x] [[94_Esempio_Continuita_di_e_alla_x]] — esempio *(L14)*
 - [x] [[95_Funzione_di_Dirichlet]] — Dirichlet (mai continua) *(L14)*
-- [x] [[96_Discontinuità_Eliminabile_e_Prolungamento_per_Continuità]] — eliminabile *(L14)* ✅ 2026-11-30
-- [x] [[97_Discontinuità_di_Prima_Specie_a_Salto]] — salto *(L14)*
-- [x] [[98_Discontinuità_di_Seconda_Specie]] — seconda specie *(L14)*
+- [x] [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita]] — eliminabile *(L14)* ✅ 2026-11-30
+- [x] [[97_Discontinuita_di_Prima_Specie_a_Salto]] — salto *(L14)*
+- [x] [[98_Discontinuita_di_Seconda_Specie]] — seconda specie *(L14)*
 - [x] [[103_Algebra_delle_Funzioni_Continue]] — algebra *(L15)*
-- [x] [[105_Continuità_della_Funzione_Composta]] — composta *(L15)*
-- [x] [[117_Continuità_delle_Funzioni_Elementari]] — elementari *(L16)*
-- [x] [[116_Continuità_e_Invertibilità]] — continuità e inversa *(L16)*
+- [x] [[105_Continuita_della_Funzione_Composta]] — composta *(L15)*
+- [x] [[117_Continuita_delle_Funzioni_Elementari]] — elementari *(L16)*
+- [x] [[116_Continuita_e_Invertibilita]] — continuità e inversa *(L16)*
 
 ---
 
@@ -500,9 +500,9 @@ flowchart TD
 - [x] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)*
 - [x] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)*
 - [x] [[126_Interpretazione_della_Derivata_nelle_Applicazioni]] — interpretazioni *(L17)*
-- [x] [[127_Differenziabilità_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)*
-- [ ] [[129_Derivabilità_e_Continuità]] — derivabile ⇒ continua (D18) *(L17)*
-- [ ] [[130_Classificazione_dei_Punti_di_Non_Derivabilità]] — angoli, cuspidi, flessi *(L17)*
+- [x] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)*
+- [ ] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)*
+- [ ] [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] — angoli, cuspidi, flessi *(L17)*
 - [ ] [[128_Derivate_delle_Funzioni_Elementari]] — derivate elementari *(L17)*
 - [ ] [[131_Algebra_delle_Derivate]] — algebra *(L17)*
 - [ ] [[132_Regola_della_Catena]] — catena *(L17)*
@@ -547,7 +547,7 @@ flowchart TD
 - [ ] [[148_Teorema_di_Prolungamento_della_Derivata_Prima]] — prolungamento della derivata prima *(L19)*
 - [ ] [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]] — dimostrazione (via Lagrange) *(L19)*
 - [ ] [[150_Osservazioni_sul_Prolungamento_della_Derivata]] — controesempi e versioni *(L19)*
-- [ ] [[151_Discontinuità_della_Funzione_Derivata]] — $f'$ solo discontinuità di II specie *(L19)*
+- [ ] [[151_Discontinuita_della_Funzione_Derivata]] — $f'$ solo discontinuità di II specie *(L19)*
 
 ---
 
@@ -568,12 +568,12 @@ flowchart TD
 
 - [ ] [[156_Funzioni_Convesse_e_Concave]] — definizione di convessa/concava *(L19)*
 - [ ] [[158_Segmento_e_Retta_per_due_Punti]] — preliminare: segmento e retta per due punti *(L20)*
-- [ ] [[159_Interpretazione_Geometrica_della_Convessità]] — corde sopra il grafico *(L20)*
-- [ ] [[160_Teorema_di_Regolarità_delle_Funzioni_Convesse]] — continuità e derivate laterali *(L20)*
-- [ ] [[161_Convessità_e_Rette_Tangenti]] — grafico sopra le tangenti *(L20)*
-- [ ] [[162_Test_di_Convessità]] — $f'$ monotona, segno di $f''$, $\log_a x$ *(L20)*
+- [ ] [[159_Interpretazione_Geometrica_della_Convessita]] — corde sopra il grafico *(L20)*
+- [ ] [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse]] — continuità e derivate laterali *(L20)*
+- [ ] [[161_Convessita_e_Rette_Tangenti]] — grafico sopra le tangenti *(L20)*
+- [ ] [[162_Test_di_Convessita]] — $f'$ monotona, segno di $f''$, $\log_a x$ *(L20)*
 - [ ] [[163_Punti_di_Flesso]] — definizione di flesso *(L20)*
-- [ ] [[164_Punti_di_Cambio_di_Concavità]] — cambio di concavità vs flesso *(L20)*
+- [ ] [[164_Punti_di_Cambio_di_Concavita]] — cambio di concavità vs flesso *(L20)*
 - [ ] [[165_Flessi_e_Derivata_Seconda]] — $f''(x_0)=0$, $x^4$, $x^{5/3}$ *(L20)*
 - [ ] [[152_Teorema_di_de_l_Hopital]] — de l'Hôpital *(L19)*
 - [ ] [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]] — quando $\nexists\lim\frac{f'}{g'}$ *(L19)*
@@ -586,7 +586,7 @@ flowchart TD
 - [ ] [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]] — dimostrazione (D24) *(L21)*
 - [ ] [[171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore]] — flessi e estremi con le derivate successive *(L21)*
 - [ ] [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos]] — sviluppi di $e^x,\sin x,\cos x$ *(L21)*
-- [ ] [[173_Taylor_Peano_Unicità_e_Controesempio_senza_Derivate_Successive]] — unicità e controesempio $x^2+x^3\sin\frac1x$ *(L21)*
+- [ ] [[173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive]] — unicità e controesempio $x^2+x^3\sin\frac1x$ *(L21)*
 - [ ] [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]] — resto di Lagrange, $n=0$ *(L21)*
 - [ ] [[175_Esempio_Stima_del_Resto_di_e_alla_x]] — stima dell'errore per $e^x$ *(L21)*
 - [ ] [[178_Algebra_degli_o_piccoli]] — richiamo sulle proprietà *(L21)*
@@ -618,10 +618,10 @@ flowchart TD
 - [ ] [[185_Dimostrazione_Struttura_dell_Integrale_Indefinito]] — dimostrazione (D25) *(L22)*
 - [ ] [[186_Primitive_delle_Funzioni_Elementari]] — tabella delle primitive *(L22)*
 - [ ] [[187_Integrale_Indefinito]] — definizione e notazione $\int f\,dx$ *(L22)*
-- [ ] [[188_Linearità_dell_Integrale_Indefinito]] — linearità *(L22)*
+- [ ] [[188_Linearita_dell_Integrale_Indefinito]] — linearità *(L22)*
 - [ ] [[189_Integrazione_per_Parti]] — per parti, con dimostrazione *(L22)*
 - [ ] [[190_Integrazione_per_Sostituzione]] — per sostituzione, con dimostrazione *(L22)*
-- [ ] [[191_Esempi_Integrali_con_Linearità_e_per_Parti]] — $\int x^2e^x\,dx$ e altri *(L22)*
+- [ ] [[191_Esempi_Integrali_con_Linearita_e_per_Parti]] — $\int x^2e^x\,dx$ e altri *(L22)*
 - [ ] [[192_Esempi_di_Integrazione_per_Sostituzione]] — $\frac{t}{1+t^2}$, $\frac1{e^x+e^{-x}}$ *(L22)*
 - [ ] [[193_Integrali_di_Funzioni_Razionali_Fratti_Semplici]] — fratti semplici, $\Delta>0$ *(L22)*
 - [ ] [[194_Fratti_Semplici_Radice_Doppia]] — $\Delta=0$ *(L22)*
@@ -633,9 +633,9 @@ flowchart TD
 - [ ] [[200_Integrale_della_Funzione_Costante]] — $\int c\,dx=c(b-a)$ *(L23)*
 - [ ] [[201_Funzioni_non_Integrabili_secondo_Riemann]] — illimitata, Dirichlet *(L23)*
 - [ ] [[202_Classi_di_Funzioni_Integrabili]] — monotone, continue, a un punto *(L23)*
-- [ ] [[203_Linearità_e_Additività_dell_Integrale_di_Riemann]] — linearità e additività *(L23)*
+- [ ] [[203_Linearita_e_Additivita_dell_Integrale_di_Riemann]] — linearità e additività *(L23)*
 - [ ] [[204_Composizione_e_Prodotto_di_Funzioni_Integrabili]] — $|f|,f^2,e^f,fg$ *(L23)*
-- [ ] [[205_Positività_e_Monotonia_dell_Integrale]] — positività, monotonia, $|\int f|\le\int|f|$ *(L23)*
+- [ ] [[205_Positivita_e_Monotonia_dell_Integrale]] — positività, monotonia, $|\int f|\le\int|f|$ *(L23)*
 - [ ] [[206_Teorema_della_Media_Integrale]] — media integrale (D26) *(L23)*
 - [ ] [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I]] — formula fondamentale (D27, parte I) *(L23)*
 - [ ] [[208_Integrale_per_Parti_per_l_Integrale_Definito]] — per parti, definito *(L23)*
@@ -672,8 +672,8 @@ flowchart TD
 - [ ] **D15** Teorema di esistenza degli zeri → [[111_Teorema_degli_Zeri]]
 - [ ] **D16** Teorema dei valori intermedi → [[113_Teorema_dei_Valori_Intermedi]]
 - [ ] **D17** Teorema di Weierstrass → [[112_Teorema_di_Weierstrass]]
-- [ ] **D18** Derivabilità ⇒ continuità → [[129_Derivabilità_e_Continuità]]
-- [ ] **D19** Derivabilità ⇔ differenziabilità → [[127_Differenziabilità_e_Approssimazione_Lineare]]
+- [ ] **D18** Derivabilità ⇒ continuità → [[129_Derivabilita_e_Continuita]]
+- [ ] **D19** Derivabilità ⇔ differenziabilità → [[127_Differenziabilita_e_Approssimazione_Lineare]]
 - [ ] **D20** Teorema di Fermat → [[137_Teorema_di_Fermat]]
 - [ ] **D21** Teorema di Rolle → [[141_Teorema_di_Rolle]]
 - [ ] **D22** Teorema di Lagrange → [[142_Teorema_di_Lagrange]]
@@ -696,25 +696,25 @@ flowchart TD
 | Lezione 2 | 16-09-2026 | [[06_Campi_Ordinati]], [[07_Insiemi_Limitati_Max_Min]], [[08_Estremo_Superiore_Inferiore]], [[09_Valore_Assoluto]], [[10_Retta_Reale_Intervalli]], [[11_Radici_e_Potenze]]                                                                             |
 | Lezione 3 | 18-09-2026 | [[12_Logaritmi]], [[13_Numeri_Complessi]], [[14_Piano_di_Argand_Gauss]], [[15_Forma_Trigonometrica_Esponenziale]], [[18_Equazioni_in_C]]                                                                                                               |
 | Lezione 4 | 23-09-2026 | [[15_Forma_Trigonometrica_Esponenziale]], [[16_Formule_di_De_Moivre]], [[17_Radici_Complesse]], [[18_Equazioni_in_C]], [[19_Funzioni_Generalità]]                                                                                                      |
-| Lezione 5 | 25-09-2026 | [[20_Funzioni_Limitate_Estremi]], [[21_Campo_di_Esistenza]], [[22_Funzioni_Pari_Dispari]], [[23_Monotonia]], [[24_Funzioni_Periodiche]], [[25_Composizione_di_Funzioni]], [[26_Iniettività_Suriettività_Inversa]], [[27_Teorema_Monotone_Invertibili]] |
+| Lezione 5 | 25-09-2026 | [[20_Funzioni_Limitate_Estremi]], [[21_Campo_di_Esistenza]], [[22_Funzioni_Pari_Dispari]], [[23_Monotonia]], [[24_Funzioni_Periodiche]], [[25_Composizione_di_Funzioni]], [[26_Iniettivita_Suriettivita_Inversa]], [[27_Teorema_Monotone_Invertibili]] |
 | Lezione 6 | 30-09-2026 | [[28_Esempi_Funzioni_Inverse]], [[29_Successioni_Definizioni_Base]], [[30_Limiti_di_Successioni]], [[31_Successioni_Monotone]]                                                                                                                         |
 | Lezione 7 | 02-10-2026 | [[31_Successioni_Monotone]], [[32_Successione_Convergente_e_Limitata]], [[33_Teorema_Permanenza_del_Segno]], [[34_Algebra_dei_Limiti]], [[35_Teoremi_del_Confronto]], [[36_Gerarchia_degli_Infiniti]]                                                  |
 | Lezione 8 | 07-10-2026 | [[37_Algebra_Limiti_Infiniti]], [[38_Numero_di_Nepero]], [[39_Criterio_del_Rapporto]], [[36_Gerarchia_degli_Infiniti]], [[40_Confronti_Asintotici]], [[41_o_piccolo_e_Asintotico]]                                                                     |
-| Lezione 9 | 09-10-2026 | [[42_Confronti_Asintotici_Proprietà_e_Notevoli]]                                                                                                                                                                                                        |
-| Lezione 10 | 14-10-2026 | [[43_Asintotici_con_Funzioni_Composte]], [[44_Esempio_Asintotici_con_Logaritmo_e_Arctan]], [[45_Esercizio_Asintotici_Limite_21]], [[46_Asintotici_Notevoli_e_Limiti_Notevoli]], [[47_Serie_Introduzione_e_Somme_Parziali]], [[48_Studio_del_Carattere_di_una_Serie]], [[49_Esempi_Elementari_di_Serie]], [[50_Serie_Geometrica]], [[51_Rappresentazione_Decimale_e_Serie]], [[52_Linearità_delle_Serie]], [[53_Serie_Telescopiche_e_Mengoli]], [[54_Condizione_Necessaria_di_Convergenza]], [[55_Serie_Armonica]] |
+| Lezione 9 | 09-10-2026 | [[42_Confronti_Asintotici_Proprieta_e_Notevoli]]                                                                                                                                                                                                        |
+| Lezione 10 | 14-10-2026 | [[43_Asintotici_con_Funzioni_Composte]], [[44_Esempio_Asintotici_con_Logaritmo_e_Arctan]], [[45_Esercizio_Asintotici_Limite_21]], [[46_Asintotici_Notevoli_e_Limiti_Notevoli]], [[47_Serie_Introduzione_e_Somme_Parziali]], [[48_Studio_del_Carattere_di_una_Serie]], [[49_Esempi_Elementari_di_Serie]], [[50_Serie_Geometrica]], [[51_Rappresentazione_Decimale_e_Serie]], [[52_Linearita_delle_Serie]], [[53_Serie_Telescopiche_e_Mengoli]], [[54_Condizione_Necessaria_di_Convergenza]], [[55_Serie_Armonica]] |
 | Lezione 11 | 16-10-2026 | [[56_Resto_N-esimo_della_Serie]], [[57_Serie_a_Termini_Positivi]], [[58_Criterio_del_Confronto_per_Serie]], [[59_Esempio_Confronto_Serie_18_cos_n]], [[60_Serie_Armonica_Generalizzata]], [[61_Serie_di_Bertrand_Generalizzata]], [[62_Criterio_del_Confronto_Asintotico_per_Serie]], [[63_Esempio_Confronto_Asintotico_con_Parametro]], [[64_Criterio_del_Rapporto_per_Serie]], [[65_Criterio_della_Radice_per_Serie]], [[66_Esempio_Rapporto_e_Radice_su_Armonica_Generalizzata]], [[67_Esempio_Serie_n_Fattoriale_su_n_alla_n]], [[68_Formula_di_Stirling]] |
 | Lezione 12 | 21-10-2026 | [[69_Dimostrazione_del_Criterio_del_Rapporto_per_Serie]], [[70_Esempio_Serie_a_alla_n_su_n_alla_n]], [[71_Esempio_Serie_n_alla_a_per_b_alla_n]], [[72_Esempio_Serie_a_alla_n_per_log_n_alla_b]], [[73_Convergenza_Assoluta_e_Semplice]], [[74_Criterio_di_Convergenza_Assoluta]], [[75_Esempio_Convergenza_Assoluta_sin_n_su_n_alla_3_su_2]], [[76_Serie_a_Segno_Alterno_e_Criterio_di_Leibniz]], [[77_Esempio_Serie_Alternata_con_Parametro_alpha]], [[78_Osservazioni_sul_Criterio_di_Leibniz]], [[79_Esempio_Serie_Alternata_log_n_su_n]], [[80_Esempio_Serie_alpha_meno_1_alla_n_su_n_2_alla_n]], [[81_Esempio_Confronto_Asintotico_con_Bertrand]] |
-| Lezione 13 | 23-10-2026 | [[82_Intorni_di_un_Punto_e_di_Infinito]], [[83_Punti_di_Accumulazione]], [[84_Definizione_Successionale_di_Limite]], [[85_Teorema_di_Unicità_del_Limite]], [[86_Definizione_Topologica_di_Limite]], [[87_Definizioni_Metriche_di_Limite_all_Infinito]], [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]], [[89_Asintoto_Obliquo]] |
-| Lezione 14 | 28-10-2026 | [[90_Limite_Infinito_in_un_Punto_Finito]], [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]], [[92_Limite_Finito_in_un_Punto_Finito]], [[93_Continuità_in_un_Punto]], [[94_Esempio_Continuità_di_e_alla_x]], [[95_Funzione_di_Dirichlet]], [[96_Discontinuità_Eliminabile_e_Prolungamento_per_Continuità]], [[97_Discontinuità_di_Prima_Specie_a_Salto]], [[98_Discontinuità_di_Seconda_Specie]], [[99_Proprietà_Valida_Definitivamente]], [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]], [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]], [[102_Algebra_dei_Limiti_di_Funzioni]] |
-| Lezione 15 | 04-11-2026 | [[103_Algebra_delle_Funzioni_Continue]], [[104_Cambio_di_Variabile_nei_Limiti]], [[105_Continuità_della_Funzione_Composta]], [[106_Asintotico_e_o_piccolo_per_Funzioni]], [[107_Proprietà_degli_Asintotici_per_Funzioni]], [[108_Limiti_Notevoli_di_Funzioni]], [[109_Gerarchia_degli_Infiniti_per_Funzioni]], [[110_Grafici_Locali_e_Grafici_Probabili]], [[111_Teorema_degli_Zeri]], [[112_Teorema_di_Weierstrass]] (enunciato) |
-| Lezione 16 | 06-11-2026 | [[112_Teorema_di_Weierstrass]] (dimostrazione), [[113_Teorema_dei_Valori_Intermedi]], [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]], [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]], [[116_Continuità_e_Invertibilità]], [[117_Continuità_delle_Funzioni_Elementari]], [[118_Dimostrazione_dei_Limiti_Notevoli]] |
-| Lezione 17 | 11-11-2026 | [[119_Dimostrazione_del_Limite_Notevole_sin_x_su_x]], [[120_Dimostrazione_del_Limite_Notevole_1_meno_cos_x_su_x_quadro]], [[121_Problemi_Motivanti_delle_Derivate]], [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]], [[123_Esempi_di_Derivata_e_Retta_Tangente]], [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]], [[125_Derivata_Infinita_e_Tangente_Verticale]], [[126_Interpretazione_della_Derivata_nelle_Applicazioni]], [[127_Differenziabilità_e_Approssimazione_Lineare]], [[128_Derivate_delle_Funzioni_Elementari]], [[129_Derivabilità_e_Continuità]], [[130_Classificazione_dei_Punti_di_Non_Derivabilità]], [[131_Algebra_delle_Derivate]], [[132_Regola_della_Catena]] |
+| Lezione 13 | 23-10-2026 | [[82_Intorni_di_un_Punto_e_di_Infinito]], [[83_Punti_di_Accumulazione]], [[84_Definizione_Successionale_di_Limite]], [[85_Teorema_di_Unicita_del_Limite]], [[86_Definizione_Topologica_di_Limite]], [[87_Definizioni_Metriche_di_Limite_all_Infinito]], [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]], [[89_Asintoto_Obliquo]] |
+| Lezione 14 | 28-10-2026 | [[90_Limite_Infinito_in_un_Punto_Finito]], [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]], [[92_Limite_Finito_in_un_Punto_Finito]], [[93_Continuita_in_un_Punto]], [[94_Esempio_Continuita_di_e_alla_x]], [[95_Funzione_di_Dirichlet]], [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita]], [[97_Discontinuita_di_Prima_Specie_a_Salto]], [[98_Discontinuita_di_Seconda_Specie]], [[99_Proprieta_Valida_Definitivamente]], [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]], [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]], [[102_Algebra_dei_Limiti_di_Funzioni]] |
+| Lezione 15 | 04-11-2026 | [[103_Algebra_delle_Funzioni_Continue]], [[104_Cambio_di_Variabile_nei_Limiti]], [[105_Continuita_della_Funzione_Composta]], [[106_Asintotico_e_o_piccolo_per_Funzioni]], [[107_Proprieta_degli_Asintotici_per_Funzioni]], [[108_Limiti_Notevoli_di_Funzioni]], [[109_Gerarchia_degli_Infiniti_per_Funzioni]], [[110_Grafici_Locali_e_Grafici_Probabili]], [[111_Teorema_degli_Zeri]], [[112_Teorema_di_Weierstrass]] (enunciato) |
+| Lezione 16 | 06-11-2026 | [[112_Teorema_di_Weierstrass]] (dimostrazione), [[113_Teorema_dei_Valori_Intermedi]], [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]], [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]], [[116_Continuita_e_Invertibilita]], [[117_Continuita_delle_Funzioni_Elementari]], [[118_Dimostrazione_dei_Limiti_Notevoli]] |
+| Lezione 17 | 11-11-2026 | [[119_Dimostrazione_del_Limite_Notevole_sin_x_su_x]], [[120_Dimostrazione_del_Limite_Notevole_1_meno_cos_x_su_x_quadro]], [[121_Problemi_Motivanti_delle_Derivate]], [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]], [[123_Esempi_di_Derivata_e_Retta_Tangente]], [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]], [[125_Derivata_Infinita_e_Tangente_Verticale]], [[126_Interpretazione_della_Derivata_nelle_Applicazioni]], [[127_Differenziabilita_e_Approssimazione_Lineare]], [[128_Derivate_delle_Funzioni_Elementari]], [[129_Derivabilita_e_Continuita]], [[130_Classificazione_dei_Punti_di_Non_Derivabilita]], [[131_Algebra_delle_Derivate]], [[132_Regola_della_Catena]] |
 | Lezione 18 | 13-11-2026 | [[133_Derivate_con_Valore_Assoluto_e_Segno]], [[134_Teorema_della_Derivata_della_Funzione_Inversa]], [[135_Derivate_di_arctan_log_arcsin]], [[136_Massimi_e_Minimi_Locali_e_Globali]], [[137_Teorema_di_Fermat]], [[138_Punti_Stazionari_e_Punti_Critici]], [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso]], [[140_Test_di_Monotonia]], [[141_Teorema_di_Rolle]], [[142_Teorema_di_Lagrange]], [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]] |
-| Lezione 19 | 18-11-2026 | [[144_Dimostrazione_del_Test_di_Monotonia]], [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]], [[146_Test_di_Monotonia_e_Estremi_Locali]], [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili]], [[157_Studio_del_Grafico_di_una_Funzione]], [[152_Teorema_di_de_l_Hopital]], [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]], [[154_Esempi_di_Applicazione_de_l_Hopital]], [[155_Dimostrazione_della_Gerarchia_degli_Infiniti_con_de_l_Hopital]], [[148_Teorema_di_Prolungamento_della_Derivata_Prima]], [[150_Osservazioni_sul_Prolungamento_della_Derivata]], [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]], [[151_Discontinuità_della_Funzione_Derivata]], [[156_Funzioni_Convesse_e_Concave]] |
-| Lezione 20 | 20-11-2026 | [[158_Segmento_e_Retta_per_due_Punti]], [[159_Interpretazione_Geometrica_della_Convessità]], [[160_Teorema_di_Regolarità_delle_Funzioni_Convesse]], [[161_Convessità_e_Rette_Tangenti]], [[162_Test_di_Convessità]], [[163_Punti_di_Flesso]], [[164_Punti_di_Cambio_di_Concavità]], [[165_Flessi_e_Derivata_Seconda]], [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]], [[167_Polinomio_di_Taylor]], [[168_Teorema_di_Taylor_con_Resto_di_Peano]] |
-| Lezione 21 | 25-11-2026 | [[169_Derivata_del_Polinomio_di_Taylor]], [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]], [[171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore]], [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos]], [[173_Taylor_Peano_Unicità_e_Controesempio_senza_Derivate_Successive]], [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]], [[175_Esempio_Stima_del_Resto_di_e_alla_x]], [[176_Esempio_Limite_con_Sviluppi_di_Taylor]], [[177_Esempio_Sviluppo_di_e_alla_x_quadro]], [[178_Algebra_degli_o_piccoli]], [[179_Serie_di_Taylor]], [[180_Esponenziale_Complesso_e_Formula_di_Eulero]], [[181_Primitiva_di_una_Funzione]], [[182_Funzione_a_Salto_senza_Primitive]], [[183_Funzione_Discontinua_con_Primitiva]] |
-| Lezione 22 | 27-11-2026 | [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]], [[185_Dimostrazione_Struttura_dell_Integrale_Indefinito]], [[186_Primitive_delle_Funzioni_Elementari]], [[187_Integrale_Indefinito]], [[188_Linearità_dell_Integrale_Indefinito]], [[189_Integrazione_per_Parti]], [[190_Integrazione_per_Sostituzione]], [[191_Esempi_Integrali_con_Linearità_e_per_Parti]], [[192_Esempi_di_Integrazione_per_Sostituzione]], [[193_Integrali_di_Funzioni_Razionali_Fratti_Semplici]], [[194_Fratti_Semplici_Radice_Doppia]], [[195_Fratti_Semplici_Denominatore_Irriducibile]], [[196_Problema_dell_Area_Sottesa_al_Grafico]], [[197_Somma_di_Cauchy_Riemann]] |
-| Lezione 23 | 02-12-2026 | [[198_Definizione_di_Integrale_di_Riemann]], [[199_Area_Sottesa_e_Area_con_Segno]], [[200_Integrale_della_Funzione_Costante]], [[201_Funzioni_non_Integrabili_secondo_Riemann]], [[202_Classi_di_Funzioni_Integrabili]], [[203_Linearità_e_Additività_dell_Integrale_di_Riemann]], [[204_Composizione_e_Prodotto_di_Funzioni_Integrabili]], [[205_Positività_e_Monotonia_dell_Integrale]], [[206_Teorema_della_Media_Integrale]], [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I]], [[208_Integrale_per_Parti_per_l_Integrale_Definito]], [[209_Integrale_per_Sostituzione_per_l_Integrale_Definito]], [[210_Integrale_di_Funzioni_Continue_a_Tratti]], [[211_Integrali_Impropri_Funzioni_Illimitate_in_a_b]], [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro]], [[213_Esempio_Integrale_Improprio_di_sin_x_su_0_Infinito]], [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1]] |
+| Lezione 19 | 18-11-2026 | [[144_Dimostrazione_del_Test_di_Monotonia]], [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]], [[146_Test_di_Monotonia_e_Estremi_Locali]], [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili]], [[157_Studio_del_Grafico_di_una_Funzione]], [[152_Teorema_di_de_l_Hopital]], [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]], [[154_Esempi_di_Applicazione_de_l_Hopital]], [[155_Dimostrazione_della_Gerarchia_degli_Infiniti_con_de_l_Hopital]], [[148_Teorema_di_Prolungamento_della_Derivata_Prima]], [[150_Osservazioni_sul_Prolungamento_della_Derivata]], [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]], [[151_Discontinuita_della_Funzione_Derivata]], [[156_Funzioni_Convesse_e_Concave]] |
+| Lezione 20 | 20-11-2026 | [[158_Segmento_e_Retta_per_due_Punti]], [[159_Interpretazione_Geometrica_della_Convessita]], [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse]], [[161_Convessita_e_Rette_Tangenti]], [[162_Test_di_Convessita]], [[163_Punti_di_Flesso]], [[164_Punti_di_Cambio_di_Concavita]], [[165_Flessi_e_Derivata_Seconda]], [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]], [[167_Polinomio_di_Taylor]], [[168_Teorema_di_Taylor_con_Resto_di_Peano]] |
+| Lezione 21 | 25-11-2026 | [[169_Derivata_del_Polinomio_di_Taylor]], [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]], [[171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore]], [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos]], [[173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive]], [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]], [[175_Esempio_Stima_del_Resto_di_e_alla_x]], [[176_Esempio_Limite_con_Sviluppi_di_Taylor]], [[177_Esempio_Sviluppo_di_e_alla_x_quadro]], [[178_Algebra_degli_o_piccoli]], [[179_Serie_di_Taylor]], [[180_Esponenziale_Complesso_e_Formula_di_Eulero]], [[181_Primitiva_di_una_Funzione]], [[182_Funzione_a_Salto_senza_Primitive]], [[183_Funzione_Discontinua_con_Primitiva]] |
+| Lezione 22 | 27-11-2026 | [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]], [[185_Dimostrazione_Struttura_dell_Integrale_Indefinito]], [[186_Primitive_delle_Funzioni_Elementari]], [[187_Integrale_Indefinito]], [[188_Linearita_dell_Integrale_Indefinito]], [[189_Integrazione_per_Parti]], [[190_Integrazione_per_Sostituzione]], [[191_Esempi_Integrali_con_Linearita_e_per_Parti]], [[192_Esempi_di_Integrazione_per_Sostituzione]], [[193_Integrali_di_Funzioni_Razionali_Fratti_Semplici]], [[194_Fratti_Semplici_Radice_Doppia]], [[195_Fratti_Semplici_Denominatore_Irriducibile]], [[196_Problema_dell_Area_Sottesa_al_Grafico]], [[197_Somma_di_Cauchy_Riemann]] |
+| Lezione 23 | 02-12-2026 | [[198_Definizione_di_Integrale_di_Riemann]], [[199_Area_Sottesa_e_Area_con_Segno]], [[200_Integrale_della_Funzione_Costante]], [[201_Funzioni_non_Integrabili_secondo_Riemann]], [[202_Classi_di_Funzioni_Integrabili]], [[203_Linearita_e_Additivita_dell_Integrale_di_Riemann]], [[204_Composizione_e_Prodotto_di_Funzioni_Integrabili]], [[205_Positivita_e_Monotonia_dell_Integrale]], [[206_Teorema_della_Media_Integrale]], [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I]], [[208_Integrale_per_Parti_per_l_Integrale_Definito]], [[209_Integrale_per_Sostituzione_per_l_Integrale_Definito]], [[210_Integrale_di_Funzioni_Continue_a_Tratti]], [[211_Integrali_Impropri_Funzioni_Illimitate_in_a_b]], [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro]], [[213_Esempio_Integrale_Improprio_di_sin_x_su_0_Infinito]], [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1]] |
 
 ## Struttura delle cartelle
 
@@ -729,8 +729,8 @@ flowchart TD
 | 7 · Serie a termini positivi | `10_Analisi_1/07_Serie_a_Termini_Positivi` | 16 |  |
 | 8 · Serie a segno variabile | `10_Analisi_1/08_Serie_a_Termini_di_Segno_Variabile` | 8 |  |
 | 9 · Limiti di funzioni | `10_Analisi_1/09_Limiti_di_Funzioni` | 24 | include 118-120 (dimostrazioni dei limiti notevoli) |
-| 10 · Continuità | `10_Analisi_1/10_Continuità` | 10 |  |
-| 11 · Proprietà globali | `10_Analisi_1/11_Proprietà_Globali_Funzioni_Continue` | 5 |  |
+| 10 · Continuità | `10_Analisi_1/10_Continuita` | 10 |  |
+| 11 · Proprietà globali | `10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue` | 5 |  |
 | 12 · Derivate | `10_Analisi_1/12_Derivate` | 15 | 134 (derivata dell'inversa) è anche nel blocco 13 |
 | 13 · Teoremi del calcolo differenziale | `10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale` | 16 | include 147 (monotonia di successioni, collegata ai blocchi 5 e 8) e 148-151 (prolungamento della derivata) |
 | 14 · Derivate successive, de l'Hôpital, studio di funzione | `10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione` | 29 | include 169-180 (Taylor Peano/Lagrange, sviluppi, serie di Taylor, esponenziale complesso); restano Taylor di $\log(1+x)$ e altre funzioni elementari |

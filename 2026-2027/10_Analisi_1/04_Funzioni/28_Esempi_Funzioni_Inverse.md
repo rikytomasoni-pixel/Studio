@@ -107,7 +107,7 @@ $$\operatorname{Im}h = [0,\pi], \qquad \mathcal{D}(h)=[-1,1]$$
 
 ### Note collegate
 - [[00_MOC_Analisi_1]]
-- [[26_Iniettività_Suriettività_Inversa]] — definizioni di iniettività, suriettività e funzione inversa
+- [[26_Iniettivita_Suriettivita_Inversa]] — definizioni di iniettività, suriettività e funzione inversa
 - [[27_Teorema_Monotone_Invertibili]] — le funzioni strettamente monotone sono invertibili
 - [[23_Monotonia]]
 - [[24_Funzioni_Periodiche]] — periodicità di $\sin$, $\cos$, $\operatorname{tg}$

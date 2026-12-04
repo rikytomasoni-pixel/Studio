@@ -62,7 +62,7 @@ $\blacksquare$
 
 ## Note collegate
 - [[181_Autovettori_come_Soluzioni_Non_Nulle_del_Sistema_Omogeneo_A_meno_lambda_Id]]
-- [[164_Teorema_22_2_Teorema_di_Nullità_più_Rango]]
+- [[164_Teorema_22_2_Teorema_di_Nullita_piu_Rango]]
 - [[80_Rappresentazioni_Matriciali_di_un_Sistema_Lineare]]
 - [[81_Risoluzione_di_un_Sistema_con_MEG_Esempio_Parametrico]]
 - [[68_Metodo_di_Eliminazione_di_Gauss]]

@@ -11,7 +11,7 @@ fonte: "GAL 2026-2027 - 20261105 - LEZIONE 17.pdf (slide 149-150)"
 $$f:\mathbb{R}^2\to\mathbb{R},\qquad f\left(\begin{bmatrix}x\\y\end{bmatrix}\right)=x+y+1$$
 **D.** $f$ è un'applicazione lineare?
 
-**R.** $f\left(\begin{bmatrix}0\\0\end{bmatrix}\right)=0+0+1=1\neq0\ \Rightarrow$ $f$ **NON** è un'applicazione lineare ([[139_Proprietà_delle_Applicazioni_Lineari]]: $L(\underline{0})\neq\underline{0}$).
+**R.** $f\left(\begin{bmatrix}0\\0\end{bmatrix}\right)=0+0+1=1\neq0\ \Rightarrow$ $f$ **NON** è un'applicazione lineare ([[139_Proprieta_delle_Applicazioni_Lineari]]: $L(\underline{0})\neq\underline{0}$).
 
 ## Controesempio 2: $f(x,y)=x^2+y^2$
 $$f:\mathbb{R}^2\to\mathbb{R},\qquad f\left(\begin{bmatrix}x\\y\end{bmatrix}\right)=x^2+y^2$$
@@ -34,7 +34,7 @@ $\Rightarrow$ $f$ **NON** è un'applicazione lineare.
 
 ## Note collegate
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
-- [[139_Proprietà_delle_Applicazioni_Lineari]]
+- [[139_Proprieta_delle_Applicazioni_Lineari]]
 - Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/controesempi

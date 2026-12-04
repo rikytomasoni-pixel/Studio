@@ -27,7 +27,7 @@ Uso l'algebra lineare per un problema geometrico: $L:\mathbb{R}^2\to\mathbb{R}^2
 - [[162_Matrice_Rappresentativa_Definizione_22_1]]
 - [[166_Esempio_Simmetria_Assiale_Matrice_nella_Base_Canonica]]
 - [[168_Matrice_del_Cambio_di_Base_Definizione_23_1]]
-- [[101_Teorema_di_Unicità_della_Rappresentazione_rispetto_a_una_Base]]
+- [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]]
 - Indice: [[23_Indice_Lezione_22]] · [[00_MOC_GAL]]
 
 #GAL/matrice-rappresentativa/dipendenza-dalle-basi

@@ -10,7 +10,7 @@ fonte: "GAL 2026-2027 - 20261105 - LEZIONE 17.pdf (slide 147-148)"
 ## (I) L'applicazione $L_A$ associata a una matrice
 $V=\mathbb{K}^n$, $W=\mathbb{K}^m$, $A\in M_{\mathbb{K}}(m,n)$. Definiamo
 $$L_A:\mathbb{K}^n\to\mathbb{K}^m,\qquad L_A(\underline{v})=A\underline{v}$$
-$L_A$ è un'applicazione lineare per le proprietà del prodotto matriciale ([[44_Proprietà_del_Prodotto_Matriciale]]):
+$L_A$ è un'applicazione lineare per le proprietà del prodotto matriciale ([[44_Proprieta_del_Prodotto_Matriciale]]):
 
 **Additività.** $\forall\underline{v}_1,\underline{v}_2\in\mathbb{K}^n$
 $$L_A(\underline{v}_1+\underline{v}_2)\overset{\text{def}}{=}A(\underline{v}_1+\underline{v}_2)\overset{\text{distr. a dx}}{=}A\underline{v}_1+A\underline{v}_2\overset{\text{def}}{=}L_A(\underline{v}_1)+L_A(\underline{v}_2)$$
@@ -45,8 +45,8 @@ $$\operatorname{tr}:M_{\mathbb{K}}(n,n)\to\mathbb{K},\qquad\operatorname{tr}(A)=
 > Verificare omogeneità e additività.
 
 ## Note collegate
-- [[190_Proprietà_Preservate_dalla_Similitudine]]
-- [[150_Suriettività_di_L_A_e_Spazio_delle_Colonne]] · [[151_Nucleo_di_una_Applicazione_Lineare]]
+- [[190_Proprieta_Preservate_dalla_Similitudine]]
+- [[150_Suriettivita_di_L_A_e_Spazio_delle_Colonne]] · [[151_Nucleo_di_una_Applicazione_Lineare]]
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
 - [[138_Derivata_come_Applicazione_Lineare]]
 - [[141_Composizione_e_Inversione_di_Applicazioni_Lineari]]

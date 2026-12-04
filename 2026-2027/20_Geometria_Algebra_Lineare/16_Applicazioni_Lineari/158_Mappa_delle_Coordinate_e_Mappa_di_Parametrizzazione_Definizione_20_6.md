@@ -24,12 +24,12 @@ $$\begin{bmatrix}a_{11}&a_{12}\\a_{21}&a_{22}\end{bmatrix}=a_{11}E_{11}+a_{12}E_
 
 Questa operazione si chiama **flattening** (la matrice viene "appiattita" in un vettore colonna).
 
-Esempio di mappa di parametrizzazione: [[159_Esempio_Mappa_di_Parametrizzazione_Polinomi_di_Grado_al_più_2]].
+Esempio di mappa di parametrizzazione: [[159_Esempio_Mappa_di_Parametrizzazione_Polinomi_di_Grado_al_piu_2]].
 
 ## Note collegate
 - [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma]]
 - [[157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Generati]]
-- [[101_Teorema_di_Unicità_della_Rappresentazione_rispetto_a_una_Base]]
+- [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]]
 - [[100_Base_di_uno_Spazio_Vettoriale]]
 - [[121_Basi_Canoniche]]
 - [[142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2]]

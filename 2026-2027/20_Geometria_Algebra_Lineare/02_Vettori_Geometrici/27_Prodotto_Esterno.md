@@ -19,7 +19,7 @@ fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf (p. 6)"
 Il prodotto esterno si calcola in coordinate con i determinanti: [[28_Determinanti_2x2_e_3x3]].
 
 ## Note collegate
-- [[25_Prodotto_Interno_e_Ortogonalità]]
+- [[25_Prodotto_Interno_e_Ortogonalita]]
 - [[26_Prodotto_Interno_in_Coordinate]]
 - [[28_Determinanti_2x2_e_3x3]]
 - Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]

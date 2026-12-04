@@ -24,7 +24,7 @@ Quindi il limite $\frac fg$ esiste (vale $1$) pur non esistendo il limite $\frac
 ## Note collegate
 - [[152_Teorema_di_de_l_Hopital]]
 - [[106_Asintotico_e_o_piccolo_per_Funzioni]]
-- [[107_Proprietà_degli_Asintotici_per_Funzioni]]
+- [[107_Proprieta_degli_Asintotici_per_Funzioni]]
 - [[154_Esempi_di_Applicazione_de_l_Hopital]]
 - [[00_MOC_Analisi_1]]
 

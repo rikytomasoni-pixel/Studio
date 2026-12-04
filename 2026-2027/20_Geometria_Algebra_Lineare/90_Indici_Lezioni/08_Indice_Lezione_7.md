@@ -11,7 +11,7 @@ fonte: "GAL_2026-2027_-_20261008_-_LEZIONE_7.pdf"
 
 | Ordine | Slide / pagine | Nota |
 |---|---|---|
-| 1 | slide 63 | [[70_Reversibilità_del_MEG]] |
+| 1 | slide 63 | [[70_Reversibilita_del_MEG]] |
 | 2 | slide 63-64 | [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]] |
 | 3 | slide 65 | [[72_Esistenza_della_Matrice_Inversa]] |
 | 4 | slide 66-67 | [[73_MEG_e_Rango]] |
@@ -30,6 +30,6 @@ fonte: "GAL_2026-2027_-_20261008_-_LEZIONE_7.pdf"
 - [[00_MOC_GAL]]
 - [[07_Indice_Lezione_6]] (lezione precedente)
 - [[10_Indice_Lezione_9]] (lezione successiva)
-- Prima nota: [[70_Reversibilità_del_MEG]]
+- Prima nota: [[70_Reversibilita_del_MEG]]
 
 #GAL/indici-lezioni/indice-lezione-7

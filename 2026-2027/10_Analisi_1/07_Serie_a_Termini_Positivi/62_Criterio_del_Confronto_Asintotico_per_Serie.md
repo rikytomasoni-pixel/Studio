@@ -44,7 +44,7 @@ Poiché $\frac{a_n}{b_n}\to1>0$, per la permanenza del segno ([[33_Teorema_Perma
 
 ## Note collegate
 - [[40_Confronti_Asintotici]]
-- [[42_Confronti_Asintotici_Proprietà_e_Notevoli]]
+- [[42_Confronti_Asintotici_Proprieta_e_Notevoli]]
 - [[60_Serie_Armonica_Generalizzata]]
 - [[61_Serie_di_Bertrand_Generalizzata]]
 - [[00_MOC_Analisi_1]]

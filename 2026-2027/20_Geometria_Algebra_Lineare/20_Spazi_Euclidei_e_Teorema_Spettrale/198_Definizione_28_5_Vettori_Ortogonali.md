@@ -1,5 +1,5 @@
 ---
-tags: [GAL, spazi-euclidei, ortogonalità, definizione, esempi, lezione-28]
+tags: [GAL, spazi-euclidei, ortogonalita, definizione, esempi, lezione-28]
 data: 2026-12-02
 lezione: 28
 fonte: "GAL 2026-2027 - 20261202 - LEZIONE 28.pdf (slide 223-224)"

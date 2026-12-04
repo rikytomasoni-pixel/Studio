@@ -42,7 +42,7 @@ e così via.
 
 L'approssimazione di una funzione $f$ tramite un polinomio di grado al più 1
 $$f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0)\qquad x\to x_0$$
-realizzata tramite la derivata prima e la nozione di [[127_Differenziabilità_e_Approssimazione_Lineare|differenziabilità]], non è sempre sufficiente nelle applicazioni.
+realizzata tramite la derivata prima e la nozione di [[127_Differenziabilita_e_Approssimazione_Lineare|differenziabilità]], non è sempre sufficiente nelle applicazioni.
 
 L'idea è di ricavare **approssimazioni migliori** di $f$ per $x\to x_0$ con polinomi di grado anche più elevato. A tale scopo, se $f$ è derivabile in $x_0\in(a,b)$ almeno $n$ volte con $n\ge1$, il candidato più ragionevole è il polinomio di grado (al più) $n$ che abbia in $x_0$ lo stesso valore di $f$, insieme a tutte le sue derivate fino all'ordine $n$ incluso. Se indichiamo con $P_n(x)$ tale polinomio, vogliamo quindi che
 $$P_n^{(k)}(x_0)=f^{(k)}(x_0)\qquad\forall k=0,1,\dots,n$$
@@ -56,7 +56,7 @@ $$P_n^{(k)}(x_0)=f^{(k)}(x_0)\qquad\forall k=0,1,\dots,n$$
 - [[154_Esempi_di_Applicazione_de_l_Hopital]]
 - [[106_Asintotico_e_o_piccolo_per_Funzioni]]
 - [[108_Limiti_Notevoli_di_Funzioni]]
-- [[127_Differenziabilità_e_Approssimazione_Lineare]]
+- [[127_Differenziabilita_e_Approssimazione_Lineare]]
 - [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]]
 - [[00_MOC_Analisi_1]]
 

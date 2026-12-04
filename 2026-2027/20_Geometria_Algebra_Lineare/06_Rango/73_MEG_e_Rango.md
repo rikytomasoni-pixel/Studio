@@ -11,7 +11,7 @@ fonte: "GAL_2026-2027_-_20261008_-_LEZIONE_7.pdf (slide 66-67)"
 «MEG concentra l'informazione nella parte alta e a destra della matrice»
 
 > [!example] Esempio
-> Matrice di probabilità congiunta ([[64_Rango_e_Matrice_di_Probabilità_Congiunta]]), con $p_1 = \frac{1}{12}$ (primo elemento):
+> Matrice di probabilità congiunta ([[64_Rango_e_Matrice_di_Probabilita_Congiunta]]), con $p_1 = \frac{1}{12}$ (primo elemento):
 > $$\begin{bmatrix} \frac{1}{12} & \cdots & \frac{1}{12} \\ \frac{1}{12} & \cdots & \frac{1}{12} \end{bmatrix}$$
 > Applico il MEG: $\mathrm{II} - \dfrac{\frac{1}{12}}{\frac{1}{12}}\,\mathrm{I} \to \mathrm{II}$ (coefficiente $1$)
 > $$\begin{bmatrix} \frac{1}{12} & \cdots & \frac{1}{12} \\ 0 & \cdots & 0 \end{bmatrix}$$
@@ -38,7 +38,7 @@ Il MEG è il modo **EFFICIENTE** per calcolare il rango di una matrice!!
 ## Note collegate
 - [[130_Riepilogo_sulle_Definizioni_di_Rango]] (L16)
 - [[63_Rango_di_una_Matrice]]
-- [[64_Rango_e_Matrice_di_Probabilità_Congiunta]]
+- [[64_Rango_e_Matrice_di_Probabilita_Congiunta]]
 - [[68_Metodo_di_Eliminazione_di_Gauss]]
 - [[69_Pivot_e_Matrice_a_Scala]]
 - [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]]

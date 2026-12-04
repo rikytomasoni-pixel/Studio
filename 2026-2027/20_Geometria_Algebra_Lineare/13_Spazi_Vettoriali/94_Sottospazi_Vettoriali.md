@@ -39,7 +39,7 @@ Esempio: $S=\{\underline{x}\in\mathbb{K}^n\mid A\underline{x}=\underline{0}\}\su
 - [[133_Intersezione_di_Sottospazi_Vettoriali]] e [[134_Unione_di_Sottospazi_e_Sottospazio_Somma]] (L16)
 - [[91_Spazio_Vettoriale_Definizione]]
 - [[92_Esempi_di_Spazi_Vettoriali]]
-- [[93_Proprietà_Fondamentali_degli_Spazi_Vettoriali]]
+- [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]]
 - [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]]
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - Indice: [[12_Indice_Lezione_11]] · [[00_MOC_GAL]]

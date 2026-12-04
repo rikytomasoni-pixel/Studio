@@ -25,7 +25,7 @@ Se $f$ è derivabile una volta in $x_0$ allora
 $$f(x)=P_1(x)+o(x-x_0)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0)\qquad x\to x_0\quad(*)$$
 cioè $f$ è differenziabile in $x_0$ e vale $(*)$. Ciò è vero perché abbiamo già visto che
 $$f\text{ derivabile in }x_0\iff f\text{ differenziabile in }x_0$$
-e in tal caso vale $(*)$ ([[127_Differenziabilità_e_Approssimazione_Lineare]]). Quindi $P(1)$ è vera.
+e in tal caso vale $(*)$ ([[127_Differenziabilita_e_Approssimazione_Lineare]]). Quindi $P(1)$ è vera.
 
 ### Passo induttivo: $P(n-1)\Rightarrow P(n)$, $\forall n\ge2$
 **Ipotesi** $P(n-1)$: per ogni funzione $g$ derivabile $(n-1)$ volte in $x_0\in(a,b)$ vale
@@ -47,8 +47,8 @@ Quindi $P(n-1)\Rightarrow P(n)$ vale $\forall n\ge2$ e per induzione $P(n)$ è v
 - [[168_Teorema_di_Taylor_con_Resto_di_Peano]]
 - [[169_Derivata_del_Polinomio_di_Taylor]]
 - [[152_Teorema_di_de_l_Hopital]]
-- [[127_Differenziabilità_e_Approssimazione_Lineare]]
-- [[173_Taylor_Peano_Unicità_e_Controesempio_senza_Derivate_Successive]]
+- [[127_Differenziabilita_e_Approssimazione_Lineare]]
+- [[173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/taylor/peano

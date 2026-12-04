@@ -16,8 +16,8 @@ fonte: "GAL 2026-2027 - 20261112 - LEZIONE 20.pdf (slide 170-171)"
 
 ## Isomorfismo e basi
 **R.** Supponiamo che $V$ e $W$ siano finitamente generati e $L:V\to W$ isomorfismo. Valgono entrambe:
-- $L$ suriettivo $\Rightarrow$ $L$ conserva "**essere generatori**" ([[149_Conseguenze_della_Suriettività_Generatori_e_Dimensione]]);
-- $L$ iniettivo $\Rightarrow$ $L$ conserva "**essere linearmente indipendenti**" ([[154_Corollario_20_2_Iniettività_e_Indipendenza_Lineare]]).
+- $L$ suriettivo $\Rightarrow$ $L$ conserva "**essere generatori**" ([[149_Conseguenze_della_Suriettivita_Generatori_e_Dimensione]]);
+- $L$ iniettivo $\Rightarrow$ $L$ conserva "**essere linearmente indipendenti**" ([[154_Corollario_20_2_Iniettivita_e_Indipendenza_Lineare]]).
 
 > [!abstract] Morale
 > $L$ invertibile $\Rightarrow$ $L$ conserva "**essere base**".
@@ -25,7 +25,7 @@ fonte: "GAL 2026-2027 - 20261112 - LEZIONE 20.pdf (slide 170-171)"
 Applicazione: [[157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Generati]].
 
 ## Note collegate
-- [[18_Iniettività_Suriettività_Biettività]]
+- [[18_Iniettivita_Suriettivita_Biettivita]]
 - [[141_Composizione_e_Inversione_di_Applicazioni_Lineari]]
 - [[100_Base_di_uno_Spazio_Vettoriale]]
 - Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]

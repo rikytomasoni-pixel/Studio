@@ -25,9 +25,9 @@ fonte: "AM1 L23 26-27.pdf (pag. 11-12)"
 *(Enunciato; la dimostrazione non è stata svolta negli appunti.)*
 
 ## Note collegate
-- [[203_Linearità_e_Additività_dell_Integrale_di_Riemann]]
-- [[205_Positività_e_Monotonia_dell_Integrale]]
-- [[105_Continuità_della_Funzione_Composta]]
+- [[203_Linearita_e_Additivita_dell_Integrale_di_Riemann]]
+- [[205_Positivita_e_Monotonia_dell_Integrale]]
+- [[105_Continuita_della_Funzione_Composta]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/riemann

@@ -15,7 +15,7 @@ Come in [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]], ogni operazione del 
 ## Riduzione codificata
 Le mosse eseguite sono, nell'ordine: $S_{12},\ L_{31}(-2),\ L_{41}(-1),\ S_{23},\ L_{32}(-2),\ L_{42}(-2),\ L_{43}(3)$, e
 $$L_{43}(3)\,L_{42}(-2)\,L_{32}(-2)\,S_{23}\,L_{41}(-1)\,L_{31}(-2)\,S_{12}\;A=U.$$
-Per la [[70_Reversibilità_del_MEG]] si inverte ogni mossa (in ordine opposto):
+Per la [[70_Reversibilita_del_MEG]] si inverte ogni mossa (in ordine opposto):
 $$A=S_{12}\,L_{31}(2)\,L_{41}(1)\,S_{23}\,L_{32}(2)\,L_{42}(2)\,L_{43}(-3)\,U$$
 
 ## Riordino dei fattori
@@ -40,7 +40,7 @@ che è la matrice usata nel passo finale ([[111_EE1_Somma_di_Tre_Matrici_di_Rang
 - [[109_EE1_Riduzione_a_Scala_di_A]]
 - [[111_EE1_Somma_di_Tre_Matrici_di_Rango_1]]
 - [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]]
-- [[70_Reversibilità_del_MEG]]
+- [[70_Reversibilita_del_MEG]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
 - [[00_MOC_GAL]]
 

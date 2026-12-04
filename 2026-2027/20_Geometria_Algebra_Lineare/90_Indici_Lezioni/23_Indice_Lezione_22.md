@@ -16,7 +16,7 @@ PDF: slide 175 (copertina) - 184 (10 pagine). Copia in `90_Lezioni_pdf/GAL/`.
 | 1 | slide 176-177 | [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma]] |
 | 2 | slide 178 | [[162_Matrice_Rappresentativa_Definizione_22_1]] |
 | 3 | slide 179-180 | [[163_Esempio_Matrice_Rappresentativa_del_Prodotto_a_Sinistra_per_una_Matrice]] |
-| 4 | slide 181 | [[164_Teorema_22_2_Teorema_di_Nullità_più_Rango]] |
+| 4 | slide 181 | [[164_Teorema_22_2_Teorema_di_Nullita_piu_Rango]] |
 | 5 | slide 182 | [[165_Dipendenza_della_Matrice_Rappresentativa_dalle_Basi]] |
 | 6 | slide 182-184 | [[166_Esempio_Simmetria_Assiale_Matrice_nella_Base_Canonica]] |
 

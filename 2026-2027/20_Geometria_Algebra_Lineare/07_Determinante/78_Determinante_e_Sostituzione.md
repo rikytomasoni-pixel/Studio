@@ -1,5 +1,5 @@
 ---
-tags: [GAL, matrici, determinante, proprietà, sostituzione, lezione-7]
+tags: [GAL, matrici, determinante, proprieta, sostituzione, lezione-7]
 data: 2026-10-08
 lezione: 7
 fonte: "GAL_2026-2027_-_20261008_-_LEZIONE_7.pdf (slide 71)"

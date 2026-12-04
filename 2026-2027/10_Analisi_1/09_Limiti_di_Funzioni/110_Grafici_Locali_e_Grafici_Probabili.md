@@ -42,7 +42,7 @@ In un intorno di $x_0=0$ ha grafico come uno dei quattro seguenti;
 
 ## Note collegate
 - [[106_Asintotico_e_o_piccolo_per_Funzioni]]
-- [[107_Proprietà_degli_Asintotici_per_Funzioni]]
+- [[107_Proprieta_degli_Asintotici_per_Funzioni]]
 - [[108_Limiti_Notevoli_di_Funzioni]]
 - [[46_Asintotici_Notevoli_e_Limiti_Notevoli]]
 - [[00_MOC_Analisi_1]]

@@ -49,7 +49,7 @@ $$f'(x)=\frac{e^x-e^{-x}}2=\sinh x$$
 - [[133_Derivate_con_Valore_Assoluto_e_Segno]]
 - [[142_Teorema_di_Lagrange]]
 - [[00_MOC_Analisi_1]]
-- [[188_Linearità_dell_Integrale_Indefinito]]
+- [[188_Linearita_dell_Integrale_Indefinito]]
 - [[189_Integrazione_per_Parti]]
 
 #AM1/derivate/algebra-delle-derivate

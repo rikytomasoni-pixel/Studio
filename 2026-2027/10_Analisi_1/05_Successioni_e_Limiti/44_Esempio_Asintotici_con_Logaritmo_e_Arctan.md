@@ -18,7 +18,7 @@ $$a_n=\frac{\log(1+e^n)\,\log\left(\cos\frac1n\right)}{\arctan n\ \sin\frac2n}$$
 > [!abstract] Regola (annotazione in rosso)
 > Se $a_n\to\ell$, $\ell\neq1$ e $a_n\sim a_n'$ $\Rightarrow$ $\log a_n\sim\log a_n'$
 
-(Confronta con l'avvertimento di [[42_Confronti_Asintotici_Proprietà_e_Notevoli]]: in generale $\log a_n\sim\log a_n'$ non è garantito; la condizione è $\ell\neq1$.)
+(Confronta con l'avvertimento di [[42_Confronti_Asintotici_Proprieta_e_Notevoli]]: in generale $\log a_n\sim\log a_n'$ non è garantito; la condizione è $\ell\neq1$.)
 
 ## Sviluppo dei singoli fattori
 - $\log(1+e^n)=\log\left(e^n(1+e^{-n})\right)=\log e^n+\log(1+e^{-n})=n+e^{-n}+o(e^{-n})\sim n$
@@ -38,7 +38,7 @@ Più precisamente: $a_n\sim\dfrac{n\cdot\left(-\frac1{2n^2}\right)}{\frac\pi2\cd
 ## Note collegate
 - [[43_Asintotici_con_Funzioni_Composte]]
 - [[46_Asintotici_Notevoli_e_Limiti_Notevoli]]
-- [[42_Confronti_Asintotici_Proprietà_e_Notevoli]]
+- [[42_Confronti_Asintotici_Proprieta_e_Notevoli]]
 - [[41_o_piccolo_e_Asintotico]]
 - [[00_MOC_Analisi_1]]
 

@@ -22,13 +22,13 @@ $$(f\cdot g-H)'(x)=f'(x)g(x)+f(x)g'(x)-f(x)g'(x)=f'(x)g(x)\qquad\forall x\in I$$
 Per definizione $f\cdot g-H$ è primitiva di $f'g$ in $I$. $\square$
 
 > [!tip] Come si usa
-> Si individua nell'integrando un fattore $f'$ (di cui si conosce la primitiva $f$) e un fattore $g$ (di cui si calcola $g'$): si annota $g,\ g',\ f',\ f$. Esempi in [[191_Esempi_Integrali_con_Linearità_e_per_Parti]].
+> Si individua nell'integrando un fattore $f'$ (di cui si conosce la primitiva $f$) e un fattore $g$ (di cui si calcola $g'$): si annota $g,\ g',\ f',\ f$. Esempi in [[191_Esempi_Integrali_con_Linearita_e_per_Parti]].
 
 ## Note collegate
 - [[131_Algebra_delle_Derivate]]
-- [[188_Linearità_dell_Integrale_Indefinito]]
+- [[188_Linearita_dell_Integrale_Indefinito]]
 - [[190_Integrazione_per_Sostituzione]]
-- [[191_Esempi_Integrali_con_Linearità_e_per_Parti]]
+- [[191_Esempi_Integrali_con_Linearita_e_per_Parti]]
 - [[00_MOC_Analisi_1]]
 - [[208_Integrale_per_Parti_per_l_Integrale_Definito]]
 

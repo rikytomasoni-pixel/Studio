@@ -27,7 +27,7 @@ $$
 ![[versori.png|400]]
 
 ## Note collegate
-- [[25_Prodotto_Interno_e_Ortogonalità]]
+- [[25_Prodotto_Interno_e_Ortogonalita]]
 - [[23_Sistemi_di_Riferimento_e_Coordinate]]
 - [[27_Prodotto_Esterno]]
 - Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]

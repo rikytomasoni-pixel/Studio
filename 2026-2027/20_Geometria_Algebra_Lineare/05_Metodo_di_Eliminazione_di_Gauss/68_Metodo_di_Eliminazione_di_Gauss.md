@@ -69,7 +69,7 @@ L'output è una matrice a scala ([[69_Pivot_e_Matrice_a_Scala]]).
 - [[69_Pivot_e_Matrice_a_Scala]]
 - [[66_Matrici_Triangolari]]
 - [[73_MEG_e_Rango]]
-- [[70_Reversibilità_del_MEG]]
+- [[70_Reversibilita_del_MEG]]
 - Indice: [[07_Indice_Lezione_6]] · [[00_MOC_GAL]]
 
 #GAL/metodo-di-eliminazione-di-gauss/metodo-di-eliminazione-di-gauss

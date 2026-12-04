@@ -21,7 +21,7 @@ fonte: "GAL_2026-2027_-_20261007_-_LEZIONE_6.pdf (slide 54-55)"
 > $$\begin{bmatrix} t_{11} & 0 & \cdots & 0 \\ \ast & \ddots & & \vdots \\ \vdots & & \ddots & 0 \\ \ast & \cdots & \ast & t_{nn} \end{bmatrix}$$
 
 > [!note] Osservazione
-> $\{\text{matrici diagonali}\} \subseteq \{\text{matrici triang. sup.}\}$ e $\{\text{matrici diagonali}\} \subseteq \{\text{matrici triang. inf.}\}$ (matrici diagonali: [[45_Matrice_Identità_e_Matrici_Diagonali]]).
+> $\{\text{matrici diagonali}\} \subseteq \{\text{matrici triang. sup.}\}$ e $\{\text{matrici diagonali}\} \subseteq \{\text{matrici triang. inf.}\}$ (matrici diagonali: [[45_Matrice_Identita_e_Matrici_Diagonali]]).
 
 > [!abstract] Teorema (Determinante di una matrice triangolare superiore)
 > Sia $T$ triangolare superiore, sviluppo lungo la colonna $j = 1$:
@@ -39,7 +39,7 @@ fonte: "GAL_2026-2027_-_20261007_-_LEZIONE_6.pdf (slide 54-55)"
 
 ## Note collegate
 - [[65_Determinante_Sviluppo_di_Laplace]]
-- [[45_Matrice_Identità_e_Matrici_Diagonali]]
+- [[45_Matrice_Identita_e_Matrici_Diagonali]]
 - [[68_Metodo_di_Eliminazione_di_Gauss]]
 - [[75_Calcolo_del_Determinante_con_il_MEG]]
 - [[103_Esercizio_5_1_Calcolo_del_Determinante]] (esempio numerico)

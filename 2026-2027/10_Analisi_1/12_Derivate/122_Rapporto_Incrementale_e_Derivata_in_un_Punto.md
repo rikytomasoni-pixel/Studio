@@ -61,9 +61,9 @@ Il collegamento con i limiti destro e sinistro è quello di [[91_Limiti_Destro_e
 - [[123_Esempi_di_Derivata_e_Retta_Tangente]]
 - [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]]
 - [[125_Derivata_Infinita_e_Tangente_Verticale]]
-- [[129_Derivabilità_e_Continuità]]
-- [[93_Continuità_in_un_Punto]]
-- [[161_Convessità_e_Rette_Tangenti]]
+- [[129_Derivabilita_e_Continuita]]
+- [[93_Continuita_in_un_Punto]]
+- [[161_Convessita_e_Rette_Tangenti]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/derivate/definizione

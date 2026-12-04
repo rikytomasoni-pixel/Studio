@@ -25,12 +25,12 @@ fonte: "GAL_2026-2027_-_20261015_-_LEZIONE_11.pdf (slide 102)"
 | (V7) | associativa del prodotto | $\forall\,\lambda_1,\lambda_2\in\mathbb{K}\ \forall\,\underline{v}\in V:\ (\lambda_1\lambda_2)\underline{v}=\lambda_1(\lambda_2\underline{v})=\lambda_2(\lambda_1\underline{v})$ |
 | (V8) | esistenza dell'elemento neutro del prodotto | $\forall\,\underline{v}\in V:\ 1\,\underline{v}=\underline{v}$ |
 
-Esempi: [[92_Esempi_di_Spazi_Vettoriali]]. Conseguenze delle proprietà: [[93_Proprietà_Fondamentali_degli_Spazi_Vettoriali]]. Sottoinsiemi che sono a loro volta spazi vettoriali: [[94_Sottospazi_Vettoriali]].
+Esempi: [[92_Esempi_di_Spazi_Vettoriali]]. Conseguenze delle proprietà: [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]]. Sottoinsiemi che sono a loro volta spazi vettoriali: [[94_Sottospazi_Vettoriali]].
 
 ## Note collegate
 - [[136_Applicazioni_Lineari_Definizione_17_1]] (omomorfismi tra spazi vettoriali, L17)
 - [[92_Esempi_di_Spazi_Vettoriali]]
-- [[93_Proprietà_Fondamentali_degli_Spazi_Vettoriali]]
+- [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]]
 - [[94_Sottospazi_Vettoriali]]
 - [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]] (motivazione)
 - [[31_Il_Campo_F2]] (esempio di campo $\mathbb{K}$)

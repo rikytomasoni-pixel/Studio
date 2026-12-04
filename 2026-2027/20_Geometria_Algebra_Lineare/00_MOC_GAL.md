@@ -99,14 +99,14 @@ flowchart TD
 > Sai dire se una relazione data è di equivalenza e descriverne le classi? Sai scrivere la negazione di "$f$ è iniettiva"?
 
 - [x] [[11_Prodotto_Cartesiano]] — prodotto cartesiano *(L0)*
-- [x] [[19_Prodotto_Cartesiano_di_Più_Insiemi]] — più insiemi *(L1)*
+- [x] [[19_Prodotto_Cartesiano_di_Piu_Insiemi]] — più insiemi *(L1)*
 - [x] [[12_Relazione_Binaria]] — relazione binaria *(L0)*
-- [x] [[13_Proprietà_Riflessiva_Simmetrica_Transitiva]] — proprietà *(L0)* ✅ 2026-11-17
+- [x] [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]] — proprietà *(L0)* ✅ 2026-11-17
 - [x] [[14_Relazione_di_Equivalenza]] — equivalenza e classi *(L0)* ✅ 2026-11-17
 - [x] [[15_Relazione_di_Ordine]] — ordine *(L1)* ✅ 2026-11-17
 - [x] [[16_Funzioni]] — funzioni *(L1)* ✅ 2026-11-17
 - [x] [[17_Excursus_Logico_Negazione_Implicazione]] — negazione di un'implicazione *(L1)* ✅ 2026-11-17
-- [x] [[18_Iniettività_Suriettività_Biettività]] — iniettiva, suriettiva, biettiva *(L1)* ✅ 2026-11-17
+- [x] [[18_Iniettivita_Suriettivita_Biettivita]] — iniettiva, suriettiva, biettiva *(L1)* ✅ 2026-11-17
 - [x] [[31_Il_Campo_F2]] — $\mathbb{F}_2$ *(L3)* ✅ 2026-11-17
 
 ---
@@ -132,8 +132,8 @@ flowchart TD
 - [x] [[21_Vettori_come_Classi_di_Equivalenza]] — vettori come classi *(L2)* ✅ 2026-11-17
 - [x] [[22_Operazioni_tra_Vettori]] — operazioni *(L2)* ✅ 2026-11-17
 - [x] [[23_Sistemi_di_Riferimento_e_Coordinate]] — coordinate *(L2)* ✅ 2026-11-17
-- [x] [[24_Proprietà_delle_Operazioni_tra_Vettori]] — proprietà *(L2)* ✅ 2026-11-17
-- [x] [[25_Prodotto_Interno_e_Ortogonalità]] — prodotto interno *(L2)*
+- [x] [[24_Proprieta_delle_Operazioni_tra_Vettori]] — proprietà *(L2)* ✅ 2026-11-17
+- [x] [[25_Prodotto_Interno_e_Ortogonalita]] — prodotto interno *(L2)*
 - [x] [[26_Prodotto_Interno_in_Coordinate]] — in coordinate *(L2)*
 - [x] [[27_Prodotto_Esterno]] — prodotto esterno *(L2)*
 - [x] [[28_Determinanti_2x2_e_3x3]] — determinanti $2\times2$, $3\times3$ *(L2)* ✅ 2026-11-17
@@ -168,8 +168,8 @@ flowchart TD
 - [x] [[37_Efficienza_Computazionale]] — efficienza *(L3)* ✅ 2026-11-17
 - [x] [[41_Prodotto_Matriciale_Righe_per_Colonne]] — prodotto righe per colonne *(L4)* ✅ 2026-11-17
 - [x] [[42_Prodotto_e_Composizione_di_Funzioni]] — prodotto e composizione *(L4)* ✅ 2026-11-17
-- [x] [[44_Proprietà_del_Prodotto_Matriciale]] — proprietà *(L4)* ✅ 2026-11-17
-- [x] [[45_Matrice_Identità_e_Matrici_Diagonali]] — identità e diagonali *(L4)* ✅ 2026-11-17
+- [x] [[44_Proprieta_del_Prodotto_Matriciale]] — proprietà *(L4)* ✅ 2026-11-17
+- [x] [[45_Matrice_Identita_e_Matrici_Diagonali]] — identità e diagonali *(L4)* ✅ 2026-11-17
 - [x] [[43_PageRank_e_Matrice_di_Google]] — applicazione: PageRank *(L4)* ✅ 2026-11-17
 
 ---
@@ -190,8 +190,8 @@ flowchart TD
 > Se $AB=I$, perché anche $BA=I$? E perché $(AB)^{-1}=B^{-1}A^{-1}$?
 
 - [x] [[60_Matrice_Invertibile]] — definizione *(L6)* ✅ 2026-11-17
-- [x] [[61_Unicità_e_Bilateralità_dell_Inversa]] — unicità *(L6)* ✅ 2026-11-17
-- [x] [[62_Non_Commutatività_del_Prodotto_Matriciale]] — non commutatività *(L6)* ✅ 2026-11-17
+- [x] [[61_Unicita_e_Bilateralita_dell_Inversa]] — unicità *(L6)* ✅ 2026-11-17
+- [x] [[62_Non_Commutativita_del_Prodotto_Matriciale]] — non commutatività *(L6)* ✅ 2026-11-17
 - [x] [[72_Esistenza_della_Matrice_Inversa]] — esistenza *(L7)* ✅ 2026-11-17
 
 ---
@@ -215,7 +215,7 @@ flowchart TD
 - [x] [[67_Operazioni_Elementari_sulle_Righe]] — operazioni elementari *(L6)* ✅ 2026-11-17
 - [x] [[68_Metodo_di_Eliminazione_di_Gauss]] — MEG *(L6)* ✅ 2026-11-17
 - [x] [[69_Pivot_e_Matrice_a_Scala]] — pivot e scala *(L6)* ✅ 2026-11-17
-- [x] [[70_Reversibilità_del_MEG]] — reversibilità *(L7)* ✅ 2026-11-17
+- [x] [[70_Reversibilita_del_MEG]] — reversibilità *(L7)* ✅ 2026-11-17
 - [x] [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]] — MEG come prodotto *(L7)* ✅ 2026-11-17
 
 ---
@@ -237,7 +237,7 @@ flowchart TD
 > Sai calcolare il rango di una matrice con parametro e dire per quali valori cambia?
 
 - [x] [[63_Rango_di_una_Matrice]] — rango *(L6)* ✅ 2026-11-17
-- [x] [[64_Rango_e_Matrice_di_Probabilità_Congiunta]] — applicazione probabilistica *(L6)* ✅ 2026-11-17
+- [x] [[64_Rango_e_Matrice_di_Probabilita_Congiunta]] — applicazione probabilistica *(L6)* ✅ 2026-11-17
 - [x] [[73_MEG_e_Rango]] — MEG e rango *(L7)* ✅ 2026-11-17
 - [ ] [[130_Riepilogo_sulle_Definizioni_di_Rango]] — riepilogo *(L16)*
 - [ ] [[131_Spazio_delle_Righe_e_delle_Colonne]] — spazio righe/colonne *(L16)*
@@ -308,7 +308,7 @@ flowchart TD
 - [x] [[85_Teorema_di_Struttura_delle_Soluzioni]] — struttura *(L10)* ✅ 2026-11-23
 - [x] [[86_Teorema_di_Cramer]] — Cramer *(L10)* ✅ 2026-11-23
 - [x] [[87_Ricerca_della_Matrice_Inversa]] — ricerca dell'inversa *(L10)* ✅ 2026-11-23
-- [x] [[88_Teorema_sull_Invertibilità_della_Matrice]] — invertibilità *(L10)* ✅ 2026-11-23
+- [x] [[88_Teorema_sull_Invertibilita_della_Matrice]] — invertibilità *(L10)* ✅ 2026-11-23
 - [ ] [[112_Esercizio_5_4_Sistemi_con_Parametro]] — *(esercizio)* Es. 5.4
 - [ ] [[113_Esercizio_5_4_i_Determinante_Sempre_Nullo]] — *(esercizio)* (i)
 - [ ] [[114_Esercizio_5_4_ii_Cramer_e_Caso_Singolare]] — *(esercizio)* (ii)
@@ -351,7 +351,7 @@ flowchart TD
 
 - [x] [[91_Spazio_Vettoriale_Definizione]] — definizione *(L11)* ✅ 2026-11-23
 - [x] [[92_Esempi_di_Spazi_Vettoriali]] — esempi *(L11)*
-- [ ] [[93_Proprietà_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)*
+- [ ] [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)*
 - [ ] [[94_Sottospazi_Vettoriali]] — sottospazi *(L11)*
 - [ ] [[95_Combinazioni_Lineari_e_Span]] — combinazioni e span *(L13)*
 - [ ] [[96_Insieme_di_Generatori]] — generatori *(L13)*
@@ -380,7 +380,7 @@ flowchart TD
 - [ ] [[98_Vettori_Linearmente_Indipendenti]] — indipendenza *(L13)*
 - [ ] [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]] — dipendenza *(L13)*
 - [ ] [[100_Base_di_uno_Spazio_Vettoriale]] — base *(L13)*
-- [ ] [[101_Teorema_di_Unicità_della_Rappresentazione_rispetto_a_una_Base]] — unicità della rappresentazione *(L13)*
+- [ ] [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]] — unicità della rappresentazione *(L13)*
 - [ ] [[102_Dimensione_di_uno_Spazio_Vettoriale]] — dimensione *(L13)*
 - [ ] [[117_Lemma_Fondamentale_Teorema_15_1]] — lemma fondamentale *(L15)*
 - [ ] [[118_Teorema_della_Dimensione_Teorema_15_2]] — teorema della dimensione *(L15)*
@@ -395,7 +395,7 @@ flowchart TD
 - [ ] [[126_Fac_simile_28_10_Esercizio_su_Sottospazi_Dimensione_e_Basi]] — *(esercizio)* fac-simile
 - [ ] [[127_Fac_simile_i_V_e_un_Sottospazio_Due_Strategie]] — *(esercizio)* (i)
 - [ ] [[128_Fac_simile_ii_Dimensione_e_Basi_di_V_e_W]] — *(esercizio)* (ii)
-- [ ] [[129_Fac_simile_iii_Identità_come_Somma_di_un_Elemento_di_V_e_di_W]] — *(esercizio)* (iii)
+- [ ] [[129_Fac_simile_iii_Identita_come_Somma_di_un_Elemento_di_V_e_di_W]] — *(esercizio)* (iii)
 
 ---
 
@@ -441,7 +441,7 @@ flowchart TD
 - [ ] [[136_Applicazioni_Lineari_Definizione_17_1]] — definizione *(L17)*
 - [ ] [[137_Esempi_di_Applicazioni_Lineari_Matrici_Trasposizione_Traccia]] — esempi *(L17)*
 - [ ] [[138_Derivata_come_Applicazione_Lineare]] — derivata *(L17)*
-- [ ] [[139_Proprietà_delle_Applicazioni_Lineari]] — proprietà *(L17)*
+- [ ] [[139_Proprieta_delle_Applicazioni_Lineari]] — proprietà *(L17)*
 - [ ] [[140_Esempi_e_Controesempi_di_Applicazioni_Lineari]] — controesempi *(L17)*
 - [ ] [[141_Composizione_e_Inversione_di_Applicazioni_Lineari]] — composizione e inversione *(L17)*
 - [ ] [[142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2]] — Prop. 17.2 *(L17)*
@@ -459,10 +459,10 @@ flowchart TD
 > - Per $L_A$: $\operatorname{Im}L_A=\operatorname{col}(A)$, suriettiva $\iff r(A)=m$.
 
 - [ ] [[146_Immagine_e_Controimmagine_di_Sottospazi_Vettoriali]] — immagine e controimmagine *(L19)*
-- [ ] [[147_Immagine_di_una_Applicazione_Lineare_e_Suriettività]] — immagine e suriettività *(L19)*
+- [ ] [[147_Immagine_di_una_Applicazione_Lineare_e_Suriettivita]] — immagine e suriettività *(L19)*
 - [ ] [[148_Proposizione_19_1_Immagine_dei_Generatori]] — Prop. 19.1 *(L19)*
-- [ ] [[149_Conseguenze_della_Suriettività_Generatori_e_Dimensione]] — conseguenze *(L19)*
-- [ ] [[150_Suriettività_di_L_A_e_Spazio_delle_Colonne]] — $L_A$ e $\operatorname{col}(A)$ *(L19)*
+- [ ] [[149_Conseguenze_della_Suriettivita_Generatori_e_Dimensione]] — conseguenze *(L19)*
+- [ ] [[150_Suriettivita_di_L_A_e_Spazio_delle_Colonne]] — $L_A$ e $\operatorname{col}(A)$ *(L19)*
 
 ### 13.3 · Nucleo e iniettività
 
@@ -479,9 +479,9 @@ flowchart TD
 > Sai calcolare nucleo e immagine di $L_A$ e dedurne iniettività/suriettività dal rango?
 
 - [ ] [[151_Nucleo_di_una_Applicazione_Lineare]] — nucleo *(L20)*
-- [ ] [[152_Teorema_20_1_Criterio_di_Iniettività]] — Teorema 20.1 *(L20)*
-- [ ] [[153_Conseguenze_del_Criterio_di_Iniettività_L_A_e_Rango]] — $L_A$ e rango *(L20)*
-- [ ] [[154_Corollario_20_2_Iniettività_e_Indipendenza_Lineare]] — Cor. 20.2 *(L20)*
+- [ ] [[152_Teorema_20_1_Criterio_di_Iniettivita]] — Teorema 20.1 *(L20)*
+- [ ] [[153_Conseguenze_del_Criterio_di_Iniettivita_L_A_e_Rango]] — $L_A$ e rango *(L20)*
+- [ ] [[154_Corollario_20_2_Iniettivita_e_Indipendenza_Lineare]] — Cor. 20.2 *(L20)*
 - [ ] [[155_Teorema_20_3_Teorema_della_Fibra]] — fibra *(L20)*
 
 ### 13.4 · Isomorfismi e coordinate
@@ -497,7 +497,7 @@ flowchart TD
 - [ ] [[156_Isomorfismi_Definizione_20_4_e_Conservazione_delle_Basi]] — isomorfismi *(L20)*
 - [ ] [[157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Generati]] — Teorema 20.5 *(L20)*
 - [ ] [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]] — coordinate e parametrizzazione *(L20)*
-- [ ] [[159_Esempio_Mappa_di_Parametrizzazione_Polinomi_di_Grado_al_più_2]] — esempio *(L20)*
+- [ ] [[159_Esempio_Mappa_di_Parametrizzazione_Polinomi_di_Grado_al_piu_2]] — esempio *(L20)*
 - [ ] [[160_Paradigma_Rappresentare_una_Applicazione_Lineare_con_una_Matrice]] — paradigma *(L20)*
 
 ---
@@ -510,7 +510,7 @@ flowchart TD
 > - **Teorema 22.2**: $\dim V=\dim\ker L+\dim\operatorname{im}L$.
 > - Dimostrazione: si porta tutto in $\mathbb{K}^n$ con le mappe delle coordinate e si usa Rouché–Capelli ($\dim\ker A=n-r(A)$).
 
-- [ ] [[164_Teorema_22_2_Teorema_di_Nullità_più_Rango]] — nullità + rango *(L22)*
+- [ ] [[164_Teorema_22_2_Teorema_di_Nullita_piu_Rango]] — nullità + rango *(L22)*
 
 ---
 
@@ -588,25 +588,25 @@ flowchart TD
 
 *Lezione 25 (25-11)*
 
-- [ ] [[175_La_Diagonalizzabilità_Dipende_dal_Campo]] — dipendenza dal campo, tre domande *(L25)*
+- [ ] [[175_La_Diagonalizzabilita_Dipende_dal_Campo]] — dipendenza dal campo, tre domande *(L25)*
 - [ ] [[176_Obiettivo_1_Azione_di_L_sulla_Base_Diagonalizzante]] — $L(\underline v_i)=d_{ii}\underline v_i$ *(L25)*
 - [ ] [[177_Definizione_25_1_Autovettore_e_Autovalore]] — Def. 25.1 *(L25)*
-- [ ] [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilità]] — Teo. 25.2 *(L25)*
-- [ ] [[179_Dimostrazione_del_Primo_Criterio_di_Diagonalizzabilità]] — dimostrazione *(L25)*
+- [ ] [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita]] — Teo. 25.2 *(L25)*
+- [ ] [[179_Dimostrazione_del_Primo_Criterio_di_Diagonalizzabilita]] — dimostrazione *(L25)*
 - [ ] [[180_Obiettivo_Concreto_Ricerca_degli_Autovettori_e_Esempio_1]] — *(esempio)* $L(p)=tp''-p'$, matrice *(L25)*
 - [ ] [[181_Autovettori_come_Soluzioni_Non_Nulle_del_Sistema_Omogeneo_A_meno_lambda_Id]] — $\det(A-\lambda\mathrm{Id})=0$ *(L25)*
-- [ ] [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilità]] — *(esempio)* nucleo, non diagonalizzabile *(L25)*
+- [ ] [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilita]] — *(esempio)* nucleo, non diagonalizzabile *(L25)*
 
 *Lezione 26 (26-11)*
 
 - [ ] [[183_Esempio_2_Rotazione_senza_Autovalori_su_Q_e_R]] — *(esempio)* rotazione di $\pi/2$ su $\mathbb{Q},\mathbb{R}$ *(L26)*
 - [ ] [[184_Esempio_2_Diagonalizzazione_della_Rotazione_su_C]] — *(esempio)* diagonalizzazione su $\mathbb{C}$ *(L26)*
 - [ ] [[185_Definizione_26_1_Polinomio_Caratteristico]] — Def. 26.1 *(L26)*
-- [ ] [[186_Definizione_26_2_Molteplicità_Algebrica_Autospazio_Molteplicità_Geometrica]] — Def. 26.2 *(L26)*
+- [ ] [[186_Definizione_26_2_Molteplicita_Algebrica_Autospazio_Molteplicita_Geometrica]] — Def. 26.2 *(L26)*
 - [ ] [[187_Autospazi_di_Autovalori_Distinti_e_Somma_Diretta]] — $V_\lambda\cap V_\mu=\{\underline 0\}$ *(L26)*
-- [ ] [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilità]] — Teo. 26.3 con dimostrazione *(L26)*
+- [ ] [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita]] — Teo. 26.3 con dimostrazione *(L26)*
 - [ ] [[189_Autovalori_Semplici_e_Regolari]] — semplice $\Rightarrow$ regolare *(L26)*
-- [ ] [[190_Proprietà_Preservate_dalla_Similitudine]] — $\det$, $r$, $\chi$, $\mathrm{tr}$ *(L26)*
+- [ ] [[190_Proprieta_Preservate_dalla_Similitudine]] — $\det$, $r$, $\chi$, $\mathrm{tr}$ *(L26)*
 
 ---
 
@@ -714,7 +714,7 @@ flowchart TD
 | Organizzazione del corso | `20_Geometria_Algebra_Lineare/99_Organizzazione` | 1 |  |
 | 14 · Matrice rappresentativa e cambio di base | `20_Geometria_Algebra_Lineare/17_Matrice_Rappresentativa_e_Cambio_di_Base` | 9 | 164 è in `16_Applicazioni_Lineari` |
 | 15 · Endomorfismi, simili, diagonalizzabilità | `20_Geometria_Algebra_Lineare/18_Endomorfismi_Similitudine_e_Diagonalizzazione` | 4 |  |
-| 16 · Autovalori, autovettori, criteri di diagonalizzabilità | `20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilità` | 16 |  |
+| 16 · Autovalori, autovettori, criteri di diagonalizzabilità | `20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita` | 16 |  |
 | 17 · Spazi euclidei e teorema spettrale | `20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale` | 18 | 191-208 (L28-L29) |
 
 #GAL/moc

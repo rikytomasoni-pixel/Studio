@@ -44,7 +44,7 @@ Specificando la forma esplicita degli intorni si ottengono le definizioni metric
 
 ## Note collegate
 - [[84_Definizione_Successionale_di_Limite]]
-- [[85_Teorema_di_Unicità_del_Limite]]
+- [[85_Teorema_di_Unicita_del_Limite]]
 - [[87_Definizioni_Metriche_di_Limite_all_Infinito]]
 - [[82_Intorni_di_un_Punto_e_di_Infinito]]
 - [[30_Limiti_di_Successioni]]

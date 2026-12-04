@@ -28,7 +28,7 @@ Dalla lezione di ieri: «non tutte le relazioni sono di equivalenza» (vedi [[14
 > Riflessività, antisimmetria e transitività $\Longleftrightarrow$ **relazione d'ordine**.
 
 ## Note collegate
-- [[13_Proprietà_Riflessiva_Simmetrica_Transitiva]]
+- [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]]
 - [[14_Relazione_di_Equivalenza]]
 - [[16_Funzioni]]
 - Indice: [[02_Indice_Lezione_1]] · [[00_MOC_GAL]]

@@ -33,7 +33,7 @@ Verifica del conto: $n^3\cdot\frac7{n^2}\cdot\frac{1/n^2}{1/(3n)}=7n\cdot\frac{3
 - [[43_Asintotici_con_Funzioni_Composte]]
 - [[44_Esempio_Asintotici_con_Logaritmo_e_Arctan]]
 - [[46_Asintotici_Notevoli_e_Limiti_Notevoli]]
-- [[42_Confronti_Asintotici_Proprietà_e_Notevoli]]
+- [[42_Confronti_Asintotici_Proprieta_e_Notevoli]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/successioni-e-limiti/esercizio-asintotici-limite-21

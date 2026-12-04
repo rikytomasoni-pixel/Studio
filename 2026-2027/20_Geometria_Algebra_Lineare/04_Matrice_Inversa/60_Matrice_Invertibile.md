@@ -1,5 +1,5 @@
 ---
-tags: [GAL, matrici, inversa, invertibilità, definizione, lezione-6]
+tags: [GAL, matrici, inversa, invertibilita, definizione, lezione-6]
 data: 2026-10-07
 lezione: 6
 fonte: "GAL_2026-2027_-_20261007_-_LEZIONE_6.pdf (slide 46)"
@@ -7,7 +7,7 @@ fonte: "GAL_2026-2027_-_20261007_-_LEZIONE_6.pdf (slide 46)"
 
 # Matrice invertibile
 
-Sulle matrici: abbiamo visto che c'è un elemento neutro per il prodotto matriciale ([[45_Matrice_Identità_e_Matrici_Diagonali]]).
+Sulle matrici: abbiamo visto che c'è un elemento neutro per il prodotto matriciale ([[45_Matrice_Identita_e_Matrici_Diagonali]]).
 
 > [!note] Osservazione (Domanda)
 > D. ha senso parlare di elemento inverso per il prodotto matriciale?
@@ -20,8 +20,8 @@ Sulle matrici: abbiamo visto che c'è un elemento neutro per il prodotto matrici
 
 > [!note] Osservazione (Domande)
 > D.
-> - quante sono le matrici inverse? → [[61_Unicità_e_Bilateralità_dell_Inversa]]
-> - che relazione c'è tra le matrici inverse destre e le matrici inverse sinistre? → [[61_Unicità_e_Bilateralità_dell_Inversa]]
+> - quante sono le matrici inverse? → [[61_Unicita_e_Bilateralita_dell_Inversa]]
+> - che relazione c'è tra le matrici inverse destre e le matrici inverse sinistre? → [[61_Unicita_e_Bilateralita_dell_Inversa]]
 > - esistono le matrici inverse? → [[72_Esistenza_della_Matrice_Inversa]]
 > - come calcolo le matrici inverse? (obiettivo (I) del recap in [[66_Matrici_Triangolari]])
 
@@ -39,17 +39,17 @@ Sulle matrici: abbiamo visto che c'è un elemento neutro per il prodotto matrici
 > **Conseguenze** (ricordando $r(A)\le\min(m,n)$):
 > - $m<n$ (matrice "larga"): $r(A)\le m<n$, quindi **mai** invertibile a sinistra; invertibile a destra $\iff r(A)=m$ (come l'esempio $2\times3$ di [[87_Ricerca_della_Matrice_Inversa]]).
 > - $m>n$ (matrice "alta"): **mai** invertibile a destra; invertibile a sinistra $\iff r(A)=n$.
-> - $m=n$: le due condizioni coincidono ($r(A)=n$), quindi *invertibile a destra $\iff$ invertibile a sinistra $\iff$ invertibile*. Solo in questo caso ha senso il determinante: $A$ invertibile $\iff\det(A)\neq0$ ([[88_Teorema_sull_Invertibilità_della_Matrice]]).
+> - $m=n$: le due condizioni coincidono ($r(A)=n$), quindi *invertibile a destra $\iff$ invertibile a sinistra $\iff$ invertibile*. Solo in questo caso ha senso il determinante: $A$ invertibile $\iff\det(A)\neq0$ ([[88_Teorema_sull_Invertibilita_della_Matrice]]).
 >
 > In particolare una matrice invertibile (da entrambi i lati) è necessariamente **quadrata**, perché richiede $r(A)=m$ e $r(A)=n$. Per le non quadrate l'analogo del determinante è il rango.
 
 ## Note collegate
 - [[168_Matrice_del_Cambio_di_Base_Definizione_23_1]]
 - [[172_Matrici_Simili_Definizione_23_2]]
-- [[45_Matrice_Identità_e_Matrici_Diagonali]]
-- [[61_Unicità_e_Bilateralità_dell_Inversa]]
+- [[45_Matrice_Identita_e_Matrici_Diagonali]]
+- [[61_Unicita_e_Bilateralita_dell_Inversa]]
 - [[72_Esistenza_della_Matrice_Inversa]]
-- [[88_Teorema_sull_Invertibilità_della_Matrice]] (caso quadrato: $\det\neq0$)
+- [[88_Teorema_sull_Invertibilita_della_Matrice]] (caso quadrato: $\det\neq0$)
 - [[63_Rango_di_una_Matrice]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
 - Indice: [[07_Indice_Lezione_6]] · [[00_MOC_GAL]]

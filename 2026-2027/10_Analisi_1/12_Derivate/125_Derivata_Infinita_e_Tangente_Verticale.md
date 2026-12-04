@@ -26,7 +26,7 @@ Quindi $x=0$ è retta tangente verticale.
 ![[flessotgverticale.png]]
 
 ## Esempio: $f(x)=\operatorname{sgn}x=\begin{cases}-1&x<0\\0&x=0\\1&x>0\end{cases}$, $f:\mathbb{R}\to\mathbb{R}$, $x_0=0$
-$f$ **non è continua** in $x_0=0$ (discontinuità a salto, [[97_Discontinuità_di_Prima_Specie_a_Salto]]).
+$f$ **non è continua** in $x_0=0$ (discontinuità a salto, [[97_Discontinuita_di_Prima_Specie_a_Salto]]).
 $$\lim_{h\to0^\pm}\frac{f(h)-f(0)}{h}=\lim_{h\to0^\pm}\frac{\operatorname{sgn}h}{h}=\lim_{h\to0^\pm}\frac1{|h|}=+\infty$$
 Non esiste retta tangente al grafico di $f$ in $(0,0)$.
 
@@ -34,8 +34,8 @@ Non esiste retta tangente al grafico di $f$ in $(0,0)$.
 
 ## Note collegate
 - [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]]
-- [[130_Classificazione_dei_Punti_di_Non_Derivabilità]] (flesso a tangente verticale e cuspide)
-- [[97_Discontinuità_di_Prima_Specie_a_Salto]]
+- [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] (flesso a tangente verticale e cuspide)
+- [[97_Discontinuita_di_Prima_Specie_a_Salto]]
 - [[90_Limite_Infinito_in_un_Punto_Finito]]
 - [[163_Punti_di_Flesso]]
 - [[00_MOC_Analisi_1]]

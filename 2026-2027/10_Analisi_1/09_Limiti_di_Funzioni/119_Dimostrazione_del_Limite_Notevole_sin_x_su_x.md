@@ -52,7 +52,7 @@ $\sin x\sim x$ e $\sin x=x+o(x)$ per $x\to0$ ([[106_Asintotico_e_o_piccolo_per_F
 - [[120_Dimostrazione_del_Limite_Notevole_1_meno_cos_x_su_x_quadro]] (usa questo limite)
 - [[118_Dimostrazione_dei_Limiti_Notevoli]]
 - [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]]
-- [[117_Continuità_delle_Funzioni_Elementari]]
+- [[117_Continuita_delle_Funzioni_Elementari]]
 - [[128_Derivate_delle_Funzioni_Elementari]] (derivata del seno)
 - [[00_MOC_Analisi_1]]
 

@@ -76,7 +76,7 @@ $$\dim(H_1+H_2)=\dim H_1+\dim H_2-\dim(H_1\cap H_2).$$`,
  ]
 },
 {
- id:"gal-inj", mat:"GAL", code:"Teo 20.1", titolo:"Criterio di iniettività", nota:"152_Teorema_20_1_Criterio_di_Iniettività", lez:"L20",
+ id:"gal-inj", mat:"GAL", code:"Teo 20.1", titolo:"Criterio di iniettività", nota:"152_Teorema_20_1_Criterio_di_Iniettivita", lez:"L20",
  deps:[],
  enun:String.raw`Data $L:V\to W$ lineare: $L$ è iniettiva $\iff\ker(L)=\{\underline 0_V\}$.`,
  trap:String.raw`Si usa la linearità: $L(\underline v_1)-L(\underline v_2)=L(\underline v_1-\underline v_2)$.`,
@@ -108,7 +108,7 @@ $$\dim(H_1+H_2)=\dim H_1+\dim H_2-\dim(H_1\cap H_2).$$`,
  ]
 },
 {
- id:"gal-nullrango", mat:"GAL", code:"Teo 22.2", titolo:"Teorema di nullità più rango", nota:"164_Teorema_22_2_Teorema_di_Nullità_più_Rango", lez:"L22",
+ id:"gal-nullrango", mat:"GAL", code:"Teo 22.2", titolo:"Teorema di nullità più rango", nota:"164_Teorema_22_2_Teorema_di_Nullita_piu_Rango", lez:"L22",
  deps:["gal-rc","gal-fibra"],
  enun:String.raw`Sia $L:V\to W$ lineare con $V,W$ finitamente generati. Allora $\dim V=\dim\ker(L)+\dim\operatorname{im}(L)$.`,
  trap:String.raw`Si passa dalle coordinate: le mappe delle coordinate sono isomorfismi e conservano le dimensioni.`,
@@ -124,7 +124,7 @@ $$\dim(H_1+H_2)=\dim H_1+\dim H_2-\dim(H_1\cap H_2).$$`,
  ]
 },
 {
- id:"gal-primo", mat:"GAL", code:"Teo 25.2", titolo:"Primo criterio di diagonalizzabilità", nota:"179_Dimostrazione_del_Primo_Criterio_di_Diagonalizzabilità", lez:"L25",
+ id:"gal-primo", mat:"GAL", code:"Teo 25.2", titolo:"Primo criterio di diagonalizzabilità", nota:"179_Dimostrazione_del_Primo_Criterio_di_Diagonalizzabilita", lez:"L25",
  deps:[],
  enun:String.raw`Sia $A\in M_{\mathbb{K}}(n,n)$. Sono equivalenti: (I) $A$ è diagonalizzabile su $\mathbb{K}$; (II) esiste una base di $\mathbb{K}^n$ formata da autovettori di $A$.`,
  trap:String.raw`Il campo conta: una matrice può essere diagonalizzabile su $\mathbb{C}$ e non su $\mathbb{R}$ (es. rotazione).`,
@@ -157,7 +157,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-secondo", mat:"GAL", code:"Teo 26.3", titolo:"Secondo criterio di diagonalizzabilità", nota:"188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilità", lez:"L26",
+ id:"gal-secondo", mat:"GAL", code:"Teo 26.3", titolo:"Secondo criterio di diagonalizzabilità", nota:"188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita", lez:"L26",
  deps:["gal-primo","gal-autospazi"],
  enun:String.raw`$A\in M_{\mathbb{K}}(n,n)$ è diagonalizzabile su $\mathbb{K}$ $\iff$ (i) $a_{\lambda_1}+\dots+a_{\lambda_s}=n$ ($\chi_A$ ha $n$ radici in $\mathbb{K}$ contate con molteplicità) e (ii) $g_{\lambda_i}=a_{\lambda_i}$ per ogni autovalore.`,
  trap:String.raw`In pratica: (1) $\chi_A$ si spezza in fattori lineari su $\mathbb{K}$? (2) per ogni autovalore confronta $g_\lambda$ e $a_\lambda$.`,

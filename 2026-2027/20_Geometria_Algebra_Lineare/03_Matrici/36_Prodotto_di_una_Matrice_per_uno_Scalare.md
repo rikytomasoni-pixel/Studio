@@ -1,5 +1,5 @@
 ---
-tags: [GAL, matrici, prodotto-per-scalare, proprietà, lezione-3]
+tags: [GAL, matrici, prodotto-per-scalare, proprieta, lezione-3]
 data: 2026-09-30
 lezione: 3
 fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 31-32)"
@@ -23,13 +23,13 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 31-32)"
 > - **Esistenza dell'elemento neutro** $\forall A \in M_{\mathbb{K}}(m,n)$: $1A = A$ (l'elemento $1$ di $\mathbb{K}$)
 
 > [!note] Osservazione
-> Potremmo anche definire un prodotto tra due matrici posizione per posizione, ma questa operazione non ha grande utilità. Il prodotto utile è quello righe per colonne → [[44_Proprietà_del_Prodotto_Matriciale]].
+> Potremmo anche definire un prodotto tra due matrici posizione per posizione, ma questa operazione non ha grande utilità. Il prodotto utile è quello righe per colonne → [[44_Proprieta_del_Prodotto_Matriciale]].
 
 ## Note collegate
 - [[35_Somma_tra_Matrici]]
 - [[37_Efficienza_Computazionale]]
-- [[24_Proprietà_delle_Operazioni_tra_Vettori]]
-- [[44_Proprietà_del_Prodotto_Matriciale]]
+- [[24_Proprieta_delle_Operazioni_tra_Vettori]]
+- [[44_Proprieta_del_Prodotto_Matriciale]]
 - Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
 
 #GAL/matrici/prodotto-di-una-matrice-per-uno-scalare

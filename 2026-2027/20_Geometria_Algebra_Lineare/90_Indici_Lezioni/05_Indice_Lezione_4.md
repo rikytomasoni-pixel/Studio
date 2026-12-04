@@ -15,8 +15,8 @@ fonte: "GAL_2026-2027_-_20261001_-_LEZIONE_4.pdf"
 | 2 | slide 36-38 | [[41_Prodotto_Matriciale_Righe_per_Colonne]] |
 | 3 | slide 38-39 | [[42_Prodotto_e_Composizione_di_Funzioni]] |
 | 4 | slide 39-42 | [[43_PageRank_e_Matrice_di_Google]] |
-| 5 | slide 42-43 | [[44_Proprietà_del_Prodotto_Matriciale]] |
-| 6 | slide 43-44 | [[45_Matrice_Identità_e_Matrici_Diagonali]] |
+| 5 | slide 42-43 | [[44_Proprieta_del_Prodotto_Matriciale]] |
+| 6 | slide 43-44 | [[45_Matrice_Identita_e_Matrici_Diagonali]] |
 
 ## Note collegate
 - [[00_MOC_GAL]]

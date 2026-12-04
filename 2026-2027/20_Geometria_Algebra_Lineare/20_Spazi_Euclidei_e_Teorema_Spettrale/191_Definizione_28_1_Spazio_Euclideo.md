@@ -28,7 +28,7 @@ Esempi in [[192_Esempi_di_Spazi_Euclidei_R_n_e_Funzioni_Continue]] e [[193_Prodo
 
 ## Note collegate
 - [[91_Spazio_Vettoriale_Definizione]]
-- [[25_Prodotto_Interno_e_Ortogonalità]]
+- [[25_Prodotto_Interno_e_Ortogonalita]]
 - [[192_Esempi_di_Spazi_Euclidei_R_n_e_Funzioni_Continue]]
 - [[194_Definizione_28_2_Norma]]
 - [[00_MOC_GAL]]

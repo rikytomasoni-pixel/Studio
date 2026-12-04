@@ -31,7 +31,7 @@ fonte: "Esercizio 5.4 (testo fornito in chat); svolgimento redatto da Claude, no
 - [[82_Teorema_di_Rouche_Capelli]]
 - [[83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli]]
 - [[86_Teorema_di_Cramer]]
-- [[88_Teorema_sull_Invertibilità_della_Matrice]]
+- [[88_Teorema_sull_Invertibilita_della_Matrice]]
 - [[116_Strategia_Determinante_per_Sistemi_con_Parametro]]
 - [[00_MOC_GAL]]
 

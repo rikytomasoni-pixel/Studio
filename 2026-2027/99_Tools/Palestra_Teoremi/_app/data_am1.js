@@ -60,7 +60,7 @@ $$0\ge\lim f(b_n)f(a_n)=\big(f(x_0)\big)^2\ge0\ \Rightarrow\ f(x_0)=0.$$`},
  ]
 },
 {
- id:"am-derivcont", mat:"AM1", code:"D18", titolo:"Derivabile ⇒ continua", nota:"129_Derivabilità_e_Continuità", lez:"L17",
+ id:"am-derivcont", mat:"AM1", code:"D18", titolo:"Derivabile ⇒ continua", nota:"129_Derivabilita_e_Continuita", lez:"L17",
  deps:[],
  enun:String.raw`Se $f$ è derivabile in $x_0$, allora $f$ è continua in $x_0$.`,
  trap:String.raw`Il viceversa è falso: $f(x)=|x|$ è continua in $0$ ma $f'_+(0)=1\ne-1=f'_-(0)$.`,
@@ -76,7 +76,7 @@ $$0\ge\lim f(b_n)f(a_n)=\big(f(x_0)\big)^2\ge0\ \Rightarrow\ f(x_0)=0.$$`},
  ]
 },
 {
- id:"am-diffbl", mat:"AM1", code:"D19", titolo:"Derivabile ⇔ differenziabile", nota:"127_Differenziabilità_e_Approssimazione_Lineare", lez:"L17",
+ id:"am-diffbl", mat:"AM1", code:"D19", titolo:"Derivabile ⇔ differenziabile", nota:"127_Differenziabilita_e_Approssimazione_Lineare", lez:"L17",
  deps:[],
  enun:String.raw`$f$ è derivabile in $x_0$ se e solo se è differenziabile in $x_0$, cioè $\exists m$: $f(x)=f(x_0)+m(x-x_0)+o(x-x_0)$ per $x\to x_0$. In tal caso $m=f'(x_0)$.`,
  trap:String.raw`Per funzioni di <b>più</b> variabili le due nozioni non sono equivalenti.`,
