@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/130_Classificazione_dei_Punti_di_Non_Derivabilita.md",
+                "file": "10_Analisi_1/12_Derivate/132_Regola_della_Catena.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "130_Classificazione_dei_Punti_di_Non_Derivabilita"
+              "title": "132_Regola_della_Catena"
             }
           }
         ]
@@ -206,6 +206,9 @@
   "active": "cf0c211b06b51916",
   "lastOpenFiles": [
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/12_Derivate/132_Regola_della_Catena.md",
+    "10_Analisi_1/12_Derivate/131_Algebra_delle_Derivate.md",
+    "10_Analisi_1/12_Derivate/128_Derivate_delle_Funzioni_Elementari.md",
     "10_Analisi_1/12_Derivate/130_Classificazione_dei_Punti_di_Non_Derivabilita.md",
     "10_Analisi_1/12_Derivate/129_Derivabilita_e_Continuita.md",
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/62_Non_Commutativita_del_Prodotto_Matriciale.md",
@@ -228,9 +231,6 @@
     "20_Geometria_Algebra_Lineare/06_Rango/64_Rango_e_Matrice_di_Probabilita_Congiunta.md",
     "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/70_Reversibilita_del_MEG.md",
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita/189_Autovalori_Semplici_e_Regolari.md",
-    "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita/190_Proprieta_Preservate_dalla_Similitudine.md",
-    "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita/188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita.md",
-    "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita/184_Esempio_2_Diagonalizzazione_della_Rotazione_su_C.md",
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue",
     "10_Analisi_1/10_Continuita",
