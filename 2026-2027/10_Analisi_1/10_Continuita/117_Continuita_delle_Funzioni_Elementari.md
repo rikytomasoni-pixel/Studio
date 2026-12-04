@@ -36,7 +36,7 @@ fonte: "AM1 L16 26-27.pdf (pag. 14-19)"
 $\dots$
 
 ## Continuità di $\sin x$ e $\cos x$
-![[ContinuitòSinCos.png]]
+![[ContinuitaSinCos.png]]
 
 Per $x\ge0$: $\overline{PH}=\sin x$, $\ \widehat{PA}=x$, quindi
 $$0\le\sin x\le x\quad\forall x\in\Big[0,\frac\pi2\Big)\ \Rightarrow\ 0\le|\sin x|\le|x|\quad\forall x\in\Big(-\frac\pi2,\frac\pi2\Big)$$

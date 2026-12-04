@@ -69,13 +69,13 @@ $$\left|a_n-0\right|<\varepsilon \quad\Longleftrightarrow\quad 0-\varepsilon<a_n
 > Diremo che $a_n$ **diverge a $+\infty$**, e scriveremo $\lim_{n\to\infty} a_n = +\infty$, se
 > $$\forall\, M>0\ \exists\, N\in\mathbb{N} \text{ tale che } \forall\, n\geq N \quad a_n>M$$
 
-![[Divergenza+Infinito.png]]
+![[DivergenzaPiuInfinito.png]]
 
 > [!warning] Definizione — Divergenza a $-\infty$
 > Diremo che $a_n$ **diverge a $-\infty$**, e scriveremo $\lim_{n\to\infty} a_n = -\infty$, se
 > $$\forall\, M>0\ \exists\, N\in\mathbb{N} \text{ tale che } \forall\, n\geq N \quad a_n<-M$$
 
-![[Divergenza-Infinito.png]]
+![[DivergenzaMenoInfinito.png]]
 
 **Esempio.** $\lim_{n\to\infty} \log\dfrac{1}{n} = -\infty$, con $a_n=\log\dfrac{1}{n}$.
 

@@ -20,7 +20,7 @@ fonte: "GAL_2026-2027_-_20261001_-_LEZIONE_4.pdf (slide 39-42)"
 - **TAP:** mi muovo solo con i link ipertestuali.
 - **KEYBOARD:** mi muovo solo scrivendo l'indirizzo esplicito della pagina.
 
-![[TRS_KRS.png]]
+![[PageRankGrafiTapKeyboard.png]]
 
 
 

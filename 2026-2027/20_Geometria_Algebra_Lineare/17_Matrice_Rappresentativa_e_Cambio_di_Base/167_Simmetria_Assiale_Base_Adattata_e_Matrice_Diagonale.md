@@ -17,7 +17,7 @@ $L:\mathbb{R}^2\to\mathbb{R}^2$ simmetria assiale (esempio di [[166_Esempio_Simm
 - $\vec{v}$ sulla retta: $L(\vec{v})=\vec{v}$.
 - $\vec{w}$ perpendicolare alla retta: $L(\vec{w})=-\vec{w}$.
 
-![[nota167disegno.png]]
+![[SimmetriaAssialeVettoriLvLw.png]]
 
 ## Matrice rispetto alla base $\mathcal{C}=\{\vec{v},\vec{w}\}$
 $$B=M_{\mathcal{C}}^{\mathcal{C}}(L)=\begin{bmatrix}1&0\\0&-1\end{bmatrix}\in M_{\mathbb{R}}(2,2)$$

@@ -24,7 +24,7 @@ fonte: Lezione 5
 > - è **limitata** (sia dall'alto che dal basso) se $\operatorname{Im}f\subseteq\mathbb{R}$ è limitato, cioè $\exists\, m,M\in\mathbb{R}$ tali che
 > $$m\leq f(x)\leq M \qquad \forall\, x\in A$$
 
-![[limitazione di un grafico.png]]
+![[FunzioneLimitataBandaMm.png]]
 
 ## Estremo superiore, inferiore, massimo, minimo di una funzione
 

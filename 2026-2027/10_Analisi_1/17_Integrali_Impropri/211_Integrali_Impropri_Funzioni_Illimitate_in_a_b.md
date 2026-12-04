@@ -17,7 +17,7 @@ Vogliamo definire l'integrale di Riemann anche per funzioni $f:I\subseteq\mathbb
 > Sia $f:[a,b)\to\mathbb{R}$ con $a\in\mathbb{R}$, $b\in\mathbb{R}\cup\{+\infty\}$, $a<b$, $f$ possibilmente illimitata in $[a,b)$ (per $x\to b^-$). Sia $f$ Riemann integrabile in $[a,k]$ per ogni $k\in(a,b)$. Definiamo
 > $$\int_a^bf(x)\,dx=\lim_{k\to b^-}\int_a^kf(x)\,dx\quad\text{se tale limite esiste in }\overline{\mathbb{R}}$$
 
-![[Pasted image 20261203184405.png]]
+![[ImpropriEstremoDestro.png]]
 
 - Se tale limite esiste **finito**: $f$ è Riemann integrabile in $[a,b)$ **in senso improprio o generalizzato** e l'integrale $\int_a^bf(x)\,dx$ **converge**.
 - Se tale limite esiste **infinito**: $f$ **non** è Riemann integrabile in $[a,b)$ in senso improprio e l'integrale **diverge**.

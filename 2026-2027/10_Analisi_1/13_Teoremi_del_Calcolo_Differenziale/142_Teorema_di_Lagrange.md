@@ -18,7 +18,7 @@ fonte: "AM1 L18 26-27.pdf (pag. 18-20)"
 
 **Nota.** $\dfrac{f(b)-f(a)}{b-a}$ è il coefficiente angolare della retta per $(b,f(b))$ e $(a,f(a))$: il teorema afferma che esiste un punto in cui la tangente è parallela a tale retta.
 
-![[thmLagrange.png]]
+![[TeoremaLagrangeSecanteTangenti.png]]
 
 > [!note] Osservazioni
 > - Se si aggiunge l'ipotesi $f(b)=f(a)$ si ritrova il [[141_Teorema_di_Rolle]].

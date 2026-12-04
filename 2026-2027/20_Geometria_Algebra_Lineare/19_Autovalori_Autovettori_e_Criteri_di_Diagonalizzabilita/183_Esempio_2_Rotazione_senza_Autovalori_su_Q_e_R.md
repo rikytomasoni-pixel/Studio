@@ -12,7 +12,7 @@ $$A=\begin{bmatrix}0&-1\\1&0\end{bmatrix}\in M_{\mathbb{Q}}(2,2)\subseteq M_{\ma
 > [!question] Cosa fa la matrice $A$?
 > In $\mathbb{R}^2$, con $\underline e_1,\underline e_2$ la base canonica: $A\underline e_1=\begin{bmatrix}0\\1\end{bmatrix}=\underline e_2$, $A\underline e_2=\begin{bmatrix}-1\\0\end{bmatrix}=-\underline e_1$.
 
-![[DisegnoNota183.png]]
+![[RotazioneBaseCanonicaImmagini.png]]
 
 Su $\mathbb{R}$, la matrice $A$ descrive una **rotazione di $\frac\pi2$ in senso antiorario**.
 

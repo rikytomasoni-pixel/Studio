@@ -27,7 +27,7 @@ flowchart LR
     B2 -- "P" --> A2
     A2 -- "P⁻¹" --> B2
 ```
-![[Pasted image 20261203184903.png]]
+![[DiagrammaDiagonalizzazioneOrtogonale.png]]
 $$P^TP=\begin{bmatrix}\underline b_1^T\\\vdots\\\underline b_n^T\end{bmatrix}\begin{bmatrix}\underline b_1|\dots|\underline b_n\end{bmatrix}=\begin{bmatrix}\underline b_1^T\underline b_1&\cdots&\underline b_1^T\underline b_n\\\vdots&&\vdots\\\underline b_n^T\underline b_1&\cdots&\underline b_n^T\underline b_n\end{bmatrix}=\begin{bmatrix}\langle\underline b_1,\underline b_1\rangle&\cdots&\langle\underline b_1,\underline b_n\rangle\\\vdots&&\vdots\\\langle\underline b_n,\underline b_1\rangle&\cdots&\langle\underline b_n,\underline b_n\rangle\end{bmatrix}=\mathrm{Id}$$
 perché $\langle\underline b_i,\underline b_i\rangle=1$ e $\langle\underline b_i,\underline b_j\rangle=0$ per $i\ne j$.
 

@@ -17,7 +17,7 @@ fonte: "AM1 L23 26-27.pdf (pag. 3-5)"
 > Definiamo
 > $$\text{Area}(D)=\int_a^bf(x)\,dx$$
 
-![[Pasted image 20261203181424.png]]
+![[AreaSottesaDefinizione.png]]
 
 ## Funzione con segno
 Se $f:[a,b]\to\mathbb{R}$ è Riemann integrabile in $[a,b]$ e può essere **negativa** in $[a,b]$, l'"area" data da $\int_a^bf(x)\,dx$ è un'**area con segno**.
@@ -25,7 +25,7 @@ Se $f:[a,b]\to\mathbb{R}$ è Riemann integrabile in $[a,b]$ e può essere **nega
 L'**area geometrica** della regione di piano compresa tra il grafico di $f$, la retta $x=a$, la retta $x=b$ e l'asse delle ascisse $y=0$ (regione $D=D_1\cup D_2\cup D_3$ in figura) è invece data da
 $$\int_a^b|f(x)|\,dx=\text{Area}(D)$$
 
-![[Pasted image 20261203181454.png]]
+![[AreaConSegnoD1D2D3.png]]
 
 Nel disegno
 $$\int_a^bf(x)\,dx=\text{Area}(D_1)-\text{Area}(D_2)+\text{Area}(D_3)$$

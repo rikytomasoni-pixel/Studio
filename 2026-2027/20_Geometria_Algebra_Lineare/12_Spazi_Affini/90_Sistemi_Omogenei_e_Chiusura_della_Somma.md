@@ -34,7 +34,7 @@ $\underline{v}+\underline{w}$ **non** è soluzione del sistema.
 
 ## "Pronti per il primo vero salto concettuale"
 
-![[Mordor.png]]
+![[MappaMondoMatematica.png]]
 
 I tre esempi (matrici, vettori geometrici, soluzioni di un sistema omogeneo) hanno in comune l'esistenza di una somma e di un prodotto per scalari ben comportati: da qui nasce lo spazio vettoriale.
 

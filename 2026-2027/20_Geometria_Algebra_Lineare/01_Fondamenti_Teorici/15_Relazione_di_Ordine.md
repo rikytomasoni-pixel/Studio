@@ -16,7 +16,7 @@ Dalla lezione di ieri: «non tutte le relazioni sono di equivalenza» (vedi [[14
 >
 > - **Riflessività?** ✓ — $A \subseteq A\ \ \forall A \in S$
 > - **Simmetria?** ✗ — $A \subsetneq B$ [questa inclusione non può essere invertita]![[simmetriaInsiemi.png]]
-> - **Transitività?** ✓ — $A \subseteq B,\ B \subseteq C \Rightarrow A \subseteq C$ ![[transitivitàinsiemi.png]]
+> - **Transitività?** ✓ — $A \subseteq B,\ B \subseteq C \Rightarrow A \subseteq C$ ![[TransitivitaInsiemi.png]]
 
 
 > [!warning] Def. Proprietà di antisimmetria

@@ -31,7 +31,7 @@ che è una combinazione lineare. Dunque $\ker(A)=\operatorname{Span}(\underline{
 
 In generale $\ker(A)\subsetneq\mathbb{K}^n$, quindi $\{\underline{v}_1,\dots,\underline{v}_{n-r}\}$ **non** sono generatori di $\mathbb{K}^n$.
 
-![[Kernell.png]]
+![[KerAInSpazioKn.png]]
 
 ### Retta per l'origine in $\mathbb{R}^3$
 Sia $n=3$, $\mathbb{R}^3$ spazio euclideo, $r$ una retta passante per l'origine:

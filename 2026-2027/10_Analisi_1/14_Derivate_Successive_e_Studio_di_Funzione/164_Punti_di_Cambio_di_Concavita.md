@@ -32,7 +32,7 @@ $$f(x)=\begin{cases}\left(2+\sin\dfrac1x\right)x^3 & x\ne0\\[2mm] 0 & x=0\end{ca
 
 Si ha $f(0)=0$ e $f'(0)=0$, quindi $y=0$ è la retta tangente in $(0,0)$. Inoltre $f(x)>0$ se $x>0$ e $f(x)<0$ se $x<0$ (il grafico sta tra due curve di tipo cubico, e oscilla tra di esse), quindi $x_0=0$ è **punto di flesso** per $f$, ma **non è punto di cambio di concavità**.
 
-![[graph2+sin1suXperXcubo.png]]
+![[Graph2PiuSin1suXperXCubo.png]]
 
 > [!note] Osservazione (non presente negli appunti)
 > $f'(0)=0$ segue da $\dfrac{f(h)-f(0)}{h}=(2+\sin\tfrac1h)h^2\to0$. Il motivo per cui non c'è cambio di concavità è che $f'$ oscilla in ogni intorno di $0$ (compare il termine $-x\cos\frac1x$ in $f'$), quindi $f$ non è né convessa né concava in nessun intorno destro o sinistro di $0$.

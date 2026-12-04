@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' file:; style-src 'self' 'unsafe-inline' file:; font-src 'self' file:; img-src data:; connect-src 'none'; form-action 'none'; base-uri 'none'; object-src 'none'; frame-src 'none'">
 <title>Palestra dei Teoremi</title>
-<link rel="stylesheet" href="vendor/katex/katex.min.css">
+<link rel="stylesheet" href="_app/vendor/katex/katex.min.css">
 <style>
 /* Direzione: quaderno di studio, griglia pulita; blu per AM1, verde per GAL; layout a due colonne (elenco | lavagna). */
 :root{
@@ -127,10 +127,10 @@ svg text{font-family:var(--font-body);fill:var(--ink)}
   <aside class="list" id="list" aria-label="Elenco teoremi"></aside>
   <main class="main" id="main"></main>
 </div>
-<script src="vendor/katex/katex.min.js"></script>
-<script src="vendor/katex/auto-render.min.js"></script>
-<script src="data_am1.js"></script>
-<script src="data_gal.js"></script>
+<script src="_app/vendor/katex/katex.min.js"></script>
+<script src="_app/vendor/katex/auto-render.min.js"></script>
+<script src="_app/data_am1.js"></script>
+<script src="_app/data_gal.js"></script>
 <script>
 (function(){
 "use strict";

@@ -16,7 +16,7 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 22-25)"
 
 **Obiettivo:** trovare una rappresentazione alternativa di $V$ (che sia più efficace / comunicativa).
 
-![[GrigliaVoti.png]]
+![[GrigliaVotiEsercizioTeoria.png]]
 
 > [!example] Esempio 2
 > $M = \{\text{esiti lancio di una moneta}\}$, $D = \{\text{esiti lancio di un dado}\}$

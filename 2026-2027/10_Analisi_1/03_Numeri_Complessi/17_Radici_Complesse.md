@@ -66,7 +66,7 @@ $$z^6=-1$$
 $$w = -1e^{i0} \qquad \text{\small(vero ma non serve)}$$
 $$= 1e^{i\pi}$$
 
-![[es-1Complesso.png]]
+![[EsercizioRadiciComplesse1.png]]
 
 $$|w|=1 \qquad \arg w = \pi$$
 $$z_k = 1^{1/6}\,e^{i\left(\frac{\pi}{6}+\frac{2k\pi}{6}\right)} \qquad k=0,1,2,3,4,5$$

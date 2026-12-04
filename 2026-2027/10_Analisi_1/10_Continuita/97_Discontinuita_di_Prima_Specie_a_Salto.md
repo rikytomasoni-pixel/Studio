@@ -22,7 +22,7 @@ fonte: "AM1 L14 26-27.pdf (pag. 15-16)"
 > [!example] Esempio — $f(x)=\operatorname{sign}x$
 > $f$ ha discontinuità a salto in $x_0=0$ con salto pari a $+2$.
 
-![[DiscontinuitàSalto.png]]
+![[DiscontinuitaSalto.png]]
 
 > [!example] Esempio — funzione indicatrice di $(a,b)$
 > $$f(x)=\begin{cases}1&x\in(a,b)\\0&x\notin(a,b)\end{cases}$$

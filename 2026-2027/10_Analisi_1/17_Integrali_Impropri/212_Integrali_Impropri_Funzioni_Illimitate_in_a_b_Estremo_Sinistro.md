@@ -15,7 +15,7 @@ fonte: "AM1 L23 26-27.pdf (pag. 21-23)"
 > Sia $f:(a,b]\to\mathbb{R}$ con $a\in\mathbb{R}\cup\{-\infty\}$, $b\in\mathbb{R}$, $a<b$, $f$ possibilmente illimitata (per $x\to a^+$). Sia $f$ Riemann integrabile in $[h,b]$ per ogni $h\in(a,b)$. Definiamo
 > $$\int_a^bf(x)\,dx=\lim_{h\to a^+}\int_h^bf(x)\,dx\quad\text{se tale limite esiste in }\overline{\mathbb{R}}$$
 
-![[Pasted image 20261203184431.png]]
+![[ImpropriEstremoSinistro.png]]
 
 - Limite **finito**: $f$ è Riemann integrabile in senso improprio in $(a,b]$ e l'integrale **converge**.
 - Limite **infinito**: $f$ non è integrabile in senso improprio in $(a,b]$ e l'integrale **diverge**.

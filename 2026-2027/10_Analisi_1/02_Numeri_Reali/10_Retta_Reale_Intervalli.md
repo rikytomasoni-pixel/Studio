@@ -18,7 +18,7 @@ $\mathbb{R}$ può essere rappresentato geometricamente mettendo i suoi elementi 
 - si fissa un secondo punto, distinto dal primo, cui si associa $1$;
 - il segmento $\overline{01}$ è l'unità di misura;
 - ad ogni $a\in\mathbb{R}$ si associa il punto sulla retta che è secondo estremo di un segmento avente primo estremo in $0$ e lunghezza $|a|$. Il punto è dallo stesso lato di $1$ se $a>0$, dal lato opposto se $a<0$.
-![[Lunghezza absA.png]]
+![[ValoreAssolutoDistanzaDallOrigine.png]]
 Geometricamente $|a|$ è la lunghezza del segmento di estremi $0$ e $a$. Più in generale, $|b-a|$ è la **distanza** di $a$ da $b$, cioè la lunghezza del segmento di estremi $a,b$, $\ \forall\, a,b\in\mathbb{R}$.
 
 ## Esistono punti della retta a cui non corrisponde alcun razionale

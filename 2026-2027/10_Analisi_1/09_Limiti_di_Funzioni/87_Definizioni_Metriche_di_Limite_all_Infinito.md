@@ -23,7 +23,7 @@ Specificando la forma esplicita degli intorni $\mathcal{U}(\ell)$, $\mathcal{U}(
 > [!abstract] $\displaystyle\lim_{x\to-\infty}f(x)=\ell$
 > $\forall\varepsilon>0\ \exists M>0$ tale che
 > $$x<-M\ \Rightarrow\ f(x)\in(\ell-\varepsilon,\ell+\varepsilon)\quad\text{cioè}\quad|f(x)-\ell|<\varepsilon$$
-> ![[LimiteFinito-Inf.png]]
+> ![[LimiteFinitoMenoInf.png]]
 
 
 > [!example] Esempi
@@ -37,7 +37,7 @@ Specificando la forma esplicita degli intorni $\mathcal{U}(\ell)$, $\mathcal{U}(
 
 > [!abstract] $\displaystyle\lim_{x\to+\infty}f(x)=-\infty$
 > $\forall M>0\ \exists K>0$ tale che $\quad x>K\ \Rightarrow\ f(x)<-M$
-> ![[LimInf-Inf.png]]
+> ![[LimInfMenoInf.png]]
 
 Similmente per $\displaystyle\lim_{x\to-\infty}f(x)=+\infty$ e $\displaystyle\lim_{x\to-\infty}f(x)=-\infty$.
 

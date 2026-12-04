@@ -41,12 +41,12 @@ Pagina WeBeep del corso: https://webeep.polimi.it/course/view.php?id=22687
 - Quesiti vari di carattere teorico (definizioni, teoremi, ...)
 - Voto: max 32
 
-![[votiGal.png]]
+![[SemaforiVotoGAL.png]]
 
 > [!warning] Def. Voto finale
 > Voto finale $= [\,70\%\ \text{esercizi},\ 30\%\ \text{teoria}\,]$
 
-![[votoFinaleGal.png]]
+![[VotoFinaleGAL.png]]
 
 ## Prova in itinere
 - Data: 30 ottobre 2026

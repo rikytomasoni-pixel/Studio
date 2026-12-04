@@ -14,7 +14,7 @@ $$A^T=(PDP^T)^T=(P^T)^TD^TP^T=PD^TP^T=PDP^T=A$$
 > [!important] Conclusione
 > $A$ ortogonalmente diagonalizzabile $\Rightarrow$ $A=A^T$, cioè $A$ è una matrice **simmetrica**: $a_{ij}=a_{ji}$, simmetrica rispetto alla diagonale principale.
 
-![[Pasted image 20261203184754.png]]
+![[MatriceSimmetricaElementiSpeculari.png]]
 
 Il viceversa è il [[206_Teorema_29_6_Teorema_Spettrale|teorema spettrale]].
 

@@ -22,7 +22,7 @@ ciascuno a distanza $\frac{b-a}n$ dal precedente e dal successivo. In ogni inter
 > Ogni addendo è l'area (con segno) del rettangolo $R_k$ di base $[x_{k-1},x_k]$ e "altezza" (con segno) $f(t_k^{(n)})$:
 > $$S_n=\sum_{k=1}^n\text{Area}(R_k)\quad\text{(con segno)}$$
 
-![[rettangoliRieman.png]]
+![[RettangoliCauchyRiemann.png]]
 
 Ad ogni passo della costruzione variano, in generale, sia i punti $x_0,\dots,x_n$ che realizzano la partizione di $[a,b]$, sia i punti $t_k^{(n)}\in[x_{k-1},x_k]$, per $n\in\mathbb{N}$, $n\ge1$ e $k=1,\dots,n$.
 

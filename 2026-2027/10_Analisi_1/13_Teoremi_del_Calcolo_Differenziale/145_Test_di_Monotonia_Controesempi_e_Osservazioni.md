@@ -32,7 +32,7 @@ $f$ è strettamente crescente in $\mathbb{R}$ pur avendo $f'(0)=0$ (vedi anche [
 $$f(x)=\frac1x\qquad f:\underbrace{(-\infty,0)\cup(0,\infty)}_{\mathcal{D}(f)}\to\mathbb{R}$$
 $$f'(x)=-\frac1{x^2}<0\qquad\forall x\in\mathcal{D}(f)$$
 
-![[grafico 1suX.png]]
+![[GraficoUnoSuX.png]]
 
 $f$ è strettamente decrescente in $(-\infty,0)$ e in $(0,\infty)$ (la sua restrizione agli intervalli $(-\infty,0)$ e $(0,\infty)$ è decrescente), ma **non è decrescente** in $\mathcal{D}(f)=(-\infty,0)\cup(0,\infty)$.
 
