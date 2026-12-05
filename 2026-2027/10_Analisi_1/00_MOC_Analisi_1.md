@@ -507,7 +507,7 @@ flowchart TD
 - [x] [[131_Algebra_delle_Derivate]] — algebra *(L17)* ✅ 2026-12-04
 - [x] [[132_Regola_della_Catena]] — catena *(L17)* ✅ 2026-12-04
 - [x] [[133_Derivate_con_Valore_Assoluto_e_Segno]] — derivate con modulo e sgn *(L18)* ✅ 2026-12-04
-- [ ] [[134_Teorema_della_Derivata_della_Funzione_Inversa]] — derivata dell'inversa *(L18)*
+- [x] [[134_Teorema_della_Derivata_della_Funzione_Inversa]] — derivata dell'inversa *(L18)* ✅ 2026-12-04
 - [ ] [[135_Derivate_di_arctan_log_arcsin]] — arctan, log, arcsin *(L18)*
 
 ---

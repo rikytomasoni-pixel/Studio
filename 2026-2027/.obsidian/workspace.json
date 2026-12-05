@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
-                "mode": "preview",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "134_Teorema_della_Derivata_della_Funzione_Inversa"
+              "title": "00_MOC_Analisi_1"
             }
           }
         ]
@@ -205,8 +205,8 @@
   },
   "active": "cf0c211b06b51916",
   "lastOpenFiles": [
-    "00_Claude_Workspace/Esercizi_Derivata_Funzione_Inversa.md",
     "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
+    "00_Claude_Workspace/Esercizi_Derivata_Funzione_Inversa.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/12_Derivate/133_Derivate_con_Valore_Assoluto_e_Segno.md",
     "10_Analisi_1/12_Derivate/132_Regola_della_Catena.md",
