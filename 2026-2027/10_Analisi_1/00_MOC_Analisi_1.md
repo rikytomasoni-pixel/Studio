@@ -500,7 +500,7 @@ flowchart TD
 - [x] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)* ✅ 2026-12-04
 - [x] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)* ✅ 2026-12-04
 - [x] [[126_Interpretazione_della_Derivata_nelle_Applicazioni]] — interpretazioni *(L17)* ✅ 2026-12-04
-- [x] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)* ✅ 2026-12-04
+- [x] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)* ✅ 2026-12-05
 - [x] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)* ✅ 2026-12-04
 - [x] [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] — angoli, cuspidi, flessi *(L17)* ✅ 2026-12-04
 - [x] [[128_Derivate_delle_Funzioni_Elementari]] — derivate elementari *(L17)* ✅ 2026-12-04

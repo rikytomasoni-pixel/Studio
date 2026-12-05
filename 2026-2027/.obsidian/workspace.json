@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
+                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/137_Teorema_di_Fermat.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "127_Differenziabilita_e_Approssimazione_Lineare"
+              "title": "137_Teorema_di_Fermat"
             }
           }
         ]
@@ -148,7 +148,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
+                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/137_Teorema_di_Fermat.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -206,6 +206,7 @@
   "active": "cf0c211b06b51916",
   "lastOpenFiles": [
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/137_Teorema_di_Fermat.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/136_Massimi_e_Minimi_Locali_e_Globali.md",
     "00_Claude_Workspace/Recap_2026-12-05_AM1_L24.md",
@@ -232,7 +233,6 @@
     "10_Analisi_1/12_Derivate/131_Algebra_delle_Derivate.md",
     "10_Analisi_1/12_Derivate/128_Derivate_delle_Funzioni_Elementari.md",
     "10_Analisi_1/12_Derivate/130_Classificazione_dei_Punti_di_Non_Derivabilita.md",
-    "10_Analisi_1/12_Derivate/129_Derivabilita_e_Continuita.md",
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue",
     "10_Analisi_1/10_Continuita",
