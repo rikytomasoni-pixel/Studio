@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
+                "file": "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "134_Teorema_della_Derivata_della_Funzione_Inversa"
+              "title": "127_Differenziabilita_e_Approssimazione_Lineare"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "D19",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,7 +79,8 @@
               "title": "Segnalibri"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
@@ -147,7 +148,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -185,8 +186,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 313.72711181640625,
-    "collapsed": true
+    "width": 313.72711181640625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -205,8 +205,12 @@
   },
   "active": "cf0c211b06b51916",
   "lastOpenFiles": [
-    "00_Claude_Workspace/Recap_2026-12-05_AM1_L24.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/137_Teorema_di_Fermat.md",
+    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/136_Massimi_e_Minimi_Locali_e_Globali.md",
+    "00_Claude_Workspace/Recap_2026-12-05_AM1_L24.md",
+    "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
+    "10_Analisi_1/12_Derivate/135_Derivate_di_arctan_log_arcsin.md",
     "10_Analisi_1/17_Integrali_Impropri/225_Integrali_Impropri_di_Riferimento.md",
     "10_Analisi_1/17_Integrali_Impropri/224_Dimostrazione_del_Teorema_del_Confronto_per_Integrali_Impropri.md",
     "10_Analisi_1/17_Integrali_Impropri/223_Teorema_del_Confronto_per_Integrali_Impropri.md",
@@ -222,7 +226,6 @@
     "10_Analisi_1/12_Derivate/122_Rapporto_Incrementale_e_Derivata_in_un_Punto.md",
     "Pasted image 20261205115327.png",
     "99_Tools/Excalidraw/Disegni Analisi1.md",
-    "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
     "00_Claude_Workspace/Esercizi_Derivata_Funzione_Inversa.md",
     "10_Analisi_1/12_Derivate/133_Derivate_con_Valore_Assoluto_e_Segno.md",
     "10_Analisi_1/12_Derivate/132_Regola_della_Catena.md",
@@ -230,9 +233,6 @@
     "10_Analisi_1/12_Derivate/128_Derivate_delle_Funzioni_Elementari.md",
     "10_Analisi_1/12_Derivate/130_Classificazione_dei_Punti_di_Non_Derivabilita.md",
     "10_Analisi_1/12_Derivate/129_Derivabilita_e_Continuita.md",
-    "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/62_Non_Commutativita_del_Prodotto_Matriciale.md",
-    "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/88_Teorema_sull_Invertibilita_della_Matrice.md",
-    "20_Geometria_Algebra_Lineare/03_Matrici/44_Proprieta_del_Prodotto_Matriciale.md",
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue",
     "10_Analisi_1/10_Continuita",

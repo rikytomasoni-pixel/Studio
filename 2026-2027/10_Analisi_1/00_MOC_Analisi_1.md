@@ -508,7 +508,7 @@ flowchart TD
 - [x] [[132_Regola_della_Catena]] — catena *(L17)* ✅ 2026-12-04
 - [x] [[133_Derivate_con_Valore_Assoluto_e_Segno]] — derivate con modulo e sgn *(L18)* ✅ 2026-12-04
 - [x] [[134_Teorema_della_Derivata_della_Funzione_Inversa]] — derivata dell'inversa *(L18)* ✅ 2026-12-04
-- [x] [[135_Derivate_di_arctan_log_arcsin]] — arctan, log, arcsin *(L18)*
+- [x] [[135_Derivate_di_arctan_log_arcsin]] — arctan, log, arcsin *(L18)* ✅ 2026-12-05
 
 ---
 
@@ -530,9 +530,7 @@ flowchart TD
 
 > [!info] Nota
 > Lezioni 18 (13-11-2026) e 19 (18-11-2026) integrate. La dimostrazione del test di monotonia è stata data a L19; resta senza dimostrazione la derivata della funzione inversa. Ancora da fare: derivabilità di funzioni definite a tratti.
-
-- [ ] [[134_Teorema_della_Derivata_della_Funzione_Inversa]] — derivata della funzione inversa *(L18)*
-- [ ] [[136_Massimi_e_Minimi_Locali_e_Globali]] — estremi locali/globali *(L18)*
+- [x] [[136_Massimi_e_Minimi_Locali_e_Globali]] — estremi locali/globali *(L18)* ✅ 2026-12-05
 - [ ] [[137_Teorema_di_Fermat]] — Fermat (D20) *(L18)*
 - [ ] [[138_Punti_Stazionari_e_Punti_Critici]] — punti stazionari *(L18)*
 - [ ] [[141_Teorema_di_Rolle]] — Rolle (D21) *(L18)*
