@@ -14,7 +14,7 @@
               "type": "markdown",
               "state": {
                 "file": "10_Analisi_1/00_MOC_Analisi_1.md",
-                "mode": "source",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
@@ -205,9 +205,12 @@
   },
   "active": "cf0c211b06b51916",
   "lastOpenFiles": [
+    "10_Analisi_1/12_Derivate/122_Rapporto_Incrementale_e_Derivata_in_un_Punto.md",
+    "Pasted image 20261205115327.png",
+    "99_Tools/Excalidraw/Disegni Analisi1.md",
+    "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
     "00_Claude_Workspace/Esercizi_Derivata_Funzione_Inversa.md",
-    "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/12_Derivate/133_Derivate_con_Valore_Assoluto_e_Segno.md",
     "10_Analisi_1/12_Derivate/132_Regola_della_Catena.md",
     "10_Analisi_1/12_Derivate/131_Algebra_delle_Derivate.md",
@@ -229,8 +232,6 @@
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/164_Punti_di_Cambio_di_Concavita.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/151_Discontinuita_della_Funzione_Derivata.md",
-    "10_Analisi_1/16_Integrale_di_Riemann/205_Positivita_e_Monotonia_dell_Integrale.md",
-    "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/93_Proprieta_Fondamentali_degli_Spazi_Vettoriali.md",
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue",
     "10_Analisi_1/10_Continuita",
@@ -250,7 +251,6 @@
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilità",
     "10_Analisi_1/11_Proprietà_Globali_Funzioni_Continue",
     "10_Analisi_1/10_Continuità",
-    "99_Tools/Screenshots/GAL/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilità/RotazioneBaseCanonicaImmagini.png",
     "Senza nome.canvas"
   ]
 }
