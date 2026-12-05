@@ -31,6 +31,7 @@ se tali limiti esistono in $\overline{\mathbb{R}}$.
 - [[213_Esempio_Integrale_Improprio_di_sin_x_su_0_Infinito]]
 - [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1]]
 - [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I]]
+- [[215_Integrale_Improprio_in_a_b_Doppio_Limite]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/impropri

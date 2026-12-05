@@ -53,6 +53,7 @@ $$S=\lim_{N\to\infty}S_N\leq\lim_{N\to\infty}\sigma_N=\sigma\ \Rightarrow\ \sum_
 - [[57_Serie_a_Termini_Positivi]]
 - [[62_Criterio_del_Confronto_Asintotico_per_Serie]]
 - [[35_Teoremi_del_Confronto]]
+- [[223_Teorema_del_Confronto_per_Integrali_Impropri]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/serie/criterio-del-confronto

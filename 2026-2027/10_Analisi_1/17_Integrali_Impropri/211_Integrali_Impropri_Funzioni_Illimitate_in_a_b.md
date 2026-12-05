@@ -37,6 +37,8 @@ Caso simmetrico in [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_S
 - [[201_Funzioni_non_Integrabili_secondo_Riemann]]
 - [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I]]
 - [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro]]
+- [[215_Integrale_Improprio_in_a_b_Doppio_Limite]]
+- [[222_Integrale_Improprio_di_Funzioni_Positive]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/impropri

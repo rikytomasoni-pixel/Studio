@@ -34,6 +34,8 @@ $$\int_a^b\frac1{(x-a)^\alpha}\,dx=\begin{cases}\text{diverge}&\alpha\ge1\\\text
 - [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro]]
 - [[213_Esempio_Integrale_Improprio_di_sin_x_su_0_Infinito]]
 - [[186_Primitive_delle_Funzioni_Elementari]]
+- [[220_Integrale_Improprio_di_1_su_x_alla_alpha_in_1_Infinito]]
+- [[225_Integrali_Impropri_di_Riferimento]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/impropri

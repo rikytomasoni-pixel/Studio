@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_MOC_Analisi_1"
+              "title": "134_Teorema_della_Derivata_della_Funzione_Inversa"
             }
           }
         ]
@@ -205,10 +205,23 @@
   },
   "active": "cf0c211b06b51916",
   "lastOpenFiles": [
+    "00_Claude_Workspace/Recap_2026-12-05_AM1_L24.md",
+    "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/17_Integrali_Impropri/225_Integrali_Impropri_di_Riferimento.md",
+    "10_Analisi_1/17_Integrali_Impropri/224_Dimostrazione_del_Teorema_del_Confronto_per_Integrali_Impropri.md",
+    "10_Analisi_1/17_Integrali_Impropri/223_Teorema_del_Confronto_per_Integrali_Impropri.md",
+    "10_Analisi_1/17_Integrali_Impropri/222_Integrale_Improprio_di_Funzioni_Positive.md",
+    "10_Analisi_1/17_Integrali_Impropri/221_Proprieta_degli_Integrali_Impropri.md",
+    "10_Analisi_1/17_Integrali_Impropri/220_Integrale_Improprio_di_1_su_x_alla_alpha_in_1_Infinito.md",
+    "10_Analisi_1/17_Integrali_Impropri/219_Esempi_di_Integrali_Impropri_con_Singolarita_Interna.md",
+    "10_Analisi_1/17_Integrali_Impropri/218_Integrali_Impropri_con_piu_Punti_Singolari.md",
+    "10_Analisi_1/17_Integrali_Impropri/217_Esempi_di_Integrali_Impropri_su_R.md",
+    "10_Analisi_1/17_Integrali_Impropri/216_Divergenza_e_Non_Esistenza_dell_Integrale_Improprio.md",
+    "10_Analisi_1/17_Integrali_Impropri/215_Integrale_Improprio_in_a_b_Doppio_Limite.md",
+    "90_Lezioni_pdf/A1/AM1 L24 26-27.pdf",
     "10_Analisi_1/12_Derivate/122_Rapporto_Incrementale_e_Derivata_in_un_Punto.md",
     "Pasted image 20261205115327.png",
     "99_Tools/Excalidraw/Disegni Analisi1.md",
-    "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
     "00_Claude_Workspace/Esercizi_Derivata_Funzione_Inversa.md",
     "10_Analisi_1/12_Derivate/133_Derivate_con_Valore_Assoluto_e_Segno.md",
@@ -220,18 +233,6 @@
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/62_Non_Commutativita_del_Prodotto_Matriciale.md",
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/88_Teorema_sull_Invertibilita_della_Matrice.md",
     "20_Geometria_Algebra_Lineare/03_Matrici/44_Proprieta_del_Prodotto_Matriciale.md",
-    "20_Geometria_Algebra_Lineare/03_Matrici/45_Matrice_Identita_e_Matrici_Diagonali.md",
-    "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/61_Unicita_e_Bilateralita_dell_Inversa.md",
-    "10_Analisi_1/16_Integrale_di_Riemann/203_Linearita_e_Additivita_dell_Integrale_di_Riemann.md",
-    "10_Analisi_1/15_Integrali_Indefiniti/188_Linearita_dell_Integrale_Indefinito.md",
-    "10_Analisi_1/15_Integrali_Indefiniti/191_Esempi_Integrali_con_Linearita_e_per_Parti.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/159_Interpretazione_Geometrica_della_Convessita.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/160_Teorema_di_Regolarita_delle_Funzioni_Convesse.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/161_Convessita_e_Rette_Tangenti.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/162_Test_di_Convessita.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/164_Punti_di_Cambio_di_Concavita.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive.md",
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/151_Discontinuita_della_Funzione_Derivata.md",
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue",
     "10_Analisi_1/10_Continuita",
@@ -250,7 +251,6 @@
     "00_Claude_Workspace/_mappa_rinomina_accenti.json",
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilità",
     "10_Analisi_1/11_Proprietà_Globali_Funzioni_Continue",
-    "10_Analisi_1/10_Continuità",
     "Senza nome.canvas"
   ]
 }

@@ -46,6 +46,7 @@ fonte: "AM1 L14 26-27.pdf (pag. 19-21)"
 - [[99_Proprieta_Valida_Definitivamente]]
 - [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]]
 - [[102_Algebra_dei_Limiti_di_Funzioni]]
+- [[224_Dimostrazione_del_Teorema_del_Confronto_per_Integrali_Impropri]]
 - [[00_MOC_Analisi_1]]
 - [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]]
 

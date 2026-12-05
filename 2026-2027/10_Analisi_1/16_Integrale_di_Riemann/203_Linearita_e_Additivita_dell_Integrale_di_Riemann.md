@@ -32,6 +32,7 @@ Non va confusa con la [[188_Linearita_dell_Integrale_Indefinito|linearità dell'
 - [[188_Linearita_dell_Integrale_Indefinito]]
 - [[204_Composizione_e_Prodotto_di_Funzioni_Integrabili]]
 - [[210_Integrale_di_Funzioni_Continue_a_Tratti]]
+- [[221_Proprieta_degli_Integrali_Impropri]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/riemann

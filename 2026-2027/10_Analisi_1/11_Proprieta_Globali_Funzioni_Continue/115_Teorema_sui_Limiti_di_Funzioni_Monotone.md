@@ -39,6 +39,8 @@ Infine esistono, eventualmente infiniti,
 - [[23_Monotonia]]
 - [[31_Successioni_Monotone]]
 - [[116_Continuita_e_Invertibilita]]
+- [[222_Integrale_Improprio_di_Funzioni_Positive]]
+- [[224_Dimostrazione_del_Teorema_del_Confronto_per_Integrali_Impropri]]
 - [[00_MOC_Analisi_1]]
 - [[202_Classi_di_Funzioni_Integrabili]]
 

@@ -20,6 +20,7 @@ $$\nexists\int_0^\infty\sin x\,dx$$
 ## Note collegate
 - [[211_Integrali_Impropri_Funzioni_Illimitate_in_a_b]]
 - [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1]]
+- [[217_Esempi_di_Integrali_Impropri_su_R]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/impropri
