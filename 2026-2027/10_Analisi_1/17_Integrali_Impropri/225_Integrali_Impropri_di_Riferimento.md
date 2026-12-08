@@ -22,8 +22,7 @@ Dimostrazioni: $\frac1{x^\alpha}$ su $[1,\infty)$ in [[220_Integrale_Improprio_d
 > [!note] Osservazione (non presente negli appunti)
 > Per $\alpha\ne0$: $\int_0^k e^{\alpha x}\,dx=\dfrac{e^{\alpha k}-1}{\alpha}$, che per $k\to\infty$ tende a $-\frac1\alpha$ se $\alpha<0$ e a $+\infty$ se $\alpha>0$; per $\alpha=0$ vale $k\to+\infty$. Per $\int_0^1|\log x|\,dx$ negli appunti c'è solo il grafico (il risultato è $1$: $\int_h^1(-\log x)\,dx=\big[x-x\log x\big]_h^1=1-h+h\log h\to1$).
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 19 del PDF (esempio $\int_0^1|\log x|\,dx$): grafico con $\log x$ in azzurro (sotto l'asse per $0<x<1$, area tratteggiata a destra dell'asse $y$ verso il basso) e $|\log x|$ in verde (sopra l'asse, che tende a $+\infty$ per $x\to0^+$) con la parte a sinistra tratteggiata. Inserire il disegno qui.
+![[LogXeModuloLogX.png]]
 
 ## Note collegate
 - [[220_Integrale_Improprio_di_1_su_x_alla_alpha_in_1_Infinito]]

@@ -23,8 +23,7 @@ fonte: "AM1 L24 26-27.pdf (pag. 17-18)"
 > Inoltre, se $a=x_0$,
 > $$0\le\int_a^bf(x)\,dx\le\int_a^bg(x)\,dx$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 18 del PDF: due coppie di grafici. Primo caso ($b\in\mathbb{R}$): $f$ in verde, $g$ in rosso, entrambe divergenti verso $+\infty$ vicino a $b$ con $g$ che sta sopra $f$ da $x_0$ in poi ($x_0$ segnato in azzurro sull'asse; prima di $x_0$ le due curve si incrociano e $g$ può scendere sotto lo zero). Secondo caso ($b=+\infty$): $f$ verde decrescente verso $0$, $g$ rossa che parte più in alto, scende sotto l'asse e poi risale sopra $f$; $x_0$ in azzurro. Inserire i disegni qui.
+![[ConfrontoImpropriFeG.png]]
 
 Dimostrazione: [[224_Dimostrazione_del_Teorema_del_Confronto_per_Integrali_Impropri]]. Integrali di riferimento ed esempi: [[225_Integrali_Impropri_di_Riferimento]].
 

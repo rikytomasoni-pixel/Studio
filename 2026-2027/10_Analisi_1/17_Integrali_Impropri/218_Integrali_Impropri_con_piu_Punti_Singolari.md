@@ -20,11 +20,9 @@ fonte: "AM1 L24 26-27.pdf (pag. 10-12)"
 > e
 > $$\int_a^bf(x)\,dx=\int_a^{z_1}f(x)\,dx+\int_{z_1}^{z_2}f(x)\,dx+\dots+\int_{z_N}^bf(x)\,dx=\sum_{j=1}^{N+1}\int_{z_{j-1}}^{z_j}f(x)\,dx\ \in\mathbb{R}$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 10 del PDF: retta reale con i punti $a=z_0$, $z_1$, $z_2$, $z_N$, $b=z_{N+1}$ (nel disegno $a,b\in\mathbb{R}$), con l'intervallo da $a$ a $b$ evidenziato in rosso. Inserire il disegno qui.
+![[RettaPuntiSingolari.png]]
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 11 del PDF: grafico (con $a\in\mathbb{R}$, $b=+\infty$) di una funzione con asintoti verticali nei punti $z_1,z_2,z_3,\dots,z_N$ (tratteggiati), che in vari tratti diverge a $+\infty$ o a $-\infty$; evidenziata con tratteggio rosso l'area tra due rette azzurre $x=h$ e $x=k$ contenute in uno degli intervalli $(z_{j-1},z_j)$. Inserire il disegno qui.
+![[AsintotiVerticaliPuntiSingolari.png]]
 
 ## Osservazioni
 > [!summary] Quando l'integrale non esiste, diverge o converge

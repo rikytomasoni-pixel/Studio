@@ -18,8 +18,7 @@ fonte: "AM1 L24 26-27.pdf (pag. 4-5)"
 > esiste **finito** (limite congiunto della funzione $\int_h^kf(x)\,dx$ nelle due variabili $(h,k)$).
 > In tal caso diciamo che $\int_a^bf(x)\,dx$ **converge**.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 4 del PDF: grafico di una funzione oscillante in $(a,b)$ con $a,b\in\mathbb{R}$; due rette verticali rosse in $h$ (vicino ad $a$, freccia $h\to a^+$) e in $k$ (vicino a $b$, freccia $k\to b^-$); tratteggiata in azzurro l'area sottesa tra $h$ e $k$ (positiva e negativa). Inserire il disegno qui.
+![[ImproprioDoppioLimiteAB.png]]
 
 ## Osservazione: separazione in due integrali
 $f$ è integrabile secondo la definizione se e solo se, comunque si fissi $c\in(a,b)$ arbitrariamente, $f$ è Riemann integrabile in senso improprio **separatamente** in $(a,c]$ e in $[c,b)$ (vedi [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro]] e [[211_Integrali_Impropri_Funzioni_Illimitate_in_a_b]]). I due limiti vengono presi in maniera **indipendente** e

@@ -16,8 +16,7 @@ $$\int_1^{\infty}\frac1{x^\alpha}\,dx\qquad\alpha\in\mathbb{R}$$
 $f:[1,\infty)\to\mathbb{R}$, $f(x)=\dfrac1{x^\alpha}$ è continua, quindi integrabile secondo Riemann in $[1,k]$ per ogni $k>1$, e
 $$\int_1^{\infty}f(x)\,dx=\lim_{k\to\infty}\int_1^kf(x)\,dx$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 2 del PDF: grafico di $\frac1{x^\alpha}$ per $\alpha>0$ (scritto in rosso): curva decrescente che passa per $(1,1)$ con tratteggio in $x=1$ e $y=1$, e un tratto tratteggiato per $x<1$ (fino all'asse $y$) dove la funzione cresce. Inserire il disegno qui.
+![[UnoSuXAlfaDa1Infinito.png]]
 
 **Caso $\alpha=1$.**
 $$\int_1^kf(x)\,dx=\int_1^k\frac1x\,dx=\big[\log x\big]_1^k=\log k\ \Rightarrow\ \int_1^{\infty}\frac1x\,dx=\lim_{k\to\infty}\int_1^k\frac1x\,dx=\lim_{k\to\infty}\log k=+\infty\quad\text{diverge}$$

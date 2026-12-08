@@ -8,17 +8,17 @@
         "type": "tabs",
         "children": [
           {
-            "id": "cf0c211b06b51916",
+            "id": "68cbbb12d5188766",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/137_Teorema_di_Fermat.md",
+                "file": "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/94_Sottospazi_Vettoriali.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "137_Teorema_di_Fermat"
+              "title": "94_Sottospazi_Vettoriali"
             }
           }
         ]
@@ -55,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "D19",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -79,8 +79,7 @@
               "title": "Segnalibri"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -148,7 +147,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/137_Teorema_di_Fermat.md",
+                "file": "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/94_Sottospazi_Vettoriali.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -203,50 +202,50 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "cf0c211b06b51916",
+  "active": "68cbbb12d5188766",
   "lastOpenFiles": [
-    "10_Analisi_1/00_MOC_Analisi_1.md",
-    "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/137_Teorema_di_Fermat.md",
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/136_Massimi_e_Minimi_Locali_e_Globali.md",
+    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/93_Proprieta_Fondamentali_degli_Spazi_Vettoriali.md",
+    "90_Lezioni_pdf/A1/AM1 L24 26-27.pdf",
     "00_Claude_Workspace/Recap_2026-12-05_AM1_L24.md",
-    "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
-    "10_Analisi_1/12_Derivate/135_Derivate_di_arctan_log_arcsin.md",
-    "10_Analisi_1/17_Integrali_Impropri/225_Integrali_Impropri_di_Riferimento.md",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/LogXeModuloLogX.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/ConfrontoImpropriFeG.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/FunzionePositivaLimiteIntegrale.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/AsintotiVerticaliPuntiSingolari.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/RettaPuntiSingolari.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/DueXSuUnoPiuXQuadroDispari.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/ImproprioDoppioLimiteAB.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/UnoSuXAlfaDa1Infinito.png",
     "10_Analisi_1/17_Integrali_Impropri/224_Dimostrazione_del_Teorema_del_Confronto_per_Integrali_Impropri.md",
-    "10_Analisi_1/17_Integrali_Impropri/223_Teorema_del_Confronto_per_Integrali_Impropri.md",
-    "10_Analisi_1/17_Integrali_Impropri/222_Integrale_Improprio_di_Funzioni_Positive.md",
-    "10_Analisi_1/17_Integrali_Impropri/221_Proprieta_degli_Integrali_Impropri.md",
     "10_Analisi_1/17_Integrali_Impropri/220_Integrale_Improprio_di_1_su_x_alla_alpha_in_1_Infinito.md",
-    "10_Analisi_1/17_Integrali_Impropri/219_Esempi_di_Integrali_Impropri_con_Singolarita_Interna.md",
+    "10_Analisi_1/17_Integrali_Impropri/221_Proprieta_degli_Integrali_Impropri.md",
+    "10_Analisi_1/17_Integrali_Impropri/223_Teorema_del_Confronto_per_Integrali_Impropri.md",
+    "10_Analisi_1/17_Integrali_Impropri/225_Integrali_Impropri_di_Riferimento.md",
+    "Pasted image 20261208142431.png",
+    "Pasted image 20261208142403.png",
+    "10_Analisi_1/17_Integrali_Impropri/222_Integrale_Improprio_di_Funzioni_Positive.md",
     "10_Analisi_1/17_Integrali_Impropri/218_Integrali_Impropri_con_piu_Punti_Singolari.md",
     "10_Analisi_1/17_Integrali_Impropri/217_Esempi_di_Integrali_Impropri_su_R.md",
-    "10_Analisi_1/17_Integrali_Impropri/216_Divergenza_e_Non_Esistenza_dell_Integrale_Improprio.md",
     "10_Analisi_1/17_Integrali_Impropri/215_Integrale_Improprio_in_a_b_Doppio_Limite.md",
-    "90_Lezioni_pdf/A1/AM1 L24 26-27.pdf",
+    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/137_Teorema_di_Fermat.md",
+    "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
+    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/136_Massimi_e_Minimi_Locali_e_Globali.md",
+    "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
+    "10_Analisi_1/12_Derivate/135_Derivate_di_arctan_log_arcsin.md",
+    "10_Analisi_1/17_Integrali_Impropri/219_Esempi_di_Integrali_Impropri_con_Singolarita_Interna.md",
+    "10_Analisi_1/17_Integrali_Impropri/216_Divergenza_e_Non_Esistenza_dell_Integrale_Improprio.md",
     "10_Analisi_1/12_Derivate/122_Rapporto_Incrementale_e_Derivata_in_un_Punto.md",
-    "Pasted image 20261205115327.png",
     "99_Tools/Excalidraw/Disegni Analisi1.md",
     "00_Claude_Workspace/Esercizi_Derivata_Funzione_Inversa.md",
     "10_Analisi_1/12_Derivate/133_Derivate_con_Valore_Assoluto_e_Segno.md",
     "10_Analisi_1/12_Derivate/132_Regola_della_Catena.md",
     "10_Analisi_1/12_Derivate/131_Algebra_delle_Derivate.md",
-    "10_Analisi_1/12_Derivate/128_Derivate_delle_Funzioni_Elementari.md",
-    "10_Analisi_1/12_Derivate/130_Classificazione_dei_Punti_di_Non_Derivabilita.md",
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue",
     "10_Analisi_1/10_Continuita",
-    "99_Tools/Screenshots/GAL/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita/RotazioneBaseCanonicaImmagini.png",
     "99_Tools/Screenshots/GAL/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita",
-    "99_Tools/Screenshots/Analisi1/11_Proprieta_Globali_Funzioni_Continue/MononiaDiscontinua.png",
     "99_Tools/Screenshots/Analisi1/11_Proprieta_Globali_Funzioni_Continue",
-    "99_Tools/Screenshots/Analisi1/10_Continuita/SaltoAdIntervalli.png",
-    "99_Tools/Screenshots/Analisi1/10_Continuita/Eliminabile4.png",
-    "99_Tools/Screenshots/Analisi1/10_Continuita/Eliminabile2.png",
-    "99_Tools/Screenshots/Analisi1/10_Continuita/Eliminabile1.png",
-    "99_Tools/Screenshots/Analisi1/10_Continuita/Eliminabile3.png",
-    "99_Tools/Screenshots/Analisi1/10_Continuita/DiscontinuitaSalto.png",
-    "99_Tools/Screenshots/Analisi1/10_Continuita/ContinuitaSinCos.png",
     "99_Tools/Screenshots/Analisi1/10_Continuita",
     "00_Claude_Workspace/_mappa_rinomina_accenti.json",
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilità",

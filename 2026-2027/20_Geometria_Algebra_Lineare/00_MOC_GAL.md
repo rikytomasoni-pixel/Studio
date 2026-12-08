@@ -351,7 +351,7 @@ flowchart TD
 
 - [x] [[91_Spazio_Vettoriale_Definizione]] — definizione *(L11)* ✅ 2026-11-23
 - [x] [[92_Esempi_di_Spazi_Vettoriali]] — esempi *(L11)*
-- [ ] [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)*
+- [x] [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)* ✅ 2026-12-08
 - [ ] [[94_Sottospazi_Vettoriali]] — sottospazi *(L11)*
 - [ ] [[95_Combinazioni_Lineari_e_Span]] — combinazioni e span *(L13)*
 - [ ] [[96_Insieme_di_Generatori]] — generatori *(L13)*

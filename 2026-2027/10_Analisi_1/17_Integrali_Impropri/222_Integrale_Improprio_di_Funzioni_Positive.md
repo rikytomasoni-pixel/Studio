@@ -17,8 +17,7 @@ fonte: "AM1 L24 26-27.pdf (pag. 16-17)"
 > e quindi, per il [[115_Teorema_sui_Limiti_di_Funzioni_Monotone|teorema sul limite di funzioni monotone in un intervallo]],
 > $$\exists\int_a^bf(x)\,dx=\lim_{k\to b^-}\int_a^kf(x)\,dx\in\mathbb{R}\cup\{+\infty\}$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 16 del PDF: due grafici di una funzione $f\ge0$ in $[a,b)$. Il primo con $b\in\mathbb{R}$: curva che cresce verso $+\infty$ vicino a $b$ (asintoto verticale tratteggiato), area azzurra tratteggiata tra $a$ e $k$, retta rossa in $k\to b^-$. Il secondo con $b=+\infty$: curva decrescente che tende a $0$, area azzurra tra $a$ e $k$, retta rossa con $k\to+\infty$. Inserire i disegni qui.
+![[FunzionePositivaLimiteIntegrale.png]]
 
 ## Caso simmetrico
 Stessa cosa per $f:(a,b]\to\mathbb{R}$ con $f(x)\ge0$ in $(a,b]$ e $f$ Riemann integrabile in senso proprio in $[h,b]$ per ogni $h\in(a,b)$:
