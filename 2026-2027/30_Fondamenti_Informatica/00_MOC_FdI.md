@@ -82,6 +82,7 @@ flowchart LR
 
     classDef fatto fill:#c8e6c9,stroke:#2e7d32,color:#000
     classDef corso fill:#fff3cd,stroke:#b8860b,color:#000
+    class C1,C2,C3,C4,C5 fatto
     %% class C1,C2 fatto
     %% class C3 corso
 ```
@@ -101,7 +102,7 @@ flowchart LR
 > [!question] Checkpoint
 > Sai tradurre un problema semplice in un flow chart e scrivere la tabella di verità di un'espressione booleana?
 
-- [ ] [[Introduzione, flow chart e algebra di Boole]] — introduzione, flow chart, Boole
+- [x] [[Introduzione, flow chart e algebra di Boole]] — introduzione, flow chart, Boole ✅ 2026-12-10
 
 > [!note] Nota Excalidraw
 > Questo appunto è un file Excalidraw: non è stato modificato né spezzato.
@@ -121,7 +122,7 @@ flowchart LR
 > [!question] Checkpoint
 > Sai convertire un numero da decimale a binario ed esadecimale e viceversa?
 
-- [ ] [[Codifica dell'informazione]] — basi, interi, reali, caratteri
+- [x] [[Codifica dell'informazione]] — basi, interi, reali, caratteri ✅ 2026-12-10
 
 > [!note] Nota Excalidraw
 > Anche questo appunto è un file Excalidraw lasciato intatto.
@@ -141,10 +142,10 @@ flowchart LR
 > [!question] Checkpoint
 > Sai scrivere un programma che legge due numeri e ne stampa la somma, spiegando cosa fa il compilatore?
 
-- [ ] [[01_Linguaggi_di_Programmazione]] — linguaggi di programmazione
-- [ ] [[02_Compilati_vs_Interpretati]] — compilati vs interpretati
-- [ ] [[03_Struttura_di_un_Programma_C]] — struttura di un programma C
-- [ ] [[04_Input_Output_e_Stream]] — input/output, `scanf`, `printf`
+- [x] [[01_Linguaggi_di_Programmazione]] — linguaggi di programmazione ✅ 2026-12-10
+- [x] [[02_Compilati_vs_Interpretati]] — compilati vs interpretati ✅ 2026-12-10
+- [x] [[03_Struttura_di_un_Programma_C]] — struttura di un programma C ✅ 2026-12-10
+- [x] [[04_Input_Output_e_Stream]] — input/output, `scanf`, `printf` ✅ 2026-12-10
 
 ---
 
@@ -161,10 +162,10 @@ flowchart LR
 > [!question] Checkpoint
 > Sai prevedere il risultato di `7 / 2`, `7 / 2.0` e `(float)7 / 2` e spiegare perché?
 
-- [ ] [[05_Tipi_di_Dato]] — tipi di dato
-- [ ] [[06_Tipi_Semplici_Int_Char_Float_Double]] — tipi semplici
-- [ ] [[07_sizeof_e_Librerie_limits_float]] — `sizeof` e librerie dei limiti
-- [ ] [[08_Conversione_fra_Tipi]] — conversione fra tipi
+- [x] [[05_Tipi_di_Dato]] — tipi di dato ✅ 2026-12-10
+- [x] [[06_Tipi_Semplici_Int_Char_Float_Double]] — tipi semplici ✅ 2026-12-10
+- [x] [[07_sizeof_e_Librerie_limits_float]] — `sizeof` e librerie dei limiti ✅ 2026-12-10
+- [x] [[08_Conversione_fra_Tipi]] — conversione fra tipi ✅ 2026-12-10
 
 ---
 
@@ -182,10 +183,10 @@ flowchart LR
 > [!question] Checkpoint
 > Sai scrivere una funzione che inverte una stringa e un programma che somma due matrici?
 
-- [ ] [[09_Array_Monodimensionali]] — array monodimensionali
-- [ ] [[10_Stringhe_in_C]] — stringhe in C
-- [ ] [[11_Operazioni_sulle_Stringhe]] — operazioni sulle stringhe
-- [ ] [[12_Array_Multidimensionali]] — array multidimensionali
+- [x] [[09_Array_Monodimensionali]] — array monodimensionali ✅ 2026-12-10
+- [x] [[10_Stringhe_in_C]] — stringhe in C ✅ 2026-12-10
+- [x] [[11_Operazioni_sulle_Stringhe]] — operazioni sulle stringhe ✅ 2026-12-10
+- [x] [[12_Array_Multidimensionali]] — array multidimensionali ✅ 2026-12-10
 
 ---
 

@@ -1,0 +1,150 @@
+---
+tags:
+  - piano-studio
+data: 2026-12-10
+materia: Analisi 1, GAL, FdI
+esame: 13/01, 20/01, 29/01
+tipo: panoramica
+ore_pianificate: 227.5
+---
+
+# Piani di studio — sessione gennaio-febbraio 2027
+
+> [!info] Cosa trovi qui
+> Tre piani, uno per esame, tarati sulle tue disponibilità: [[02_Piano_Analisi_1]], [[03_Piano_GAL]], [[04_Piano_FdI]]. Le disponibilità sono in [[01_Disponibilita_e_Impegni]]; ogni giorno è una task con data, quindi la vedi nelle query Tasks qui sotto.
+
+## Il quadro
+
+| Esame | Data | Ore pianificate fino all'esame | Come si distribuisce |
+|---|---|---|---|
+| [[02_Piano_Analisi_1\|Analisi 1]] — secondo parziale | 13/01 | 81,5 h | Teoria fino al 09/01, ripasso e simulazioni dal 10/01 |
+| [[03_Piano_GAL\|GAL]] — primo appello | 20/01 | 74,5 h | 25 h a dicembre (blocchi 1–13), prima lettura a gennaio, studio profondo 14–19/01 |
+| [[04_Piano_FdI\|FdI]] — primo appello | 29/01 | 71,5 h | Blocchi 1–5 già fatti: piccole dosi fino al 20/01, poi 7 h al giorno dal 21/01 |
+
+> [!note] Perché questo ordine
+> Analisi 1 è la prima scadenza e ha il materiale più pesante da fare (integrali), quindi prende la maggior parte delle ore fino al 12/01. GAL ha 118 note e molti esercizi, ma ha 7 giorni pieni dopo il parziale (14–19/01). FdI è la scadenza più lontana e quella che si prepara meglio con pratica quotidiana: tiene una dose piccola a dicembre e poi riceve 8 giorni interi (21–28/01).
+
+## Calendario giorno per giorno (10/12 – 29/01)
+
+| Data | Giorno | Libere | Pianificate | AM1 | GAL | FdI | Note |
+|---|---|---|---|---|---|---|---|
+| 10/12 | Gio | 6 h | 5 h | 2,5 h | 2,5 h | · |  |
+| 11/12 | Ven | 2 h | 1 h | 1 h | · | · |  |
+| 12/12 | Sab | 8 h | 6 h | 3,5 h | 2,5 h | · |  |
+| 13/12 | Dom | 9 h | 6 h | 3 h | 2 h | 1 h |  |
+| 14/12 | Lun | 5 h | 4 h | 2,5 h | 1,5 h | · |  |
+| 15/12 | Mar | 6,5 h | 5,5 h | 3,5 h | 2 h | · |  |
+| 16/12 | Mer | 7 h | 6 h | 3,5 h | 2,5 h | · |  |
+| 17/12 | Gio | 5 h | 4 h | 2,5 h | 1,5 h | · |  |
+| 18/12 | Ven | 5 h | 4 h | 2 h | 1,5 h | 0,5 h |  |
+| 19/12 | Sab | 9 h | 6 h | 3 h | 2 h | 1 h |  |
+| 20/12 | Dom | — | · | · | · | · | occupato |
+| 21/12 | Lun | 5 h | 4 h | 2 h | 1,5 h | 0,5 h |  |
+| 22/12 | Mar | 9 h | 6 h | 3 h | 2,5 h | 0,5 h |  |
+| 23/12 | Mer | — | · | · | · | · | occupato |
+| 24/12 | Gio | 4 h | 3 h | 1,5 h | 1 h | 0,5 h |  |
+| 25/12 | Ven | — | · | · | · | · | occupato |
+| 26/12 | Sab | 9 h | 6 h | 3 h | 2 h | 1 h |  |
+| 27/12 | Dom | — | · | · | · | · | occupato |
+| 28/12 | Lun | — | · | · | · | · | occupato |
+| 29/12 | Mar | — | · | · | · | · | occupato |
+| 30/12 | Mer | — | · | · | · | · | occupato |
+| 31/12 | Gio | — | · | · | · | · | occupato |
+| 01/01 | Ven | — | · | · | · | · | occupato |
+| 02/01 | Sab | — | · | · | · | · | occupato |
+| 03/01 | Dom | 9 h | 6 h | 3,5 h | 1,5 h | 1 h |  |
+| 04/01 | Lun | 9 h | 6 h | 3,5 h | 1,5 h | 1 h |  |
+| 05/01 | Mar | 9 h | 6 h | 3,5 h | 1,5 h | 1 h |  |
+| 06/01 | Mer | 9 h | 6 h | 3,5 h | 1,5 h | 1 h |  |
+| 07/01 | Gio | 9 h | 6 h | 4 h | 1,5 h | 0,5 h |  |
+| 08/01 | Ven | 9 h | 6 h | 4 h | 1,5 h | 0,5 h |  |
+| 09/01 | Sab | 9 h | 7 h | 4,5 h | 1,5 h | 1 h |  |
+| 10/01 | Dom | 9 h | 7 h | 5,5 h | 1 h | 0,5 h |  |
+| 11/01 | Lun | 9 h | 7 h | 6 h | 1 h | · |  |
+| 12/01 | Mar | 9 h | 5 h | 5 h | · | · |  |
+| 13/01 | Mer | 9 h | 3 h | 2 h | 1 h | · | **ESAME Analisi 1 (parziale)** |
+| 14/01 | Gio | 9 h | 7 h | · | 6 h | 1 h |  |
+| 15/01 | Ven | 9 h | 7 h | · | 6 h | 1 h |  |
+| 16/01 | Sab | 9 h | 7 h | · | 6 h | 1 h |  |
+| 17/01 | Dom | 9 h | 7 h | · | 6 h | 1 h |  |
+| 18/01 | Lun | 9 h | 7 h | · | 6 h | 1 h |  |
+| 19/01 | Mar | 9 h | 6 h | · | 6 h | · |  |
+| 20/01 | Mer | 9 h | 3 h | · | 2 h | 1 h | **ESAME GAL** |
+| 21/01 | Gio | 9 h | 7 h | · | · | 7 h |  |
+| 22/01 | Ven | 9 h | 7 h | · | · | 7 h |  |
+| 23/01 | Sab | 9 h | 7 h | · | · | 7 h |  |
+| 24/01 | Dom | 9 h | 7 h | · | · | 7 h |  |
+| 25/01 | Lun | 9 h | 7 h | · | · | 7 h |  |
+| 26/01 | Mar | 9 h | 7 h | · | · | 7 h |  |
+| 27/01 | Mer | 9 h | 7 h | · | · | 7 h |  |
+| 28/01 | Gio | 9 h | 5 h | · | · | 5 h |  |
+| 29/01 | Ven | 9 h | 2 h | · | · | 2 h | **ESAME FdI** |
+
+Le ore libere (comprese le sere 20:30–21:30) sono la stima sulle finestre di [[01_Disponibilita_e_Impegni]]; quelle pianificate sono volutamente un po' sotto, per tenere un buffer ogni giorno (soprattutto nei giorni con 8 h libere dove ne pianifico 6).
+
+## Dopo il 29/01 (solo se serve)
+
+| Periodo | Cosa | Dove |
+|---|---|---|
+| 21–28/01 | Se il parziale AM1 non passa: 2 h al giorno di AM1 al posto di FdI | [[02_Piano_Analisi_1#Piano B — appello completo del 02/02\|Piano B Analisi 1]] |
+| 30/01–01/02 | Appello completo AM1 del 02/02 | [[02_Piano_Analisi_1#Piano B — appello completo del 02/02\|Piano B Analisi 1]] |
+| 03–07/02 | Recupero GAL per l'08/02 | [[03_Piano_GAL#Piano di recupero — secondo appello del 08/02\|Recupero GAL]] |
+| 09–16/02 | Recupero FdI per il 17/02 | [[04_Piano_FdI#Piano di recupero — secondo appello del 17/02\|Recupero FdI]] |
+
+## Vista temporale
+
+```mermaid
+gantt
+    title Sessione gennaio-febbraio 2027
+    dateFormat YYYY-MM-DD
+    axisFormat %d/%m
+    section Esami
+    AM1 parziale      :milestone, 2027-01-13, 0d
+    GAL appello       :milestone, 2027-01-20, 0d
+    FdI appello       :milestone, 2027-01-29, 0d
+    section Analisi 1
+    Teoria e esercizi :2026-12-10, 2026-12-26
+    Integrali         :2027-01-03, 2027-01-08
+    Ripasso e simulazioni :2027-01-09, 2027-01-12
+    section GAL
+    Spazi vettoriali e applicazioni :2026-12-10, 2026-12-26
+    Prima lettura         :2027-01-03, 2027-01-11
+    Studio profondo       :2027-01-14, 2027-01-19
+    section FdI
+    Piccole dosi          :2026-12-11, 2027-01-18
+    Esercizi da compito   :2027-01-21, 2027-01-28
+    section Impegni
+    Occupato      :crit, 2026-12-27, 2027-01-02
+```
+
+## Oggi e in ritardo
+
+```tasks
+not done
+due on or before today
+sort by due
+```
+
+```tasks
+not done
+due after today
+due before in 7 days
+sort by due
+```
+
+## Piani
+
+```dataview
+TABLE materia AS Materia, esame AS Esame, ore_pianificate AS "Ore"
+FROM #piano-studio
+WHERE materia != "Tutte" AND materia != "Analisi 1, GAL, FdI"
+SORT esame ASC
+```
+
+## Come aggiornarli
+Dimmi in chat: giorni occupati, esami spostati, argomenti già finiti o in ritardo. Rigenero i piani e ti segno cosa è cambiato. Se una lezione nuova aggiunge note, le inserisco nel punto giusto.
+
+## Note collegate
+- [[00_MOC_Analisi_1]] · [[00_MOC_GAL]] · [[00_MOC_FdI]]
+
+#piano-studio/panoramica

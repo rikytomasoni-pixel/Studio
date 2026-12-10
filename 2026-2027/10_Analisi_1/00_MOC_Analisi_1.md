@@ -80,7 +80,7 @@ flowchart TD
     classDef corso fill:#fff3cd,stroke:#b8860b,color:#000
     classDef futuro stroke-dasharray: 5 5
     class B15 corso
-    class B1,B2,B3,B4,B5,B6,B7,B8,B9 fatto
+    class B1,B2,B3,B4,B5,B6,B7,B8 fatto
     %% class B1,B2 fatto
     %% class B3 corso
 ```
@@ -371,18 +371,18 @@ flowchart TD
 > - **Asintoti**: orizzontale, verticale, obliquo.
 > - Unicità del limite; uso della def. successionale per mostrare la **non esistenza**.
 
-- [x] [[82_Intorni_di_un_Punto_e_di_Infinito]] — intorni *(L13)* ✅ 2026-11-13
-- [x] [[83_Punti_di_Accumulazione]] — punti di accumulazione *(L13)* ✅ 2026-11-13
-- [x] [[84_Definizione_Successionale_di_Limite]] — def. successionale *(L13)* ✅ 2026-11-27
-- [x] [[85_Teorema_di_Unicita_del_Limite]] — unicità *(L13)* ✅ 2026-11-13
-- [x] [[86_Definizione_Topologica_di_Limite]] — def. topologica *(L13)* ✅ 2026-11-27
-- [x] [[87_Definizioni_Metriche_di_Limite_all_Infinito]] — def. metriche *(L13)* ✅ 2026-11-27
-- [x] [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]] — asintoto orizzontale *(L13)* ✅ 2026-11-13
-- [x] [[89_Asintoto_Obliquo]] — asintoto obliquo *(L13)* ✅ 2026-11-13
-- [x] [[90_Limite_Infinito_in_un_Punto_Finito]] — limite infinito in un punto *(L14)* ✅ 2026-11-16
-- [x] [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]] — destro/sinistro, asintoto verticale *(L14)* ✅ 2026-11-16
-- [x] [[92_Limite_Finito_in_un_Punto_Finito]] — limite finito in un punto *(L14)* ✅ 2026-11-16
-- [x] [[99_Proprieta_Valida_Definitivamente]] — "definitivamente" per funzioni *(L14)* ✅ 2026-11-16
+- [ ] [[82_Intorni_di_un_Punto_e_di_Infinito]] — intorni *(L13)*
+- [ ] [[83_Punti_di_Accumulazione]] — punti di accumulazione *(L13)*
+- [ ] [[84_Definizione_Successionale_di_Limite]] — def. successionale *(L13)*
+- [ ] [[85_Teorema_di_Unicita_del_Limite]] — unicità *(L13)*
+- [ ] [[86_Definizione_Topologica_di_Limite]] — def. topologica *(L13)*
+- [ ] [[87_Definizioni_Metriche_di_Limite_all_Infinito]] — def. metriche *(L13)*
+- [ ] [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]] — asintoto orizzontale *(L13)*
+- [ ] [[89_Asintoto_Obliquo]] — asintoto obliquo *(L13)*
+- [ ] [[90_Limite_Infinito_in_un_Punto_Finito]] — limite infinito in un punto *(L14)*
+- [ ] [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]] — destro/sinistro, asintoto verticale *(L14)*
+- [ ] [[92_Limite_Finito_in_un_Punto_Finito]] — limite finito in un punto *(L14)*
+- [ ] [[99_Proprieta_Valida_Definitivamente]] — "definitivamente" per funzioni *(L14)*
 
 ### 9.2 · Teoremi sui limiti
 
@@ -392,10 +392,10 @@ flowchart TD
 > - **Permanenza del segno**, **confronto** (carabinieri), **algebra** dei limiti e forme indeterminate.
 > - **Cambio di variabile** nel limite.
 
-- [x] [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]] — confronto *(L14)* ✅ 2026-11-16
-- [x] [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]] — permanenza del segno *(L14)* ✅ 2026-11-16
-- [x] [[102_Algebra_dei_Limiti_di_Funzioni]] — algebra dei limiti *(L14)* ✅ 2026-11-16
-- [x] [[104_Cambio_di_Variabile_nei_Limiti]] — cambio di variabile *(L15)* ✅ 2026-11-27
+- [ ] [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]] — confronto *(L14)*
+- [ ] [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]] — permanenza del segno *(L14)*
+- [ ] [[102_Algebra_dei_Limiti_di_Funzioni]] — algebra dei limiti *(L14)*
+- [ ] [[104_Cambio_di_Variabile_nei_Limiti]] — cambio di variabile *(L15)*
 
 ### 9.3 · Asintotici, limiti notevoli e grafici
 
@@ -410,14 +410,14 @@ flowchart TD
 > [!question] Checkpoint
 > Sai calcolare $\lim_{x\to0}\frac{\sin x-x\cos x}{x^3}$ ragionando con asintotici e $o$-piccolo?
 
-- [x] [[106_Asintotico_e_o_piccolo_per_Funzioni]] — $\sim$ e $o$ per funzioni *(L15)* ✅ 2026-11-27
-- [x] [[107_Proprieta_degli_Asintotici_per_Funzioni]] — proprietà *(L15)* ✅ 2026-11-27
-- [x] [[108_Limiti_Notevoli_di_Funzioni]] — limiti notevoli *(L15)* ✅ 2026-12-04
-- [x] [[109_Gerarchia_degli_Infiniti_per_Funzioni]] — gerarchia *(L15)* ✅ 2026-12-04
-- [x] [[110_Grafici_Locali_e_Grafici_Probabili]] — grafici locali *(L15)* ✅ 2026-12-04
-- [x] [[118_Dimostrazione_dei_Limiti_Notevoli]] — log, esp, potenza *(L16)* ✅ 2026-12-04
-- [x] [[119_Dimostrazione_del_Limite_Notevole_sin_x_su_x]] — $\sin x/x$ *(L17)* ✅ 2026-12-04
-- [x] [[120_Dimostrazione_del_Limite_Notevole_1_meno_cos_x_su_x_quadro]] — $(1-\cos x)/x^2$ *(L17)* ✅ 2026-12-04
+- [ ] [[106_Asintotico_e_o_piccolo_per_Funzioni]] — $\sim$ e $o$ per funzioni *(L15)*
+- [ ] [[107_Proprieta_degli_Asintotici_per_Funzioni]] — proprietà *(L15)*
+- [ ] [[108_Limiti_Notevoli_di_Funzioni]] — limiti notevoli *(L15)*
+- [ ] [[109_Gerarchia_degli_Infiniti_per_Funzioni]] — gerarchia *(L15)*
+- [ ] [[110_Grafici_Locali_e_Grafici_Probabili]] — grafici locali *(L15)*
+- [ ] [[118_Dimostrazione_dei_Limiti_Notevoli]] — log, esp, potenza *(L16)*
+- [ ] [[119_Dimostrazione_del_Limite_Notevole_sin_x_su_x]] — $\sin x/x$ *(L17)*
+- [ ] [[120_Dimostrazione_del_Limite_Notevole_1_meno_cos_x_su_x_quadro]] — $(1-\cos x)/x^2$ *(L17)*
 
 ---
 
@@ -438,16 +438,16 @@ flowchart TD
 > [!question] Checkpoint
 > Data $f$ definita a tratti con un parametro, sai trovare i valori che la rendono continua e classificare le discontinuità restanti?
 
-- [x] [[93_Continuita_in_un_Punto]] — definizione *(L14)* ✅ 2026-12-04
-- [x] [[94_Esempio_Continuita_di_e_alla_x]] — esempio *(L14)* ✅ 2026-12-04
-- [x] [[95_Funzione_di_Dirichlet]] — Dirichlet (mai continua) *(L14)* ✅ 2026-12-04
-- [x] [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita]] — eliminabile *(L14)* ✅ 2026-12-04
-- [x] [[97_Discontinuita_di_Prima_Specie_a_Salto]] — salto *(L14)* ✅ 2026-12-04
-- [x] [[98_Discontinuita_di_Seconda_Specie]] — seconda specie *(L14)* ✅ 2026-12-04
-- [x] [[103_Algebra_delle_Funzioni_Continue]] — algebra *(L15)* ✅ 2026-12-04
-- [x] [[105_Continuita_della_Funzione_Composta]] — composta *(L15)* ✅ 2026-12-04
-- [x] [[117_Continuita_delle_Funzioni_Elementari]] — elementari *(L16)* ✅ 2026-12-04
-- [x] [[116_Continuita_e_Invertibilita]] — continuità e inversa *(L16)* ✅ 2026-12-04
+- [ ] [[93_Continuita_in_un_Punto]] — definizione *(L14)*
+- [ ] [[94_Esempio_Continuita_di_e_alla_x]] — esempio *(L14)*
+- [ ] [[95_Funzione_di_Dirichlet]] — Dirichlet (mai continua) *(L14)*
+- [ ] [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita]] — eliminabile *(L14)*
+- [ ] [[97_Discontinuita_di_Prima_Specie_a_Salto]] — salto *(L14)*
+- [ ] [[98_Discontinuita_di_Seconda_Specie]] — seconda specie *(L14)*
+- [ ] [[103_Algebra_delle_Funzioni_Continue]] — algebra *(L15)*
+- [ ] [[105_Continuita_della_Funzione_Composta]] — composta *(L15)*
+- [ ] [[117_Continuita_delle_Funzioni_Elementari]] — elementari *(L16)*
+- [ ] [[116_Continuita_e_Invertibilita]] — continuità e inversa *(L16)*
 
 ---
 
@@ -471,8 +471,8 @@ flowchart TD
 - [ ] [[111_Teorema_degli_Zeri]] — zeri (D15) *(L15)*
 - [ ] [[113_Teorema_dei_Valori_Intermedi]] — valori intermedi (D16) *(L16)*
 - [ ] [[112_Teorema_di_Weierstrass]] — Weierstrass (D17) *(L15, L16)*
-- [x] [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]] — immagine $[\min,\max]$ *(L16)* ✅ 2026-12-04
-- [x] [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]] — limiti di monotone *(L16)* ✅ 2026-12-04
+- [ ] [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]] — immagine $[\min,\max]$ *(L16)*
+- [ ] [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]] — limiti di monotone *(L16)*
 
 ---
 
@@ -494,21 +494,21 @@ flowchart TD
 > [!question] Checkpoint
 > Sai derivare $e^{\sin(x^2)}$ e dire in quali punti $\sqrt[3]{x}$ o $|x^2-1|$ non sono derivabili, classificandoli?
 
-- [x] [[121_Problemi_Motivanti_delle_Derivate]] — tangente e velocità *(L17)* ✅ 2026-12-04
-- [x] [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]] — definizione *(L17)* ✅ 2026-12-04
-- [x] [[123_Esempi_di_Derivata_e_Retta_Tangente]] — esempi *(L17)* ✅ 2026-12-04
-- [x] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)* ✅ 2026-12-04
-- [x] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)* ✅ 2026-12-04
-- [x] [[126_Interpretazione_della_Derivata_nelle_Applicazioni]] — interpretazioni *(L17)* ✅ 2026-12-04
-- [x] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)* ✅ 2026-12-05
-- [x] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)* ✅ 2026-12-04
-- [x] [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] — angoli, cuspidi, flessi *(L17)* ✅ 2026-12-04
-- [x] [[128_Derivate_delle_Funzioni_Elementari]] — derivate elementari *(L17)* ✅ 2026-12-04
-- [x] [[131_Algebra_delle_Derivate]] — algebra *(L17)* ✅ 2026-12-04
-- [x] [[132_Regola_della_Catena]] — catena *(L17)* ✅ 2026-12-04
-- [x] [[133_Derivate_con_Valore_Assoluto_e_Segno]] — derivate con modulo e sgn *(L18)* ✅ 2026-12-04
-- [x] [[134_Teorema_della_Derivata_della_Funzione_Inversa]] — derivata dell'inversa *(L18)* ✅ 2026-12-04
-- [x] [[135_Derivate_di_arctan_log_arcsin]] — arctan, log, arcsin *(L18)* ✅ 2026-12-05
+- [ ] [[121_Problemi_Motivanti_delle_Derivate]] — tangente e velocità *(L17)*
+- [ ] [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]] — definizione *(L17)*
+- [ ] [[123_Esempi_di_Derivata_e_Retta_Tangente]] — esempi *(L17)*
+- [ ] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)*
+- [ ] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)*
+- [ ] [[126_Interpretazione_della_Derivata_nelle_Applicazioni]] — interpretazioni *(L17)*
+- [ ] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)*
+- [ ] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)*
+- [ ] [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] — angoli, cuspidi, flessi *(L17)*
+- [ ] [[128_Derivate_delle_Funzioni_Elementari]] — derivate elementari *(L17)*
+- [ ] [[131_Algebra_delle_Derivate]] — algebra *(L17)*
+- [ ] [[132_Regola_della_Catena]] — catena *(L17)*
+- [ ] [[133_Derivate_con_Valore_Assoluto_e_Segno]] — derivate con modulo e sgn *(L18)*
+- [ ] [[134_Teorema_della_Derivata_della_Funzione_Inversa]] — derivata dell'inversa *(L18)*
+- [ ] [[135_Derivate_di_arctan_log_arcsin]] — arctan, log, arcsin *(L18)*
 
 ---
 
@@ -530,7 +530,7 @@ flowchart TD
 
 > [!info] Nota
 > Lezioni 18 (13-11-2026) e 19 (18-11-2026) integrate. La dimostrazione del test di monotonia è stata data a L19; resta senza dimostrazione la derivata della funzione inversa. Ancora da fare: derivabilità di funzioni definite a tratti.
-- [x] [[136_Massimi_e_Minimi_Locali_e_Globali]] — estremi locali/globali *(L18)* ✅ 2026-12-05
+- [ ] [[136_Massimi_e_Minimi_Locali_e_Globali]] — estremi locali/globali *(L18)*
 - [ ] [[137_Teorema_di_Fermat]] — Fermat (D20) *(L18)*
 - [ ] [[138_Punti_Stazionari_e_Punti_Critici]] — punti stazionari *(L18)*
 - [ ] [[141_Teorema_di_Rolle]] — Rolle (D21) *(L18)*
@@ -681,7 +681,7 @@ flowchart TD
 - [ ] **D15** Teorema di esistenza degli zeri → [[111_Teorema_degli_Zeri]]
 - [ ] **D16** Teorema dei valori intermedi → [[113_Teorema_dei_Valori_Intermedi]]
 - [ ] **D17** Teorema di Weierstrass → [[112_Teorema_di_Weierstrass]]
-- [x] **D18** Derivabilità ⇒ continuità → [[129_Derivabilita_e_Continuita]] ✅ 2026-12-04
+- [ ] **D18** Derivabilità ⇒ continuità → [[129_Derivabilita_e_Continuita]]
 - [ ] **D19** Derivabilità ⇔ differenziabilità → [[127_Differenziabilita_e_Approssimazione_Lineare]]
 - [ ] **D20** Teorema di Fermat → [[137_Teorema_di_Fermat]]
 - [ ] **D21** Teorema di Rolle → [[141_Teorema_di_Rolle]]

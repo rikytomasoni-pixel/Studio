@@ -98,16 +98,16 @@ flowchart TD
 > [!question] Checkpoint
 > Sai dire se una relazione data è di equivalenza e descriverne le classi? Sai scrivere la negazione di "$f$ è iniettiva"?
 
-- [x] [[11_Prodotto_Cartesiano]] — prodotto cartesiano *(L0)*
-- [x] [[19_Prodotto_Cartesiano_di_Piu_Insiemi]] — più insiemi *(L1)*
-- [x] [[12_Relazione_Binaria]] — relazione binaria *(L0)*
-- [x] [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]] — proprietà *(L0)* ✅ 2026-11-17
-- [x] [[14_Relazione_di_Equivalenza]] — equivalenza e classi *(L0)* ✅ 2026-11-17
-- [x] [[15_Relazione_di_Ordine]] — ordine *(L1)* ✅ 2026-11-17
-- [x] [[16_Funzioni]] — funzioni *(L1)* ✅ 2026-11-17
-- [x] [[17_Excursus_Logico_Negazione_Implicazione]] — negazione di un'implicazione *(L1)* ✅ 2026-11-17
-- [x] [[18_Iniettivita_Suriettivita_Biettivita]] — iniettiva, suriettiva, biettiva *(L1)* ✅ 2026-11-17
-- [x] [[31_Il_Campo_F2]] — $\mathbb{F}_2$ *(L3)* ✅ 2026-11-17
+- [ ] [[11_Prodotto_Cartesiano]] — prodotto cartesiano *(L0)*
+- [ ] [[19_Prodotto_Cartesiano_di_Piu_Insiemi]] — più insiemi *(L1)*
+- [ ] [[12_Relazione_Binaria]] — relazione binaria *(L0)*
+- [ ] [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]] — proprietà *(L0)*
+- [ ] [[14_Relazione_di_Equivalenza]] — equivalenza e classi *(L0)*
+- [ ] [[15_Relazione_di_Ordine]] — ordine *(L1)*
+- [ ] [[16_Funzioni]] — funzioni *(L1)*
+- [ ] [[17_Excursus_Logico_Negazione_Implicazione]] — negazione di un'implicazione *(L1)*
+- [ ] [[18_Iniettivita_Suriettivita_Biettivita]] — iniettiva, suriettiva, biettiva *(L1)*
+- [ ] [[31_Il_Campo_F2]] — $\mathbb{F}_2$ *(L3)*
 
 ---
 
@@ -128,15 +128,15 @@ flowchart TD
 > [!question] Checkpoint
 > Sai calcolare angolo tra due vettori, verificare ortogonalità e area di un parallelogramma?
 
-- [x] [[20_Segmenti_Orientati_ed_Equipollenza]] — equipollenza *(L2)* ✅ 2026-11-17
-- [x] [[21_Vettori_come_Classi_di_Equivalenza]] — vettori come classi *(L2)* ✅ 2026-11-17
-- [x] [[22_Operazioni_tra_Vettori]] — operazioni *(L2)* ✅ 2026-11-17
-- [x] [[23_Sistemi_di_Riferimento_e_Coordinate]] — coordinate *(L2)* ✅ 2026-11-17
-- [x] [[24_Proprieta_delle_Operazioni_tra_Vettori]] — proprietà *(L2)* ✅ 2026-11-17
-- [x] [[25_Prodotto_Interno_e_Ortogonalita]] — prodotto interno *(L2)*
-- [x] [[26_Prodotto_Interno_in_Coordinate]] — in coordinate *(L2)*
-- [x] [[27_Prodotto_Esterno]] — prodotto esterno *(L2)*
-- [x] [[28_Determinanti_2x2_e_3x3]] — determinanti $2\times2$, $3\times3$ *(L2)* ✅ 2026-11-17
+- [ ] [[20_Segmenti_Orientati_ed_Equipollenza]] — equipollenza *(L2)*
+- [ ] [[21_Vettori_come_Classi_di_Equivalenza]] — vettori come classi *(L2)*
+- [ ] [[22_Operazioni_tra_Vettori]] — operazioni *(L2)*
+- [ ] [[23_Sistemi_di_Riferimento_e_Coordinate]] — coordinate *(L2)*
+- [ ] [[24_Proprieta_delle_Operazioni_tra_Vettori]] — proprietà *(L2)*
+- [ ] [[25_Prodotto_Interno_e_Ortogonalita]] — prodotto interno *(L2)*
+- [ ] [[26_Prodotto_Interno_in_Coordinate]] — in coordinate *(L2)*
+- [ ] [[27_Prodotto_Esterno]] — prodotto esterno *(L2)*
+- [ ] [[28_Determinanti_2x2_e_3x3]] — determinanti $2\times2$, $3\times3$ *(L2)*
 
 ---
 
@@ -158,19 +158,19 @@ flowchart TD
 > [!question] Checkpoint
 > Sai moltiplicare due matrici a mano e spiegare perché $AB\ne BA$ in generale?
 
-- [x] [[30_Matrici_come_Rappresentazione_di_Funzioni]] — matrici e funzioni *(L3)* ✅ 2026-11-17
-- [x] [[32_Definizione_di_Matrice]] — definizione *(L3)* ✅ 2026-11-17
-- [x] [[33_Matrici_Casi_Speciali]] — casi speciali *(L3)* ✅ 2026-11-17
-- [x] [[34_Confronto_e_Uguaglianza_tra_Matrici]] — uguaglianza *(L3)* ✅ 2026-11-17
-- [x] [[35_Somma_tra_Matrici]] — somma *(L3)* ✅ 2026-11-17
-- [x] [[40_Opposto_di_una_Matrice]] — opposta *(L4)* ✅ 2026-11-17
-- [x] [[36_Prodotto_di_una_Matrice_per_uno_Scalare]] — per uno scalare *(L3)* ✅ 2026-11-17
-- [x] [[37_Efficienza_Computazionale]] — efficienza *(L3)* ✅ 2026-11-17
-- [x] [[41_Prodotto_Matriciale_Righe_per_Colonne]] — prodotto righe per colonne *(L4)* ✅ 2026-11-17
-- [x] [[42_Prodotto_e_Composizione_di_Funzioni]] — prodotto e composizione *(L4)* ✅ 2026-11-17
-- [x] [[44_Proprieta_del_Prodotto_Matriciale]] — proprietà *(L4)* ✅ 2026-11-17
-- [x] [[45_Matrice_Identita_e_Matrici_Diagonali]] — identità e diagonali *(L4)* ✅ 2026-11-17
-- [x] [[43_PageRank_e_Matrice_di_Google]] — applicazione: PageRank *(L4)* ✅ 2026-11-17
+- [ ] [[30_Matrici_come_Rappresentazione_di_Funzioni]] — matrici e funzioni *(L3)*
+- [ ] [[32_Definizione_di_Matrice]] — definizione *(L3)*
+- [ ] [[33_Matrici_Casi_Speciali]] — casi speciali *(L3)*
+- [ ] [[34_Confronto_e_Uguaglianza_tra_Matrici]] — uguaglianza *(L3)*
+- [ ] [[35_Somma_tra_Matrici]] — somma *(L3)*
+- [ ] [[40_Opposto_di_una_Matrice]] — opposta *(L4)*
+- [ ] [[36_Prodotto_di_una_Matrice_per_uno_Scalare]] — per uno scalare *(L3)*
+- [ ] [[37_Efficienza_Computazionale]] — efficienza *(L3)*
+- [ ] [[41_Prodotto_Matriciale_Righe_per_Colonne]] — prodotto righe per colonne *(L4)*
+- [ ] [[42_Prodotto_e_Composizione_di_Funzioni]] — prodotto e composizione *(L4)*
+- [ ] [[44_Proprieta_del_Prodotto_Matriciale]] — proprietà *(L4)*
+- [ ] [[45_Matrice_Identita_e_Matrici_Diagonali]] — identità e diagonali *(L4)*
+- [ ] [[43_PageRank_e_Matrice_di_Google]] — applicazione: PageRank *(L4)*
 
 ---
 
@@ -189,10 +189,10 @@ flowchart TD
 > [!question] Checkpoint
 > Se $AB=I$, perché anche $BA=I$? E perché $(AB)^{-1}=B^{-1}A^{-1}$?
 
-- [x] [[60_Matrice_Invertibile]] — definizione *(L6)* ✅ 2026-11-17
-- [x] [[61_Unicita_e_Bilateralita_dell_Inversa]] — unicità *(L6)* ✅ 2026-11-17
-- [x] [[62_Non_Commutativita_del_Prodotto_Matriciale]] — non commutatività *(L6)* ✅ 2026-11-17
-- [x] [[72_Esistenza_della_Matrice_Inversa]] — esistenza *(L7)* ✅ 2026-11-17
+- [ ] [[60_Matrice_Invertibile]] — definizione *(L6)*
+- [ ] [[61_Unicita_e_Bilateralita_dell_Inversa]] — unicità *(L6)*
+- [ ] [[62_Non_Commutativita_del_Prodotto_Matriciale]] — non commutatività *(L6)*
+- [ ] [[72_Esistenza_della_Matrice_Inversa]] — esistenza *(L7)*
 
 ---
 
@@ -212,11 +212,11 @@ flowchart TD
 > [!question] Checkpoint
 > Sai ridurre a scala una matrice $4\times5$ senza errori di segno e individuare i pivot?
 
-- [x] [[67_Operazioni_Elementari_sulle_Righe]] — operazioni elementari *(L6)* ✅ 2026-11-17
-- [x] [[68_Metodo_di_Eliminazione_di_Gauss]] — MEG *(L6)* ✅ 2026-11-17
-- [x] [[69_Pivot_e_Matrice_a_Scala]] — pivot e scala *(L6)* ✅ 2026-11-17
-- [x] [[70_Reversibilita_del_MEG]] — reversibilità *(L7)* ✅ 2026-11-17
-- [x] [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]] — MEG come prodotto *(L7)* ✅ 2026-11-17
+- [ ] [[67_Operazioni_Elementari_sulle_Righe]] — operazioni elementari *(L6)*
+- [ ] [[68_Metodo_di_Eliminazione_di_Gauss]] — MEG *(L6)*
+- [ ] [[69_Pivot_e_Matrice_a_Scala]] — pivot e scala *(L6)*
+- [ ] [[70_Reversibilita_del_MEG]] — reversibilità *(L7)*
+- [ ] [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]] — MEG come prodotto *(L7)*
 
 ---
 
@@ -236,15 +236,15 @@ flowchart TD
 > [!question] Checkpoint
 > Sai calcolare il rango di una matrice con parametro e dire per quali valori cambia?
 
-- [x] [[63_Rango_di_una_Matrice]] — rango *(L6)* ✅ 2026-11-17
-- [x] [[64_Rango_e_Matrice_di_Probabilita_Congiunta]] — applicazione probabilistica *(L6)* ✅ 2026-11-17
-- [x] [[73_MEG_e_Rango]] — MEG e rango *(L7)* ✅ 2026-11-17
+- [ ] [[63_Rango_di_una_Matrice]] — rango *(L6)*
+- [ ] [[64_Rango_e_Matrice_di_Probabilita_Congiunta]] — applicazione probabilistica *(L6)*
+- [ ] [[73_MEG_e_Rango]] — MEG e rango *(L7)*
 - [ ] [[130_Riepilogo_sulle_Definizioni_di_Rango]] — riepilogo *(L16)*
 - [ ] [[131_Spazio_delle_Righe_e_delle_Colonne]] — spazio righe/colonne *(L16)*
-- [x] [[108_Esercizio_EE1_Somma_di_Matrici_di_Rango_1]] — *(esercizio)* EE1 ✅ 2026-11-17
-- [x] [[109_EE1_Riduzione_a_Scala_di_A]] — *(esercizio)* ✅ 2026-11-17
-- [x] [[110_EE1_Fattorizzazione_con_Matrici_Elementari]] — *(esercizio)* $A=PLU$ ✅ 2026-11-17
-- [x] [[111_EE1_Somma_di_Tre_Matrici_di_Rango_1]] — *(esercizio)* ✅ 2026-11-17
+- [ ] [[108_Esercizio_EE1_Somma_di_Matrici_di_Rango_1]] — *(esercizio)* EE1
+- [ ] [[109_EE1_Riduzione_a_Scala_di_A]] — *(esercizio)*
+- [ ] [[110_EE1_Fattorizzazione_con_Matrici_Elementari]] — *(esercizio)* $A=PLU$
+- [ ] [[111_EE1_Somma_di_Tre_Matrici_di_Rango_1]] — *(esercizio)*
 
 ---
 
@@ -265,19 +265,19 @@ flowchart TD
 > [!question] Checkpoint
 > Sai calcolare un determinante $4\times4$ con il metodo misto e dire perché scambiare due righe cambia il segno?
 
-- [x] [[65_Determinante_Sviluppo_di_Laplace]] — Laplace *(L6)*
-- [x] [[66_Matrici_Triangolari]] — triangolari *(L6)*
-- [x] [[76_Determinante_Normalizzato_e_Alternante]] — normalizzato, alternante *(L7)*
-- [x] [[77_Determinante_Multilineare]] — multilineare *(L7)*
-- [x] [[78_Determinante_e_Sostituzione]] — sostituzione *(L7)*
-- [x] [[79_Determinante_con_Righe_Uguali]] — righe uguali *(L7)*
-- [x] [[74_Teorema_di_Binet]] — Binet *(L7)*
-- [x] [[75_Calcolo_del_Determinante_con_il_MEG]] — calcolo con il MEG *(L7)*
-- [x] [[103_Esercizio_5_1_Calcolo_del_Determinante]] — *(esercizio)* Es. 5.1
-- [x] [[104_Determinante_con_il_MEG_Esempio_con_Scambio_di_Righe]] — *(esercizio)*
-- [x] [[105_Determinante_Laplace_Esempio_3x3_Riga_3]] — *(esercizio)*
-- [x] [[106_Determinante_Metodo_Misto_MEG_e_Laplace]] — *(esercizio)*
-- [x] [[107_Confronto_Metodi_Calcolo_Determinante]] — confronto *(esercizi 09-10)*
+- [ ] [[65_Determinante_Sviluppo_di_Laplace]] — Laplace *(L6)*
+- [ ] [[66_Matrici_Triangolari]] — triangolari *(L6)*
+- [ ] [[76_Determinante_Normalizzato_e_Alternante]] — normalizzato, alternante *(L7)*
+- [ ] [[77_Determinante_Multilineare]] — multilineare *(L7)*
+- [ ] [[78_Determinante_e_Sostituzione]] — sostituzione *(L7)*
+- [ ] [[79_Determinante_con_Righe_Uguali]] — righe uguali *(L7)*
+- [ ] [[74_Teorema_di_Binet]] — Binet *(L7)*
+- [ ] [[75_Calcolo_del_Determinante_con_il_MEG]] — calcolo con il MEG *(L7)*
+- [ ] [[103_Esercizio_5_1_Calcolo_del_Determinante]] — *(esercizio)* Es. 5.1
+- [ ] [[104_Determinante_con_il_MEG_Esempio_con_Scambio_di_Righe]] — *(esercizio)*
+- [ ] [[105_Determinante_Laplace_Esempio_3x3_Riga_3]] — *(esercizio)*
+- [ ] [[106_Determinante_Metodo_Misto_MEG_e_Laplace]] — *(esercizio)*
+- [ ] [[107_Confronto_Metodi_Calcolo_Determinante]] — confronto *(esercizi 09-10)*
 
 ---
 
@@ -300,15 +300,15 @@ flowchart TD
 > [!question] Checkpoint
 > Dato un sistema con parametro $k$, sai dire per quali $k$ ha 0, 1 o $\infty^m$ soluzioni e descriverle?
 
-- [x] [[80_Rappresentazioni_Matriciali_di_un_Sistema_Lineare]] — forma matriciale *(L9)*
-- [x] [[81_Risoluzione_di_un_Sistema_con_MEG_Esempio_Parametrico]] — risoluzione con il MEG *(L9)*
-- [x] [[82_Teorema_di_Rouche_Capelli]] — Rouché–Capelli *(L9)*
-- [x] [[83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli]] — esempio con $k$ *(L10)*
-- [x] [[84_Nucleo_e_Sistema_Omogeneo_Associato]] — nucleo, omogeneo *(L10)* ✅ 2026-11-23
-- [x] [[85_Teorema_di_Struttura_delle_Soluzioni]] — struttura *(L10)* ✅ 2026-11-23
-- [x] [[86_Teorema_di_Cramer]] — Cramer *(L10)* ✅ 2026-11-23
-- [x] [[87_Ricerca_della_Matrice_Inversa]] — ricerca dell'inversa *(L10)* ✅ 2026-11-23
-- [x] [[88_Teorema_sull_Invertibilita_della_Matrice]] — invertibilità *(L10)* ✅ 2026-11-23
+- [ ] [[80_Rappresentazioni_Matriciali_di_un_Sistema_Lineare]] — forma matriciale *(L9)*
+- [ ] [[81_Risoluzione_di_un_Sistema_con_MEG_Esempio_Parametrico]] — risoluzione con il MEG *(L9)*
+- [ ] [[82_Teorema_di_Rouche_Capelli]] — Rouché–Capelli *(L9)*
+- [ ] [[83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli]] — esempio con $k$ *(L10)*
+- [ ] [[84_Nucleo_e_Sistema_Omogeneo_Associato]] — nucleo, omogeneo *(L10)*
+- [ ] [[85_Teorema_di_Struttura_delle_Soluzioni]] — struttura *(L10)*
+- [ ] [[86_Teorema_di_Cramer]] — Cramer *(L10)*
+- [ ] [[87_Ricerca_della_Matrice_Inversa]] — ricerca dell'inversa *(L10)*
+- [ ] [[88_Teorema_sull_Invertibilita_della_Matrice]] — invertibilità *(L10)*
 - [ ] [[112_Esercizio_5_4_Sistemi_con_Parametro]] — *(esercizio)* Es. 5.4
 - [ ] [[113_Esercizio_5_4_i_Determinante_Sempre_Nullo]] — *(esercizio)* (i)
 - [ ] [[114_Esercizio_5_4_ii_Cramer_e_Caso_Singolare]] — *(esercizio)* (ii)
@@ -328,8 +328,8 @@ flowchart TD
 > - Equazioni cartesiane e parametriche.
 > - Perché le soluzioni di un sistema **omogeneo** sono chiuse per somma e scalari.
 
-- [x] [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini]] — interpretazione geometrica *(L11)* ✅ 2026-11-23
-- [x] [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]] — chiusura *(L11)*
+- [ ] [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini]] — interpretazione geometrica *(L11)*
+- [ ] [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]] — chiusura *(L11)*
 
 ---
 
@@ -349,9 +349,9 @@ flowchart TD
 > [!question] Checkpoint
 > Sai mostrare in tre righe che un insieme dato è (o non è) un sottospazio?
 
-- [x] [[91_Spazio_Vettoriale_Definizione]] — definizione *(L11)* ✅ 2026-11-23
-- [x] [[92_Esempi_di_Spazi_Vettoriali]] — esempi *(L11)*
-- [x] [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)* ✅ 2026-12-08
+- [ ] [[91_Spazio_Vettoriale_Definizione]] — definizione *(L11)*
+- [ ] [[92_Esempi_di_Spazi_Vettoriali]] — esempi *(L11)*
+- [ ] [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)*
 - [ ] [[94_Sottospazi_Vettoriali]] — sottospazi *(L11)*
 - [ ] [[95_Combinazioni_Lineari_e_Span]] — combinazioni e span *(L13)*
 - [ ] [[96_Insieme_di_Generatori]] — generatori *(L13)*
