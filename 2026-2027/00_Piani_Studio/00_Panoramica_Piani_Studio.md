@@ -18,7 +18,7 @@ ore_pianificate: 227.5
 | Esame | Data | Ore pianificate fino all'esame | Come si distribuisce |
 |---|---|---|---|
 | [[02_Piano_Analisi_1\|Analisi 1]] — secondo parziale | 13/01 | 81,5 h | Teoria fino al 09/01, ripasso e simulazioni dal 10/01 |
-| [[03_Piano_GAL\|GAL]] — primo appello | 20/01 | 74,5 h | 25 h a dicembre (blocchi 1–13), prima lettura a gennaio, studio profondo 14–19/01 |
+| [[03_Piano_GAL\|GAL]] — primo appello | 20/01 | 75 h | 25 h a dicembre (blocchi 1–13), prima lettura a gennaio, studio profondo 14–19/01 |
 | [[04_Piano_FdI\|FdI]] — primo appello | 29/01 | 71,5 h | Blocchi 1–5 già fatti: piccole dosi fino al 20/01, poi 7 h al giorno dal 21/01 |
 
 > [!note] Perché questo ordine
@@ -59,7 +59,7 @@ ore_pianificate: 227.5
 | 07/01 | Gio | 9 h | 6 h | 4 h | 1,5 h | 0,5 h |  |
 | 08/01 | Ven | 9 h | 6 h | 4 h | 1,5 h | 0,5 h |  |
 | 09/01 | Sab | 9 h | 7 h | 4,5 h | 1,5 h | 1 h |  |
-| 10/01 | Dom | 9 h | 7 h | 5,5 h | 1 h | 0,5 h |  |
+| 10/01 | Dom | 9 h | 7,5 h | 5,5 h | 1,5 h | 0,5 h |  |
 | 11/01 | Lun | 9 h | 7 h | 6 h | 1 h | · |  |
 | 12/01 | Mar | 9 h | 5 h | 5 h | · | · |  |
 | 13/01 | Mer | 9 h | 3 h | 2 h | 1 h | · | **ESAME Analisi 1 (parziale)** |

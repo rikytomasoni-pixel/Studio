@@ -6,7 +6,7 @@ data: 2026-12-10
 materia: Geometria e Algebra Lineare
 esame: 2027-01-20
 tipo: primo appello
-ore_pianificate: 74.5
+ore_pianificate: 75
 ore_recupero: 35 h (03–07/02)
 ---
 
@@ -14,17 +14,17 @@ ore_recupero: 35 h (03–07/02)
 
 > [!info] In sintesi
 > **Prova:** primo appello del **20/01/2027**; secondo appello 08/02 (solo se serve).
-> **Tempo:** **74,5 h** pianificate dal 10/12 al 19/01. Prima del 13/01 sono 37,5 h: tutto in prima lettura; lo studio profondo viene dopo il parziale di Analisi 1 (14–19/01, 6 h al giorno).
-> **Da fare:** tutto il [[00_MOC_GAL]] è segnato come non fatto: 193 note dal blocco 1 al 17, più esercizi.
+> **Tempo:** **75 h** pianificate dal 10/12 al 19/01. Prima del 13/01 sono 38 h: tutto in prima lettura; lo studio profondo viene dopo il parziale di Analisi 1 (14–19/01, 6 h al giorno).
+> **Da fare:** tutto il [[00_MOC_GAL]] è segnato come non fatto: 202 note dal blocco 1 al 18, più esercizi (le dimostrazioni sono ora dentro le note dei teoremi).
 
 > [!warning] Da verificare
 > - Dal 03/01 i blocchi 15–17 sono in **prima lettura veloce** (circa 10 min a nota): serve per arrivare al 14/01 con tutto visto almeno una volta. Il vero studio è dal 14 al 18/01.
-> - Se le lezioni di GAL proseguono dopo la L31, le note nuove vanno aggiunte: dimmelo e le inserisco.
+> - Aggiornato con la L32 (forme quadratiche, blocco 18) il 10/12. Se le lezioni proseguono, le note nuove vanno aggiunte: dimmelo e le inserisco.
 > - Non so il formato dello scritto: ho assunto metà teoria con dimostrazioni e metà esercizi. L'esame è alle 15:00: la mattina del 20/01 è di ripasso leggero.
 
 ## Metodo
 - **Dicembre:** una prima lettura veloce dei blocchi 1–13 con esercizi piccoli sul tema (tutto il MOC è segnato non fatto).
-- **3–11 gennaio:** blocchi 14–17 in prima lettura, 1–1,5 h al giorno.
+- **3–13 gennaio:** blocchi 14–18 in prima lettura, 1–1,5 h al giorno.
 - **14–18 gennaio:** un blocco al giorno, 2–2,5 h di enunciati e dimostrazioni e 3,5–4,5 h di esercizi senza guardare le soluzioni.
 - **19/01:** simulazione completa, correzione, stop alle 18:00.
 
@@ -33,7 +33,7 @@ ore_recupero: 35 h (03–07/02)
 |---|---|---|---|
 | Fase 1 — Fondamenti, matrici, determinante, sistemi | 10/12 – 16/12 | 13 h | Blocchi 1–9, tutti segnati come non fatti: prima lettura rapida con esercizi su MEG, rango, determinante, sistemi |
 | Fase 2 — Spazi vettoriali e applicazioni lineari | 17/12 – 26/12 | 12 h | Blocchi 10–13: basi, dimensione, Grassmann, nucleo, immagine, nullità più rango |
-| Fase 3 — Prima lettura: matrice rappresentativa, autovalori, spazi euclidei | 03/01 – 13/01 | 13,5 h | Blocchi 14–17 in prima lettura mentre Analisi 1 resta la priorità |
+| Fase 3 — Prima lettura: matrice rappresentativa, autovalori, spazi euclidei | 03/01 – 13/01 | 14 h | Blocchi 14–18 in prima lettura mentre Analisi 1 resta la priorità |
 | Fase 4 — Studio approfondito, esercizi, simulazione | 14/01 – 20/01 | 38 h | Un blocco al giorno con dimostrazioni ed esercizi, simulazione completa il 19/01 |
 
 ## Programma giorno per giorno
@@ -87,14 +87,14 @@ ore_recupero: 35 h (03–07/02)
 
 ### Fase 3 — Prima lettura: matrice rappresentativa, autovalori, spazi euclidei
 
-*03/01 – 13/01 · 13,5 h pianificate · Blocchi 14–17 in prima lettura mentre Analisi 1 resta la priorità*
+*03/01 – 13/01 · 14 h pianificate · Blocchi 14–18 in prima lettura mentre Analisi 1 resta la priorità*
 
 - [ ] **Dom 03/01** · 1,5 h · Teoria 📅 2027-01-03
   - **Teoria** (1,5 h): [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma|161 Obiettivo Costruire la Matrice del]] · [[162_Matrice_Rappresentativa_Definizione_22_1|162 Matrice Rappresentativa Definizione 22 1]] · [[163_Esempio_Matrice_Rappresentativa_del_Prodotto_a_Sinistra_per_una_Matrice|163 Esempio Matrice Rappresentativa del Prodotto]] · [[165_Dipendenza_della_Matrice_Rappresentativa_dalle_Basi|165 Dipendenza della Matrice Rappresentativa dalle]] · [[166_Esempio_Simmetria_Assiale_Matrice_nella_Base_Canonica|166 Esempio Simmetria Assiale Matrice nella]] · [[167_Simmetria_Assiale_Base_Adattata_e_Matrice_Diagonale|167 Simmetria Assiale Base Adattata e]] · [[168_Matrice_del_Cambio_di_Base_Definizione_23_1|168 Matrice del Cambio di Base]] · [[169_Esempio_Cambio_di_Base_per_la_Simmetria_Assiale|169 Esempio Cambio di Base per]] · [[170_Determinante_e_Matrici_Rappresentative_della_Stessa_Applicazione_Lineare|170 Determinante e Matrici Rappresentative della]] — matrice rappresentativa e cambio di base
 - [ ] **Lun 04/01** · 1,5 h · Teoria 📅 2027-01-04
   - **Teoria** (1,5 h): [[171_Endomorfismi_e_Matrici_Rappresentative|171 Endomorfismi e Matrici Rappresentative]] · [[172_Matrici_Simili_Definizione_23_2|172 Matrici Simili Definizione 23 2]] · [[173_La_Similitudine_tra_Matrici_e_una_Relazione_di_Equivalenza|173 La Similitudine tra Matrici e]] · [[174_Matrici_Diagonalizzabili_Definizione_23_3|174 Matrici Diagonalizzabili Definizione 23 3]] · [[175_La_Diagonalizzabilita_Dipende_dal_Campo|175 La Diagonalizzabilita Dipende dal Campo]] · [[176_Obiettivo_1_Azione_di_L_sulla_Base_Diagonalizzante|176 Obiettivo 1 Azione di L]] · [[177_Definizione_25_1_Autovettore_e_Autovalore|177 Definizione 25 1 Autovettore e]] — endomorfismi, matrici simili, diagonalizzabili, autovettori
 - [ ] **Mar 05/01** · 1,5 h · Teoria 📅 2027-01-05
-  - **Teoria** (1,5 h): [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita|178 Teorema 25 2 Primo Criterio]] · [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita#Dimostrazione|179 Dimostrazione del Primo Criterio di]] · [[180_Obiettivo_Concreto_Ricerca_degli_Autovettori_e_Esempio_1|180 Obiettivo Concreto Ricerca degli Autovettori]] · [[181_Autovettori_come_Soluzioni_Non_Nulle_del_Sistema_Omogeneo_A_meno_lambda_Id|181 Autovettori come Soluzioni Non Nulle]] · [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilita|182 Esempio 1 Autovettori di Autovalore]] · [[183_Esempio_2_Rotazione_senza_Autovalori_su_Q_e_R|183 Esempio 2 Rotazione senza Autovalori]] · [[184_Esempio_2_Diagonalizzazione_della_Rotazione_su_C|184 Esempio 2 Diagonalizzazione della Rotazione]] — primo criterio di diagonalizzabilità, esempi, rotazione
+  - **Teoria** (1,5 h): [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita|178 Teorema 25 2 Primo Criterio]] · [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita#Dimostrazione|178 · dimostrazione]] · [[180_Obiettivo_Concreto_Ricerca_degli_Autovettori_e_Esempio_1|180 Obiettivo Concreto Ricerca degli Autovettori]] · [[181_Autovettori_come_Soluzioni_Non_Nulle_del_Sistema_Omogeneo_A_meno_lambda_Id|181 Autovettori come Soluzioni Non Nulle]] · [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilita|182 Esempio 1 Autovettori di Autovalore]] · [[183_Esempio_2_Rotazione_senza_Autovalori_su_Q_e_R|183 Esempio 2 Rotazione senza Autovalori]] · [[184_Esempio_2_Diagonalizzazione_della_Rotazione_su_C|184 Esempio 2 Diagonalizzazione della Rotazione]] — primo criterio di diagonalizzabilità, esempi, rotazione
 - [ ] **Mer 06/01** · 1,5 h · Teoria 📅 2027-01-06
   - **Teoria** (1,5 h): [[185_Definizione_26_1_Polinomio_Caratteristico|185 Definizione 26 1 Polinomio Caratteristico]] · [[186_Definizione_26_2_Molteplicita_Algebrica_Autospazio_Molteplicita_Geometrica|186 Definizione 26 2 Molteplicita Algebrica]] · [[187_Autospazi_di_Autovalori_Distinti_e_Somma_Diretta|187 Autospazi di Autovalori Distinti e]] · [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita|188 Teorema 26 3 Secondo Criterio]] · [[189_Autovalori_Semplici_e_Regolari|189 Autovalori Semplici e Regolari]] · [[190_Proprieta_Preservate_dalla_Similitudine|190 Proprieta Preservate dalla Similitudine]] — polinomio caratteristico, molteplicità, secondo criterio
 - [ ] **Gio 07/01** · 1,5 h · Teoria 📅 2027-01-07
@@ -103,12 +103,12 @@ ore_recupero: 35 h (03–07/02)
   - **Teoria** (1,5 h): [[199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato|199 Teorema 29 1 Teorema di]] · [[200_Esempio_sin_e_cos_Linearmente_Indipendenti_in_C0|200 Esempio sin e cos Linearmente]] · [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale|201 Definizione 29 2 Base Ortogonale]] · [[202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale|202 Teorema 29 3 Decomposizione rispetto]] · [[203_Esempio_Coefficienti_di_Fourier_in_R2_e_Esercizio_per_Casa|203 Esempio Coefficienti di Fourier in]] · [[204_Definizione_29_5_Matrice_Ortogonalmente_Diagonalizzabile|204 Definizione 29 5 Matrice Ortogonalmente]] · [[205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche|205 Matrici Ortogonalmente Diagonalizzabili sono Simmetriche]] — prima lettura: Pitagora, basi ortogonali, Fourier, ortogonalmente diagonalizzabili
 - [ ] **Sab 09/01** · 1,5 h · Teoria 📅 2027-01-09
   - **Teoria** (1,5 h): [[206_Teorema_29_6_Teorema_Spettrale|206 Teorema 29 6 Teorema Spettrale]] · [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali|207 Autovettori di Autovalori Distinti di]] · [[208_Obiettivo_Algoritmo_di_Gram_Schmidt|208 Obiettivo Algoritmo di Gram Schmidt]] · [[209_Definizione_31_1_Complemento_Ortogonale|209 Definizione 31 1 Complemento Ortogonale]] · [[210_Complemento_Ortogonale_di_uno_Span_ed_Esempio|210 Complemento Ortogonale di uno Span]] · [[211_Complemento_Ortogonale_e_Somma_Diretta|211 Complemento Ortogonale e Somma Diretta]] — prima lettura: teorema spettrale, complemento ortogonale
-- [ ] **Dom 10/01** · 1 h · Teoria 📅 2027-01-10
-  - **Teoria** (1 h): [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale|212 Teorema 31 2 Teorema della]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH1 (esistenza e unicita)|213 Dimostrazione Esistenza e Unicita della]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH2 (minima distanza)|214 Dimostrazione della Proprieta di Minima]] · [[215_Conseguenze_del_Teorema_della_Proiezione_Ortogonale|215 Conseguenze del Teorema della Proiezione]] — prima lettura: teorema della proiezione ortogonale
+- [ ] **Dom 10/01** · 1,5 h · Teoria 📅 2027-01-10
+  - **Teoria** (1,5 h): [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale|212 Teorema 31 2 Teorema della]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH1 (esistenza e unicita)|212 · dimostrazione di TH1 (esistenza e unicita)]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH2 (minima distanza)|212 · dimostrazione di TH2 (minima distanza)]] · [[215_Conseguenze_del_Teorema_della_Proiezione_Ortogonale|215 Conseguenze del Teorema della Proiezione]] · [[222_Esempio_Matrice_della_Proiezione_Ortogonale_ed_Esercizio_per_Casa|222 Esempio matrice della proiezione]] · [[223_Prodotto_Scalare_Non_Standard_su_R_n|223 Prodotto scalare non standard]] · [[224_Condizioni_su_A_per_un_Prodotto_Scalare_Bilinearita_Simmetria_Positivita|224 Condizioni su A]] · [[225_Definizione_32_1_Forma_Quadratica|225 Forma quadratica]] · [[226_Definizione_32_2_Forme_Quadratiche_Definite_Positive_e_Negative|226 Definite positive e negative]] — prima lettura: teorema della proiezione ortogonale e inizio delle forme quadratiche (L32)
 - [ ] **Lun 11/01** · 1 h · Teoria 📅 2027-01-11
   - **Teoria** (1 h): [[216_Algoritmo_di_Gram_Schmidt|216 Algoritmo di Gram Schmidt]] · [[217_Proiezione_Ortogonale_come_Endomorfismo|217 Proiezione Ortogonale come Endomorfismo]] · [[218_Nucleo_e_Immagine_della_Proiezione_Ortogonale|218 Nucleo e Immagine della Proiezione]] · [[219_Autovalori_e_Autovettori_della_Proiezione_Ortogonale|219 Autovalori e Autovettori della Proiezione]] · [[220_La_Proiezione_Ortogonale_e_Ortogonalmente_Diagonalizzabile|220 La Proiezione Ortogonale e Ortogonalmente]] · [[221_Matrici_Rappresentative_della_Proiezione_Ortogonale|221 Matrici Rappresentative della Proiezione Ortogonale]] — prima lettura: Gram–Schmidt e proiezione come endomorfismo
-- [ ] **Mer 13/01** · 1 h · Esercizi 📅 2027-01-13
-  - **Esercizi** (1 h): Sera 20:30–21:30, dopo l'esame di Analisi 1: sistemi lineari e rango (esercizi base), poi stop.
+- [ ] **Mer 13/01** · 1 h · Teoria 📅 2027-01-13
+  - **Teoria** (1 h): Sera 20:30–21:30, dopo l'esame di Analisi 1: [[227_Definizione_32_2_Forme_Quadratiche_Semidefinite_e_Indefinite|227 Semidefinite e indefinite]] · [[228_Forma_Quadratica_in_Base_di_Autovettori|228 Base di autovettori]] · [[229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi|229 Stima con autovalori estremi]] · [[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori|230 Classificazione]] · [[231_Definizione_32_3_Segnatura|231 Segnatura]] · [[232_Tabella_di_Classificazione_delle_Forme_Quadratiche|232 Tabella]] — prima lettura, poi stop.
 
 ### Fase 4 — Studio approfondito, esercizi, simulazione
 
@@ -127,8 +127,8 @@ ore_recupero: 35 h (03–07/02)
   - **Teoria** (2 h): Matrice rappresentativa, cambio di base, similitudine ([[162_Matrice_Rappresentativa_Definizione_22_1|162 Matrice Rappresentativa Definizione 22 1]] · [[168_Matrice_del_Cambio_di_Base_Definizione_23_1|168 Matrice del Cambio di Base]] · [[170_Determinante_e_Matrici_Rappresentative_della_Stessa_Applicazione_Lineare|170 Determinante e Matrici Rappresentative della]] · [[172_Matrici_Simili_Definizione_23_2|172 Matrici Simili Definizione 23 2]])
   - **Esercizi** (4 h): matrice rappresentativa rispetto a basi assegnate, cambio di base, $A=PBP^{-1}$
 - [ ] **Lun 18/01** · 6 h · Teoria, Esercizi 📅 2027-01-18
-  - **Teoria** (2 h): Autovalori e diagonalizzabilità, teorema spettrale, proiezioni: enunciati e dimostrazioni ([[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita|178 Teorema 25 2 Primo Criterio]] · [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita#Dimostrazione|179 Dimostrazione del Primo Criterio di]] · [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita|188 Teorema 26 3 Secondo Criterio]] · [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz|195 Teorema 28 3 Disuguaglianza di]] · [[206_Teorema_29_6_Teorema_Spettrale|206 Teorema 29 6 Teorema Spettrale]] · [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali|207 Autovettori di Autovalori Distinti di]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH1 (esistenza e unicita)|213 Dimostrazione Esistenza e Unicita della]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH2 (minima distanza)|214 Dimostrazione della Proprieta di Minima]])
-  - **Esercizi** (4 h): diagonalizzazione completa (autovalori, autospazi, $P$ e $D$), Gram–Schmidt, proiezione ortogonale, teorema spettrale
+  - **Teoria** (2 h): Autovalori e diagonalizzabilità, teorema spettrale, proiezioni: enunciati e dimostrazioni ([[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita|178 Teorema 25 2 Primo Criterio]] · [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita#Dimostrazione|178 · dimostrazione]] · [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita|188 Teorema 26 3 Secondo Criterio]] · [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz|195 Teorema 28 3 Disuguaglianza di]] · [[206_Teorema_29_6_Teorema_Spettrale|206 Teorema 29 6 Teorema Spettrale]] · [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali|207 Autovettori di Autovalori Distinti di]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH1 (esistenza e unicita)|212 · dimostrazione di TH1 (esistenza e unicita)]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH2 (minima distanza)|212 · dimostrazione di TH2 (minima distanza)]])
+  - **Esercizi** (4 h): diagonalizzazione completa (autovalori, autospazi, $P$ e $D$), Gram–Schmidt, proiezione ortogonale, teorema spettrale, classificazione delle forme quadratiche ([[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori|230]])
 - [ ] **Mar 19/01** · 6 h · Simulazione, Correzione, Ripasso, Esercizi 📅 2027-01-19
   - **Simulazione** (2,5 h): Scritto completo cronometrato, in stile compito
   - **Correzione** (1 h): correggi la simulazione e annota gli errori ricorrenti

@@ -1,6 +1,6 @@
 # Geometria e Algebra Lineare (GAL) - indice del corso per lezione
 
-Ogni file contiene le note di una lezione (appunti trascritti dalle slide), con formule in LaTeX. Le lezioni 5, 8, 12, 14, 18, 21, 24, 27 non esistono nel corso/vault.
+Ogni file contiene le note di una lezione (appunti trascritti dalle slide), con formule in LaTeX. Le dimostrazioni sono nella stessa sezione del teorema. Le lezioni 5, 8, 12, 14, 18, 21, 24, 27 e 30 non esistono nel corso/vault. Revisione completa sui PDF: 2026-12-10.
 
 ## Lezione 0 (2026-09-16) - file GAL_L00_2026-09-16.md
 Argomenti: Introduzione al corso; prodotto cartesiano; relazione binaria; relazione di equivalenza.
@@ -8,6 +8,7 @@ Argomenti: Introduzione al corso; prodotto cartesiano; relazione binaria; relazi
 - Relazione binaria
 - Proprietà riflessiva, simmetrica e transitiva
 - Relazione di equivalenza
+- Organizzazione del corso
 
 ## Lezione 1 (2026-09-17) - file GAL_L01_2026-09-17.md
 Argomenti: Relazioni d'ordine; funzioni; iniettività e suriettività; prodotto cartesiano di più insiemi.
@@ -17,7 +18,7 @@ Argomenti: Relazioni d'ordine; funzioni; iniettività e suriettività; prodotto 
 - Iniettività, suriettività e biettività
 - Prodotto cartesiano di più insiemi
 
-## Lezione 2 (2026-09-17) - file GAL_L02_2026-09-17.md
+## Lezione 2 (2026-09-18) - file GAL_L02_2026-09-18.md
 Argomenti: Vettori geometrici (appunti OneNote «Vettori»): equipollenza, operazioni, coordinate, prodotto interno ed esterno, determinanti.
 - Segmenti orientati ed equipollenza
 - Vettori come classi di equivalenza
@@ -203,7 +204,6 @@ Argomenti: autovettore e autovalore; primo criterio di diagonalizzabilità; rice
 - Obiettivo 1: come agisce $L$ sugli elementi di una base che diagonalizza
 - Definizione 25.1: autovettore e autovalore
 - Teorema 25.2: primo criterio di diagonalizzabilità
-- Dimostrazione del primo criterio di diagonalizzabilità
 - Obiettivo concreto: cercare gli autovettori. Esempio 1: matrice di $L(p)=tp''-p'$
 - Autovettori come soluzioni non nulle di $(A-\lambda\,\mathrm{Id})\underline x=\underline 0$
 - Esempio 1: gli autovettori di autovalore $0$ e la non diagonalizzabilità
@@ -243,8 +243,35 @@ Argomenti: teorema di Pitagora generalizzato; basi ortogonali/ortonormali; decom
 - Autovettori di autovalori distinti di matrici simmetriche sono ortogonali
 - Obiettivo: l'algoritmo di Gram-Schmidt (anticipazione)
 
+## Lezione 31 (2026-12-09) - file GAL_L31_2026-12-09.md
+Argomenti: complemento ortogonale; teorema della proiezione ortogonale (esistenza, unicità, minima distanza) e conseguenze; algoritmo di Gram-Schmidt; proprietà dell'endomorfismo della proiezione ortogonale (nucleo, immagine, autovalori, diagonalizzabilità ortogonale, matrici rappresentative).
+- Definizione 31.1: complemento ortogonale
+- Complemento ortogonale di uno span ed esempio
+- Perché "complemento" ortogonale: $H\cap H^\perp=\{\underline 0\}$
+- Teorema 31.2: teorema della proiezione ortogonale
+- Conseguenze del teorema della proiezione ortogonale
+- Algoritmo di Gram-Schmidt
+- Proprietà della proiezione ortogonale come endomorfismo
+- Nucleo e immagine della proiezione ortogonale
+- Autovalori e autovettori della proiezione ortogonale
+- La proiezione ortogonale è ortogonalmente diagonalizzabile
+- Matrici rappresentative della proiezione ortogonale
+
+## Lezione 32 (2026-12-10) - file GAL_L32_2026-12-10.md
+Argomenti: matrice della proiezione ortogonale (esempio); prodotto scalare non standard; forme quadratiche; segnatura; classificazione delle forme quadratiche.
+- Esempio: matrice rappresentativa della proiezione ortogonale
+- Prodotto scalare non standard su $\mathbb{R}^n$
+- Condizioni su $A$ perché $\langle\cdot,\cdot\rangle_A$ sia un prodotto scalare
+- Definizione 32.1: forma quadratica
+- Definizione 32.2 (parte 1): forme definite positive e negative
+- Definizione 32.2 (parte 2): semidefinite e indefinite
+- La forma quadratica in base di autovettori
+- Disuguaglianza $\lambda_{\min}\|\underline x\|^2\le q_A(\underline x)\le\lambda_{\max}\|\underline x\|^2$
+- Classificazione delle forme quadratiche tramite gli autovalori
+- Definizione 32.3: segnatura
+- Tabella di classificazione delle forme quadratiche
+
 ## Extra - file GAL_Extra_Esercizi_e_Organizzazione.md
-- Organizzazione del corso
 - Esercizio 5.4: sistemi con parametro
 - Esercizio 5.4 (i): determinante sempre nullo
 - Esercizio 5.4 (ii): Cramer e caso singolare

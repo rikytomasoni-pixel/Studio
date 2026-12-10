@@ -1,6 +1,6 @@
 # Analisi 1 (AM1) - indice del corso per lezione
 
-Ogni file contiene le note di una lezione (appunti trascritti dal quaderno), con formule in LaTeX.
+Ogni file contiene le note di una lezione (appunti trascritti dal quaderno), con formule in LaTeX. Le dimostrazioni sono nella stessa sezione del teorema. Revisione completa sui PDF: 2026-12-10.
 
 ## Lezione 1 (2026-09-14) - file AM1_L01_2026-09-14.md
 - Insiemi Numerici
@@ -93,7 +93,6 @@ Ogni file contiene le note di una lezione (appunti trascritti dal quaderno), con
 - Formula di Stirling
 
 ## Lezione 12 (2026-10-21) - file AM1_L12_2026-10-21.md
-- Dimostrazione del criterio del rapporto per serie
 - Esempio: la serie $\sum \frac{a^n}{n^n}$
 - Esempio: la serie $\sum n^a b^n$
 - Esempio: la serie $\sum a^n(\log n)^b$
@@ -150,11 +149,8 @@ Ogni file contiene le note di una lezione (appunti trascritti dal quaderno), con
 - Teorema sui limiti di funzioni monotone su un intervallo
 - Continuità e invertibilità
 - Continuità delle funzioni elementari
-- Dimostrazione dei limiti notevoli (logaritmo, esponenziale, potenza)
 
 ## Lezione 17 (2026-11-11) - file AM1_L17_2026-11-11.md
-- Dimostrazione di $\displaystyle\lim_{x\to0}\frac{\sin x}{x}=1$
-- Dimostrazione di $\displaystyle\lim_{x\to0}\frac{1-\cos x}{x^2}=\frac12$
 - Problemi che motivano la derivata
 - Rapporto incrementale e derivata in un punto
 - Esempi di derivata e retta tangente
@@ -182,7 +178,6 @@ Ogni file contiene le note di una lezione (appunti trascritti dal quaderno), con
 - Caratterizzazione delle funzioni costanti su un intervallo
 
 ## Lezione 19 (2026-11-18) - file AM1_L19_2026-11-18.md
-- Dimostrazione del test di monotonia
 - Test di monotonia: controesempi e osservazioni
 - Test di monotonia e ricerca degli estremi locali
 - Monotonia di una successione tramite una funzione derivabile
@@ -190,10 +185,8 @@ Ogni file contiene le note di una lezione (appunti trascritti dal quaderno), con
 - Teorema di de l'Hôpital
 - Controesempio a de l'Hôpital: il limite delle derivate non esiste
 - Esempi di applicazione di de l'Hôpital
-- Dimostrazione della gerarchia degli infiniti per funzioni (con de l'Hôpital)
 - Teorema di prolungamento della derivata prima
 - Osservazioni sul prolungamento della derivata
-- Dimostrazione del teorema di prolungamento della derivata prima
 - Discontinuità della funzione derivata
 - Funzioni concave e convesse
 
@@ -212,7 +205,6 @@ Ogni file contiene le note di una lezione (appunti trascritti dal quaderno), con
 
 ## Lezione 21 (2026-11-25) - file AM1_L21_2026-11-25.md
 - Derivata del polinomio di Taylor
-- Dimostrazione del teorema di Taylor con resto di Peano (D24)
 - Corollario: classificazione con le derivate successive
 - Sviluppi di Maclaurin di $e^x$, $\sin x$, $\cos x$
 - Unicità del polinomio e controesempio senza derivate successive
@@ -229,7 +221,6 @@ Ogni file contiene le note di una lezione (appunti trascritti dal quaderno), con
 
 ## Lezione 22 (2026-11-27) - file AM1_L22_2026-11-27.md
 - Caratterizzazione delle primitive su un intervallo
-- Dimostrazione: struttura dell'insieme delle primitive (D25)
 - Primitive delle funzioni elementari
 - Integrale indefinito
 - Linearità dell'integrale indefinito
@@ -261,3 +252,15 @@ Ogni file contiene le note di una lezione (appunti trascritti dal quaderno), con
 - Integrale improprio in $(a,b]$
 - Esempio: $\int_0^{\infty}\sin x\,dx$ non esiste
 - Integrale improprio di $\frac1{x^\alpha}$ in $(0,1]$
+
+## Lezione 24 (2026-12-04) - file AM1_L24_2026-12-04.md
+- Integrale improprio in $(a,b)$ (doppio limite)
+- Divergenza e non esistenza dell'integrale improprio in $(a,b)$
+- Esempi di integrali impropri su $\mathbb{R}$
+- Integrali impropri con più punti singolari
+- Esempi con singolarità interna: $x^{-2/3}$ e $\frac1x$ su $[-1,1]$
+- Integrale improprio di $\frac1{x^\alpha}$ in $[1,\infty)$
+- Proprietà degli integrali impropri
+- Integrale improprio di una funzione positiva: il limite esiste sempre
+- Teorema del confronto per integrali impropri (D28)
+- Integrali impropri di riferimento
