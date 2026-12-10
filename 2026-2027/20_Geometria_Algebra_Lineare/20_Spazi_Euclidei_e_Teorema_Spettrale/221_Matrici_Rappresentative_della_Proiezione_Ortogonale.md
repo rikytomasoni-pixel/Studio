@@ -26,14 +26,14 @@ la matrice rappresentativa è diagonale:
 $$M_{\mathcal{B}}^{\mathcal{B}}(P_H)=\begin{bmatrix}1&&&&&\\&\ddots&&&0&\\&&1&&&\\&&&0&&\\&0&&&\ddots&\\&&&&&0\end{bmatrix}$$
 con $h$ uni (le colonne sono $P_H(\underline b_1),\dots,P_H(\underline b_h),P_H(\underline b_{h+1}),\dots,P_H(\underline b_n)$) seguiti da $n-h$ zeri.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 244 (a destra): la matrice $n\times n$ annotata con le colonne $P_H(\underline b_1)\dots P_H(\underline b_h)\,P_H(\underline b_{h+1})\dots P_H(\underline b_n)$ in alto (azzurro) e le righe $\underline b_1,\dots,\underline b_h,\underline b_{h+1},\dots,\underline b_n$ a destra (verde), con una linea tratteggiata che separa il blocco identità $h\times h$ dal blocco di zeri. Inserire il disegno (o uno screenshot) qui.
+![[Pasted image 20261210143352.png]]
 
 ## Note collegate
 - [[220_La_Proiezione_Ortogonale_e_Ortogonalmente_Diagonalizzabile]]
 - [[205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche]]
 - [[219_Autovalori_e_Autovettori_della_Proiezione_Ortogonale]]
 - [[165_Dipendenza_della_Matrice_Rappresentativa_dalle_Basi]]
+- [[222_Esempio_Matrice_della_Proiezione_Ortogonale_ed_Esercizio_per_Casa]]
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei/proiezione-ortogonale

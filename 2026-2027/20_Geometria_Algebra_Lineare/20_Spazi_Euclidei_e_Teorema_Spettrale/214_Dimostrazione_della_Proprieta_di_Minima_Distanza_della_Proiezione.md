@@ -9,8 +9,7 @@ fonte: "GAL 2026-2027 - 20261209 - LEZIONE 31.pdf (slide 241)"
 
 Enunciato: [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale]].
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 241 (in alto): piano azzurro $H$ con un vettore $\underline v$ (rosso) e i vettori $\underline v-\underline v_H$ (rosso), $\underline v-\underline w$ (tratto nero spesso), $\underline v_H$ (viola), $\underline w$ (azzurro, in $H$) e $\underline v_H-\underline w$ (azzurro): il triangolo rettangolo con vertici $\underline v$, $\underline v_H$, $\underline w$. Inserire il disegno qui.
+![[Pasted image 20261210142639.png]]
 
 ## Dimostrazione
 Sia $\underline w\in H$. Scrivo

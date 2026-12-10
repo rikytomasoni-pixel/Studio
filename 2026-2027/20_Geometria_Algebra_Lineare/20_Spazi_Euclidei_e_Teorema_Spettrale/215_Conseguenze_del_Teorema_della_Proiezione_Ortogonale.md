@@ -20,8 +20,7 @@ $$\boxed{\dim(H^\perp)=\dim(V)-\dim(H)}$$
 ## Commenti
 - $(H^\perp)^\perp=H$.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 241 (in basso a destra, "idea in $\mathbb{R}^2$"): due rette ortogonali passanti per l'origine: una verde ($H^\perp$) e una azzurra ($H=(H^\perp)^\perp$), con un punto nero nell'origine. Inserire il disegno qui.
+![[Pasted image 20261210142830.png]]
 
 > [!note] Osservazione (non presente negli appunti)
 > Sulla slide $(H^\perp)^\perp=H$ è solo enunciato con l'idea in $\mathbb{R}^2$. Si può giustificare così: ogni $\underline h\in H$ è ortogonale a ogni elemento di $H^\perp$, quindi $H\subseteq(H^\perp)^\perp$; inoltre $\dim((H^\perp)^\perp)=\dim V-\dim H^\perp=\dim H$, per cui i due sottospazi coincidono.

@@ -1,8 +1,8 @@
 ---
 tags: [GAL, MOC, indice-generale, guida-studio]
 data: 2026-12-10
-lezione: 0-31
-fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22-26, 28-29, 31)"
+lezione: 0-32
+fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22-26, 28-29, 31-32)"
 ---
 
 # Geometria e Algebra Lineare — MOC e guida allo studio
@@ -19,7 +19,7 @@ Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Linea cr
 > - Le note segnate *(esercizio)* sono esercizi svolti: provali prima da solo, poi confronta.
 
 > [!info] Stato del corso
-> Ultima lezione integrata: **L31** (09-12-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21, 24, 27 e 30 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L26 termina a 214 e L28 inizia a 215; L29 termina a 235 e L31 inizia a 236). Il corso è ora su **spazi euclidei, complemento ortogonale, proiezione ortogonale e teorema spettrale**.
+> Ultima lezione integrata: **L32** (10-12-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21, 24, 27 e 30 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L26 termina a 214 e L28 inizia a 215; L29 termina a 235 e L31 inizia a 236). Il corso è ora su **forme quadratiche** (dopo spazi euclidei, proiezione ortogonale e teorema spettrale).
 
 ## Dashboard
 
@@ -70,6 +70,7 @@ flowchart TD
     G14 --> G15["15 · Endomorfismi, similitudine, diagonalizzabilità"]
     G15 --> G16["16 · Autovalori, autovettori e criteri di diagonalizzabilità"]
     G16 --> G17["17 · Spazi euclidei e teorema spettrale"]
+    G17 --> G18["18 · Forme quadratiche"]
 
     classDef fatto fill:#c8e6c9,stroke:#2e7d32,color:#000
     classDef corso fill:#fff3cd,stroke:#b8860b,color:#000
@@ -612,7 +613,7 @@ flowchart TD
 
 ## 17 · Spazi euclidei e teorema spettrale
 
-*Lezioni 28 → 31 (02-12 → 09-12)*
+*Lezioni 28 → 32 (02-12 → 10-12)*
 
 > [!abstract] Stai per affrontare
 > Si arricchisce lo spazio vettoriale reale con un **prodotto scalare**: nascono norma, angoli e ortogonalità. Le basi **ortogonali/ortonormali** semplificano il calcolo delle coordinate e il cambio di base ($P^{-1}=P^T$); si arriva al **teorema spettrale**: le matrici simmetriche reali sono ortogonalmente diagonalizzabili.
@@ -669,6 +670,39 @@ flowchart TD
 - [ ] [[220_La_Proiezione_Ortogonale_e_Ortogonalmente_Diagonalizzabile]] — ortogonalmente diagonalizzabile *(L31)*
 - [ ] [[221_Matrici_Rappresentative_della_Proiezione_Ortogonale]] — matrice simmetrica, $\mathrm{diag}(1,\dots,0)$ *(L31)*
 
+*Lezione 32 (10-12)*
+
+- [ ] [[222_Esempio_Matrice_della_Proiezione_Ortogonale_ed_Esercizio_per_Casa]] — *(esempio)* matrice di $P_H$ con Gram-Schmidt + per casa *(L32)*
+
+---
+
+## 18 · Forme quadratiche
+
+*Lezione 32 (10-12)*
+
+> [!abstract] Stai per affrontare
+> Si cerca quali matrici $A$ definiscono un prodotto scalare non standard $\langle\underline v,\underline w\rangle_A=\underline v^TA\underline w$: servono $A$ simmetrica e positività. Si introducono le **forme quadratiche** $q_A(\underline x)=\underline x^TA\underline x$ e si classificano (definite, semidefinite, indefinite) con gli **autovalori** di $A$ grazie al teorema spettrale.
+
+> [!important] Da imparare
+> - **Def. 32.1**: forma quadratica $q_A$ con $A$ simmetrica; legame polinomio omogeneo di grado 2 $\leftrightarrow$ matrice simmetrica.
+> - **Def. 32.2**: definita positiva/negativa, semidefinita positiva/negativa, indefinita.
+> - In base di autovettori $q_A=\lambda_1y_1^2+\dots+\lambda_ny_n^2$; $\lambda_{\min}\|\underline x\|^2\le q_A(\underline x)\le\lambda_{\max}\|\underline x\|^2$.
+> - **Def. 32.3**: segnatura $(p,q)$ e tabella di classificazione.
+
+> [!question] Checkpoint
+> Data una matrice simmetrica, sai classificare la forma quadratica associata dagli autovalori e scriverne la segnatura?
+
+- [ ] [[223_Prodotto_Scalare_Non_Standard_su_R_n]] — $\langle\underline v,\underline w\rangle_A$ *(L32)*
+- [ ] [[224_Condizioni_su_A_per_un_Prodotto_Scalare_Bilinearita_Simmetria_Positivita]] — bilinearità, simmetria, positività *(L32)*
+- [ ] [[225_Definizione_32_1_Forma_Quadratica]] — Def. 32.1 *(L32)*
+- [ ] [[226_Definizione_32_2_Forme_Quadratiche_Definite_Positive_e_Negative]] — Def. 32.2 (1) *(L32)*
+- [ ] [[227_Definizione_32_2_Forme_Quadratiche_Semidefinite_e_Indefinite]] — Def. 32.2 (2), esempi *(L32)*
+- [ ] [[228_Forma_Quadratica_in_Base_di_Autovettori]] — $q_D(\underline y)=\sum\lambda_iy_i^2$ *(L32)*
+- [ ] [[229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi]] — $Q$ isometria *(L32)*
+- [ ] [[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori]] — classificazione *(L32)*
+- [ ] [[231_Definizione_32_3_Segnatura]] — Def. 32.3 *(L32)*
+- [ ] [[232_Tabella_di_Classificazione_delle_Forme_Quadratiche]] — tabella riassuntiva *(L32)*
+
 ---
 
 ## Linea cronologica
@@ -709,6 +743,7 @@ flowchart TD
 | 29 | 2026-12-03 | Pitagora generalizzato; basi ortogonali/ortonormali; decomposizione; ortogonale diagonalizzazione; teorema spettrale | [[30_Indice_Lezione_29]] |
 | 30 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L29 termina a 235 e L31 inizia a 236) | — |
 | 31 | 2026-12-09 | Complemento ortogonale; teorema della proiezione ortogonale; Gram-Schmidt; proprietà dell'endomorfismo di proiezione ortogonale | [[32_Indice_Lezione_31]] |
+| 32 | 2026-12-10 | Matrice della proiezione ortogonale (esempio); prodotto scalare non standard; forme quadratiche; segnatura; classificazione | [[33_Indice_Lezione_32]] |
 
 ## Organizzazione del corso
 - [[10_Organizzazione_del_Corso]]
@@ -735,6 +770,7 @@ flowchart TD
 | 14 · Matrice rappresentativa e cambio di base | `20_Geometria_Algebra_Lineare/17_Matrice_Rappresentativa_e_Cambio_di_Base` | 9 | 164 è in `16_Applicazioni_Lineari` |
 | 15 · Endomorfismi, simili, diagonalizzabilità | `20_Geometria_Algebra_Lineare/18_Endomorfismi_Similitudine_e_Diagonalizzazione` | 4 |  |
 | 16 · Autovalori, autovettori, criteri di diagonalizzabilità | `20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita` | 16 |  |
-| 17 · Spazi euclidei e teorema spettrale | `20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale` | 31 | 191-221 (L28-L31) |
+| 17 · Spazi euclidei e teorema spettrale | `20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale` | 32 | 191-222 (L28-L32) |
+| 18 · Forme quadratiche | `20_Geometria_Algebra_Lineare/21_Forme_Quadratiche` | 10 | 223-232 (L32) |
 
 #GAL/moc

@@ -12,8 +12,7 @@ $$\boxed{\mathrm{Im}(P_H)=H}\qquad\boxed{\mathrm{Ker}(P_H)=H^\perp}$$
 - $P_H(\underline v)=\underline v_H\in H$, e per $\underline v\in H$ vale $P_H(\underline v)=\underline v$: l'immagine è tutto $H$.
 - $P_H(\underline v)=\underline 0\iff\underline v_H=\underline 0\iff\underline v-\underline 0=\underline v\in H^\perp$: i vettori mandati in $\underline 0$ sono quelli di $H^\perp$.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 243 (in alto a destra): piano azzurro $H$ con un vettore rosso $\underline v$ che parte da un punto del piano ed è perpendicolare ad esso, con la scritta $P_H(\underline v)=\underline 0$ sul punto, e la freccia $P_H$ che indica la proiezione. Inserire il disegno qui.
+![[Pasted image 20261210143319.png]]
 
 Di conseguenza
 $$\dim(H)=\dim\mathrm{Im}(P_H)\qquad\dim(H^\perp)=\dim\mathrm{Ker}(P_H)$$

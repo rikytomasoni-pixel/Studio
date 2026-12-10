@@ -17,8 +17,7 @@ Con $\mathbb{R}^3$ dei vettori geometrici e $S=\{\vec w\}$:
 $$S^\perp=\{\vec v\in\mathbb{R}^3\ |\ \langle\vec v,\vec w\rangle=0\}=\{\vec v\in\mathbb{R}^3\ |\ \vec v\perp\vec w\}$$
 è il piano dei vettori perpendicolari a $\vec w$.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 237: piano azzurro (indicato come $S^\perp$) con un vettore $\vec w$ viola che parte da un punto del piano e punta verso l'alto, perpendicolare al piano. Inserire il disegno qui.
+![[Pasted image 20261210142536.png]]
 
 ## $S^\perp$ è sempre un sottospazio vettoriale
 $S^\perp$ è chiuso rispetto alla somma e al prodotto per scalari.
