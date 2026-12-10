@@ -11,12 +11,14 @@
             "id": "68cbbb12d5188766",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf"
+                "file": "00_Claude_Workspace/Recap_2026-12-10_GAL_L32.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "AM1 L13 26-27"
+              "icon": "lucide-file",
+              "title": "Recap_2026-12-10_GAL_L32"
             }
           },
           {
@@ -215,8 +217,10 @@
   },
   "active": "68cbbb12d5188766",
   "lastOpenFiles": [
-    "00_Claude_Workspace/sedK1913K",
     "00_Claude_Workspace/Recap_2026-12-10_GAL_Revisione_Completa.md",
+    "00_Claude_Workspace/Recap_2026-12-10_GAL_L32.md",
+    "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
+    "00_Claude_Workspace/sedK1913K",
     "00_Claude_Workspace/Recap_2026-12-10_AM1_Revisione_Completa.md",
     "00_Piani_Studio/sedtfXfqF",
     "00_Piani_Studio/sedhY8bZb",
@@ -241,10 +245,8 @@
     "99_Tools/Screenshots/GAL/20_Spazi_Euclidei_e_Teorema_Spettrale/ProiezioneSuPianoEndomorfismo.png",
     "99_Tools/Screenshots/GAL/20_Spazi_Euclidei_e_Teorema_Spettrale/GramSchmidtProiezioni.png",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261210 - LEZIONE 32.pdf",
-    "00_Claude_Workspace/Recap_2026-12-10_GAL_L32.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/228_Forma_Quadratica_in_Base_di_Autovettori.md",
-    "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261209 - LEZIONE 31.pdf",
     "00_Claude_Workspace/Recap_2026-12-10_GAL_L31.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/221_Matrici_Rappresentative_della_Proiezione_Ortogonale.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/216_Algoritmo_di_Gram_Schmidt.md",
@@ -260,7 +262,6 @@
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/231_Definizione_32_3_Segnatura.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/227_Definizione_32_2_Forme_Quadratiche_Semidefinite_e_Indefinite.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/226_Definizione_32_2_Forme_Quadratiche_Definite_Positive_e_Negative.md",
-    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche",
     "Senza nome.canvas"
   ]
 }
