@@ -31,6 +31,8 @@ $$\exists\int_a^bf(x)\,dx=\lim_{h\to a^+}\int_h^bf(x)\,dx$$
 - [[211_Integrali_Impropri_Funzioni_Illimitate_in_a_b]]
 - [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro]]
 - [[223_Teorema_del_Confronto_per_Integrali_Impropri]]
+- [[230_Criterio_del_Confronto_Integrale_per_Serie]]
+- [[226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/impropri

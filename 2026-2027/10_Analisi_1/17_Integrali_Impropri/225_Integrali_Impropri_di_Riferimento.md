@@ -29,6 +29,8 @@ Dimostrazioni: $\frac1{x^\alpha}$ su $[1,\infty)$ in [[220_Integrale_Improprio_d
 - [[220_Integrale_Improprio_di_1_su_x_alla_alpha_in_1_Infinito]]
 - [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1]]
 - [[223_Teorema_del_Confronto_per_Integrali_Impropri]]
+- [[226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri]]
+- [[231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/impropri

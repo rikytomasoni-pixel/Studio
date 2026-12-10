@@ -6,7 +6,7 @@ tags:
   - guida-studio
 data: 2026-12-10
 corso: Analisi Matematica 1
-ultima_lezione: 24
+ultima_lezione: 25
 ---
 
 # Analisi Matematica 1 — MOC e guida allo studio
@@ -25,7 +25,7 @@ Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Dimostra
 > [!info] Stato del corso
 > **Prima prova in itinere superata (voto 23):** i blocchi 1-8 e le dimostrazioni D1-D14 sono segnati come svolti; lo studio riparte dagli argomenti del secondo compitino (dal blocco 9).
 >
-> Ultima lezione integrata: **L24** (04-12-2026). I blocchi 1-14 hanno note (il 14 è quasi completo: de l'Hôpital, convessità e flessi, Taylor con resto di Peano (dimostrato) e di Lagrange, sviluppi notevoli, serie di Taylor, esponenziale complesso; resta lo studio completo di funzione); il **blocco 15 (integrali)** è in corso: primitive e metodi di integrazione, integrale di Riemann (definizione, classi di funzioni integrabili, proprietà, media integrale D26, teorema fondamentale I, parti e sostituzione) e integrali impropri (definizione generalizzata, più punti singolari, proprietà, integrali di riferimento, criterio del confronto D28 con dimostrazione). Il resto del blocco 15 è ricavato dal programma 25-26 e va confermato a lezione.
+> Ultima lezione integrata: **L25** (09-12-2026). I blocchi 1-14 hanno note (il 14 è quasi completo: de l'Hôpital, convessità e flessi, Taylor con resto di Peano (dimostrato) e di Lagrange, sviluppi notevoli, serie di Taylor, esponenziale complesso; resta lo studio completo di funzione); il **blocco 15 (integrali)** è in corso: primitive e metodi di integrazione, integrale di Riemann (definizione, classi di funzioni integrabili, proprietà, media integrale D26, teorema fondamentale I, parti e sostituzione) e integrali impropri (definizione generalizzata, più punti singolari, proprietà, integrali di riferimento, criterio del confronto D28 con dimostrazione, confronto asintotico, assoluta integrabilità, confronto integrale per serie) e, da L25, **funzione integrale e teoremi fondamentali** (TFC per funzioni continue con dimostrazione D27, TFC II, derivata con estremi variabili). Con L25 sono coperte tutte le dimostrazioni D15-D28 del secondo parziale.
 
 > [!note] Revisione del 10-12-2026
 > Tutte le note sono state riconfrontate pagina per pagina con i PDF delle lezioni (aggiunti i passaggi mancanti; il contenuto non presente negli appunti è ora sempre in un callout *Osservazione (non presente negli appunti)*). Le dimostrazioni non hanno più una nota separata: sono nella sezione **Dimostrazione** della nota del teorema (i link puntano direttamente a quella sezione).
@@ -601,7 +601,7 @@ flowchart TD
 
 ## 15 · Integrali *(in corso)*
 
-*Lezioni 21 → 24 (25-11 → 04-12): primitive, integrale indefinito e metodi, integrale di Riemann, integrali impropri*
+*Lezioni 21 → 25 (25-11 → 09-12): primitive, integrale indefinito e metodi, integrale di Riemann, integrali impropri, funzione integrale e teoremi fondamentali*
 
 > [!abstract] Stai per affrontare
 > L'operazione inversa della derivata (primitive) e l'integrale di Riemann come limite di somme, collegati dal teorema fondamentale del calcolo.
@@ -657,8 +657,18 @@ flowchart TD
 - [ ] [[223_Teorema_del_Confronto_per_Integrali_Impropri]] — criterio del confronto (D28) *(L24)*
 - [ ] [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione|Dimostrazione del teorema del confronto per integrali impropri (D28)]] — dimostrazione (D28) *(L24)*
 - [ ] [[225_Integrali_Impropri_di_Riferimento]] — $x^{-\alpha}$, $e^{\alpha x}$, $|\log x|$ *(L24)*
-- [ ] Teorema fondamentale del calcolo integrale II e funzione integrale *(nota da creare)*
-- [ ] Confronto asintotico per integrali impropri e assoluta integrabilità *(nota da creare)*
+- [ ] [[226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri]] — confronto asintotico per impropri *(L25)*
+- [ ] [[227_Esempio_Confronto_Asintotico_con_Tre_Integrali_Impropri]] — $\frac{e^x\sin(e^{-2x})}{\sqrt[3]{(x-1)^2}}$ su $[0,\infty)$ *(L25)*
+- [ ] [[228_Assoluta_Integrabilita_e_Criterio_di_Convergenza_Assoluta]] — assoluta integrabilità, criterio di convergenza assoluta *(L25)*
+- [ ] [[229_Esempio_Convergenza_Assoluta_sin_x_arctan_su_1_piu_x_quadro]] — esempio di convergenza assoluta *(L25)*
+- [ ] [[230_Criterio_del_Confronto_Integrale_per_Serie]] — serie e integrali, confronto integrale *(L25)*
+- [ ] [[231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale]] — $\sum\frac1{n^\alpha}$ con il confronto integrale *(L25)*
+- [ ] [[232_Funzione_Integrale]] — funzione integrale ed esempi *(L25)*
+- [ ] [[233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue]] — TFC per funzioni continue, con dimostrazione (D27) *(L25)*
+- [ ] [[234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale]] — primitive delle continue, $G(b)-G(a)$ *(L25)*
+- [ ] [[235_Teorema_Fondamentale_del_Calcolo_Integrale_II]] — TFC II (no dim.) *(L25)*
+- [ ] [[236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili]] — $\frac{d}{dx}\int_{\alpha(x)}^{\beta(x)}f$ *(L25)*
+- [ ] [[237_Esempi_di_Studio_di_Funzioni_Integrali]] — studio di $\int_7^x\sin^2t$, $\int_{-3}^{x^3}e^t\cos^5t$ *(L25)*
 
 ---
 
@@ -693,7 +703,7 @@ flowchart TD
 - [ ] **D24** Formula di Taylor con resto di Peano → [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione|Dimostrazione del teorema di Taylor con resto di Peano (D24)]], [[168_Teorema_di_Taylor_con_Resto_di_Peano]]
 - [ ] **D25** Struttura dell'integrale indefinito → [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo#Dimostrazione|Dimostrazione: struttura dell'insieme delle primitive (D25)]], [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]]
 - [ ] **D26** Teorema della media integrale → [[206_Teorema_della_Media_Integrale]]
-- [ ] **D27** Primo e secondo teorema fondamentale del calcolo integrale → [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I]] (il secondo non è ancora stato visto)
+- [ ] **D27** Primo e secondo teorema fondamentale del calcolo integrale → [[233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue]] (dimostrazione), [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I]], [[234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale]], [[235_Teorema_Fondamentale_del_Calcolo_Integrale_II]]
 - [ ] **D28** Teorema del confronto per integrali impropri → [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione|Dimostrazione del teorema del confronto per integrali impropri (D28)]], [[223_Teorema_del_Confronto_per_Integrali_Impropri]]
 
 > [!note] Struttura dell'esame (regolamento 26-27)
@@ -728,6 +738,7 @@ flowchart TD
 | Lezione 22 | 27-11-2026 | [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]], [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo#Dimostrazione\|Dimostrazione: struttura dell'insieme delle primitive (D25)]], [[186_Primitive_delle_Funzioni_Elementari]], [[187_Integrale_Indefinito]], [[188_Linearita_dell_Integrale_Indefinito]], [[189_Integrazione_per_Parti]], [[190_Integrazione_per_Sostituzione]], [[191_Esempi_Integrali_con_Linearita_e_per_Parti]], [[192_Esempi_di_Integrazione_per_Sostituzione]], [[193_Integrali_di_Funzioni_Razionali_Fratti_Semplici]], [[194_Fratti_Semplici_Radice_Doppia]], [[195_Fratti_Semplici_Denominatore_Irriducibile]], [[196_Problema_dell_Area_Sottesa_al_Grafico]], [[197_Somma_di_Cauchy_Riemann]]                                                                                                                                                                                                                                                   |
 | Lezione 23 | 02-12-2026 | [[198_Definizione_di_Integrale_di_Riemann]], [[199_Area_Sottesa_e_Area_con_Segno]], [[200_Integrale_della_Funzione_Costante]], [[201_Funzioni_non_Integrabili_secondo_Riemann]], [[202_Classi_di_Funzioni_Integrabili]], [[203_Linearita_e_Additivita_dell_Integrale_di_Riemann]], [[204_Composizione_e_Prodotto_di_Funzioni_Integrabili]], [[205_Positivita_e_Monotonia_dell_Integrale]], [[206_Teorema_della_Media_Integrale]], [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I]], [[208_Integrale_per_Parti_per_l_Integrale_Definito]], [[209_Integrale_per_Sostituzione_per_l_Integrale_Definito]], [[210_Integrale_di_Funzioni_Continue_a_Tratti]], [[211_Integrali_Impropri_Funzioni_Illimitate_in_a_b]], [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro]], [[213_Esempio_Integrale_Improprio_di_sin_x_su_0_Infinito]], [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1]] |
 | Lezione 24 | 04-12-2026 | [[215_Integrale_Improprio_in_a_b_Doppio_Limite]], [[216_Divergenza_e_Non_Esistenza_dell_Integrale_Improprio]], [[217_Esempi_di_Integrali_Impropri_su_R]], [[218_Integrali_Impropri_con_piu_Punti_Singolari]], [[219_Esempi_di_Integrali_Impropri_con_Singolarita_Interna]], [[220_Integrale_Improprio_di_1_su_x_alla_alpha_in_1_Infinito]], [[221_Proprieta_degli_Integrali_Impropri]], [[222_Integrale_Improprio_di_Funzioni_Positive]], [[223_Teorema_del_Confronto_per_Integrali_Impropri]], [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione\|Dimostrazione del teorema del confronto per integrali impropri (D28)]], [[225_Integrali_Impropri_di_Riferimento]] |
+| Lezione 25 | 09-12-2026 | [[226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri]], [[227_Esempio_Confronto_Asintotico_con_Tre_Integrali_Impropri]], [[228_Assoluta_Integrabilita_e_Criterio_di_Convergenza_Assoluta]], [[229_Esempio_Convergenza_Assoluta_sin_x_arctan_su_1_piu_x_quadro]], [[230_Criterio_del_Confronto_Integrale_per_Serie]], [[231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale]], [[232_Funzione_Integrale]], [[233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue]], [[234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale]], [[235_Teorema_Fondamentale_del_Calcolo_Integrale_II]], [[236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili]], [[237_Esempi_di_Studio_di_Funzioni_Integrali]] |
 
 ## Struttura delle cartelle
 
@@ -748,7 +759,7 @@ flowchart TD
 | 13 · Teoremi del calcolo differenziale | `10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale` | 14 | include 147 (monotonia di successioni, collegata ai blocchi 5 e 8) e 148-151 (prolungamento della derivata) |
 | 14 · Derivate successive, de l'Hôpital, studio di funzione | `10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione` | 27 | include 169-180 (Taylor Peano/Lagrange, sviluppi, serie di Taylor, esponenziale complesso); restano Taylor di $\log(1+x)$ e altre funzioni elementari |
 | 15 · Integrali: indefiniti | `10_Analisi_1/15_Integrali_Indefiniti` | 14 | 181-195 (primitive, D25, metodi di integrazione, fratti semplici) |
-| 15 · Integrali: Riemann | `10_Analisi_1/16_Integrale_di_Riemann` | 15 | 196-210 (area, somma di Cauchy-Riemann, definizione, proprietà, media integrale, TFC I, parti e sostituzione definiti) |
-| 15 · Integrali: impropri | `10_Analisi_1/17_Integrali_Impropri` | 14 | 211-225 (definizione, più punti singolari, esempi, proprietà, confronto D28); prossimi: TFC II, funzione integrale, confronto asintotico |
+| 15 · Integrali: Riemann | `10_Analisi_1/16_Integrale_di_Riemann` | 21 | 196-210 (area, somma di Cauchy-Riemann, definizione, proprietà, media integrale, TFC I, parti e sostituzione definiti) e 232-237 (funzione integrale, TFC per continue D27, TFC II, estremi variabili) |
+| 15 · Integrali: impropri | `10_Analisi_1/17_Integrali_Impropri` | 20 | 211-231 (definizione, più punti singolari, esempi, proprietà, confronto D28, confronto asintotico, assoluta integrabilità, confronto integrale per serie) |
 
 #AM1/moc

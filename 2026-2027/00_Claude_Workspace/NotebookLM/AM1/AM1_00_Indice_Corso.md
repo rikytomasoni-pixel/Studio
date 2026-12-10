@@ -264,3 +264,17 @@ Ogni file contiene le note di una lezione (appunti trascritti dal quaderno), con
 - Integrale improprio di una funzione positiva: il limite esiste sempre
 - Teorema del confronto per integrali impropri (D28)
 - Integrali impropri di riferimento
+
+## Lezione 25 (2026-12-09) - file AM1_L25_2026-12-09.md
+- Teorema del confronto asintotico per integrali impropri
+- Esempio: $\int_0^\infty\frac{e^x\sin(e^{-2x})}{\sqrt[3]{(x-1)^2}}\,dx$ (confronto asintotico)
+- Assoluta integrabilità e criterio di convergenza assoluta per integrali impropri
+- Esempio: $\int_0^\infty\frac{\sin x\,\arctan(x^{152}-97x^{43}+e)}{1+x^2}\,dx$ (convergenza assoluta)
+- Serie e integrali impropri: criterio del confronto integrale
+- Esempio: serie armonica generalizzata con il confronto integrale
+- Funzione integrale
+- Teorema fondamentale del calcolo integrale (per funzioni continue) (D27)
+- Corollario: primitive delle funzioni continue e formula fondamentale
+- Teorema fondamentale del calcolo integrale II
+- Derivata di una funzione integrale con estremi variabili
+- Esempi di studio di funzioni integrali

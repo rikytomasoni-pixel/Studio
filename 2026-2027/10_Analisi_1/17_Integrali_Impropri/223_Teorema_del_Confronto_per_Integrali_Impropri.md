@@ -65,6 +65,7 @@ $$0\le\int_a^bf(x)\,dx\le\int_a^bg(x)\,dx\qquad\square$$
 - [[225_Integrali_Impropri_di_Riferimento]]
 - [[58_Criterio_del_Confronto_per_Serie]]
 - [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]]
+- [[226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri]]
 - [[00_MOC_Analisi_1]]
 - [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]]
 - [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]]

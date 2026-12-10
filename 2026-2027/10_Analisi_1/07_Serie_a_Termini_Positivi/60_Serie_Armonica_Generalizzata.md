@@ -29,6 +29,7 @@ $$\sum_{n=1}^{\infty}q^{n}=\begin{cases}\text{converge a }\dfrac1{1-q} & 0\leq q
 - [[61_Serie_di_Bertrand_Generalizzata]]
 - [[59_Esempio_Confronto_Serie_18_cos_n]]
 - [[63_Esempio_Confronto_Asintotico_con_Parametro]]
+- [[231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/serie/serie-armonica-generalizzata

@@ -11,7 +11,7 @@ collocazione: 99_Tools/Palestra_Teoremi
 > - **Versione online (anche da telefono):** [Palestra dei Teoremi](https://claude.ai/artifact/HyzMQrJEG88tNKoP9a9FaK)
 > - Obsidian non mostra `index.html` e i file `.js` nell'elenco dei file perché non sono note: sono nella cartella ma nascosti. Per vederli: Impostazioni, File e link, attiva "Rileva tutte le estensioni dei file".
 
-App interattiva per studiare le dimostrazioni di AM1 (D15-D28 e gli altri teoremi dimostrati dal blocco 9) e GAL (tutti i teoremi dimostrati): **62 teoremi** in totale. Ultimo aggiornamento 2026-12-10: aggiunti 31 teoremi (per AM1 limiti notevoli, gerarchia degli infiniti, prolungamento della derivata, Eulero, integrazione per parti e per sostituzione; per GAL invertibilità, isomorfismo, disuguaglianza triangolare, decomposizione di Fourier, $H\cap H^\perp$, Gram-Schmidt, forme quadratiche).
+App interattiva per studiare le dimostrazioni di AM1 (D15-D28 e gli altri teoremi dimostrati dal blocco 9) e GAL (tutti i teoremi dimostrati): **65 teoremi** in totale (L25: TFC per funzioni continue D27, corollario G(b)−G(a), derivata con estremi variabili). Ultimo aggiornamento 2026-12-10: aggiunti 31 teoremi (per AM1 limiti notevoli, gerarchia degli infiniti, prolungamento della derivata, Eulero, integrazione per parti e per sostituzione; per GAL invertibilità, isomorfismo, disuguaglianza triangolare, decomposizione di Fourier, $H\cap H^\perp$, Gram-Schmidt, forme quadratiche).
 
 ## Come si usa
 - **Leggi**: i passi della dimostrazione, con un interruttore Schema / Completa e la possibilità di coprire i passi per provare a ricordarli.

@@ -39,6 +39,9 @@ In particolare **tutte le funzioni continue** in $[a,b]$ sono Riemann integrabil
 - [[209_Integrale_per_Sostituzione_per_l_Integrale_Definito]]
 - [[211_Integrali_Impropri_Funzioni_Illimitate_in_a_b]]
 - [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro]]
+- [[233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue]]
+- [[234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale]]
+- [[235_Teorema_Fondamentale_del_Calcolo_Integrale_II]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/teorema-fondamentale

@@ -11,12 +11,14 @@
             "id": "68cbbb12d5188766",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261210 - LEZIONE 32.pdf"
+                "file": "00_Claude_Workspace/Recap_2026-12-10_AM1_L25.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "GAL 2026-2027 - 20261210 - LEZIONE 32"
+              "icon": "lucide-file",
+              "title": "Recap_2026-12-10_AM1_L25"
             }
           },
           {
@@ -25,10 +27,10 @@
             "state": {
               "type": "pdf",
               "state": {
-                "file": "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261210 - LEZIONE 32.pdf"
+                "file": "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf"
               },
               "icon": "lucide-file-text",
-              "title": "GAL 2026-2027 - 20261210 - LEZIONE 32"
+              "title": "AM1 L25 26-27"
             }
           }
         ]
@@ -215,52 +217,51 @@
   },
   "active": "68cbbb12d5188766",
   "lastOpenFiles": [
-    "00_Piani_Studio/03_Piano_GAL.md",
+    "10_Analisi_1/17_Integrali_Impropri/230_Criterio_del_Confronto_Integrale_per_Serie.md",
+    "Pasted image 20261210201232.png",
     "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf",
+    "Pasted image 20261210201133.png",
+    "Pasted image 20261210201032.png",
+    "Pasted image 20261210201005.png",
+    "00_Claude_Workspace/Recap_2026-12-10_AM1_L25.md",
+    "10_Analisi_1/17_Integrali_Impropri/227_Esempio_Confronto_Asintotico_con_Tre_Integrali_Impropri.md",
+    "Pasted image 20261210200944.png",
+    "10_Analisi_1/17_Integrali_Impropri/226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri.md",
+    "Pasted image 20261210200921.png",
+    "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261210 - LEZIONE 32.pdf",
+    "00_Claude_Workspace/Recap_2026-12-10_GAL_Revisione_Completa.md",
+    "00_Claude_Workspace/Recap_2026-12-10_AM1_Revisione_Completa.md",
+    "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
+    "00_Piani_Studio/sedsPwECh",
+    "00_Claude_Workspace/NotebookLM/AM1/AM1_L25_2026-12-09.md",
+    "99_Tools/Palestra_Teoremi/sedYrwrmv",
+    "10_Analisi_1/16_Integrale_di_Riemann/237_Esempi_di_Studio_di_Funzioni_Integrali.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/235_Teorema_Fondamentale_del_Calcolo_Integrale_II.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/232_Funzione_Integrale.md",
+    "10_Analisi_1/17_Integrali_Impropri/231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale.md",
+    "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
+    "90_Lezioni_pdf/A1/AM1 L17extra 26-27.pdf",
+    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi.md",
+    "10_Analisi_1/17_Integrali_Impropri/229_Esempio_Convergenza_Assoluta_sin_x_arctan_su_1_piu_x_quadro.md",
+    "10_Analisi_1/17_Integrali_Impropri/228_Assoluta_Integrabilita_e_Criterio_di_Convergenza_Assoluta.md",
+    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/228_Forma_Quadratica_in_Base_di_Autovettori.md",
+    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/232_Tabella_di_Classificazione_delle_Forme_Quadratiche.md",
+    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/231_Definizione_32_3_Segnatura.md",
+    "00_Piani_Studio/03_Piano_GAL.md",
     "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
-    "00_Claude_Workspace/Recap_2026-12-10_GAL_Revisione_Completa.md",
     "00_Claude_Workspace/Recap_2026-12-10_GAL_L32.md",
-    "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
     "00_Claude_Workspace/sedK1913K",
-    "00_Claude_Workspace/Recap_2026-12-10_AM1_Revisione_Completa.md",
     "00_Piani_Studio/sedtfXfqF",
     "00_Piani_Studio/sedhY8bZb",
-    "00_Piani_Studio/sedapY7JK",
-    "00_Piani_Studio/sedsYHKKb",
     "00_Claude_Workspace/NotebookLM/GAL/GAL_L32_2026-12-10.md",
-    "00_Claude_Workspace/NotebookLM/GAL/GAL_L31_2026-12-09.md",
-    "00_Claude_Workspace/NotebookLM/GAL/GAL_L02_2026-09-18.md",
-    "00_Claude_Workspace/NotebookLM/AM1/AM1_L24_2026-12-04.md",
-    "00_Claude_Workspace/sedwIXvn5",
-    "mapping.json",
-    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi.md",
     "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriIndefinita.png",
     "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriSemidefinitaNegativa.png",
     "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriSemidefinitaPositiva.png",
     "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriDefinitaNegativa.png",
-    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriDefinitaPositiva.png",
-    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/DiagrammaFormaQuadraticaAutovettori.png",
-    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche",
-    "99_Tools/Screenshots/GAL/20_Spazi_Euclidei_e_Teorema_Spettrale/MatriceRappresentativaProiezione.png",
-    "99_Tools/Screenshots/GAL/20_Spazi_Euclidei_e_Teorema_Spettrale/NucleoImmagineProiezione.png",
-    "99_Tools/Screenshots/GAL/20_Spazi_Euclidei_e_Teorema_Spettrale/ProiezioneSuPianoEndomorfismo.png",
-    "99_Tools/Screenshots/GAL/20_Spazi_Euclidei_e_Teorema_Spettrale/GramSchmidtProiezioni.png",
-    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori.md",
-    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/228_Forma_Quadratica_in_Base_di_Autovettori.md",
-    "00_Claude_Workspace/Recap_2026-12-10_GAL_L31.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/221_Matrici_Rappresentative_della_Proiezione_Ortogonale.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/216_Algoritmo_di_Gram_Schmidt.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/210_Complemento_Ortogonale_di_uno_Span_ed_Esempio.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/218_Nucleo_e_Immagine_della_Proiezione_Ortogonale.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/217_Proiezione_Ortogonale_come_Endomorfismo.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/215_Conseguenze_del_Teorema_della_Proiezione_Ortogonale.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/214_Dimostrazione_della_Proprieta_di_Minima_Distanza_della_Proiezione.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale.md",
-    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/213_Dimostrazione_Esistenza_e_Unicita_della_Proiezione_Ortogonale.md",
-    "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/33_Indice_Lezione_32.md",
-    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/232_Tabella_di_Classificazione_delle_Forme_Quadratiche.md",
-    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/231_Definizione_32_3_Segnatura.md",
     "Senza nome.canvas"
   ]
 }

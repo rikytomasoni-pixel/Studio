@@ -21,7 +21,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 > [!warning] Da verificare
 > - Il programma del parziale è confermato: dal blocco 9 (limiti di funzioni) in poi, come nel [[00_MOC_Analisi_1]].
 > - Se vuoi fare il parziale, all'iscrizione al primo appello scegli la **seconda prova in itinere**, non l'appello completo: la scelta è vincolante.
-> - Le note «TFC II e funzione integrale» e «confronto asintotico per impropri» non esistono ancora: le ho messe il 06/01 e l'08/01, quando le lezioni dovrebbero essere state integrate.
+> - Le note su funzione integrale, TFC (D27) e confronto asintotico/assoluta integrabilità sono arrivate con la L25 (232-237 e 226-231): sono già al loro posto il 07/01 e il 09/01.
 
 ## Metodo
 - **Ogni giorno:** teoria nuova, poi subito esercizi sullo stesso argomento. Le dimostrazioni D15–D28 si riscrivono a mano il giorno stesso e si ripassano a voce 2–3 giorni dopo.
@@ -111,15 +111,15 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Esercizi** (1,2 h): integrali definiti, area, valor medio
   - **Dimostrazioni** (0,3 h): D26 e D27 (parte I)
 - [ ] **Gio 07/01** · 4 h · Teoria, Esercizi 📅 2027-01-07
-  - **Teoria** (1,1 h): TFC II e funzione integrale *(nota non ancora creata: usa slide/quaderno, poi la integro)*
+  - **Teoria** (1,1 h): funzione integrale e teoremi fondamentali: [[232_Funzione_Integrale|232]] · [[233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue|233 TFC per continue (D27)]] · [[234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale|234]] · [[235_Teorema_Fondamentale_del_Calcolo_Integrale_II|235 TFC II]] · [[236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili|236]]
   - **Teoria** (1 h): [[211_Integrali_Impropri_Funzioni_Illimitate_in_a_b|211 Integrali Impropri Funzioni Illimitate in]] · [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro|212 Integrali Impropri Funzioni Illimitate in]] · [[213_Esempio_Integrale_Improprio_di_sin_x_su_0_Infinito|213 Esempio Integrale Improprio di sin]] · [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1|214 Integrale Improprio di 1 su]] — impropri con funzioni illimitate, $\int_0^1 x^{-\alpha}\,dx$
-  - **Esercizi** (1,9 h): funzione integrale: derivata di $F(x)=\int_a^x f$, studio di $F$
+  - **Esercizi** (1,9 h): funzione integrale: derivata di $F(x)=\int_a^x f$, studio di $F$ (modello: [[237_Esempi_di_Studio_di_Funzioni_Integrali|237]])
 - [ ] **Ven 08/01** · 4 h · Teoria, Esercizi 📅 2027-01-08
   - **Teoria** (2,2 h): [[215_Integrale_Improprio_in_a_b_Doppio_Limite|215 Integrale Improprio in a b]] · [[216_Divergenza_e_Non_Esistenza_dell_Integrale_Improprio|216 Divergenza e Non Esistenza dell]] · [[217_Esempi_di_Integrali_Impropri_su_R|217 Esempi di Integrali Impropri su]] · [[218_Integrali_Impropri_con_piu_Punti_Singolari|218 Integrali Impropri con piu Punti]] · [[219_Esempi_di_Integrali_Impropri_con_Singolarita_Interna|219 Esempi di Integrali Impropri con]] · [[220_Integrale_Improprio_di_1_su_x_alla_alpha_in_1_Infinito|220 Integrale Improprio di 1 su]] · [[221_Proprieta_degli_Integrali_Impropri|221 Proprieta degli Integrali Impropri]] · [[222_Integrale_Improprio_di_Funzioni_Positive|222 Integrale Improprio di Funzioni Positive]] — impropri su $(a,b)$ e su $\mathbb{R}$, più punti singolari, proprietà, funzioni positive
   - **Esercizi** (1,8 h): integrali impropri: calcolo e convergenza
 - [ ] **Sab 09/01** · 4,5 h · Teoria, Esercizi, Dimostrazioni 📅 2027-01-09
   - **Teoria** (1,1 h): [[223_Teorema_del_Confronto_per_Integrali_Impropri|223 Teorema del Confronto per Integrali]] · [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione|223 · dimostrazione]] · [[225_Integrali_Impropri_di_Riferimento|225 Integrali Impropri di Riferimento]] — teorema del confronto (D28), integrali di riferimento
-  - **Teoria** (0,9 h): confronto asintotico e assoluta integrabilità per impropri *(nota non ancora creata)*
+  - **Teoria** (0,9 h): confronto asintotico e assoluta integrabilità per impropri: [[226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri|226]] · [[227_Esempio_Confronto_Asintotico_con_Tre_Integrali_Impropri|227]] · [[228_Assoluta_Integrabilita_e_Criterio_di_Convergenza_Assoluta|228]] · [[229_Esempio_Convergenza_Assoluta_sin_x_arctan_su_1_piu_x_quadro|229]] · [[230_Criterio_del_Confronto_Integrale_per_Serie|230]] · [[231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale|231]]
   - **Esercizi** (2,2 h): impropri con parametro (convergenza al variare di $\alpha$)
   - **Dimostrazioni** (0,3 h): D28 scritta a mano
 

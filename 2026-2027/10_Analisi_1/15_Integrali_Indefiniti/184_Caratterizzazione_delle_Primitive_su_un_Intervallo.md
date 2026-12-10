@@ -54,6 +54,7 @@ $$F_1(x)=F_2(x)+c\qquad\forall x\in I\qquad\square$$
 - [[181_Primitiva_di_una_Funzione]]
 - [[187_Integrale_Indefinito]]
 - [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
+- [[234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/primitive #AM1/dimostrazioni

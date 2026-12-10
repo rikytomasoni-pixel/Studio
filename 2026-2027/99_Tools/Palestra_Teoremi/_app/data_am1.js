@@ -225,12 +225,54 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-tfc1", mat:"AM1", code:"D27", titolo:"Teorema fondamentale del calcolo integrale I", nota:"207_Teorema_Fondamentale_del_Calcolo_Integrale_I", lez:"L23",
+ id:"am-tfc1", mat:"AM1", code:"D27·I", titolo:"Teorema fondamentale del calcolo integrale I", nota:"207_Teorema_Fondamentale_del_Calcolo_Integrale_I", lez:"L23",
  deps:["am-primitive"],
  noProof:true,
  enun:String.raw`Sia $f:[a,b]\to\mathbb{R}$ Riemann integrabile e dotata di una primitiva $F:[a,b]\to\mathbb{R}$. Allora $\displaystyle\int_a^bf(x)\,dx=F(b)-F(a)$.`,
- trap:String.raw`Integrabilità ed esistenza di primitive sono indipendenti: la funzione a salto è integrabile ma non ha primitive. A lezione la dimostrazione è stata data solo per $f$ continua, nel TFCI II.`,
+ trap:String.raw`Integrabilità ed esistenza di primitive sono indipendenti: la funzione a salto è integrabile ma non ha primitive. A lezione la dimostrazione è stata data per $f$ continua: vedi il TFC per funzioni continue (L25).`,
  passi:[]
+},
+{
+ id:"am-tfccont", mat:"AM1", code:"D27", titolo:"Teorema fondamentale del calcolo integrale (funzioni continue)", nota:"233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue", lez:"L25",
+ deps:["am-media"],
+ enun:String.raw`Se $f:[a,b]\to\mathbb{R}$ è continua e $x_0\in[a,b]$, allora $F(x)=\int_{x_0}^xf(t)\,dt$ è derivabile in ogni $x\in[a,b]$ e $F'(x)=f(x)$: $F$ è primitiva di $f$.`,
+ trap:String.raw`Il cuore è la media integrale applicata su $[x,x+h]$: il punto $x_h$ dipende da $h$ e tende a $x$ per i carabinieri.`,
+ passi:[
+  {s:"Additività: rapporto incrementale = (1/h)∫ₓ^{x+h} f",
+   f:String.raw`$\dfrac{F(x+h)-F(x)}h=\dfrac1h\Big(\int_{x_0}^{x+h}f-\int_{x_0}^xf\Big)=\dfrac1h\int_x^{x+h}f(t)\,dt$ (1), per l'additività sul dominio.`},
+  {s:"h>0: media integrale ⇒ ∃xₕ∈[x,x+h] con f(xₕ)=(1/h)∫ₓ^{x+h} f",
+   f:String.raw`$f$ continua: per il teorema della media integrale esiste $x_h\in[x,x+h]$ con $f(x_h)=\frac1h\int_x^{x+h}f(t)\,dt$ (2).`},
+  {s:"x≤xₕ≤x+h ⇒ xₕ→x; f continua ⇒ f(xₕ)→f(x)",
+   f:String.raw`Per i due carabinieri $x_h\to x$ per $h\to0^+$; per la continuità di $f$, $f(x_h)\to f(x)$ (3).`},
+  {s:"Limite destro = f(x); analogamente il sinistro ⇒ F′(x)=f(x)",
+   f:String.raw`$\lim_{h\to0^+}\frac{F(x+h)-F(x)}h\overset{(1),(2),(3)}{=}f(x)$; similmente da sinistra, quindi $F'(x)=f(x)\in\mathbb{R}$. $\square$`}
+ ]
+},
+{
+ id:"am-tfcprim", mat:"AM1", code:"Cor", titolo:"Primitive delle funzioni continue e G(b)−G(a)", nota:"234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale", lez:"L25",
+ deps:["am-tfccont","am-primitive"],
+ enun:String.raw`Se $f:[a,b]\to\mathbb{R}$ è continua, ammette primitive, tutte e sole della forma $F(x)=\int_a^xf(t)\,dt+c$, e per ogni primitiva $G$ vale $\int_a^bf(t)\,dt=G(b)-G(a)$.`,
+ trap:String.raw`È il TFC I per le funzioni continue: unisce TFC (esistenza di una primitiva) e la struttura dell'insieme delle primitive (D25).`,
+ passi:[
+  {s:"TFC: ∫ₐˣ f è una primitiva; D25: tutte le altre differiscono per una costante",
+   f:String.raw`Per il TFC $x\mapsto\int_a^xf(t)\,dt$ è primitiva di $f$; per la caratterizzazione delle primitive su un intervallo, le primitive sono tutte e sole $\int_a^xf(t)\,dt+c$.`},
+  {s:"G(x)=∫ₐˣ f + c ⇒ G(b)−G(a)=∫ₐᵇ f",
+   f:String.raw`Se $G$ è primitiva, $G(x)=\int_a^xf+c$, quindi $G(b)-G(a)=\int_a^bf+c-(0+c)=\int_a^bf(t)\,dt$. $\square$`}
+ ]
+},
+{
+ id:"am-estremivar", mat:"AM1", code:"Cor", titolo:"Derivata di ∫ da α(x) a β(x)", nota:"236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili", lez:"L25",
+ deps:["am-tfccont"],
+ enun:String.raw`Se $f:\mathbb{R}\to\mathbb{R}$ è continua e $\alpha,\beta$ derivabili, $G(x)=\int_{\alpha(x)}^{\beta(x)}f(t)\,dt$ è derivabile e $G'(x)=\beta'(x)f(\beta(x))-\alpha'(x)f(\alpha(x))$.`,
+ trap:String.raw`Si spezza l'integrale in un punto fisso $x_0$ e si usa la regola della catena.`,
+ passi:[
+  {s:"F(x)=∫_{x₀}^x f è derivabile con F′=f (TFC)",
+   f:String.raw`Fissato $x_0$, $F(x)=\int_{x_0}^xf(t)\,dt$ è derivabile con $F'=f$.`},
+  {s:"G(x)=F(β(x))−F(α(x)) (additività)",
+   f:String.raw`$G(x)=\int_{x_0}^{\beta(x)}f-\int_{x_0}^{\alpha(x)}f=F(\beta(x))-F(\alpha(x))$.`},
+  {s:"Regola della catena",
+   f:String.raw`$G'(x)=\beta'(x)F'(\beta(x))-\alpha'(x)F'(\alpha(x))=\beta'(x)f(\beta(x))-\alpha'(x)f(\alpha(x))$. $\square$`}
+ ]
 },
 {
  id:"am-confrimpr", mat:"AM1", code:"D28", titolo:"Teorema del confronto per integrali impropri", nota:"223_Teorema_del_Confronto_per_Integrali_Impropri", lez:"L24",

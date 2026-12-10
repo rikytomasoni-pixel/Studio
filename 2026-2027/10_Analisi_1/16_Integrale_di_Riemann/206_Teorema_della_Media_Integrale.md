@@ -35,6 +35,7 @@ $$f(x_0)=\frac1{b-a}\int_a^bf(x)\,dx\qquad\square$$
 - [[112_Teorema_di_Weierstrass]]
 - [[113_Teorema_dei_Valori_Intermedi]]
 - [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I]]
+- [[233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue]]
 - [[00_MOC_Analisi_1]]
 
 #AM1/integrali/media-integrale #AM1/dimostrazioni
