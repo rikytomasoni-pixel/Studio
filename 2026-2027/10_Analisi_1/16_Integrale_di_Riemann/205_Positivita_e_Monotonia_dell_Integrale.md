@@ -20,7 +20,8 @@ fonte: "AM1 L23 26-27.pdf (pag. 12)"
 
 *(Enunciato; la dimostrazione non è stata svolta negli appunti.)*
 
-Il punto 2 è usato nella dimostrazione della [[206_Teorema_della_Media_Integrale|media integrale]]; il punto 3 è coerente con la differenza tra area con segno e area geometrica ([[199_Area_Sottesa_e_Area_con_Segno]]).
+> [!note] Osservazione (non presente negli appunti)
+> Il punto 2 è usato nella dimostrazione della [[206_Teorema_della_Media_Integrale|media integrale]]; il punto 3 è coerente con la differenza tra area con segno e area geometrica ([[199_Area_Sottesa_e_Area_con_Segno]]).
 
 ## Note collegate
 - [[199_Area_Sottesa_e_Area_con_Segno]]

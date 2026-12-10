@@ -18,7 +18,11 @@ $$\frac{x+3}{x^2+4x+5}=\frac{A(x^2+4x+5)'}{x^2+4x+5}+\frac B{x^2+4x+5}=\frac{2Ax
 $$\begin{cases}2A=1\\4A+B=3\end{cases}\iff\begin{cases}A=\frac12\\B=1\end{cases}$$
 Quindi
 $$\int\frac{x+3}{x^2+4x+5}\,dx=\frac12\int\frac{2x+4}{x^2+4x+5}\,dx+\int\frac1{x^2+4x+5}\,dx=\frac12\log(x^2+4x+5)+\int\frac1{x^2+4x+5}\,dx$$
-(il primo integrale è del tipo $\int\frac{\psi'}{\psi}$, con $\psi>0$, come in [[192_Esempi_di_Integrazione_per_Sostituzione]]). Per il secondo, completando il quadrato $x^2+4x+5=(x+2)^2+1$:
+
+> [!note] Osservazione (non presente negli appunti)
+> Il primo integrale è del tipo $\int\frac{\psi'}{\psi}$, con $\psi>0$, come in [[192_Esempi_di_Integrazione_per_Sostituzione]].
+
+Per il secondo, completando il quadrato $x^2+4x+5=(x+2)^2+1$:
 $$\int\frac1{x^2+4x+5}\,dx=\int\frac1{(x+2)^2+1}\,dx=\arctan(x+2)+c$$
 In conclusione
 $$\int\frac{x+3}{x^2+4x+5}\,dx=\frac12\log(x^2+4x+5)+\arctan(x+2)+c\qquad\forall x\in\mathbb{R},\ c\in\mathbb{R}$$

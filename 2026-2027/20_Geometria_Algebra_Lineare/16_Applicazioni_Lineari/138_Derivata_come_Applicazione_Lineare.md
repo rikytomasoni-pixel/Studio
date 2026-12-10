@@ -22,7 +22,9 @@ $$(f+g)'=f'+g'\qquad(\lambda f)'=\lambda f'$$
 ## Esempio
 $$\mathcal{C}^0(\mathbb{R})=\{x^2+x-1,\ \cos(x),\ \sin(x),\ e^x,\ |x|,\dots\}$$
 $$\mathcal{C}^1(\mathbb{R})=\{x^2+x-1,\ \cos(x),\ \sin(x),\ e^x,\ \cancel{|x|},\dots\}$$
-($|x|$ è continua ma non derivabile in $0$, quindi è barrata in $\mathcal{C}^1(\mathbb{R})$.)
+
+> [!note] Osservazione (non presente negli appunti)
+> $|x|$ è continua ma non derivabile in $0$, quindi è barrata in $\mathcal{C}^1(\mathbb{R})$.
 
 
 $$\mathcal{C}^\infty(\mathbb{R})\subseteq\dots\subseteq\mathcal{C}^2(\mathbb{R})\subseteq\mathcal{C}^1(\mathbb{R})\subseteq\mathcal{C}^0(\mathbb{R})$$

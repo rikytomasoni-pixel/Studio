@@ -11,6 +11,9 @@ Siano $F \subseteq A \times B$ funzioni ([[16_Funzioni]]).
 
 ![[diagrammiIniettivaSuriettiva.png]]
 
+- **Iniettività**: con $A = \{\text{arancia, banana, limone, lampone}\}$, $B = \{\text{"a", "b", "l"}\}$ e $F =$ «l'iniziale di \_\_ è \_\_», $F$ **non è iniettiva** (limone e lampone vanno entrambi in "l"); nel secondo diagramma la funzione **è iniettiva**.
+- **Suriettività**: «ogni elemento del codominio è raggiunto da almeno una freccia». Nel primo diagramma la funzione **non è suriettiva**; la funzione «l'iniziale di \_\_ è \_\_» **è suriettiva**.
+
 > [!warning] Def. 1.2 Funzione iniettiva
 > Una funzione $F \subseteq A \times B$ ($F : A \to B$) è **iniettiva** se $a_1, a_2 \in A$ e $(a_1,b),(a_2,b) \in F$ [cioè $F(a_1) = b$, $F(a_2) = b$, $F(a_1) = F(a_2)$] allora $a_1 = a_2$.
 >

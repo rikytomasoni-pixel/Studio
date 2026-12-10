@@ -16,7 +16,8 @@ fonte: "AM1 L20 26-27.pdf (pag. 10-11)"
 > $$f(x)\ge f(x_0)+f'(x_0)(x-x_0)\ \text{ in }[x_0,x_0+\delta)\qquad\text{e}\qquad f(x)\le f(x_0)+f'(x_0)(x-x_0)\ \text{ in }(x_0-\delta,x_0]$$
 > oppure con le disuguaglianze invertite ($\le$ a destra di $x_0$, $\ge$ a sinistra).
 
-In parole: la retta tangente in $x_0$ **attraversa** il grafico (da una parte sta sotto, dall'altra sopra).
+> [!note] Osservazione (non presente negli appunti)
+> In parole: la retta tangente in $x_0$ **attraversa** il grafico (da una parte sta sotto, dall'altra sopra).
 
 ![[puntiFlesso.png]]
 

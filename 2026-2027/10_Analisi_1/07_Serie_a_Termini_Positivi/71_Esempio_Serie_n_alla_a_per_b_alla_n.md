@@ -26,7 +26,7 @@ $$\lim_{n\to\infty}\frac an\log n=a\lim_{n\to\infty}\frac{\log n}{n}=0$$
 
 - Se $0\leq b<1$, per il criterio della radice $\sum n^ab^n$ converge ($\forall a\in\mathbb{R}$).
 - Se $b>1$, per il criterio della radice $\sum n^ab^n$ diverge ($\forall a\in\mathbb{R}$).
-- Se $b=1$ il criterio non dà informazioni; la serie diventa
+- Se $b=1$ la serie diventa
 $$\sum_{n=1}^\infty n^a=\sum_{n=1}^\infty\frac{1}{n^{-a}}$$
 che converge se $a<-1$ e diverge se $a\geq-1$ (serie armonica generalizzata $\sum\frac1{n^\alpha}$ con $\alpha=-a$, vedi [[60_Serie_Armonica_Generalizzata]]).
 

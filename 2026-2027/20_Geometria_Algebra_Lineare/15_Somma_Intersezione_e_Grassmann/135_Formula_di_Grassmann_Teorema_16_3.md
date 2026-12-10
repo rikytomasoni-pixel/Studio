@@ -49,7 +49,8 @@ Sostituisco in $(\bigstar)$:
 $$x_1\underline{v}_1+\dots+x_n\underline{v}_n+y_1\underline{w}_1+\dots+y_p\underline{w}_p+0\underline{u}_1+\dots+0\underline{u}_q=\underline{0}$$
 $\{\underline{v}_1,\dots,\underline{v}_n,\underline{w}_1,\dots,\underline{w}_p\}$ sono linearmente indipendenti (base $\mathcal{B}_1$ di $H_1$) $\Rightarrow x_1=\dots=x_n=y_1=\dots=y_p=0$.
 
-Quindi $\{\underline{v}_1,\dots,\underline{v}_n,\underline{w}_1,\dots,\underline{w}_p,\underline{u}_1,\dots,\underline{u}_q\}$ è una base di $H_1+H_2$ con $n+p+q$ elementi. $\blacksquare$
+> [!note] Osservazione (non presente negli appunti)
+> Quindi $\{\underline{v}_1,\dots,\underline{v}_n,\underline{w}_1,\dots,\underline{w}_p,\underline{u}_1,\dots,\underline{u}_q\}$ è una base di $H_1+H_2$ con $n+p+q$ elementi. $\blacksquare$
 
 ## Note collegate
 - [[187_Autospazi_di_Autovalori_Distinti_e_Somma_Diretta]]

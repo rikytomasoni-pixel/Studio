@@ -17,8 +17,8 @@ PDF: slide 236 (copertina) - 245 (10 pagine). Copia in `90_Lezioni_pdf/GAL/`. La
 | 2 | slide 238 | [[210_Complemento_Ortogonale_di_uno_Span_ed_Esempio]] |
 | 3 | slide 239 | [[211_Complemento_Ortogonale_e_Somma_Diretta]] |
 | 4 | slide 239 | [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale]] |
-| 5 | slide 239-240 | [[213_Dimostrazione_Esistenza_e_Unicita_della_Proiezione_Ortogonale]] |
-| 6 | slide 241 | [[214_Dimostrazione_della_Proprieta_di_Minima_Distanza_della_Proiezione]] |
+| 5 | slide 239-240 | [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH1 (esistenza e unicita)\|Dimostrazione di TH1: esistenza e unicità della proiezione ortogonale]] |
+| 6 | slide 241 | [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH2 (minima distanza)\|Dimostrazione di TH2 (minima distanza)]] |
 | 7 | slide 241 | [[215_Conseguenze_del_Teorema_della_Proiezione_Ortogonale]] |
 | 8 | slide 242 | [[216_Algoritmo_di_Gram_Schmidt]] |
 | 9 | slide 242 | [[217_Proiezione_Ortogonale_come_Endomorfismo]] |

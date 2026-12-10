@@ -1,11 +1,11 @@
 ---
 tags: [GAL, indice, lezione-2]
-data: 2026-09-17
+data: 2026-09-18
 lezione: 2
-fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf"
+fonte: "GAL_2026-2027_-_20260918_-_LEZIONE_2.pdf"
 ---
 
-# Indice — Lezione 2 (2026-09-17)
+# Indice — Lezione 2 (2026-09-18)
 
 **Argomenti:** Vettori geometrici (appunti OneNote «Vettori»): equipollenza, operazioni, coordinate, prodotto interno ed esterno, determinanti.
 

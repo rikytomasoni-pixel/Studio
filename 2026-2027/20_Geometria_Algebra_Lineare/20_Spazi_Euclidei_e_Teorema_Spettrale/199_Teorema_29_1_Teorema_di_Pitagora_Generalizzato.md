@@ -35,7 +35,7 @@ Esempio: [[200_Esempio_sin_e_cos_Linearmente_Indipendenti_in_C0]].
 - [[200_Esempio_sin_e_cos_Linearmente_Indipendenti_in_C0]]
 - [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale]]
 - [[98_Vettori_Linearmente_Indipendenti]]
-- [[214_Dimostrazione_della_Proprieta_di_Minima_Distanza_della_Proiezione]]
+- [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH2 (minima distanza)|Dimostrazione di TH2 (minima distanza)]]
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei

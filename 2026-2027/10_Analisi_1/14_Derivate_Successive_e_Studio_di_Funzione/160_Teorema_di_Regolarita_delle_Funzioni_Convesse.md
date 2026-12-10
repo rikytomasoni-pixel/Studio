@@ -19,8 +19,13 @@ fonte: "AM1 L20 26-27.pdf (pag. 7-8)"
 ## Esempi (grafici di funzioni convesse)
 
 1. Una curva liscia convessa (tipo parabola con minimo).
-2. Un grafico "a V" (tipo $|x|$): convessa, con un punto angoloso dove esistono derivata destra e sinistra ma sono diverse (vedi [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] e [[161_Convessita_e_Rette_Tangenti]]).
-3. Una curva convessa su un intervallo con valori agli estremi **più alti** del limite della curva: la funzione resta convessa ma è discontinua agli estremi dell'intervallo.
+2. Un grafico "a V" (tipo $|x|$).
+3. Una curva convessa su un intervallo con valori agli estremi **più alti** del limite della curva.
+
+Sono grafici di funzioni convesse.
+
+> [!note] Osservazione (non presente negli appunti)
+> Nel grafico 2 c'è un punto angoloso dove esistono derivata destra e sinistra ma sono diverse (vedi [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] e [[161_Convessita_e_Rette_Tangenti]]). Nel grafico 3 la funzione resta convessa ma è discontinua agli estremi dell'intervallo.
 
 ![[graphConcavi.png]]
 ## Note collegate

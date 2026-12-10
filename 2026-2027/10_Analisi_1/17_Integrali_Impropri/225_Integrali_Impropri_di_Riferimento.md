@@ -12,7 +12,8 @@ fonte: "AM1 L24 26-27.pdf (pag. 19)"
 
 # Integrali impropri di riferimento
 
-Esempi notevoli, da usare come termini di paragone con il [[223_Teorema_del_Confronto_per_Integrali_Impropri|teorema del confronto]].
+> [!note] Osservazione (non presente negli appunti)
+> Esempi notevoli, da usare come termini di paragone con il [[223_Teorema_del_Confronto_per_Integrali_Impropri|teorema del confronto]].
 
 $$\int_1^{\infty}\frac1{x^\alpha}\,dx=\begin{cases}\text{converge}&\alpha>1\\\text{diverge}&\alpha\le1\end{cases}\qquad\int_0^{\infty}e^{\alpha x}\,dx=\begin{cases}\text{converge}&\alpha<0\\\text{diverge}&\alpha\ge0\end{cases}$$
 $$\int_0^1\frac1{x^\alpha}\,dx=\begin{cases}\text{converge}&\alpha<1\\\text{diverge}&\alpha\ge1\end{cases}\qquad\int_0^1|\log x|\,dx\ \text{converge}$$

@@ -11,7 +11,7 @@ fonte: "AM1 L19 26-27.pdf (pag. 2-4)"
 
 # Test di monotonia: controesempi e osservazioni
 
-Teorema: [[140_Test_di_Monotonia]]. Dimostrazione: [[144_Dimostrazione_del_Test_di_Monotonia]].
+Teorema: [[140_Test_di_Monotonia]]. Dimostrazione: [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]].
 
 ## Nei punti (3) e (4) non vale "se e solo se"
 
@@ -41,7 +41,7 @@ $f$ è strettamente decrescente in $(-\infty,0)$ e in $(0,\infty)$ (la sua restr
 
 ## Note collegate
 - [[140_Test_di_Monotonia]]
-- [[144_Dimostrazione_del_Test_di_Monotonia]]
+- [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]]
 - [[146_Test_di_Monotonia_e_Estremi_Locali]]
 - [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
 - [[23_Monotonia]]

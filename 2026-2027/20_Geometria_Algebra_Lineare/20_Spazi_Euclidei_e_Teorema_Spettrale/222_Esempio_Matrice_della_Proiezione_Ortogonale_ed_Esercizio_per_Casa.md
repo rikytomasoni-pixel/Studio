@@ -18,8 +18,9 @@ Base **ortogonale** di $H$: $\left\{\begin{bmatrix}1\\0\\1\end{bmatrix},\begin{b
 $$\tilde{\underline b}_1=\frac1{\sqrt2}\begin{bmatrix}1\\0\\1\end{bmatrix},\qquad\tilde{\underline b}_2=\frac1{\sqrt6}\begin{bmatrix}-1\\2\\1\end{bmatrix}$$
 
 ## Calcolo della matrice
-$$\begin{aligned}M_{\mathcal{E}}^{\mathcal{E}}(P_H)&=X_{\mathcal{E}}(\tilde{\underline b}_1)X_{\mathcal{E}}(\tilde{\underline b}_1)^T+X_{\mathcal{E}}(\tilde{\underline b}_2)X_{\mathcal{E}}(\tilde{\underline b}_2)^T\\&=\frac12\begin{bmatrix}1&0&1\\0&0&0\\1&0&1\end{bmatrix}+\frac16\begin{bmatrix}1&-2&-1\\-2&4&2\\-1&2&1\end{bmatrix}\\&=\frac16\left(\begin{bmatrix}3&0&3\\0&0&0\\3&0&3\end{bmatrix}+\begin{bmatrix}1&-2&-1\\-2&4&2\\-1&2&1\end{bmatrix}\right)=\frac16\begin{bmatrix}4&-2&2\\-2&4&2\\2&2&4\end{bmatrix}=\frac13\begin{bmatrix}2&-1&1\\-1&2&1\\1&1&2\end{bmatrix}\end{aligned}$$
-La matrice è simmetrica, come previsto.
+$$\begin{aligned}M_{\mathcal{E}}^{\mathcal{E}}(P_H)&=\mathcal{X}_{\mathcal{E}}(\tilde{\underline b}_1)\mathcal{X}_{\mathcal{E}}(\tilde{\underline b}_1)^T+\mathcal{X}_{\mathcal{E}}(\tilde{\underline b}_2)\mathcal{X}_{\mathcal{E}}(\tilde{\underline b}_2)^T\\&=\left(\frac1{\sqrt2}\begin{bmatrix}1\\0\\1\end{bmatrix}\right)\left(\frac1{\sqrt2}\begin{bmatrix}1&0&1\end{bmatrix}\right)+\left(\frac1{\sqrt6}\begin{bmatrix}-1\\2\\1\end{bmatrix}\right)\left(\frac1{\sqrt6}\begin{bmatrix}-1&2&1\end{bmatrix}\right)\\&=\frac12\begin{bmatrix}1\\0\\1\end{bmatrix}\begin{bmatrix}1&0&1\end{bmatrix}+\frac16\begin{bmatrix}-1\\2\\1\end{bmatrix}\begin{bmatrix}-1&2&1\end{bmatrix}\\&=\frac12\begin{bmatrix}1&0&1\\0&0&0\\1&0&1\end{bmatrix}+\frac16\begin{bmatrix}1&-2&-1\\-2&4&2\\-1&2&1\end{bmatrix}\\&=\frac16\left(\begin{bmatrix}3&0&3\\0&0&0\\3&0&3\end{bmatrix}+\begin{bmatrix}1&-2&-1\\-2&4&2\\-1&2&1\end{bmatrix}\right)=\frac16\begin{bmatrix}4&-2&2\\-2&4&2\\2&2&4\end{bmatrix}=\frac13\begin{bmatrix}2&-1&1\\-1&2&1\\1&1&2\end{bmatrix}\end{aligned}$$
+> [!note] Osservazione (non presente negli appunti)
+> La matrice è simmetrica, come previsto.
 
 > [!todo] Esercizio per casa
 > Diagonalizzare la matrice ottenuta e verificare che ci sono **due autospazi**, corrispondenti a $H$ (autovalore $1$) e a $H^\perp$ (autovalore $0$). *(Non svolto a lezione.)* Vedi [[219_Autovalori_e_Autovettori_della_Proiezione_Ortogonale]].

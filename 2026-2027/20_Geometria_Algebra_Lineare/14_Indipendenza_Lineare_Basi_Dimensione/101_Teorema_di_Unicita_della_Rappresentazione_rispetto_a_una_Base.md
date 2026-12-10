@@ -23,10 +23,11 @@ $$\underline{0}=\underline{v}-\underline{v}=(\lambda_1\underline{v}_1+\dots+\lam
 Per l'**indipendenza lineare** ([[98_Vettori_Linearmente_Indipendenti]]):
 $$\lambda_1-\mu_1=0,\ \dots,\ \lambda_n-\mu_n=0\iff\lambda_1=\mu_1,\ \dots,\ \lambda_n=\mu_n\qquad\blacksquare$$
 
-> [!tip] Idea
+> [!note] Osservazione (non presente negli appunti): idea
 > Se due rappresentazioni dello stesso vettore differissero, la loro differenza darebbe una combinazione lineare nulla con coefficienti non tutti nulli, contro l'indipendenza lineare.
 
-I coefficienti $\lambda_1,\dots,\lambda_n$ sono quindi univocamente determinati dalla base: risolvono il problema di ambiguità posto in [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple]].
+> [!note] Osservazione (non presente negli appunti)
+> I coefficienti $\lambda_1,\dots,\lambda_n$ sono quindi univocamente determinati dalla base: risolvono il problema di ambiguità posto in [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple]].
 
 ## Note collegate
 - [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]] (mappa delle coordinate)

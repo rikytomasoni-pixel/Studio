@@ -16,7 +16,8 @@ fonte: "GAL_2026-2027_-_20261014_-_LEZIONE_10.pdf (slide 86)"
 > $$\underline{x}=\underline{v}_0+\underline{v}_H$$
 > dove $\underline{v}_H$ è un elemento di $\ker(A)$.
 
-In altre parole: l'insieme delle soluzioni è $\underline{v}_0+\ker(A)$, cioè una soluzione particolare più tutte le soluzioni del sistema omogeneo associato ([[84_Nucleo_e_Sistema_Omogeneo_Associato]]).
+> [!note] Osservazione (non presente negli appunti)
+> In altre parole: l'insieme delle soluzioni è $\underline{v}_0+\ker(A)$, cioè una soluzione particolare più tutte le soluzioni del sistema omogeneo associato ([[84_Nucleo_e_Sistema_Omogeneo_Associato]]).
 
 ## Note collegate
 - [[155_Teorema_20_3_Teorema_della_Fibra]] (caso particolare con $L=L_A$)

@@ -41,10 +41,14 @@ $$5\begin{bmatrix}1\\0\\0\end{bmatrix}+3\begin{bmatrix}-2\\1\\0\end{bmatrix}+(-2
 \ \Rightarrow\ 
 \begin{bmatrix}1\\-1\\2\end{bmatrix}=-5\begin{bmatrix}1\\0\\0\end{bmatrix}-3\begin{bmatrix}-2\\1\\0\end{bmatrix}+2\begin{bmatrix}0\\1\\1\end{bmatrix}$$
 Scrivo $A$ come somma di quattro matrici, una per colonna, e come somma di prodotti colonna·riga con $\underline{e}_1,\dots,\underline{e}_4$ (righe della base canonica):
-$$A=C_1\,[1\ 0\ 0\ 0]+C_2\,[0\ 1\ 0\ 0]+C_3\,[0\ 0\ 1\ 0]+C_4\,[0\ 0\ 0\ 1]$$
+$$A=\begin{bmatrix}1&0&0&0\\0&0&0&0\\0&0&0&0\end{bmatrix}+\begin{bmatrix}0&-2&0&0\\0&1&0&0\\0&0&0&0\end{bmatrix}+\begin{bmatrix}0&0&0&0\\0&0&1&0\\0&0&1&0\end{bmatrix}+\begin{bmatrix}0&0&0&1\\0&0&0&-1\\0&0&0&2\end{bmatrix}$$
+$$=\begin{bmatrix}1\\0\\0\end{bmatrix}\underbrace{[1\ 0\ 0\ 0]}_{\underline{e}_1}+\begin{bmatrix}-2\\1\\0\end{bmatrix}\underbrace{[0\ 1\ 0\ 0]}_{\underline{e}_2}+\begin{bmatrix}0\\1\\1\end{bmatrix}\underbrace{[0\ 0\ 1\ 0]}_{\underline{e}_3}+\begin{bmatrix}1\\-1\\2\end{bmatrix}\underbrace{[0\ 0\ 0\ 1]}_{\underline{e}_4}$$
 Sostituendo $C_4=-5C_1-3C_2+2C_3$:
-$$A=\begin{bmatrix}1\\0\\0\end{bmatrix}\big([1\,0\,0\,0]-5[0\,0\,0\,1]\big)+\begin{bmatrix}-2\\1\\0\end{bmatrix}\big([0\,1\,0\,0]-3[0\,0\,0\,1]\big)+\begin{bmatrix}0\\1\\1\end{bmatrix}\big([0\,0\,1\,0]+2[0\,0\,0\,1]\big)$$
-Si ottiene così $A$ come somma di $r(A)=3$ prodotti colonna·riga con colonne indipendenti e righe indipendenti ([[130_Riepilogo_sulle_Definizioni_di_Rango]], punto 5).
+$$A=\begin{bmatrix}1\\0\\0\end{bmatrix}[1\,0\,0\,0]+\begin{bmatrix}-2\\1\\0\end{bmatrix}[0\,1\,0\,0]+\begin{bmatrix}0\\1\\1\end{bmatrix}[0\,0\,1\,0]+\left(-5\begin{bmatrix}1\\0\\0\end{bmatrix}-3\begin{bmatrix}-2\\1\\0\end{bmatrix}+2\begin{bmatrix}0\\1\\1\end{bmatrix}\right)[0\,0\,0\,1]$$
+$$=\begin{bmatrix}1\\0\\0\end{bmatrix}\big([1\,0\,0\,0]-5[0\,0\,0\,1]\big)+\begin{bmatrix}-2\\1\\0\end{bmatrix}\big([0\,1\,0\,0]-3[0\,0\,0\,1]\big)+\begin{bmatrix}0\\1\\1\end{bmatrix}\big([0\,0\,1\,0]+2[0\,0\,0\,1]\big)$$
+
+> [!note] Osservazione (non presente negli appunti)
+> Si ottiene così $A$ come somma di $r(A)=3$ prodotti colonna·riga con colonne indipendenti e righe indipendenti ([[130_Riepilogo_sulle_Definizioni_di_Rango]], punto 5).
 
 ## Note collegate
 - [[150_Suriettivita_di_L_A_e_Spazio_delle_Colonne]] ($\mathrm{im}(L_A)=\mathrm{col}(A)$)

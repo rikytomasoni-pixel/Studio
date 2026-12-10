@@ -24,11 +24,11 @@ fonte: Lezione 8
 
 **Osservazione.**
 $$e = \sup_{n\geq 1} \left(1+\dfrac{1}{n}\right)^n$$
-$$e \geq \left(1+\dfrac{1}{n}\right)^n \qquad \forall\, n\geq 1$$
+$$e > \left(1+\dfrac{1}{n}\right)^n \qquad \forall\, n\geq 1$$
 
 **Idea della dimostrazione.** [Si sfrutta la disuguaglianza di Bernoulli (vedi [[05_Dimostrazione_per_Induzione]]): si dimostra che
 $$\dfrac{a_n}{a_{n-1}} \geq 1 \qquad \forall\, n\geq 2$$
-$$\Rightarrow \quad a_n \geq a_{n-1} \quad\Rightarrow\quad a_n \text{ crescente}$$
+$$\Rightarrow \quad a_n \geq a_{n-1} \quad \forall\, n\geq 2 \quad\Rightarrow\quad a_n \text{ crescente}$$
 
 Un'altra applicazione della disuguaglianza di Bernoulli dimostra che $a_n$ è limitata.]
 
@@ -53,7 +53,7 @@ Se $a=0$: $\left(1+\dfrac{0}{n}\right)^n = 1 \to 1 = e^0$. $\blacksquare$
 ### Note collegate
 - [[179_Serie_di_Taylor]]
 - [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]]
-- [[118_Dimostrazione_dei_Limiti_Notevoli]] (limite di Nepero con $x\to\pm\infty$, L16)
+- [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione dei limiti notevoli di logaritmo, esponenziale e potenza|Dimostrazione dei limiti notevoli (logaritmo, esponenziale, potenza)]] (limite di Nepero con $x\to\pm\infty$, L16)
 - [[00_MOC_Analisi_1]]
 - [[31_Successioni_Monotone]] — teorema sul limite di successioni monotone e limitate (usato qui)
 - [[37_Algebra_Limiti_Infiniti]] — forma indeterminata $1^\infty$

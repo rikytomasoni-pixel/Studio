@@ -15,7 +15,7 @@ e, poiché $q_D(\underline y)=q_A(\underline x)$, si vuole concludere
 $$\lambda_{\min}\|\underline x\|^2\le q_A(x_1,\dots,x_n)\le\lambda_{\max}\|\underline x\|^2$$
 Per farlo serve $\|\underline y\|=\|\underline x\|$.
 
-> [!note] Passaggio da giustificare (non svolto sulla slide)
+> [!note] Osservazione (non presente negli appunti)
 > Sulla slide i due estremi della catena di disuguaglianze con $q_A$ in mezzo sono lasciati con un punto interrogativo rosso: si completano con questa uguaglianza delle norme.
 
 ## Q conserva le norme

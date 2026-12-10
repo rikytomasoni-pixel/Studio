@@ -20,7 +20,7 @@ fonte: Lezione 7
 > Similmente, se esiste $\lim_{n\to\infty} a_n \in\overline{\mathbb{R}}$ e se $a_n\leq 0$ definitivamente in $n\in\mathbb{N}$, allora $l\leq 0$ (cioè $l\in[-\infty,0]$).
 
 **Osservazioni.**
-- Può essere $l=\lim_{n\to\infty} a_n = 0$ e $a_n<0$ definitivamente. Ad esempio $a_n=-\dfrac{1}{n}$ soddisfa $a_n<0\ \ \forall\, n\in\mathbb{N}, n\geq 1$, e $\lim_{n\to\infty} a_n=0$.
+- Può essere $l=\lim_{n\to\infty} a_n \geq 0$ e $a_n<0$. Ad esempio $a_n=-\dfrac{1}{n}$ soddisfa $a_n<0\ \ \forall\, n\in\mathbb{N}, n\geq 1$, e $\lim_{n\to\infty} a_n=0\geq 0$.
 - Se $a_n>0$ ed esiste $\lim_{n\to\infty} a_n=l$, allora $l\geq 0$, ma può essere $l=0$. Ad esempio $a_n=\dfrac{1}{n}$ soddisfa $a_n>0\ \ \forall\, n\in\mathbb{N}, n\geq 1$, e $\lim_{n\to\infty} a_n=0$.
 
 **Dimostrazione.**

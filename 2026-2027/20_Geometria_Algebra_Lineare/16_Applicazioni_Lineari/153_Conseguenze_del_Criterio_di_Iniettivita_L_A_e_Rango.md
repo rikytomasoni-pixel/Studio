@@ -25,7 +25,7 @@ L_A\ \text{NON invertibile}&\Leftarrow n>m\\
 A\ \text{NON invertibile}&\Leftarrow n>m
 \end{aligned}$$
 
-> [!abstract] Riepilogo con la suriettività
+> [!note] Osservazione (non presente negli appunti): riepilogo con la suriettività
 > - $L_A$ suriettivo $\iff r(A)=m$ ([[150_Suriettivita_di_L_A_e_Spazio_delle_Colonne]]); $m>n\Rightarrow$ non suriettivo.
 > - $L_A$ iniettivo $\iff r(A)=n$; $n>m\Rightarrow$ non iniettivo.
 

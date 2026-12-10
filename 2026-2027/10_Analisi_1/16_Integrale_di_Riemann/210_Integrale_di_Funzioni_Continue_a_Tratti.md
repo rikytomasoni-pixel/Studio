@@ -24,7 +24,8 @@ con $f_k:[r_{k-1},r_k]\to\mathbb{R}$, $k=1,\dots,N+1$, **Riemann integrabili** i
 > Allora $f$ è Riemann integrabile in $[a,b]$ e
 > $$\int_a^bf(x)\,dx=\int_a^{r_1}f_1\,dx+\int_{r_1}^{r_2}f_2\,dx+\dots+\int_{r_N}^bf_{N+1}\,dx=\sum_{k=1}^{N+1}\int_{r_{k-1}}^{r_k}f_k(x)\,dx$$
 
-Segue da [[202_Classi_di_Funzioni_Integrabili]] (modifica in un numero finito di punti) e da [[203_Linearita_e_Additivita_dell_Integrale_di_Riemann|additività sul dominio]].
+> [!note] Osservazione (non presente negli appunti)
+> Segue da [[202_Classi_di_Funzioni_Integrabili]] (modifica in un numero finito di punti) e da [[203_Linearita_e_Additivita_dell_Integrale_di_Riemann|additività sul dominio]].
 
 ## Note collegate
 - [[202_Classi_di_Funzioni_Integrabili]]

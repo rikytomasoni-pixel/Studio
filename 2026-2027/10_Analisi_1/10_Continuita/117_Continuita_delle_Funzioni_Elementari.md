@@ -6,7 +6,7 @@ tags:
   - corollario
 data: 2026-11-06
 lezione: 16
-fonte: "AM1 L16 26-27.pdf (pag. 14-19)"
+fonte: "AM1 L16 26-27.pdf (pag. 14-18)"
 ---
 
 # Continuità delle funzioni elementari

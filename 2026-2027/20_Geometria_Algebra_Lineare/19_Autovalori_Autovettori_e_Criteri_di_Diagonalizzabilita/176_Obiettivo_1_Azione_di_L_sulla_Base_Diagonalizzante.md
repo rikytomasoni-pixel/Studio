@@ -40,7 +40,7 @@ Questa proprietà dà il nome agli [[177_Definizione_25_1_Autovettore_e_Autovalo
 
 ## Note collegate
 - [[177_Definizione_25_1_Autovettore_e_Autovalore]]
-- [[179_Dimostrazione_del_Primo_Criterio_di_Diagonalizzabilita]]
+- [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita#Dimostrazione|Dimostrazione del primo criterio di diagonalizzabilità]]
 - [[162_Matrice_Rappresentativa_Definizione_22_1]]
 - [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]]
 - Indice: [[26_Indice_Lezione_25]] · [[00_MOC_GAL]]

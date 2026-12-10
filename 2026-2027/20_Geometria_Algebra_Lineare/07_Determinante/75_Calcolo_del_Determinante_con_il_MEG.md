@@ -13,7 +13,7 @@ fonte: "GAL_2026-2027_-_20261008_-_LEZIONE_7.pdf (slide 69)"
 > $$\det(A) = \det(Z)\det(U) = \det(Z)\, u_{11}u_{22}\cdots u_{nn}$$
 > (primo passaggio per il [[74_Teorema_di_Binet]]; $Z$ come in [[72_Esistenza_della_Matrice_Inversa]])
 
-> [!example] Esempio numerico
+> [!note] Osservazione (non presente negli appunti): esempio numerico
 > Con $U$ ottenuta usando solo scambi di righe e sostituzioni vale $\det(A)=(-1)^s\,u_{11}\cdots u_{nn}$, con $s$ numero di scambi ([[76_Determinante_Normalizzato_e_Alternante]], [[78_Determinante_e_Sostituzione]]). Esempio completo con $\det=-25$: [[104_Determinante_con_il_MEG_Esempio_con_Scambio_di_Righe]]; confronto con gli altri metodi: [[107_Confronto_Metodi_Calcolo_Determinante]].
 
 ## Note collegate

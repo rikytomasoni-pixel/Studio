@@ -25,7 +25,8 @@ fonte: "AM1 L23 26-27.pdf (pag. 10-11)"
 
 *(Enunciato; la dimostrazione non è stata svolta negli appunti.)*
 
-Non va confusa con la [[188_Linearita_dell_Integrale_Indefinito|linearità dell'integrale indefinito]] (primitive).
+> [!note] Osservazione (non presente negli appunti)
+> Non va confusa con la [[188_Linearita_dell_Integrale_Indefinito|linearità dell'integrale indefinito]] (primitive).
 
 ## Note collegate
 - [[198_Definizione_di_Integrale_di_Riemann]]

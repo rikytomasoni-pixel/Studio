@@ -30,7 +30,10 @@ $$\Rightarrow\ \int_1^{\infty}\frac1{x^\alpha}\,dx=\lim_{k\to\infty}\frac{k^{1-\
 
 ## Confronto con $(0,1]$
 $$\int_0^1\frac1{x^\alpha}\,dx=\begin{cases}\text{diverge}&\alpha\ge1\\\text{converge}&\alpha<1\end{cases}\qquad\int_1^{\infty}\frac1{x^\alpha}\,dx=\begin{cases}\text{diverge}&\alpha\le1\\\text{converge}&\alpha>1\end{cases}$$
-Il caso in $(0,1]$ è in [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1]]. Sono gli integrali di riferimento per il confronto: [[225_Integrali_Impropri_di_Riferimento]]. Analogo per le serie: [[58_Criterio_del_Confronto_per_Serie]].
+Il caso in $(0,1]$ è in [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1]].
+
+> [!note] Osservazione (non presente negli appunti)
+> Sono gli integrali di riferimento per il confronto: [[225_Integrali_Impropri_di_Riferimento]]. Analogo per le serie: [[58_Criterio_del_Confronto_per_Serie]].
 
 ## Note collegate
 - [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1]]

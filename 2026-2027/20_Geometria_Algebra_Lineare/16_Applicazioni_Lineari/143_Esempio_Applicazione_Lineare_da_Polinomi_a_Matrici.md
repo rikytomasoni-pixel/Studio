@@ -8,7 +8,11 @@ fonte: "GAL 2026-2027 - 20261105 - LEZIONE 17.pdf (slide 153-154)"
 # Esempio 1: applicazione lineare $\mathbb{R}[t]_{\le2}\to M_{\mathbb{R}}(2,2)$
 
 $$V=\mathbb{R}[t]_{\le2}\qquad W=M_{\mathbb{R}}(2,2)$$
-Come definisco $L:\mathbb{R}[t]_{\le2}\to M_{\mathbb{R}}(2,2)$? Con la [[142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2|Proposizione 17.2]]: scelgo una base del dominio e assegno l'immagine dei suoi vettori.
+Come definisco $L:\mathbb{R}[t]_{\le2}\to M_{\mathbb{R}}(2,2)$?
+
+> [!note] Osservazione (non presente negli appunti)
+> Con la [[142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2|Proposizione 17.2]]: scelgo una base del dominio e assegno l'immagine dei suoi vettori.
+
 
 - Base: $\mathcal{B}=\{1,\ 1+t,\ 1+t+t^2\}$
 - Immagini:

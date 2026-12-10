@@ -11,7 +11,8 @@ fonte: "GAL 2026-2027 - 20261125 - LEZIONE 25.pdf (slide 198-199)"
 > Dato uno spazio vettoriale $V$ su un campo $\mathbb{K}$ e un endomorfismo $L:V\to V$, un vettore $\underline v\ne\underline 0\in V$ si dice **autovettore** di $L$ se esiste $\lambda\in\mathbb{K}$, detto **autovalore** di $\underline v$, tale che
 > $$L(\underline v)=\lambda\,\underline v$$
 
-Per una matrice $A\in M_{\mathbb{K}}(n,n)$: gli autovettori di $A$ sono quelli di $L_A:\mathbb{K}^n\to\mathbb{K}^n$, cioè $A\underline v=\lambda\underline v$.
+> [!note] Osservazione (non presente negli appunti)
+> Per una matrice $A\in M_{\mathbb{K}}(n,n)$: gli autovettori di $A$ sono quelli di $L_A:\mathbb{K}^n\to\mathbb{K}^n$, cioè $A\underline v=\lambda\underline v$.
 
 ## Esempi
 

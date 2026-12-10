@@ -7,7 +7,7 @@ tags:
   - teorema
 data: 2026-10-28
 lezione: 14
-fonte: "AM1 L14 26-27.pdf (pag. 22-23)"
+fonte: "AM1 L14 26-27.pdf (pag. 23-24)"
 ---
 
 # Algebra dei limiti e aritmetizzazione parziale di infinito (per funzioni)

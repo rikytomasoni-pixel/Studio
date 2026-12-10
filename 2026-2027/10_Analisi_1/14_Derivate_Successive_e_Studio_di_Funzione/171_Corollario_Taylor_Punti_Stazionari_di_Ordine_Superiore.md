@@ -22,10 +22,11 @@ fonte: "AM1 L21 26-27.pdf (pag. 7)"
 
 *(negli appunti: "no dim.")*
 
-> [!tip] Idea (non negli appunti)
-> Segue da $f(x)-f(x_0)=\frac{f^{(n)}(x_0)}{n!}(x-x_0)^n+o\big((x-x_0)^n\big)$: il segno di $f(x)-f(x_0)$ vicino a $x_0$ è quello di $f^{(n)}(x_0)(x-x_0)^n$.
+> [!note] Osservazione (non presente negli appunti)
+> Idea: segue da $f(x)-f(x_0)=\frac{f^{(n)}(x_0)}{n!}(x-x_0)^n+o\big((x-x_0)^n\big)$: il segno di $f(x)-f(x_0)$ vicino a $x_0$ è quello di $f^{(n)}(x_0)(x-x_0)^n$.
 
-Per $n=2$ si ritrova il criterio con la derivata seconda ([[165_Flessi_e_Derivata_Seconda]]); gli esempi $x^3$ ($n=3$) e $x^4$ ($n=4$) in $x_0=0$ sono già in [[138_Punti_Stazionari_e_Punti_Critici]] e [[165_Flessi_e_Derivata_Seconda]].
+> [!note] Osservazione (non presente negli appunti)
+> Per $n=2$ si ritrova il criterio con la derivata seconda ([[165_Flessi_e_Derivata_Seconda]]); gli esempi $x^3$ ($n=3$) e $x^4$ ($n=4$) in $x_0=0$ sono già in [[138_Punti_Stazionari_e_Punti_Critici]] e [[165_Flessi_e_Derivata_Seconda]].
 
 ## Note collegate
 - [[168_Teorema_di_Taylor_con_Resto_di_Peano]]

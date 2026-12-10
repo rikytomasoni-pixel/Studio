@@ -25,7 +25,12 @@ $L$ risulta essere invertibile perché conserva la proprietà di "essere base": 
 Gli spazi vettoriali finitamente generati si dispongono in **strati** per dimensione:
 
 > [!abstract] Morale
-> **Ogni strato contiene un unico spazio vettoriale di vettori colonna (di opportuna altezza)**: tutti gli spazi di dimensione $n$ sono isomorfi a $\mathbb{K}^n$.
+> **Ogni strato contiene un unico spazio vettoriale di vettori colonna (di opportuna altezza)**.
+
+Nel disegno (spazi vettoriali fin. gen.): $\{\underline{0}\}$ = sp. vett. di dim 0, $\mathbb{K}^1$ = sp. vett. di dim 1, ..., $\mathbb{K}^n$ = sp. vett. di dim $n$ (nello stesso strato di $V$), ...
+
+> [!note] Osservazione (non presente negli appunti)
+> Tutti gli spazi di dimensione $n$ sono isomorfi a $\mathbb{K}^n$.
 
 ![[dimensioniSpVett.png]]
 

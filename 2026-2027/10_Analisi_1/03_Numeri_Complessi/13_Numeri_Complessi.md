@@ -56,9 +56,9 @@ $$z\cdot w = (ax-by)+i(bx+ay)$$
 > - L'elemento neutro di $\cdot$ è $1 = 1+i0$
 > - Se $z=a+ib\in\mathbb{C}$ allora $-z = -a-ib$
 > - Se $z\in\mathbb{C}$, $z\neq 0$ (cioè $a^2+b^2\neq 0$) allora
-> $$z^{-1} = \dfrac{a}{a^2+b^2} - i\,\dfrac{b}{a^2+b^2}$$
+> $$z^{-1} = \dfrac{1}{z} = \dfrac{a}{a^2+b^2} - i\,\dfrac{b}{a^2+b^2}$$
 
-**Verifica.**
+**Infatti:**
 $$z\cdot z^{-1} = (a+ib)\left(\dfrac{a}{a^2+b^2} - i\dfrac{b}{a^2+b^2}\right) = \dfrac{a^2}{a^2+b^2} + \dfrac{iba}{a^2+b^2} - \dfrac{iab}{a^2+b^2} + \dfrac{b^2}{a^2+b^2} = \dfrac{a^2+b^2}{a^2+b^2} = 1+i0 = 1$$
 
 > *(Osservazione: $z\neq 0$ se $a^2+b^2\neq 0$)*

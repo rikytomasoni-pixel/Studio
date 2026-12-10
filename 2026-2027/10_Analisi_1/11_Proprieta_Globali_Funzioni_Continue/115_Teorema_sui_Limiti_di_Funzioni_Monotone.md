@@ -19,7 +19,7 @@ fonte: "AM1 L16 26-27.pdf (pag. 10-13)"
 > $$\lim_{x\to x_0^-}f(x)=\sup_{(a,x_0)}f(x)\in\mathbb{R}\qquad\lim_{x\to x_0^+}f(x)=\inf_{(x_0,b)}f(x)\in\mathbb{R}$$
 > $$\lim_{x\to x_0^-}f(x)\le f(x_0)\le\lim_{x\to x_0^+}f(x)$$
 >![[MononiaDiscontinua.png]]
-Infine esistono, eventualmente infiniti,
+> Infine esistono, eventualmente infiniti,
 > $$\lim_{x\to a^+}f(x)=\inf_{(a,b)}f(x)\in\mathbb{R}\cup\{-\infty\}\qquad\lim_{x\to b^-}f(x)=\sup_{(a,b)}f(x)\in\mathbb{R}\cup\{+\infty\}$$
 
 
@@ -40,7 +40,7 @@ Infine esistono, eventualmente infiniti,
 - [[31_Successioni_Monotone]]
 - [[116_Continuita_e_Invertibilita]]
 - [[222_Integrale_Improprio_di_Funzioni_Positive]]
-- [[224_Dimostrazione_del_Teorema_del_Confronto_per_Integrali_Impropri]]
+- [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione|Dimostrazione del teorema del confronto per integrali impropri (D28)]]
 - [[00_MOC_Analisi_1]]
 - [[202_Classi_di_Funzioni_Integrabili]]
 

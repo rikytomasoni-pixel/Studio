@@ -6,7 +6,7 @@ tags:
   - asintotico
   - confronti-asintotici
 data: 2026-10-09
-fonte: Lezione 9
+fonte: "AM1 L9 26-27.pdf (pag. 2-16)"
 ---
 
 # Asintotici e $o$-piccolo: proprietà e asintotici notevoli
@@ -108,7 +108,10 @@ $$\ldots$$
 
 $$a_n\sim\dfrac{\frac1{n^2}}{\frac7n}\cdot n=\dfrac17 \quad\Rightarrow\quad \lim_{n\to\infty}a_n=\dfrac17$$
 
-**Osservazione.** Una successione $\varepsilon_n\to0$ è una successione di punti $\varepsilon_0,\varepsilon_1,\varepsilon_2,\varepsilon_3,\ldots,\varepsilon_n,\ldots$ che si avvicinano all'asse delle $n$ (anche oscillando sopra e sotto l'asse).
+**Osservazione.** (grafico dei punti $\varepsilon_0,\varepsilon_1,\varepsilon_2,\varepsilon_3,\ldots,\varepsilon_n$ di una successione $\varepsilon_n\to0$)
+
+> [!note] Osservazione (non presente negli appunti)
+> I punti $\varepsilon_n$ si avvicinano all'asse delle $n$, anche oscillando sopra e sotto l'asse.
 
 ![[AsintoticoInfinitesimo.png]]
 
@@ -138,7 +141,7 @@ $$(n^3+n^2)^{1/3}=n\left(1+\dfrac1n\right)^{1/3}=n\left(1+\dfrac1{3n}+o\!\left(\
 $$(n^3-n)^{1/3}=n\left(1-\dfrac1{n^2}\right)^{1/3}=n\left(1-\dfrac1{3n^2}+o\!\left(\dfrac1{n^2}\right)\right)\ \sim\ n$$
 
 $$a_n=n\left(1+\dfrac1{3n}+o\!\left(\dfrac1n\right)\right)-n\left(1-\dfrac1{3n^2}+o\!\left(\dfrac1{n^2}\right)\right)$$
-$$=\cancel{n}+\dfrac13+n\,o\!\left(\dfrac1n\right)-\cancel{n}+\dfrac1{3n}-n\,o\!\left(\dfrac1{n^2}\right)$$
+$$=\cancel{n}+\dfrac13+n\,o\!\left(\dfrac1n\right)-\cancel{n}+\dfrac1{3n}+n\,o\!\left(\dfrac1{n^2}\right)$$
 $$=\dfrac13+\dfrac1{3n}+n\,o\!\left(\dfrac1n\right)+n\,o\!\left(\dfrac1{n^2}\right)$$
 
 Infatti $\dfrac{n\,o(1/n)}{1}=\dfrac{o(1/n)}{1/n}\to0$, quindi $n\,o\!\left(\dfrac1n\right)=o(1)$; analogamente $\dfrac{n\,o(1/n^2)}{1/n}=\dfrac{o(1/n^2)}{1/n^2}\to0$, quindi $n\,o\!\left(\dfrac1{n^2}\right)=o\!\left(\dfrac1n\right)$. Perciò

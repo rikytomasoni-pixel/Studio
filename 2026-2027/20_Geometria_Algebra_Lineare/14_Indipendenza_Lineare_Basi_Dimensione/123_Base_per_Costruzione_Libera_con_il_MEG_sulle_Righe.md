@@ -22,16 +22,19 @@ con $R_3(B)=R_3(A)-R_1(A)$, $R_2(B)=R_2(A)$, $R_1(B)=R_1(A)$ e $R_3(C)=R_3(B)-R_
 > (il vettore nullo si scarta).
 > - Le righe non nulle di una matrice **a scala** sono linearmente indipendenti ([[69_Pivot_e_Matrice_a_Scala]]).
 
-Quindi una base di $V$ è $\left\{\begin{bmatrix}1\\-1\\0\end{bmatrix},\begin{bmatrix}0\\1\\2\end{bmatrix}\right\}$ e $\dim V=2$.
+> [!note] Osservazione (non presente negli appunti)
+> Quindi una base di $V$ è $\left\{\begin{bmatrix}1\\-1\\0\end{bmatrix},\begin{bmatrix}0\\1\\2\end{bmatrix}\right\}$ e $\dim V=2$.
 
 > [!warning] N.B.
-> Durante il MEG i vettori cambiano **non solo nei numeri, ma anche nelle posizioni** (scambi di righe)! Se voglio **conservare i vettori iniziali**, questo non è l'approccio migliore: vedi [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]].
+> Durante il MEG i vettori cambiano **non solo nei numeri, ma anche nelle posizioni** ! Se voglio **conservare i vettori iniziali**, questo non è l'approccio migliore: vedi [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]].
 
 ## Esempio (II): costruzione libera per $W$
 $$W=\operatorname{Span}\left(\begin{bmatrix}0\\2\\1\end{bmatrix},\begin{bmatrix}4\\1\\2\end{bmatrix},\begin{bmatrix}4\\-3\\0\end{bmatrix}\right)$$
 Vettori come righe:
 $$\begin{bmatrix}0&2&1\\4&1&2\\4&-3&0\end{bmatrix}\xrightarrow{\ \mathrm{I}\leftrightarrow\mathrm{II}\ }\begin{bmatrix}4&1&2\\0&2&1\\4&-3&0\end{bmatrix}\xrightarrow{\ \mathrm{III}-\mathrm{I}\to\mathrm{III}\ }\begin{bmatrix}4&1&2\\0&2&1\\0&-4&-2\end{bmatrix}\xrightarrow{\ \mathrm{III}+2\mathrm{II}\to\mathrm{III}\ }\begin{bmatrix}4&1&2\\0&2&1\\0&0&0\end{bmatrix}$$
-Base ottenuta (costruzione libera): $\left\{\begin{bmatrix}4\\1\\2\end{bmatrix},\begin{bmatrix}0\\2\\1\end{bmatrix}\right\}$, $\dim W=2$. Con l'estrazione si ottiene invece una base formata da vettori dati: [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]].
+
+> [!note] Osservazione (non presente negli appunti)
+> Base ottenuta (costruzione libera): $\left\{\begin{bmatrix}4\\1\\2\end{bmatrix},\begin{bmatrix}0\\2\\1\end{bmatrix}\right\}$, $\dim W=2$. Con l'estrazione si ottiene invece una base formata da vettori dati: [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]].
 
 > [!note] Osservazione (non presente negli appunti)
 > La base trovata ha $\dim V=2<3$ elementi: il rango della matrice $A$ è $2$ ([[73_MEG_e_Rango]]). In generale la dimensione dello span delle righe di $A$ è $r(A)$.

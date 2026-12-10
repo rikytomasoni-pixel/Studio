@@ -1,8 +1,8 @@
 ---
 tags: [GAL, vettori, determinante, matrici, lezione-2]
-data: 2026-09-17
+data: 2026-09-18
 lezione: 2
-fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf (p. 6)"
+fonte: "GAL_2026-2027_-_20260918_-_LEZIONE_2.pdf (p. 6)"
 ---
 
 # Determinanti 2×2 e 3×3

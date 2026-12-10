@@ -33,9 +33,9 @@ fonte: "AM1 L15 26-27.pdf (pag. 3-4)"
 - [[105_Continuita_della_Funzione_Composta]] (corollario)
 - [[108_Limiti_Notevoli_di_Funzioni]]
 - [[109_Gerarchia_degli_Infiniti_per_Funzioni]]
-- [[118_Dimostrazione_dei_Limiti_Notevoli]]
+- [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione dei limiti notevoli di logaritmo, esponenziale e potenza|Dimostrazione dei limiti notevoli (logaritmo, esponenziale, potenza)]]
 - [[25_Composizione_di_Funzioni]]
 - [[00_MOC_Analisi_1]]
-- [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]]
+- [[148_Teorema_di_Prolungamento_della_Derivata_Prima#Dimostrazione|Dimostrazione del teorema di prolungamento della derivata prima]]
 
 #AM1/limiti-di-funzioni/cambio-di-variabile

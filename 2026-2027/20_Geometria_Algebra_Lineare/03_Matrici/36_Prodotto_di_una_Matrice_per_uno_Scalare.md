@@ -23,7 +23,10 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 31-32)"
 > - **Esistenza dell'elemento neutro** $\forall A \in M_{\mathbb{K}}(m,n)$: $1A = A$ (l'elemento $1$ di $\mathbb{K}$)
 
 > [!note] Osservazione
-> Potremmo anche definire un prodotto tra due matrici posizione per posizione, ma questa operazione non ha grande utilità. Il prodotto utile è quello righe per colonne → [[44_Proprieta_del_Prodotto_Matriciale]].
+> Potremmo anche definire un prodotto tra due matrici posizione per posizione, ma questa operazione non ha grande utilità.
+
+> [!note] Osservazione (non presente negli appunti)
+> Il prodotto utile è quello righe per colonne → [[41_Prodotto_Matriciale_Righe_per_Colonne]], [[44_Proprieta_del_Prodotto_Matriciale]].
 
 ## Note collegate
 - [[35_Somma_tra_Matrici]]

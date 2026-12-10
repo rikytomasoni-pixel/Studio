@@ -5,7 +5,7 @@ tags:
   - definizione
 data: 2026-10-28
 lezione: 14
-fonte: "AM1 L14 26-27.pdf (pag. 8-9, 13)"
+fonte: "AM1 L14 26-27.pdf (pag. 8-9, 12)"
 ---
 
 # Continuità in un punto e in un insieme
@@ -17,11 +17,14 @@ fonte: "AM1 L14 26-27.pdf (pag. 8-9, 13)"
 >
 > Diremo che $f$ è **continua in $I$** se essa è continua in $x_0$, $\forall x_0\in I$. Scriveremo in tal caso $f\in C^0(I)$.
 
-> [!NOTE] Osservazione — definizione metrica
->Secondo la definizione metrica, $f$ continua in $x_0$ se e solo se $\forall\varepsilon>0\ \exists\delta>0$ tale che
- $$\displaylines{x_0-\delta<x<x_0+\delta\ \Rightarrow\ f(x_0)-\varepsilon<f(x)<f(x_0)+\varepsilon\qquad\\ \text{cioè }\\ |x-x_0|<\delta\ \Rightarrow\ |f(x)-f(x_0)|<\varepsilon}$$
-(vedi [[92_Limite_Finito_in_un_Punto_Finito]]; qui $x=x_0$ è ammesso perché $f(x_0)$ è definito).
- 
+> [!note] Osservazione — definizione metrica
+> Secondo la definizione metrica, $f$ continua in $x_0$ se e solo se $\forall\varepsilon>0\ \exists\delta>0$ tale che
+> $$\displaylines{x_0-\delta<x<x_0+\delta\ \Rightarrow\ f(x_0)-\varepsilon<f(x)<f(x_0)+\varepsilon\qquad\\ \text{cioè }\\ |x-x_0|<\delta\ \Rightarrow\ |f(x)-f(x_0)|<\varepsilon}$$
+> (vedi [[92_Limite_Finito_in_un_Punto_Finito]]).
+
+> [!note] Osservazione (non presente negli appunti)
+> Qui $x=x_0$ è ammesso (si scrive $|x-x_0|<\delta$ e non $0<|x-x_0|<\delta$) perché $f(x_0)$ è definito.
+
 > [!note] Osservazione — definizione successionale
 > Secondo la definizione successionale ([[84_Definizione_Successionale_di_Limite]]): per ogni successione $\{x_n\}\subset I$ tale che $\displaystyle\lim_{n\to\infty}x_n=x_0$ vale
 > $$\lim_{n\to\infty}f(x_n)=f(x_0)=f\Big(\lim_{n\to\infty}x_n\Big)$$

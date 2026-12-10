@@ -14,7 +14,11 @@ fonte: "GAL 2026-2027 - 20261210 - LEZIONE 32.pdf (slide 252-253)"
 
 ## Esempi in $\mathbb{R}^2$
 - **Semidefinita positiva:** $A=\begin{bmatrix}1&0\\0&0\end{bmatrix}$, $q(x,y)=x^2+0\cdot y^2=x^2\ge0$ per ogni $(x,y)$, ma $q(0,1)=0$.
-- **Semidefinita negativa:** $A=\begin{bmatrix}0&0\\0&-1\end{bmatrix}$, $q(x,y)=-y^2\le0$, con $q(1,0)=0$.
+- **Semidefinita negativa:** $A=\begin{bmatrix}0&0\\0&-1\end{bmatrix}$, $q(x,y)=-y^2$.
+
+> [!note] Osservazione (non presente negli appunti)
+> Per la semidefinita negativa: $-y^2\le0$ per ogni $(x,y)$ e $q(1,0)=0$.
+
 - **Indefinita:** $A=\begin{bmatrix}1&0\\0&-1\end{bmatrix}$,
 $$q(x,y)=\begin{bmatrix}x&y\end{bmatrix}\begin{bmatrix}1&0\\0&-1\end{bmatrix}\begin{bmatrix}x\\y\end{bmatrix}=x^2-y^2$$
 con $q(1,0)=1>0$ e $q(0,1)=-1<0$.

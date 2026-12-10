@@ -23,7 +23,8 @@ fonte: "AM1 L24 26-27.pdf (pag. 16-17)"
 Stessa cosa per $f:(a,b]\to\mathbb{R}$ con $f(x)\ge0$ in $(a,b]$ e $f$ Riemann integrabile in senso proprio in $[h,b]$ per ogni $h\in(a,b)$:
 $$\exists\int_a^bf(x)\,dx=\lim_{h\to a^+}\int_h^bf(x)\,dx$$
 
-Per una funzione positiva l'integrale improprio quindi **converge oppure diverge a $+\infty$**: non può "non esistere" (questo fatto è la base del [[223_Teorema_del_Confronto_per_Integrali_Impropri|teorema del confronto]]).
+> [!note] Osservazione (non presente negli appunti)
+> Per una funzione positiva l'integrale improprio quindi **converge oppure diverge a $+\infty$**: non può "non esistere" (questo fatto è la base del [[223_Teorema_del_Confronto_per_Integrali_Impropri|teorema del confronto]]).
 
 ## Note collegate
 - [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]]

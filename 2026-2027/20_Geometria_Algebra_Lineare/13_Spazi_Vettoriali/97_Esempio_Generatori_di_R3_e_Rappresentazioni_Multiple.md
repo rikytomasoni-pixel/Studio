@@ -42,7 +42,8 @@ $$\begin{bmatrix}0\\1\\3\end{bmatrix}=\mathbf{1}\begin{bmatrix}1\\0\\0\end{bmatr
 > [!important] Obiettivo
 > Comunicare i vettori in maniera **efficiente**. Con questo obiettivo, la molteplicità delle rappresentazioni può generare ambiguità e confusione $\Rightarrow$ preferiamo avere una **rappresentazione unica** (se possibile).
 
-Per ottenerla servono vettori [[98_Vettori_Linearmente_Indipendenti|linearmente indipendenti]]; si veda anche [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]] e il [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]].
+> [!note] Osservazione (non presente negli appunti)
+> Per ottenerla servono vettori [[98_Vettori_Linearmente_Indipendenti|linearmente indipendenti]]; si veda anche [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]] e il [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]].
 
 ## Note collegate
 - [[95_Combinazioni_Lineari_e_Span]]

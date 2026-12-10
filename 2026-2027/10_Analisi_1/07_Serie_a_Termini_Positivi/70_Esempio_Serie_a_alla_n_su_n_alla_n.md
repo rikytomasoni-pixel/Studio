@@ -33,7 +33,7 @@ $\Rightarrow$ la serie converge per il criterio del rapporto $\forall a\geq0$.
 ## Note collegate
 - [[64_Criterio_del_Rapporto_per_Serie]]
 - [[65_Criterio_della_Radice_per_Serie]]
-- [[69_Dimostrazione_del_Criterio_del_Rapporto_per_Serie]]
+- [[64_Criterio_del_Rapporto_per_Serie#Dimostrazione|Dimostrazione del criterio del rapporto per serie]]
 - [[38_Numero_di_Nepero]]
 - [[00_MOC_Analisi_1]]
 

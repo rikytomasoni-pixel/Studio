@@ -15,6 +15,8 @@ $$AX=\begin{bmatrix} x_{11}+2x_{21}+3x_{31} & x_{12}+2x_{22}+3x_{32}\\ 4x_{11}+5
 $$\iff\begin{cases} x_{11}+2x_{21}+3x_{31}=1\\ x_{12}+2x_{22}+3x_{32}=0\\ 4x_{11}+5x_{21}+6x_{31}=0\\ 4x_{12}+5x_{22}+6x_{32}=1\end{cases}$$
 Per calcolare l'inverso destro devo risolvere un sistema lineare con **6 incognite** ($m\cdot n$) e **4 equazioni** ($m\cdot m$).
 
+In generale: **inversa destra** $\rightsquigarrow$ sistema con $m\cdot n$ incognite e $m\cdot m$ equazioni!
+
 > [!tip] Domanda e intuizione
 > - $\#\text{incognite}=$ gradi di libertà $=$ "capitale di libertà"
 > - $\#\text{equazioni}=$ vincoli $=$ "spesa per la libertà"
@@ -38,7 +40,7 @@ $$A=\begin{bmatrix} a&b\\c&d\end{bmatrix}\qquad X=\begin{bmatrix} x_{11}&x_{12}\
 Cerco l'inverso destro:
 $$AX=\mathrm{Id}_2\iff\begin{bmatrix} ax_{11}+bx_{21}&ax_{12}+bx_{22}\\cx_{11}+dx_{21}&cx_{12}+dx_{22}\end{bmatrix}=\begin{bmatrix}1&0\\0&1\end{bmatrix}$$
 $$\iff\begin{cases} ax_{11}+bx_{21}=1\\ cx_{11}+dx_{21}=0\end{cases}\ \text{(sistema 1, incognite }x_{11},x_{21})\qquad\begin{cases} ax_{12}+bx_{22}=0\\ cx_{12}+dx_{22}=1\end{cases}\ \text{(sistema 2, incognite }x_{12},x_{22})$$
-Non "4 equazioni e 4 incognite", ma **2 sistemi da 2 equazioni e 2 incognite**:
+Non "4 equazioni e 4 incognite", ma **2 sistemi da 2 equazioni e 2 incognite** (il primo nelle incognite "$x_{11}$", "$x_{21}$", il secondo in "$x_{12}$", "$x_{22}$"):
 $$\left[A\mid\begin{smallmatrix}1\\0\end{smallmatrix}\right]=\left[\begin{array}{cc|c} a&b&1\\c&d&0\end{array}\right]\qquad\left[A\mid\begin{smallmatrix}0\\1\end{smallmatrix}\right]=\left[\begin{array}{cc|c} a&b&0\\c&d&1\end{array}\right]$$
 Indicando con $C_i(\cdot)$ la $i$-esima colonna:
 $$AX=\mathrm{Id}_2\iff A\left[C_1(X)\mid C_2(X)\right]=\left[C_1(\mathrm{Id}_2)\mid C_2(\mathrm{Id}_2)\right]\iff AC_1(X)=C_1(\mathrm{Id}_2)\ \text{ e }\ AC_2(X)=C_2(\mathrm{Id}_2)$$
@@ -46,6 +48,8 @@ $$AX=\mathrm{Id}_2\iff A\left[C_1(X)\mid C_2(X)\right]=\left[C_1(\mathrm{Id}_2)\
 > [!abstract] Morale
 > Invertire a destra una matrice $2\times2$ significa risolvere **2 sistemi lineari** con $A$ come matrice dei coefficienti e le 2 colonne di $\mathrm{Id}_2$ come vettori dei termini noti.
 > Invertire a destra una matrice $n\times n$ significherà risolvere **$n$ sistemi lineari** con $A$ come matrice dei coefficienti e le $n$ colonne di $\mathrm{Id}_n$ come vettori dei termini noti.
+
+$$AX=\mathrm{Id}_2\iff\begin{cases}A\begin{bmatrix}x_{11}\\x_{21}\end{bmatrix}=\begin{bmatrix}1\\0\end{bmatrix} & \left[\begin{array}{cc|c} a&b&1\\c&d&0\end{array}\right]\\[2mm] A\begin{bmatrix}x_{12}\\x_{22}\end{bmatrix}=\begin{bmatrix}0\\1\end{bmatrix} & \left[\begin{array}{cc|c} a&b&0\\c&d&1\end{array}\right]\end{cases}$$
 
 ### Obiettivo: svolgere il MEG una volta sola
 $$\left[\begin{array}{cc|cc} a&b&1&0\\c&d&0&1\end{array}\right]$$
@@ -82,7 +86,8 @@ la matrice **inversa a destra**.
 > Le soluzioni dei sistemi sono le colonne dell'inversa: la prima soluzione è la prima colonna dell'inverso, e così via.
 
 > [!warning] N.B.
-> Il verso **sinistro** consiste nel calcolo del prodotto $A^{-1}A=\mathrm{Id}$ (verificato per il caso $2\times2$ nella slide 92).
+> La verifica a **sinistra** consiste nel calcolo
+> $$\begin{bmatrix}\frac{d}{\det(A)}&-\frac{b}{\det(A)}\\-\frac{c}{\det(A)}&\frac{a}{\det(A)}\end{bmatrix}\begin{bmatrix}a&b\\c&d\end{bmatrix}=\begin{bmatrix}1&0\\0&1\end{bmatrix}\ \checkmark$$
 
 > [!warning] N.B. — caso $a=0$
 > Dovrei studiare il caso $a=0$! Abbiamo anche richiesto $ad-bc\neq0$:

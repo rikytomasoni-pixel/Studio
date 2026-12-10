@@ -21,7 +21,7 @@ Definizioni in [[73_Convergenza_Assoluta_e_Semplice]]. Il viceversa è falso.
 ## Dimostrazione
 Osserviamo che $\forall n\in\mathbb{N}$
 $$0\leq a_n+|a_n|\leq2|a_n|$$
-Per ipotesi $\sum_{n=0}^\infty|a_n|$ è convergente, quindi anche $\sum_{n=0}^\infty2|a_n|$ lo è. Per il criterio del confronto per serie (a termini non negativi, [[58_Criterio_del_Confronto_per_Serie]]) converge anche
+Per ipotesi $\sum_{n=0}^\infty|a_n|$ è convergente. Per il criterio del confronto per serie (a termini non negativi, [[58_Criterio_del_Confronto_per_Serie]]) converge anche
 $$\sum_{n=0}^\infty(a_n+|a_n|)\in\mathbb{R}$$
 Inoltre
 $$\sum_{n=0}^\infty a_n=\sum_{n=0}^\infty\big(a_n+|a_n|-|a_n|\big)=\underbrace{\sum_{n=0}^\infty(a_n+|a_n|)}_{\in\mathbb{R}}-\underbrace{\sum_{n=0}^\infty|a_n|}_{\in\mathbb{R}}\in\mathbb{R}$$

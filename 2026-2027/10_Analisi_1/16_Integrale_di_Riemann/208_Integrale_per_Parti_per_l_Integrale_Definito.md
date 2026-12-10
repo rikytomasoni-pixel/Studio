@@ -18,7 +18,8 @@ fonte: "AM1 L23 26-27.pdf (pag. 16)"
 
 *(Enunciato; la dimostrazione non è stata svolta negli appunti.)*
 
-È la versione definita di [[189_Integrazione_per_Parti]], dove le primitive sono valutate agli estremi con la [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I|formula fondamentale]].
+> [!note] Osservazione (non presente negli appunti)
+> È la versione definita di [[189_Integrazione_per_Parti]], dove le primitive sono valutate agli estremi con la [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I|formula fondamentale]].
 
 ## Note collegate
 - [[189_Integrazione_per_Parti]]

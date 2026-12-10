@@ -15,7 +15,8 @@ fonte: "GAL_2026-2027_-_20261028_-_LEZIONE_15.pdf (slide 120-121)"
 >
 > **Tesi:** $S$ è un insieme di vettori [[98_Vettori_Linearmente_Indipendenti|linearmente dipendenti]].
 
-In parole: se $V$ è generato da $m$ vettori, **ogni** insieme con più di $m$ vettori è linearmente dipendente.
+> [!note] Osservazione (non presente negli appunti)
+> In parole: se $V$ è generato da $m$ vettori, **ogni** insieme con più di $m$ vettori è linearmente dipendente.
 
 ## Dimostrazione
 Sono interessato a studiare le combinazioni lineari

@@ -14,9 +14,18 @@ fonte: "GAL_2026-2027_-_20261028_-_LEZIONE_15.pdf (slide 123-124)"
 > Per spazi non finitamente generati **non bastano le combinazioni lineari** (finite).
 
 ## Esempio: $\mathbb{K}[t]$
-Gli spazi di polinomi formano una catena di insiemi linearmente indipendenti sempre più grandi:
+Catena di insiemi di polinomi:
 $$\{1\}\subseteq\{1,t\}\subseteq\{1,t,t^2\}\subseteq\dots\subseteq\{1,t,\dots,t^d\}\subseteq\dots\qquad(\text{infiniti step})$$
 $\Rightarrow$ $\mathbb{K}[t]$ **non è finitamente generato**.
+
+## Bivio
+
+| Sp. vettoriali **finitamente generati** | Sp. vettoriali **non finitamente generati** |
+|---|---|
+| $\mathbb{R}^n$ | $\mathbb{K}[t]$ |
+| $M_{\mathbb{K}}(m,n)$ | $\mathcal{C}^0(I)$ |
+| $\mathbb{K}[t]_{\le d}$ | |
+| $\rightsquigarrow$ **Algebra lineare** | $\rightsquigarrow$ **Analisi matematica** |
 
 > [!note] Osservazione (non presente negli appunti)
 > Motivazione diretta: dato un insieme finito di polinomi, sia $D$ il massimo grado; ogni loro combinazione lineare ha grado $\le D$, quindi $t^{D+1}$ non appartiene allo span e l'insieme non può generare $\mathbb{K}[t]$. Vedi anche [[92_Esempi_di_Spazi_Vettoriali]].

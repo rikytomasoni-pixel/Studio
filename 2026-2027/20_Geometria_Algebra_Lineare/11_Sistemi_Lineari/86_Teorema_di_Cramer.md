@@ -15,9 +15,10 @@ fonte: "GAL_2026-2027_-_20261014_-_LEZIONE_10.pdf (slide 86)"
 > **TH:** esiste un'unica soluzione per ogni $\underline{b}\in\mathbb{K}^n$.
 
 > [!warning] N.B.
-> Rouché-Capelli ([[82_Teorema_di_Rouche_Capelli]]) dà $\underline{x}=\underline{v}_0+t_1\underline{v}_1+\dots+t_{n-r}\underline{v}_{n-r}$. Nelle ipotesi di Cramer $r=n\Rightarrow n-r=0$: **non ci sono parametri liberi**, quindi la soluzione è unica.
+> Rouché-Capelli ([[82_Teorema_di_Rouche_Capelli]]) dà $\underline{x}=\underline{v}_0+t_1\underline{v}_1+\dots+t_{n-r}\underline{v}_{n-r}$. Nelle ipotesi di Cramer $r=n\Rightarrow n-r=0$: i termini $t_1\underline{v}_1+\dots+t_{n-r}\underline{v}_{n-r}$ spariscono (**non ci sono parametri liberi**), quindi $\underline{x}=\underline{v}_0$.
 
-Il teorema è la chiave per dimostrare l'invertibilità: vedi [[88_Teorema_sull_Invertibilita_della_Matrice]].
+> [!note] Osservazione (non presente negli appunti)
+> Il teorema è la chiave per dimostrare l'invertibilità: vedi [[88_Teorema_sull_Invertibilita_della_Matrice]].
 
 ## Note collegate
 - [[82_Teorema_di_Rouche_Capelli]]

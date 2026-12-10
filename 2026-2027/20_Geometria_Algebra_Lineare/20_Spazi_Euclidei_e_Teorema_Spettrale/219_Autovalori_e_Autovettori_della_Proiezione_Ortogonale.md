@@ -9,8 +9,11 @@ fonte: "GAL 2026-2027 - 20261209 - LEZIONE 31.pdf (slide 243)"
 
 Sia $\lambda$ un autovalore di $P_H$ e $\underline v$ un autovettore corrispondente ([[177_Definizione_25_1_Autovettore_e_Autovalore]]):
 $$P_H(\underline v)=\lambda\underline v$$
-Applicando $P_H$ due volte ($P_H(P_H(\underline v))=P_H(\underline v)$ perché $P_H(\underline v)\in H$ e $P_H$ lascia fissi gli elementi di $H$):
 $$\lambda(\lambda\underline v)=\lambda P_H(\underline v)=P_H(\lambda\underline v)=P_H(P_H(\underline v))=P_H(\underline v)=\lambda\underline v$$
+
+> [!note] Osservazione (non presente negli appunti)
+> Il passaggio $P_H(P_H(\underline v))=P_H(\underline v)$ vale perché $P_H(\underline v)\in H$ e $P_H$ lascia fissi gli elementi di $H$.
+
 $$\lambda^2\underline v=\lambda\underline v\iff(\lambda^2-\lambda)\underline v=\underline 0$$
 Poiché $\underline v\ne\underline 0$ (è un autovettore): $\lambda^2-\lambda=0\Rightarrow\lambda(\lambda-1)=0$.
 
@@ -24,7 +27,9 @@ Poiché $\underline v\ne\underline 0$ (è un autovettore): $\lambda^2-\lambda=0\
 Quindi
 $$V_0\oplus V_1=H^\perp\oplus H=V$$
 (vedi [[215_Conseguenze_del_Teorema_della_Proiezione_Ortogonale]])
-L'unione di una base di $V_0$ e di una base di $V_1$ è una base di $V$ (autovettori che generano $V$), quindi
+$$\{\text{base di }V_0\}\cup\{\text{base di }V_1\}=\{\text{base di }V\}$$
+quindi
+
 > [!important] $P_H$ è diagonalizzabile su $\mathbb{R}$
 > (per il [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita|primo criterio di diagonalizzabilità]].)
 

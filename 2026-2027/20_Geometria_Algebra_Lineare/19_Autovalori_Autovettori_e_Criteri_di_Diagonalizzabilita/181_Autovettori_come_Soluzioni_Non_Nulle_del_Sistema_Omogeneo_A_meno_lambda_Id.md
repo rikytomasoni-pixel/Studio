@@ -18,7 +18,7 @@ Assomiglia a un **sistema lineare nelle incognite $a_0,\dots,a_3$ dipendente da 
 $$A\underline a=\lambda\underline a\iff A\underline a-\lambda\underline a=\underline 0\iff A\underline a-\lambda(\mathrm{Id}_n\underline a)=\underline 0\iff(A-\lambda\mathrm{Id}_n)\,\underline a=\underline 0$$
 
 > [!info] Rappresentazione
-> È la rappresentazione del tipo di un **sistema lineare omogeneo** con matrice dei coefficienti $A-\lambda\mathrm{Id}$.
+> È la rappresentazione del **II tipo** di un **sistema lineare omogeneo** con matrice dei coefficienti $A-\lambda\mathrm{Id}$.
 
 **Obiettivo:** trovare gli autovettori $=$ trovare le soluzioni **non nulle** del sistema.
 
@@ -32,8 +32,8 @@ $$A\underline a=\lambda\underline a\iff A\underline a-\lambda\underline a=\under
 2. Per [[82_Teorema_di_Rouche_Capelli|Rouché-Capelli]]: $\#\text{parametri liberi}=\#\text{incognite}-r(A-\lambda\mathrm{Id})>0\Rightarrow\#\text{incognite}>r(A-\lambda\mathrm{Id})$, cioè $4>r(A-\lambda\mathrm{Id})$.
 3. $r(A-\lambda\mathrm{Id})<4\iff r(A-\lambda\mathrm{Id})$ **non massimo** $\overset{\text{teo. invertibilità}}{\iff}\det(A-\lambda\mathrm{Id})=0$ ([[88_Teorema_sull_Invertibilita_della_Matrice]]).
 
-> [!success] Criterio
-> $\lambda\in\mathbb{K}$ è un autovalore di $A\in M_{\mathbb{K}}(n,n)$ $\iff\det(A-\lambda\mathrm{Id})=0$.
+> [!note] Osservazione (non presente negli appunti)
+> In generale: $\lambda\in\mathbb{K}$ è un autovalore di $A\in M_{\mathbb{K}}(n,n)$ $\iff\det(A-\lambda\mathrm{Id})=0$.
 
 ## Applicazione all'Esempio 1
 

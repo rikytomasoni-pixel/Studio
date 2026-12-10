@@ -32,9 +32,9 @@ Notazione: $F \subseteq A \times B$, $(a,b) \in F$ — oppure — $F : A \to B$,
 ![[esempioNonFunzione.png]]
 
 > [!example] Esempio
-> $A = \{\text{arancia, banana, limone, lampone}\}$, $B = \{\text{"a", "b", "l"}\}$
+> $A = \{\text{ananas, banana, limone, lampone}\}$, $B = \{\text{"a", "b", "l"}\}$
 > $F \subseteq A \times B$
-> $F = \{(\text{arancia},\text{"a"}),\ (\text{banana},\text{"b"}),\ (\text{limone},\text{"l"}),\ (\text{lampone},\text{"l"})\}$
+> $F = \{(\text{ananas},\text{"a"}),\ (\text{banana},\text{"b"}),\ (\text{limone},\text{"l"}),\ (\text{lampone},\text{"l"})\}$
 
 > [!note] Osservazione
 > N.B. (nel caso di insiemi con un numero finito di elementi) il numero di coppie di $F$ (funzione) è uguale al numero di elementi di $A$ (dominio). Notazione: $\# =$ «numero di elementi di».
@@ -46,7 +46,7 @@ Notazione: $F \subseteq A \times B$, $(a,b) \in F$ — oppure — $F : A \to B$,
 **Obiettivo:** data una relazione, come faccio a dimostrare che non è una funzione? → [[17_Excursus_Logico_Negazione_Implicazione]]
 
 > [!example] Esempio
-> $A = \{\text{arancia, banana, lampone, limone}\}$, $B = \{\text{"a", "b", "l"}\}$
+> $A = \{\text{ananas, banana, lampone, limone}\}$, $B = \{\text{"a", "b", "l"}\}$
 > $F$ funzione $\Rightarrow \#F = 4$, $\#A = 4$.
 
 > [!note] Osservazione

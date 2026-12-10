@@ -10,7 +10,7 @@ fonte: Lezione 1
 
 # Teoremi, Dimostrazioni e Controesempi
 
-Un **teorema** è un asserto di cui si vuole dimostrare la verità, partendo da delle ipotesi. Le **ipotesi** sono una o più proposizioni o predicati $P$, la **tesi** è una proposizione o predicato $Q$. Dimostrare il teorema significa provare che $P \Rightarrow Q$ è vera, oppure che $\neg Q \Rightarrow \neg P$ è vera.
+Un **teorema** è un asserto di cui si vuole dimostrare la verità, partendo da delle ipotesi. Le **ipotesi** sono una o più proposizioni (o predicati) $P$, la **tesi** è una o più proposizioni (o predicati) $Q$. Dimostrare il teorema significa provare che $P \Rightarrow Q$ è vera (o, equivalentemente, che $\neg Q \Rightarrow \neg P$ è vera).
 
 La **dimostrazione** è l'insieme di passaggi e deduzioni logiche che partono da $P$ vera e si concludono con $Q$ vera.
 
@@ -39,6 +39,8 @@ $\neg Q \Rightarrow \neg P$ (equivale a $P \Rightarrow Q$)
 > [!theorem]
 > $\forall m \in \mathbb{N}$, se $m^2$ è pari allora $m$ è pari.
 
+$$\forall m \in \mathbb{N} \quad P(m) \Rightarrow Q(m)$$
+
 - $P(m)$: $m^2$ è pari
 - $Q(m)$: $m$ è pari
 
@@ -64,7 +66,7 @@ $x_0$ prende il nome di **controesempio** dell'implicazione universale $\forall 
 > [!theorem]
 > $\forall m \in \mathbb{N}$, se $m$ è primo allora $m$ è dispari.
 
-Questo teorema è **falso**: un controesempio (unico, in questo caso) è $m=2$, che è primo (ipotesi soddisfatta) ma è anche pari (tesi negata). $\blacksquare$
+Questo teorema è **falso**: un controesempio è $m=2$, che è primo (ipotesi soddisfatta) ma è anche pari (tesi negata). $\blacksquare$
 
 ### Note collegate
 - [[00_MOC_Analisi_1]]

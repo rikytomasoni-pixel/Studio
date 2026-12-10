@@ -12,7 +12,8 @@ fonte: "GAL 2026-2027 - 20261203 - LEZIONE 29.pdf (slide 233-234)"
 > - **(I)** $A$ è ortogonalmente diagonalizzabile;
 > - **(II)** $A=A^T$ ($A$ è simmetrica).
 
-L'implicazione (I) $\Rightarrow$ (II) è in [[205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche]]; l'enunciato è stato dato **senza dimostrazione** del viceversa.
+> [!note] Osservazione (non presente negli appunti)
+> L'implicazione (I) $\Rightarrow$ (II) è in [[205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche]]; il viceversa non è dimostrato negli appunti.
 
 ## Cosa cambia rispetto alla diagonalizzazione classica?
 **Input:** $A=A^T\in M_{\mathbb{R}}(n,n)$.

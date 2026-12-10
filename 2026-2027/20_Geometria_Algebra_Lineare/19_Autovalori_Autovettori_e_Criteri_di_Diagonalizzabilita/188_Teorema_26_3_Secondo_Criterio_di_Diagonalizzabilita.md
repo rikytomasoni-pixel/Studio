@@ -21,7 +21,9 @@ Negli esempi e per le proprietà viste finora, ciò che sono in grado di trovare
 $$g_{\lambda_1}+g_{\lambda_2}+\dots+g_{\lambda_s}$$
 autovettori **linearmente indipendenti** ([[187_Autospazi_di_Autovalori_Distinti_e_Somma_Diretta]]). Vale la catena
 $$g_{\lambda_1}+\dots+g_{\lambda_s}\ \overset{(\star)}{\le}\ a_{\lambda_1}+\dots+a_{\lambda_s}\ \overset{(\star\star)}{\le}\ n$$
-dove $(\star)$ segue da $g_\lambda\le a_\lambda$ ([[186_Definizione_26_2_Molteplicita_Algebrica_Autospazio_Molteplicita_Geometrica]]) e $(\star\star)$ dal fatto che $\chi_A$ ha grado $n$ ([[185_Definizione_26_1_Polinomio_Caratteristico]]).
+
+> [!note] Osservazione (non presente negli appunti)
+> $(\star)$ segue da $g_\lambda\le a_\lambda$ ([[186_Definizione_26_2_Molteplicita_Algebrica_Autospazio_Molteplicita_Geometrica]]) e $(\star\star)$ dal fatto che $\chi_A$ ha grado $n$ ([[185_Definizione_26_1_Polinomio_Caratteristico]]).
 
 Per il [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita|primo criterio]]:
 $$A\text{ diagonalizzabile su }\mathbb{K}\ \overset{\text{primo criterio}}{\iff}\ g_{\lambda_1}+\dots+g_{\lambda_s}=n$$
@@ -31,7 +33,7 @@ $$A\text{ diagonalizzabile su }\mathbb{K}\ \overset{\text{primo criterio}}{\iff}
 
 Quindi (II) $\iff g_{\lambda_1}+\dots+g_{\lambda_s}=n\iff$ (I). $\square$
 
-> [!tip] In pratica
+> [!note] Osservazione (non presente negli appunti)
 > Per decidere se $A$ è diagonalizzabile su $\mathbb{K}$: (1) calcolo $\chi_A$ e controllo che si spezzi in fattori lineari su $\mathbb{K}$; (2) per ogni autovalore confronto $g_\lambda$ con $a_\lambda$ ([[189_Autovalori_Semplici_e_Regolari]]).
 
 ## Note collegate

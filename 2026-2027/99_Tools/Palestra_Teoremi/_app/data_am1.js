@@ -157,7 +157,7 @@ $$f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0).$$ Quindi $f$ è differenziabile con $m=f'
  ]
 },
 {
- id:"am-monot", mat:"AM1", code:"D23", titolo:"Test di monotonia", nota:"144_Dimostrazione_del_Test_di_Monotonia", lez:"L18-L19",
+ id:"am-monot", mat:"AM1", code:"D23", titolo:"Test di monotonia", nota:"140_Test_di_Monotonia", lez:"L18-L19",
  deps:["am-lagrange","am-derivcont"],
  enun:String.raw`Sia $f:(a,b)\to\mathbb{R}$ derivabile. Allora $f$ è crescente $\iff f'(x)\ge0$ per ogni $x$. Inoltre $f'(x)>0$ per ogni $x\Rightarrow f$ strettamente crescente.`,
  trap:String.raw`L'ultima implicazione non si inverte: $x^3$ è strettamente crescente ma $f'(0)=0$.`,
@@ -173,7 +173,7 @@ $$f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0).$$ Quindi $f$ è differenziabile con $m=f'
  ]
 },
 {
- id:"am-peano", mat:"AM1", code:"D24", titolo:"Taylor con resto di Peano", nota:"170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano", lez:"L20-L21",
+ id:"am-peano", mat:"AM1", code:"D24", titolo:"Taylor con resto di Peano", nota:"168_Teorema_di_Taylor_con_Resto_di_Peano", lez:"L20-L21",
  deps:["am-diffbl"],
  enun:String.raw`Sia $f$ derivabile $n$ volte in $x_0$, $n\ge1$. Allora per $x\to x_0$
 $$f(x)=\sum_{k=0}^n\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k+o\big((x-x_0)^n\big).$$`,
@@ -192,7 +192,7 @@ $$f(x)=\sum_{k=0}^n\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k+o\big((x-x_0)^n\big).$$`,
  ]
 },
 {
- id:"am-primitive", mat:"AM1", code:"D25", titolo:"Struttura dell'integrale indefinito", nota:"185_Dimostrazione_Struttura_dell_Integrale_Indefinito", lez:"L22",
+ id:"am-primitive", mat:"AM1", code:"D25", titolo:"Struttura dell'integrale indefinito", nota:"184_Caratterizzazione_delle_Primitive_su_un_Intervallo", lez:"L22",
  deps:["am-costanti"],
  enun:String.raw`Sia $f:I\to\mathbb{R}$, $I$ intervallo. (1) Se $F$ è una primitiva di $f$ allora $F+c$ lo è, per ogni $c\in\mathbb{R}$. (2) Se $F_1,F_2$ sono primitive di $f$ in $I$, esiste $c\in\mathbb{R}$ con $F_1=F_2+c$ su $I$.`,
  trap:String.raw`Su un dominio che <b>non</b> è un intervallo (es. $1/x$ su $\mathbb{R}\setminus\{0\}$) le costanti possono essere diverse sulle due semirette.`,
@@ -231,5 +231,25 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  enun:String.raw`Sia $f:[a,b]\to\mathbb{R}$ Riemann integrabile e dotata di una primitiva $F:[a,b]\to\mathbb{R}$. Allora $\displaystyle\int_a^bf(x)\,dx=F(b)-F(a)$.`,
  trap:String.raw`Integrabilità ed esistenza di primitive sono indipendenti: la funzione a salto è integrabile ma non ha primitive. A lezione la dimostrazione è stata data solo per $f$ continua, nel TFCI II.`,
  passi:[]
+},
+{
+ id:"am-confrimpr", mat:"AM1", code:"D28", titolo:"Teorema del confronto per integrali impropri", nota:"223_Teorema_del_Confronto_per_Integrali_Impropri", lez:"L24",
+ deps:[],
+ enun:String.raw`Siano $f,g:[a,b)\to\mathbb{R}$ ($b\in\mathbb{R}\cup\{+\infty\}$) integrabili in $[a,k]$ per ogni $k\in(a,b)$, con $0\le f(x)\le g(x)$ per $x\in[x_0,b)$. Allora $\int_a^bf$ e $\int_a^bg$ esistono in $\overline{\mathbb{R}}$ e: 1) se $\int_a^bg$ converge, converge $\int_a^bf$; 2) se $\int_a^bf$ diverge, diverge $\int_a^bg$. Se $a=x_0$: $0\le\int_a^bf\le\int_a^bg$.`,
+ trap:String.raw`Serve il segno: $0\le f\le g$. Senza positività le funzioni integrali non sono monotone e il limite potrebbe non esistere.`,
+ passi:[
+  {s:"Riduco al caso a=x₀ e introduco F(k), G(k)",
+   f:String.raw`Supponiamo $a=x_0$, cioè $0\le f\le g$ in $[a,b)$, e poniamo $F(k)=\int_a^kf(x)\,dx$, $G(k)=\int_a^kg(x)\,dx$ per $k\in(a,b)$.`},
+  {s:"f,g≥0 ⇒ F, G crescenti; monotonia ⇒ 0≤F(k)≤G(k)",
+   f:String.raw`Poiché $f,g\ge0$, $F$ e $G$ sono crescenti; per monotonia e positività dell'integrale di Riemann $0\le F(k)\le G(k)$ per ogni $k\in(a,b)$.`},
+  {s:"Limiti di funzioni monotone ⇒ esistono ∫f e ∫g in R̄",
+   f:String.raw`Per il teorema sui limiti di funzioni monotone esistono $\int_a^bf=\lim_{k\to b^-}F(k)$ e $\int_a^bg=\lim_{k\to b^-}G(k)$ in $\overline{\mathbb{R}}$.`},
+  {s:"Punto 2: ∫f diverge e F≤G ⇒ confronto ⇒ ∫g diverge",
+   f:String.raw`Se $\int_a^bf=+\infty$, essendo $F(k)\le G(k)$, per il teorema del confronto per limiti divergenti anche $\int_a^bg=+\infty$.`},
+  {s:"Punto 1: ∫g converge ⇒ ∫g = sup G ⇒ F limitata ⇒ ∫f finito",
+   f:String.raw`Se $\int_a^bg$ converge, $\int_a^bg=\sup_kG(k)\in\mathbb{R}$, quindi $0\le F(k)\le G(k)\le\int_a^bg$: $F$ è monotona e limitata, dunque $\int_a^bf=\lim_{k\to b^-}F(k)\in\mathbb{R}$.`},
+  {s:"Permanenza del segno ⇒ 0≤∫f≤∫g",
+   f:String.raw`Passando al limite in $0\le F(k)\le G(k)$ (permanenza del segno): $0\le\int_a^bf(x)\,dx\le\int_a^bg(x)\,dx$. $\square$`}
+ ]
 }
 ]);

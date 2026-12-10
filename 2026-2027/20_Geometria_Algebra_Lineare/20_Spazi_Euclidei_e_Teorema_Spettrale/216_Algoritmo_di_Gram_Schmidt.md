@@ -12,11 +12,13 @@ $$\{\underline v_1,\dots,\underline v_k\}\ \rightsquigarrow\ \{\underline b_1,\d
 $$\begin{aligned}\underline b_1&=\underline v_1\\\underline b_2&=\underline v_2-\frac{\langle\underline v_2,\underline b_1\rangle}{\|\underline b_1\|^2}\,\underline b_1\\\underline b_3&=\underline v_3-\frac{\langle\underline v_3,\underline b_1\rangle}{\|\underline b_1\|^2}\,\underline b_1-\frac{\langle\underline v_3,\underline b_2\rangle}{\|\underline b_2\|^2}\,\underline b_2\\&\ \vdots\end{aligned}$$
 ![[GramSchmidtProiezioni.png]]
 ## Interpretazione con la proiezione ortogonale
-- Il termine $\dfrac{\langle\underline v_2,\underline b_1\rangle}{\|\underline b_1\|^2}\underline b_1$ in $\underline b_2$ è la **proiezione ortogonale di $\underline v_2$ su $\mathrm{Span}(\underline b_1)=\mathrm{Span}(\underline v_1)$**. Quindi $\underline b_2=\underline v_2-(\underline v_2)_{\mathrm{Span}(\underline v_1)}$ è ortogonale a $\underline b_1$ per [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale|TH1]].
-- La somma dei due termini in $\underline b_3$ è la **proiezione ortogonale di $\underline v_3$ su $\mathrm{Span}(\underline b_1,\underline b_2)=\mathrm{Span}(\underline v_1,\underline v_2)$**: $\underline b_3$ è $\underline v_3$ meno la sua proiezione, quindi ortogonale a $\underline b_1,\underline b_2$.
-- Il coefficiente di $\underline b_i$ è quello di [[202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale]] e di [[213_Dimostrazione_Esistenza_e_Unicita_della_Proiezione_Ortogonale]].
+- Il termine $\dfrac{\langle\underline v_2,\underline b_1\rangle}{\|\underline b_1\|^2}\underline b_1$ in $\underline b_2$ è la **proiezione ortogonale di $\underline v_2$ su $\mathrm{Span}(\underline b_1)=\mathrm{Span}(\underline v_1)$**.
+- La somma dei due termini in $\underline b_3$ è la **proiezione ortogonale di $\underline v_3$ su $\mathrm{Span}(\underline b_1,\underline b_2)=\mathrm{Span}(\underline v_1,\underline v_2)$**.
 
-> [!note] Cosa non è stato svolto
+> [!note] Osservazione (non presente negli appunti)
+> Quindi $\underline b_2=\underline v_2-(\underline v_2)_{\mathrm{Span}(\underline v_1)}$ è ortogonale a $\underline b_1$ per [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale|TH1]], e $\underline b_3$ è $\underline v_3$ meno la sua proiezione, quindi ortogonale a $\underline b_1,\underline b_2$. Il coefficiente di $\underline b_i$ è quello di [[202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale]] e di [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH1 (esistenza e unicita)|Dimostrazione di TH1: esistenza e unicità della proiezione ortogonale]].
+
+> [!note] Osservazione (non presente negli appunti)
 > Negli appunti l'algoritmo è mostrato solo fino a $\underline b_3$ ("$\vdots$" per i successivi) e non è dimostrato che $\{\underline b_i\}$ sia ortogonale; i vettori $\underline b_i$ non sono normalizzati (per ottenere una base **ortonormale** si divide ciascun $\underline b_i$ per $\|\underline b_i\|$; passaggio non scritto sulla slide).
 
 ## Note collegate

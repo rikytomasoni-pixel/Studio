@@ -7,7 +7,7 @@ tags:
   - teorema
 data: 2026-11-06
 lezione: 16
-fonte: "AM1 L16 26-27.pdf (pag. 13-15)"
+fonte: "AM1 L16 26-27.pdf (pag. 13-14)"
 ---
 
 # Continuità e invertibilità

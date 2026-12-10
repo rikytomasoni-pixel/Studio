@@ -2,7 +2,7 @@
 tags: [GAL, determinante, esercizio, MEG, laplace, metodo-misto]
 data: 2026-10-09
 lezione: esercizi
-fonte: "esempideterminante.pdf (pag. 1) — Esercizio 5.1, matrice A, «Laplace (variante)»"
+fonte: "GAL_2026-2027_-_20261009_-_ESERCIZIO_5.1_DETERMINANTE.pdf (pag. 1) — Esercizio 5.1, matrice A, «Laplace (variante)»"
 ---
 
 # Determinante: metodo misto MEG + Laplace
@@ -15,7 +15,7 @@ $$\begin{vmatrix}1&2&3\\2&4&1\\3&1&2\end{vmatrix}=\begin{vmatrix}1&2&3\\0&0&-5\\
 La prima colonna ha un solo elemento non nullo (riquadrata negli appunti), quindi lo sviluppo lungo $j=1$ ha un solo addendo:
 $$=1\cdot C_{11}=1\cdot(-1)^{1+1}\begin{vmatrix}0&-5\\-5&-7\end{vmatrix}=1\cdot1\cdot\big(0\cdot(-7)-(-5)(-5)\big)=-25$$
 
-> [!note] Osservazione
+> [!note] Osservazione (non presente negli appunti)
 > - È lo stesso ragionamento usato per le matrici triangolari ([[66_Matrici_Triangolari]]): sviluppo lungo la colonna $1$ con soli zeri sotto $t_{11}$.
 > - Rispetto a [[104_Determinante_con_il_MEG_Esempio_con_Scambio_di_Righe]] qui **non serve lo scambio di righe**, quindi non c'è il segno $(-1)^s$ da tenere sotto controllo: si evita l'errore di segno più comune.
 > - Per la scelta di righe/colonne con molti zeri vedi l'obiettivo in [[65_Determinante_Sviluppo_di_Laplace]].

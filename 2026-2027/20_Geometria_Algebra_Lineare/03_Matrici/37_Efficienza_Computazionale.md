@@ -8,7 +8,7 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 33-34)"
 # Efficienza computazionale e proprietà delle operazioni
 
 > [!note] Osservazione (Domanda)
-> D. perché mi impegno di elencare le proprietà delle operazioni?
+> D. perché vi impongo di elencare le proprietà delle operazioni?
 > R. sono estremamente significative per l'efficienza computazionale!
 
 > [!example] Esempio — distributiva a destra

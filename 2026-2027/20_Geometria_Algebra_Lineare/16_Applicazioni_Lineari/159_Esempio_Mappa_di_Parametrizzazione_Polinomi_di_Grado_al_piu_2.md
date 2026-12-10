@@ -13,7 +13,8 @@ $\mathcal{P}_{\mathcal{B}}:\mathbb{K}^3\to\mathbb{K}[t]_{\le2}$:
 $$\mathcal{P}_{\mathcal{B}}(\underline{e}_1)=1,\qquad\mathcal{P}_{\mathcal{B}}(\underline{e}_2)=t,\qquad\mathcal{P}_{\mathcal{B}}(\underline{e}_3)=t^2$$
 $$\begin{bmatrix}x\\y\\z\end{bmatrix}=x\,\underline{e}_1+y\,\underline{e}_2+z\,\underline{e}_3\ \xmapsto{\ \mathcal{P}_{\mathcal{B}}\ }\ x\cdot1+y\cdot t+z\cdot t^2=x+yt+zt^2$$
 
-La mappa di parametrizzazione "inserisce" le componenti come coefficienti nella base scelta; la mappa delle coordinate fa il percorso inverso ([[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]]).
+> [!note] Osservazione (non presente negli appunti)
+> La mappa di parametrizzazione "inserisce" le componenti come coefficienti nella base scelta; la mappa delle coordinate fa il percorso inverso ([[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]]).
 
 ## Note collegate
 - [[160_Paradigma_Rappresentare_una_Applicazione_Lineare_con_una_Matrice]]

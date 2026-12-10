@@ -12,7 +12,8 @@ fonte: "GAL_2026-2027_-_20261028_-_LEZIONE_15.pdf (slide 121-122)"
 >
 > **Tesi:** $m=n$.
 
-In parole: **tutte le basi di $V$ hanno lo stesso numero di elementi**.
+> [!note] Osservazione (non presente negli appunti)
+> In parole: **tutte le basi di $V$ hanno lo stesso numero di elementi**.
 
 ## Dimostrazione
 $$m=n\iff\begin{cases}n\ge m\\ m\ge n\end{cases}$$

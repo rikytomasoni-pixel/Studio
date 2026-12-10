@@ -21,6 +21,9 @@ $$\int\frac{x+3}{x^2+2x+1}\,dx=\int\frac1{x+1}dx+2\int\frac1{(x+1)^2}dx=\log\lve
 > [!warning] Attenzione alla costante
 > $c\in\mathbb{R}$ può essere diversa per $x<-1$ e per $x>-1$.
 
+> [!note] Osservazione (non presente negli appunti)
+> Negli appunti (pag. 17) è scritto $\int\frac1{x+1}dx+3\int\frac1{(x+1)^2}dx=\log|x+1|-\frac3{x+1}+c$: è una svista, perché $B=2$; il risultato corretto è quello riportato sopra, $\log|x+1|-\frac2{x+1}+c$.
+
 ## Note collegate
 - [[193_Integrali_di_Funzioni_Razionali_Fratti_Semplici]]
 - [[195_Fratti_Semplici_Denominatore_Irriducibile]]

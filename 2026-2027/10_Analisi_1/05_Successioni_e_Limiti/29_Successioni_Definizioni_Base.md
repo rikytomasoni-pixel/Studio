@@ -21,10 +21,10 @@ $$g(n) = \log(n-7), \quad n\geq 8$$
 $$h(n) = n^2, \quad n\geq 0$$
 $$v(n) = \dfrac{1}{n^2-49}, \quad n\geq 8$$
 
-**Osservazione.** A livello di notazione scriveremo $a_n, b_n,\dots$ invece di $f(n), g(n), h(n)\dots$
+**Osservazione.** A livello di notazione scriveremo $a_n, b_n, c_n,\dots$ invece di $f(n), g(n), h(n)\dots$
 
-**Osservazione.** Il grafico di una successione è una sequenza di punti
-$$\mathcal{G}(a_n) = \{(n,a_n)\in\mathbb{R}^2 : n\in\mathcal{D}(a_n),\ n\in\mathbb{N}\}$$
+**Osservazione.** Il grafico di una successione è una sequenza di punti $(n,a_n)\in\mathbb{R}^2$
+$$\mathcal{G}(\{a_n\}) = \{(n,a_n)\in\mathbb{R}^2 : n\geq n_0,\ n\in\mathbb{N}\}$$
 
 ![[SuccessionePuntiIsolati.png]]
 **Esempio.** $a_n = \dfrac{2}{n+1}$, con punti del grafico $2,\ 1,\ \dfrac{2}{3},\ \dots,\ \dfrac{2}{n+1},\ \dots$

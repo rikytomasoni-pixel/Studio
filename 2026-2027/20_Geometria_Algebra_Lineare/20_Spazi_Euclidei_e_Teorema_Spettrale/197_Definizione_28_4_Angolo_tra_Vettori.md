@@ -7,9 +7,10 @@ fonte: "GAL 2026-2027 - 20261202 - LEZIONE 28.pdf (slide 222)"
 
 # Definizione 28.4: angolo tra vettori
 
-Dalla [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz|disuguaglianza di Cauchy-Schwarz]], per $\|\underline v\|,\|\underline w\|\ne0$:
+(Parliamo di angoli.) Dalla [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz|disuguaglianza di Cauchy-Schwarz]], per $\|\underline v\|,\|\underline w\|\ne0$:
 $$|\langle\underline v,\underline w\rangle|\le\|\underline v\|\|\underline w\|\iff\frac{|\langle\underline v,\underline w\rangle|}{\|\underline v\|\|\underline w\|}\le1\iff-1\le\frac{\langle\underline v,\underline w\rangle}{\|\underline v\|\cdot\|\underline w\|}\le1$$
-Quindi il rapporto è l'argomento ammissibile di un arcocoseno.
+> [!note] Osservazione (non presente negli appunti)
+> Quindi il rapporto è l'argomento ammissibile di un arcocoseno.
 
 > [!abstract] Definizione 28.4 (angolo)
 > Dati due vettori $\underline v,\underline w\ne\underline 0$ in uno spazio euclideo $(V,\langle\cdot,\cdot\rangle)$, si definisce **angolo** tra $\underline v$ e $\underline w$

@@ -14,7 +14,9 @@ fonte: "AM1 L20 26-27.pdf (pag. 5-7)"
 > [!abstract] Riformulazione della definizione
 > Se $f:I\subseteq\mathbb{R}\to\mathbb{R}$, $I$ intervallo, $f$ è convessa in $I$ se e solo se $\forall x_0,x_1\in I$, $\forall t\in[0,1]$ vale
 > $$(*)\qquad f\big((1-t)x_0+tx_1\big)\le(1-t)f(x_0)+t f(x_1)$$
-> (è la definizione di [[156_Funzioni_Convesse_e_Concave]] con $t$ e $1-t$ scambiati).
+
+> [!note] Osservazione (non presente negli appunti)
+> È la definizione di [[156_Funzioni_Convesse_e_Concave]] con $t$ e $1-t$ scambiati.
 
 ## La corda sul grafico
 

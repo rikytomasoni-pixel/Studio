@@ -36,7 +36,8 @@ $\underline{v}+\underline{w}$ **non** è soluzione del sistema.
 
 ![[MappaMondoMatematica.png]]
 
-I tre esempi (matrici, vettori geometrici, soluzioni di un sistema omogeneo) hanno in comune l'esistenza di una somma e di un prodotto per scalari ben comportati: da qui nasce lo spazio vettoriale.
+> [!note] Osservazione (non presente negli appunti)
+> Nel disegno, nel "mondo della matematica", compaiono tre esempi (matrici, vettori geometrici, soluzioni di un sistema omogeneo); essi hanno in comune l'esistenza di una somma e di un prodotto per scalari ben comportati: da qui nasce lo spazio vettoriale.
 
 ## Note collegate
 - [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini]]

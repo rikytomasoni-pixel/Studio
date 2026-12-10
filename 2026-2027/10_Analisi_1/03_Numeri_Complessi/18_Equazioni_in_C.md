@@ -24,7 +24,10 @@ $$\begin{cases} x^2-y^2+3x=0 & \operatorname{Re}(\cdots)=\operatorname{Re} 0 = 0
 
 **Un'equazione in $\mathbb{C}$ in una variabile complessa $z\in\mathbb{C}$ equivale a un sistema di due equazioni nelle variabili reali $(x,y)\in\mathbb{R}^2$.**
 
-Dalla seconda equazione: $2y(x-1)=0 \Rightarrow y=0$ oppure $x=1$.
+> [!note] Osservazione (non presente negli appunti)
+> Dalla seconda equazione: $2y(x-1)=0 \Rightarrow y=0$ oppure $x=1$; sostituendo nella prima si ottengono le soluzioni seguenti.
+
+$$\vdots$$
 
 $$\begin{cases} x=0 \\ y=0 \end{cases} \quad \lor \quad \begin{cases} x=-3 \\ y=0 \end{cases} \quad \lor \quad \begin{cases} y=2 \\ x=1 \end{cases} \quad \lor \quad \begin{cases} y=-2 \\ x=1 \end{cases}$$
 

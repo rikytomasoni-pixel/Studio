@@ -23,7 +23,9 @@ $$\mathbb{N},\ \mathbb{Z},\ \mathbb{Q},\ \mathbb{R},\ \mathbb{C}$$
 > - $\forall$ "per ogni"
 > - $\setminus$: $A \setminus B$ è l'insieme degli elementi di $A$ che non sono elementi di $B$
 > - $\subset$: $A \subset B$ significa che $A$ è un sottoinsieme di $B$
-> - elementi minuscoli, insiemi maiuscoli
+
+> [!note] Osservazione (non presente negli appunti)
+> Convenzione: elementi indicati con lettere minuscole, insiemi con lettere maiuscole.
 
 Si identificano $\dfrac{m}{n} = \dfrac{a}{b}$ in $\mathbb{Q}$, con $m,n,a,b \in \mathbb{Z}$, $n \neq 0$ e $b \neq 0$, se $mb = na$.
 
@@ -38,6 +40,8 @@ $$r = \pm a_0,\, a_1 a_2 a_3 a_4 \dots a_k \dots \qquad a_0 \in \mathbb{N},\ a_k
 Esempi: $\dfrac{3}{2} = 1{,}50000\dots$ e $\dfrac{1}{3} = \dfrac{-5}{-15} = 0{,}3333\dots = 0{,}\overline{3}$.
 
 Le rappresentazioni decimali dei numeri razionali sono tutte **o finite** (cioè solo un numero finito di cifre decimali è diverso da $0$) **o infinite e periodiche** (cioè hanno un numero infinito di cifre decimali non nulle, che però da un certo punto in poi si ripetono periodicamente).
+
+Esempio: $r = 7689\dots0723{,}894037\dots59\overline{749\dots187}$
 
 $$\mathbb{Q} = \left\{ \frac{m}{n} : m,n \in \mathbb{Z},\ n \neq 0 \right\} = \left\{ r = \pm a_0,\, a_1 a_2 a_3 \dots a_k \dots : a_0 \in \mathbb{N},\ a_k \in \{0,\dots,9\}\ \forall k \in \mathbb{N},\ k \neq 0,\ \text{e la rappresentazione decimale è finita o infinita e periodica} \right\}$$
 

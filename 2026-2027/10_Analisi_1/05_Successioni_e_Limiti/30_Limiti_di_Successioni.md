@@ -84,14 +84,14 @@ $\forall\, M>0$ risolviamo $\log\dfrac{1}{n}<-M \iff \dfrac{1}{n}<e^{-M} \iff n>
 ## Regolarità
 
 > [!warning] Definizione
-> Sia $\overline{\mathbb{R}} = \mathbb{R}\cup\{+\infty\}\cup\{-\infty\}$.
+> Sia $\overline{\mathbb{R}} = \mathbb{R}\cup\{+\infty\}\cup\{-\infty\}$ ($\mathbb{R}$ esteso).
 >
 > Se $\lim_{n\to\infty} a_n = l\in\mathbb{R}$, diremo che $a_n$ **converge** (a $l$).
 > Se $\lim_{n\to\infty} a_n = \pm\infty$, diremo che $a_n$ **diverge** (a $\pm\infty$).
 >
 > In ciascun caso diremo che $a_n$ è **regolare**.
 >
-> Se $a_n$ non converge né diverge, diremo che essa è **irregolare** (o oscillante, o indeterminata).
+> Se $a_n$ non converge né diverge, diremo che essa è **irregolare** (o oscillante, o indeterminata): $\nexists\,\lim_{n\to\infty} a_n$ in $\overline{\mathbb{R}}$.
 
 **Esempi.**
 $$a_n = (-1)^n \quad \text{irregolare, limitata}$$
@@ -100,17 +100,17 @@ $$a_n = \begin{cases} 2^n & \text{se } n \text{ pari} \\ 1 & \text{se } n \text{
 
 > [!abstract] Teorema — Unicità del limite (in $\overline{\mathbb{R}}$)
 > Se esiste $\lim_{n\to\infty} a_n = l \in\overline{\mathbb{R}}$, allora tale limite è unico.
-> *(non dim., segue dallo stesso argomento usato per $l\in\mathbb{R}$)*
+> *(no dim.)*
 
 > [!warning] Definizione — Successione infinitesima/infinita
 > Se $\lim_{n\to\infty} a_n = 0$ diremo che $a_n$ è una **successione infinitesima**.
 >
-> Se $\lim_{n\to\infty} |a_n| = +\infty$ diremo che $a_n$ è una **successione infinita**.
+> Se $\lim_{n\to\infty} a_n = \pm\infty$ diremo che $a_n$ è una **successione infinita**.
 
 ## Convergenza per eccesso e per difetto
 
 > [!warning] Definizione
-> Diremo che $a_n$ converge a $l$ **per eccesso** (**per difetto**) se
+> Diremo che $a_n$ converge a $l\in\mathbb{R}$ **per eccesso** (**per difetto**) se
 > $$\lim_{n\to\infty} a_n = l$$
 > ed inoltre $a_n\geq l$ ($a_n\leq l$) definitivamente per $n\in\mathbb{N}$.
 >

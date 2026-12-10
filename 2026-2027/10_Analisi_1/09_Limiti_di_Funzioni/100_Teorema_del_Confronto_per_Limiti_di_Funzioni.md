@@ -7,7 +7,7 @@ tags:
   - teorema
 data: 2026-10-28
 lezione: 14
-fonte: "AM1 L14 26-27.pdf (pag. 19-21)"
+fonte: "AM1 L14 26-27.pdf (pag. 19-22)"
 ---
 
 # Teoremi del confronto per limiti di funzioni
@@ -46,8 +46,8 @@ fonte: "AM1 L14 26-27.pdf (pag. 19-21)"
 - [[99_Proprieta_Valida_Definitivamente]]
 - [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]]
 - [[102_Algebra_dei_Limiti_di_Funzioni]]
-- [[224_Dimostrazione_del_Teorema_del_Confronto_per_Integrali_Impropri]]
+- [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione|Dimostrazione del teorema del confronto per integrali impropri (D28)]]
 - [[00_MOC_Analisi_1]]
-- [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]]
+- [[148_Teorema_di_Prolungamento_della_Derivata_Prima#Dimostrazione|Dimostrazione del teorema di prolungamento della derivata prima]]
 
 #AM1/limiti-di-funzioni/teorema-del-confronto

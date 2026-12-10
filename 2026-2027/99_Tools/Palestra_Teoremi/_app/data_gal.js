@@ -124,7 +124,7 @@ $$\dim(H_1+H_2)=\dim H_1+\dim H_2-\dim(H_1\cap H_2).$$`,
  ]
 },
 {
- id:"gal-primo", mat:"GAL", code:"Teo 25.2", titolo:"Primo criterio di diagonalizzabilità", nota:"179_Dimostrazione_del_Primo_Criterio_di_Diagonalizzabilita", lez:"L25",
+ id:"gal-primo", mat:"GAL", code:"Teo 25.2", titolo:"Primo criterio di diagonalizzabilità", nota:"178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita", lez:"L25",
  deps:[],
  enun:String.raw`Sia $A\in M_{\mathbb{K}}(n,n)$. Sono equivalenti: (I) $A$ è diagonalizzabile su $\mathbb{K}$; (II) esiste una base di $\mathbb{K}^n$ formata da autovettori di $A$.`,
  trap:String.raw`Il campo conta: una matrice può essere diagonalizzabile su $\mathbb{C}$ e non su $\mathbb{R}$ (es. rotazione).`,
@@ -223,7 +223,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-ortog", mat:"GAL", code:"Prop", titolo:"Autovettori di simmetriche sono ortogonali", nota:"207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali", lez:"L30",
+ id:"gal-ortog", mat:"GAL", code:"Prop", titolo:"Autovettori di simmetriche sono ortogonali", nota:"207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali", lez:"L29",
  deps:[],
  enun:String.raw`Sia $A=A^T\in M_{\mathbb{R}}(n,n)$ e $\underline v,\underline w$ autovettori di autovalori distinti $\lambda\ne\mu$. Allora $\langle\underline v,\underline w\rangle=0$.`,
  trap:String.raw`Garantisce l'ortogonalità solo tra autospazi diversi; dentro un singolo autospazio serve Gram-Schmidt.`,
@@ -239,11 +239,29 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-spettrale", mat:"GAL", code:"Teo 29.6", titolo:"Teorema spettrale", nota:"206_Teorema_29_6_Teorema_Spettrale", lez:"L30",
+ id:"gal-spettrale", mat:"GAL", code:"Teo 29.6", titolo:"Teorema spettrale", nota:"206_Teorema_29_6_Teorema_Spettrale", lez:"L29",
  deps:["gal-simm","gal-ortog","gal-secondo"],
  noProof:true,
  enun:String.raw`Per $A\in M_{\mathbb{R}}(n,n)$ sono equivalenti: (I) $A$ è ortogonalmente diagonalizzabile; (II) $A=A^T$.`,
  trap:String.raw`A lezione è dimostrata solo (I)⇒(II) (vedi la proposizione collegata). Il viceversa è stato enunciato senza dimostrazione: per ottenere una base ortonormale serve anche Gram-Schmidt.`,
  passi:[]
+},
+{
+ id:"gal-proiez", mat:"GAL", code:"Teo 31.2", titolo:"Teorema della proiezione ortogonale", nota:"212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale", lez:"L31",
+ deps:["gal-pitagora"],
+ enun:String.raw`Sia $(V,\langle\cdot,\cdot\rangle)$ spazio euclideo finitamente generato e $H\subseteq V$ sottospazio. (TH1) Per ogni $\underline v\in V$ esiste un unico $\underline v_H\in H$ con $\underline v-\underline v_H\in H^\perp$. (TH2) $\|\underline v-\underline v_H\|\le\|\underline v-\underline w\|$ per ogni $\underline w\in H$.`,
+ trap:String.raw`Serve $V$ finitamente generato: si usa una base ortonormale (o ortogonale) di $H$. L'unicità passa da $H\cap H^\perp=\{\underline 0\}$.`,
+ passi:[
+  {s:"Base ortonormale {b₁,…,b_h} di H; v−v_H∈H⊥ ⇔ ⟨v−v_H,b_i⟩=0 ∀i",
+   f:String.raw`Prendo una base ortonormale $\{\underline b_1,\dots,\underline b_h\}$ di $H$. Poiché $H^\perp=\{\underline b_1,\dots,\underline b_h\}^\perp$: $\underline v-\underline v_H\in H^\perp\iff\langle\underline v-\underline v_H,\underline b_i\rangle=0$ per ogni $i$.`},
+  {s:"Scrivo v_H=Σx_j b_j e uso la bilinearità: x_i=⟨v,b_i⟩/⟨b_i,b_i⟩ (esistenza)",
+   f:String.raw`Con $\underline v_H=x_1\underline b_1+\dots+x_h\underline b_h$, per bilinearità e ortogonalità $\langle\underline v,\underline b_i\rangle-x_i\langle\underline b_i,\underline b_i\rangle=0$, quindi $x_i=\dfrac{\langle\underline v,\underline b_i\rangle}{\langle\underline b_i,\underline b_i\rangle}$: $\underline v_H$ esiste.`},
+  {s:"Unicità: v_H−v_H′ sta in H e in H⊥ ⇒ è 0",
+   f:String.raw`Se $\underline v_H,\underline v_H'$ vanno bene, $\underline v_H-\underline v_H'=(\underline v-\underline v_H')-(\underline v-\underline v_H)$: il primo membro è in $H$, il secondo in $H^\perp$, quindi sono in $H\cap H^\perp=\{\underline 0\}$ e $\underline v_H=\underline v_H'$.`},
+  {s:"TH2: v−w=(v−v_H)+(v_H−w) con addendi ortogonali",
+   f:String.raw`Per $\underline w\in H$: $\underline v-\underline w=(\underline v-\underline v_H)+(\underline v_H-\underline w)$ con $\underline v-\underline v_H\in H^\perp$ e $\underline v_H-\underline w\in H$, quindi ortogonali.`},
+  {s:"Pitagora ⇒ ‖v−w‖²≥‖v−v_H‖²",
+   f:String.raw`Per Pitagora $\|\underline v-\underline w\|^2=\|\underline v-\underline v_H\|^2+\|\underline v_H-\underline w\|^2\ge\|\underline v-\underline v_H\|^2$, cioè $\|\underline v-\underline w\|\ge\|\underline v-\underline v_H\|$. $\blacksquare$`}
+ ]
 }
 ]);

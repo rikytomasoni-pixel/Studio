@@ -11,13 +11,14 @@ fonte: "GAL_2026-2027_-_20261028_-_LEZIONE_15.pdf (slide 126)"
 > - **(I) Estrazione:** trovare una base a partire da un insieme di generatori.
 > - **(II) Completamento:** costruire una base a partire da un insieme di vettori linearmente indipendenti.
 
-Entrambi si risolvono con il [[68_Metodo_di_Eliminazione_di_Gauss|MEG]], leggendo i vettori in due modi diversi:
-
-| Problema | Strategia | Nota |
-|---|---|---|
-| (I) con **costruzione libera** (i vettori della base possono essere diversi da quelli dati) | MEG sulle **righe** | [[123_Base_per_Costruzione_Libera_con_il_MEG_sulle_Righe]] |
-| (I) con **estrazione** (la base è formata da vettori tra quelli dati) | MEG sulle **colonne** (pivot) | [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]] |
-| (II) completamento | estrazione da {indipendenti} $\cup$ {base canonica} | [[125_Completamento_ad_una_Base]] |
+> [!note] Osservazione (non presente negli appunti): schema riassuntivo
+> Entrambi si risolvono con il [[68_Metodo_di_Eliminazione_di_Gauss|MEG]], leggendo i vettori in due modi diversi:
+>
+> | Problema | Strategia | Nota |
+> |---|---|---|
+> | (I) con **costruzione libera** (i vettori della base possono essere diversi da quelli dati) | MEG sulle **righe** | [[123_Base_per_Costruzione_Libera_con_il_MEG_sulle_Righe]] |
+> | (I) con **estrazione** (la base è formata da vettori tra quelli dati) | MEG sulle **colonne** (pivot) | [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]] |
+> | (II) completamento | estrazione da {indipendenti} $\cup$ {base canonica} | [[125_Completamento_ad_una_Base]] |
 
 ## Esempio guida (slide 126)
 In $\mathbb{R}^3$ sia

@@ -16,7 +16,10 @@ fonte: "AM1 L18 26-27.pdf (pag. 18-20)"
 > Sia $f:[a,b]\to\mathbb{R}$ continua in $[a,b]$ e derivabile in $(a,b)$. Allora esiste $c\in(a,b)$ tale che
 > $$f'(c)=\frac{f(b)-f(a)}{b-a}\tag{$*$}$$
 
-**Nota.** $\dfrac{f(b)-f(a)}{b-a}$ è il coefficiente angolare della retta per $(b,f(b))$ e $(a,f(a))$: il teorema afferma che esiste un punto in cui la tangente è parallela a tale retta.
+**Nota.** $\dfrac{f(b)-f(a)}{b-a}$ è il coefficiente angolare della retta per $(b,f(b))$ e $(a,f(a))$.
+
+> [!note] Osservazione (non presente negli appunti)
+> Il teorema afferma che esiste un punto in cui la tangente è parallela a tale retta.
 
 ![[TeoremaLagrangeSecanteTangenti.png]]
 
@@ -41,7 +44,7 @@ $$0=g'(c)=f'(c)-\frac{f(b)-f(a)}{b-a}\ \Rightarrow\ f'(c)=\frac{f(b)-f(a)}{b-a}\
 - [[140_Test_di_Monotonia]]
 - [[131_Algebra_delle_Derivate]]
 - [[00_MOC_Analisi_1]]
-- [[144_Dimostrazione_del_Test_di_Monotonia]]
-- [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]]
+- [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]]
+- [[148_Teorema_di_Prolungamento_della_Derivata_Prima#Dimostrazione|Dimostrazione del teorema di prolungamento della derivata prima]]
 
 #AM1/derivate/lagrange

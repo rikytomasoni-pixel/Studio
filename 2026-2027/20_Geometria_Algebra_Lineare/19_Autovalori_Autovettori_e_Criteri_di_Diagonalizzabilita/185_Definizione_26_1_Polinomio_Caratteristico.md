@@ -21,9 +21,9 @@ fonte: "GAL 2026-2027 - 20261126 - LEZIONE 26.pdf (slide 209)"
 - $\det(A)=0\iff r(A)<n\iff\ker(A)\ne\{\underline 0\}\ \Rightarrow$ ho degli autovettori con autovalore $0$.
 - $\det(A)=0\iff\chi_A(x)=x\,q(x)\ \Rightarrow\ \lambda=0$ è radice di $\chi_A(x)$.
 
-## Esempi già visti
-- [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilita|Esempio 1]]: $\chi_A(x)=x^4$ (unica radice $0$).
-- [[183_Esempio_2_Rotazione_senza_Autovalori_su_Q_e_R|Esempio 2]]: $\chi_A(x)=x^2+1$ (nessuna radice in $\mathbb{Q},\mathbb{R}$; $\pm i$ in $\mathbb{C}$).
+> [!note] Osservazione (non presente negli appunti): esempi già visti
+> - [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilita|Esempio 1]]: $\chi_A(x)=x^4$ (unica radice $0$).
+> - [[183_Esempio_2_Rotazione_senza_Autovalori_su_Q_e_R|Esempio 2]]: $\chi_A(x)=x^2+1$ (nessuna radice in $\mathbb{Q},\mathbb{R}$; $\pm i$ in $\mathbb{C}$).
 
 ## Note collegate
 - [[186_Definizione_26_2_Molteplicita_Algebrica_Autospazio_Molteplicita_Geometrica]]

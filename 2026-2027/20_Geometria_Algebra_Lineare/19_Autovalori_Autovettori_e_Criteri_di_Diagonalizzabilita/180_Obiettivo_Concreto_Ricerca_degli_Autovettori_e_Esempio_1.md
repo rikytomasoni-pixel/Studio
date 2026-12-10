@@ -31,7 +31,9 @@ $\mathcal{B}=\{1,t,t^2,t^3\}$, $A=M_{\mathcal{B}}^{\mathcal{B}}(L)\in M_{\mathbb
 $$A=\begin{bmatrix}0&-1&0&0\\0&0&0&0\\0&0&0&3\\0&0&0&0\end{bmatrix}$$
 
 > [!warning] N.B.
-> $A$ **non è diagonale**, ma ha tanti zeri. Per capire se esiste una base che la renda diagonale si cercano gli autovettori ([[181_Autovettori_come_Soluzioni_Non_Nulle_del_Sistema_Omogeneo_A_meno_lambda_Id]]).
+> $A$ **non è diagonale**. $A$ ha tanti zeri, quindi in alcuni casi come questo potremmo accontentarci.
+
+Passo successivo: cercare gli autovettori ([[181_Autovettori_come_Soluzioni_Non_Nulle_del_Sistema_Omogeneo_A_meno_lambda_Id]]).
 
 ## Note collegate
 - [[177_Definizione_25_1_Autovettore_e_Autovalore]]

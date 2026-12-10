@@ -2,7 +2,7 @@
 tags: [GAL, determinante, esercizio, laplace, cofattori]
 data: 2026-10-09
 lezione: esercizi
-fonte: "esempideterminante.pdf (pag. 1) — Esercizio 5.1, matrice A"
+fonte: "GAL_2026-2027_-_20261009_-_ESERCIZIO_5.1_DETERMINANTE.pdf (pag. 1) — Esercizio 5.1, matrice A"
 ---
 
 # Determinante: Laplace sulla riga 3 (esempio $3\times3$)
@@ -20,7 +20,7 @@ I minori $2\times2$ si calcolano con [[28_Determinanti_2x2_e_3x3]]:
 - $\begin{vmatrix}1&3\\2&1\end{vmatrix}=1\cdot1-3\cdot2=-5$
 - $\begin{vmatrix}1&2\\2&4\end{vmatrix}=1\cdot4-2\cdot2=0$
 
-> [!note] Osservazione
+> [!note] Osservazione (non presente negli appunti)
 > $A$ non ha zeri: nessuna riga o colonna è più conveniente delle altre (vedi l'«obiettivo» di scegliere la riga con più zeri in [[65_Determinante_Sviluppo_di_Laplace]]). Qui il caso è fortunato perché $C_{33}=0$ elimina un addendo, ma i conti restano $3$ determinanti $2\times2$.
 > I segni $(-1)^{i+j}$ seguono la scacchiera $\begin{bmatrix}+&-&+\\-&+&-\\+&-&+\end{bmatrix}$: sulla riga 3 sono $+,-,+$.
 

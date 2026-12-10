@@ -7,17 +7,17 @@ fonte: "GAL 2026-2027 - 20261209 - LEZIONE 31.pdf (slide 244-245)"
 
 # Matrici rappresentative della proiezione ortogonale
 
-Sia $V=\mathbb{R}^n$, $\mathcal{E}=\{\underline e_1,\dots,\underline e_n\}$ la base canonica, e $\mathcal{B}_1=\{\underline b_1,\dots,\underline b_h\}$ una base **ortonormale** di $H$ (Gram-Schmidt, [[216_Algoritmo_di_Gram_Schmidt]]).
+Sia $V=\mathbb{R}^n$, $\mathcal{E}=\{\underline e_1,\dots,\underline e_n\}$ la base canonica, e $\mathcal{C}=\mathcal{B}_1=\{\underline b_1,\dots,\underline b_h\}$ una base **ortonormale** di $H$ (Gram-Schmidt, [[216_Algoritmo_di_Gram_Schmidt]]).
 
 ## In base canonica
-$$M_{\mathcal{E}}^{\mathcal{E}}(P_H)=X_{\mathcal{E}}(\underline b_1)X_{\mathcal{E}}(\underline b_1)^T+X_{\mathcal{E}}(\underline b_2)X_{\mathcal{E}}(\underline b_2)^T+\dots+X_{\mathcal{E}}(\underline b_h)X_{\mathcal{E}}(\underline b_h)^T$$
-($X_{\mathcal{E}}(\underline b_i)$ è il vettore colonna delle coordinate di $\underline b_i$ in base canonica, [[162_Matrice_Rappresentativa_Definizione_22_1]].)
+$$M_{\mathcal{E}}^{\mathcal{E}}(P_H)=\mathcal{X}_{\mathcal{E}}(\underline b_1)\mathcal{X}_{\mathcal{E}}(\underline b_1)^T+\mathcal{X}_{\mathcal{E}}(\underline b_2)\mathcal{X}_{\mathcal{E}}(\underline b_2)^T+\dots+\mathcal{X}_{\mathcal{E}}(\underline b_h)\mathcal{X}_{\mathcal{E}}(\underline b_h)^T$$
+($\mathcal{X}_{\mathcal{E}}(\underline b_i)$ è il vettore colonna delle coordinate di $\underline b_i$ in base canonica, [[162_Matrice_Rappresentativa_Definizione_22_1]].)
 
 > [!note] Osservazione (non presente negli appunti)
 > Sulle slide la formula è scritta senza giustificazione. Si ottiene da $P_H(\underline v)=\sum_i\langle\underline v,\underline b_i\rangle\underline b_i=\sum_i\underline b_i(\underline b_i^T\underline v)=\big(\sum_i\underline b_i\underline b_i^T\big)\underline v$.
 
 **Verifichiamo che $M_{\mathcal{E}}^{\mathcal{E}}(P_H)$ è simmetrica.** Usando $(AB)^T=B^TA^T$ e $(A^T)^T=A$:
-$$\begin{aligned}M_{\mathcal{E}}^{\mathcal{E}}(P_H)^T&=\Big(X_{\mathcal{E}}(\underline b_1)X_{\mathcal{E}}(\underline b_1)^T+\dots+X_{\mathcal{E}}(\underline b_h)X_{\mathcal{E}}(\underline b_h)^T\Big)^T\\&=\big(X_{\mathcal{E}}(\underline b_1)X_{\mathcal{E}}(\underline b_1)^T\big)^T+\dots+\big(X_{\mathcal{E}}(\underline b_h)X_{\mathcal{E}}(\underline b_h)^T\big)^T\\&=\big(X_{\mathcal{E}}(\underline b_1)^T\big)^TX_{\mathcal{E}}(\underline b_1)^T+\dots+\big(X_{\mathcal{E}}(\underline b_h)^T\big)^TX_{\mathcal{E}}(\underline b_h)^T\\&=M_{\mathcal{E}}^{\mathcal{E}}(P_H)\end{aligned}$$
+$$\begin{aligned}M_{\mathcal{E}}^{\mathcal{E}}(P_H)^T&=\Big(\mathcal{X}_{\mathcal{E}}(\underline b_1)\mathcal{X}_{\mathcal{E}}(\underline b_1)^T+\dots+\mathcal{X}_{\mathcal{E}}(\underline b_h)\mathcal{X}_{\mathcal{E}}(\underline b_h)^T\Big)^T\\&=\big(\mathcal{X}_{\mathcal{E}}(\underline b_1)\mathcal{X}_{\mathcal{E}}(\underline b_1)^T\big)^T+\dots+\big(\mathcal{X}_{\mathcal{E}}(\underline b_h)\mathcal{X}_{\mathcal{E}}(\underline b_h)^T\big)^T\\&=\big(\mathcal{X}_{\mathcal{E}}(\underline b_1)^T\big)^T\mathcal{X}_{\mathcal{E}}(\underline b_1)^T+\dots+\big(\mathcal{X}_{\mathcal{E}}(\underline b_h)^T\big)^T\mathcal{X}_{\mathcal{E}}(\underline b_h)^T\\&=M_{\mathcal{E}}^{\mathcal{E}}(P_H)\end{aligned}$$
 
 ## In base ortonormale di autovettori
 Siano $\mathcal{B}_0=\{\underline b_{h+1},\dots,\underline b_n\}$ una base ortonormale di $V_0=H^\perp$, $\mathcal{B}_1=\{\underline b_1,\dots,\underline b_h\}$ una base ortonormale di $V_1=H$ e $\mathcal{B}=\mathcal{B}_1\cup\mathcal{B}_0=\{\underline b_1,\dots,\underline b_h,\underline b_{h+1},\dots,\underline b_n\}$. Poiché

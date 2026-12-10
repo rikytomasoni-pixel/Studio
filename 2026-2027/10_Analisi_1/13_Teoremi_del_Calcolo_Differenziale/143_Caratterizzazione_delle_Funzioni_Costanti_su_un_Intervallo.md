@@ -39,7 +39,7 @@ $f'(x)=0$ per ogni $x\in\mathcal{D}(f)$, $\mathcal{D}(f)$ non è un intervallo e
 - [[140_Test_di_Monotonia]]
 - [[129_Derivabilita_e_Continuita]]
 - [[00_MOC_Analisi_1]]
-- [[144_Dimostrazione_del_Test_di_Monotonia]]
-- [[185_Dimostrazione_Struttura_dell_Integrale_Indefinito]]
+- [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]]
+- [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo#Dimostrazione|Dimostrazione: struttura dell'insieme delle primitive (D25)]]
 
 #AM1/derivate/funzioni-costanti

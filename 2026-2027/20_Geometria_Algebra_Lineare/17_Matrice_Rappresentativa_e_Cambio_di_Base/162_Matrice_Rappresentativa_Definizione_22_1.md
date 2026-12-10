@@ -15,10 +15,10 @@ fonte: "GAL 2026-2027 - 20261118 - LEZIONE 22.pdf (slide 178)"
 > ed è definita da
 > $$a_{ij}=\text{$i$-esima coordinata rispetto alla base }\mathcal{C}\text{ dell'immagine del $j$-esimo elemento della base }\mathcal{B}.$$
 
-**Notazione:** $A=M_{\mathcal{B}}^{\mathcal{C}}(L)$ (in basso la base del dominio, in alto quella del codominio).
+**Notazione:** $A=M_{\mathcal{B}}^{\mathcal{C}}(L)$.
 
-> [!note] Lettura per colonne
-> La $j$-esima colonna di $A$ è $\mathcal{X}_{\mathcal{C}}(L(\underline{v}_j))$: è la costruzione ottenuta in [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma]].
+> [!note] Osservazione (non presente negli appunti)
+> Nella notazione, in basso c'è la base del dominio e in alto quella del codominio. La $j$-esima colonna di $A$ è $\mathcal{X}_{\mathcal{C}}(L(\underline{v}_j))$: è la costruzione ottenuta in [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma]].
 
 ## Note collegate
 - [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma]]

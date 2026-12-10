@@ -23,6 +23,18 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 25-26)"
 
 
 ![[operazioniF2.png]]
+
+Operazioni in $\mathbb{F}_2$:
+
+| $+$ | 0 | 1 |
+|---|---|---|
+| **0** | 0 | 1 |
+| **1** | 1 | 0 |
+
+| $\cdot$ | 0 | 1 |
+|---|---|---|
+| **0** | 0 | 0 |
+| **1** | 0 | 1 |
 ## Note collegate
 - [[32_Definizione_di_Matrice]]
 - [[35_Somma_tra_Matrici]]

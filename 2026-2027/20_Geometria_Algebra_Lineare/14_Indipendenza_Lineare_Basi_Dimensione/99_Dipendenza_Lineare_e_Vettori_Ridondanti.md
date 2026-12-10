@@ -11,7 +11,7 @@ Esempio (come prima, vedi [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multi
 $$S=\left\{\begin{bmatrix}1\\0\\0\end{bmatrix},\begin{bmatrix}-2\\1\\0\end{bmatrix},\begin{bmatrix}0\\1\\1\end{bmatrix},\begin{bmatrix}1\\-1\\2\end{bmatrix}\right\}$$
 
 > [!question] $S$ è un insieme di vettori linearmente indipendenti?
-> Equivale a chiedersi se il sistema $\lambda_1\begin{pmatrix}1\\ 0\\ 0\end{pmatrix}+\lambda_2\begin{pmatrix}-2\\ 1\\ 0\end{pmatrix}+\lambda_3\begin{pmatrix}0\\ 1\\ 1\end{pmatrix}+\lambda_4\begin{pmatrix}1\\ -1\\ 2\end{pmatrix}=\underline{b}$ ha un'unica soluzione?
+> Equivale a chiedersi se il sistema $\lambda_1\begin{pmatrix}1\\ 0\\ 0\end{pmatrix}+\lambda_2\begin{pmatrix}-2\\ 1\\ 0\end{pmatrix}+\lambda_3\begin{pmatrix}0\\ 1\\ 1\end{pmatrix}+\lambda_4\begin{pmatrix}1\\ -1\\ 2\end{pmatrix}=\begin{pmatrix}0\\ 1\\ 3\end{pmatrix}$ ha un'unica soluzione?
 
 **Risposta: NO**, perché lo abbiamo già visto: ogni vettore $\begin{bmatrix}a\\b\\c\end{bmatrix}$ ha infinite rappresentazioni. **$S$ non è un insieme di vettori linearmente indipendenti.**
 
@@ -55,7 +55,9 @@ $$\operatorname{Span}(\underline{v}_1,\underline{v}_2,\underline{v}_3,\underline
 $$\lambda_1\begin{bmatrix}1\\0\\0\end{bmatrix}+\lambda_2\begin{bmatrix}-2\\1\\0\end{bmatrix}+\lambda_3\begin{bmatrix}0\\1\\1\end{bmatrix}=\begin{bmatrix}0\\0\\0\end{bmatrix}
 \quad\leadsto\quad
 \left[\begin{array}{ccc|c}1&-2&0&0\\0&1&1&0\\0&0&1&0\end{array}\right]$$
-Tre pivot su tre colonne $\Rightarrow$ nessun parametro libero $\Rightarrow$ unica soluzione $\lambda_1=\lambda_2=\lambda_3=0$: **sono linearmente indipendenti**. Essendo anche generatori di $\mathbb{R}^3$, formano una [[100_Base_di_uno_Spazio_Vettoriale|base]].
+
+> [!note] Osservazione (non presente negli appunti)
+> Tre pivot su tre colonne $\Rightarrow$ nessun parametro libero $\Rightarrow$ unica soluzione $\lambda_1=\lambda_2=\lambda_3=0$: **sono linearmente indipendenti**. Essendo anche generatori di $\mathbb{R}^3$, formano una [[100_Base_di_uno_Spazio_Vettoriale|base]].
 
 ## Note collegate
 - [[98_Vettori_Linearmente_Indipendenti]]

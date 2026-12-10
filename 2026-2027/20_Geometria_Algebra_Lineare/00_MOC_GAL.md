@@ -21,6 +21,9 @@ Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Linea cr
 > [!info] Stato del corso
 > Ultima lezione integrata: **L32** (10-12-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21, 24, 27 e 30 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L26 termina a 214 e L28 inizia a 215; L29 termina a 235 e L31 inizia a 236). Il corso è ora su **forme quadratiche** (dopo spazi euclidei, proiezione ortogonale e teorema spettrale).
 
+> [!note] Revisione del 10-12-2026
+> Tutte le note sono state riconfrontate pagina per pagina con i PDF delle lezioni (aggiunti i passaggi mancanti; il contenuto non presente negli appunti è ora sempre in un callout *Osservazione (non presente negli appunti)*). Le dimostrazioni non hanno più una nota separata: sono nella sezione **Dimostrazione** della nota del teorema (i link puntano direttamente a quella sezione).
+
 ## Dashboard
 
 ```dataviewjs
@@ -114,7 +117,7 @@ flowchart TD
 
 ## 2 · Vettori geometrici
 
-*Lezione 2 (17-09)*
+*Lezione 2 (18-09)*
 
 > [!abstract] Stai per affrontare
 > Il modello geometrico intuitivo da cui nasce l'idea di spazio vettoriale: frecce nel piano/spazio, somma e moltiplicazione per scalare, prodotto interno ed esterno.
@@ -593,7 +596,7 @@ flowchart TD
 - [ ] [[176_Obiettivo_1_Azione_di_L_sulla_Base_Diagonalizzante]] — $L(\underline v_i)=d_{ii}\underline v_i$ *(L25)*
 - [ ] [[177_Definizione_25_1_Autovettore_e_Autovalore]] — Def. 25.1 *(L25)*
 - [ ] [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita]] — Teo. 25.2 *(L25)*
-- [ ] [[179_Dimostrazione_del_Primo_Criterio_di_Diagonalizzabilita]] — dimostrazione *(L25)*
+- [ ] [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita#Dimostrazione|Dimostrazione del primo criterio di diagonalizzabilità]] — dimostrazione *(L25)*
 - [ ] [[180_Obiettivo_Concreto_Ricerca_degli_Autovettori_e_Esempio_1]] — *(esempio)* $L(p)=tp''-p'$, matrice *(L25)*
 - [ ] [[181_Autovettori_come_Soluzioni_Non_Nulle_del_Sistema_Omogeneo_A_meno_lambda_Id]] — $\det(A-\lambda\mathrm{Id})=0$ *(L25)*
 - [ ] [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilita]] — *(esempio)* nucleo, non diagonalizzabile *(L25)*
@@ -660,8 +663,8 @@ flowchart TD
 - [ ] [[210_Complemento_Ortogonale_di_uno_Span_ed_Esempio]] — $H^\perp$ dai generatori, esempio in $\mathbb{R}^3$ *(L31)*
 - [ ] [[211_Complemento_Ortogonale_e_Somma_Diretta]] — $H\cap H^\perp=\{0\}$, somma diretta *(L31)*
 - [ ] [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale]] — Teo. 31.2 (enunciato) *(L31)*
-- [ ] [[213_Dimostrazione_Esistenza_e_Unicita_della_Proiezione_Ortogonale]] — dimostrazione TH1 *(L31)*
-- [ ] [[214_Dimostrazione_della_Proprieta_di_Minima_Distanza_della_Proiezione]] — dimostrazione TH2 (minima distanza) *(L31)*
+- [ ] [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH1 (esistenza e unicita)|Dimostrazione di TH1: esistenza e unicità della proiezione ortogonale]] — dimostrazione TH1 *(L31)*
+- [ ] [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH2 (minima distanza)|Dimostrazione di TH2 (minima distanza)]] — dimostrazione TH2 (minima distanza) *(L31)*
 - [ ] [[215_Conseguenze_del_Teorema_della_Proiezione_Ortogonale]] — $H\oplus H^\perp=V$, $\dim H^\perp$ *(L31)*
 - [ ] [[216_Algoritmo_di_Gram_Schmidt]] — Gram-Schmidt come proiezioni *(L31)*
 - [ ] [[217_Proiezione_Ortogonale_come_Endomorfismo]] — $P_H$ endomorfismo, esempi *(L31)*
@@ -711,7 +714,7 @@ flowchart TD
 |---|---|---|---|
 | 0 | 2026-09-16 | Introduzione al corso; prodotto cartesiano; relazione binaria; relazione di equivalenza | [[01_Indice_Lezione_0]] |
 | 1 | 2026-09-17 | Relazioni d'ordine; funzioni; iniettività e suriettività; prodotto cartesiano di più insiemi | [[02_Indice_Lezione_1]] |
-| 2 | 2026-09-17 | Vettori geometrici (appunti OneNote «Vettori»): equipollenza, operazioni, coordinate, prodotto interno ed esterno, determinanti | [[03_Indice_Lezione_2]] |
+| 2 | 2026-09-18 | Vettori geometrici (appunti OneNote «Vettori»): equipollenza, operazioni, coordinate, prodotto interno ed esterno, determinanti | [[03_Indice_Lezione_2]] |
 | 3 | 2026-09-30 | Matrici: definizione ed esempi; campo F2; somma tra matrici; prodotto tra uno scalare e una matrice | [[04_Indice_Lezione_3]] |
 | 4 | 2026-10-01 | Prodotto matriciale righe per colonne; il prodotto codifica la composizione di funzioni; PageRank (parte 1); identità e diagonali | [[05_Indice_Lezione_4]] |
 | 5 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L4 termina a 44 e L6 inizia a 45) | — |
@@ -765,12 +768,12 @@ flowchart TD
 | 11 · Indipendenza, basi, dimensione | `20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione` | 19 | include il fac-simile 28-10 |
 | 12 · Somma, intersezione, Grassmann | `20_Geometria_Algebra_Lineare/15_Somma_Intersezione_e_Grassmann` | 3 |  |
 | 13 · Applicazioni lineari | `20_Geometria_Algebra_Lineare/16_Applicazioni_Lineari` | 25 | include nullità + rango (164) |
-| Indici delle lezioni | `20_Geometria_Algebra_Lineare/90_Indici_Lezioni` | 20 |  |
+| Indici delle lezioni | `20_Geometria_Algebra_Lineare/90_Indici_Lezioni` | 24 |  |
 | Organizzazione del corso | `20_Geometria_Algebra_Lineare/99_Organizzazione` | 1 |  |
 | 14 · Matrice rappresentativa e cambio di base | `20_Geometria_Algebra_Lineare/17_Matrice_Rappresentativa_e_Cambio_di_Base` | 9 | 164 è in `16_Applicazioni_Lineari` |
 | 15 · Endomorfismi, simili, diagonalizzabilità | `20_Geometria_Algebra_Lineare/18_Endomorfismi_Similitudine_e_Diagonalizzazione` | 4 |  |
-| 16 · Autovalori, autovettori, criteri di diagonalizzabilità | `20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita` | 16 |  |
-| 17 · Spazi euclidei e teorema spettrale | `20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale` | 32 | 191-222 (L28-L32) |
+| 16 · Autovalori, autovettori, criteri di diagonalizzabilità | `20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita` | 15 |  |
+| 17 · Spazi euclidei e teorema spettrale | `20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale` | 30 | 191-222 (L28-L32) |
 | 18 · Forme quadratiche | `20_Geometria_Algebra_Lineare/21_Forme_Quadratiche` | 10 | 223-232 (L32) |
 
 #GAL/moc

@@ -48,7 +48,7 @@ $f'(x)=0$ per ogni $x\ne0$ $\Rightarrow\ \displaystyle\lim_{x\to0}f'(x)=0$. Tutt
 
 ## Note collegate
 - [[148_Teorema_di_Prolungamento_della_Derivata_Prima]]
-- [[149_Dimostrazione_del_Teorema_di_Prolungamento_della_Derivata]]
+- [[148_Teorema_di_Prolungamento_della_Derivata_Prima#Dimostrazione|Dimostrazione del teorema di prolungamento della derivata prima]]
 - [[151_Discontinuita_della_Funzione_Derivata]]
 - [[138_Punti_Stazionari_e_Punti_Critici]]
 - [[129_Derivabilita_e_Continuita]]

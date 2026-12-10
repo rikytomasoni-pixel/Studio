@@ -22,7 +22,10 @@ $$f'(x)=\begin{cases}1&x>0\\-1&x<0\end{cases}=\operatorname{sgn}x\qquad x\neq0$$
 $$f'(x)=\frac1{|x|}\cdot\operatorname{sgn}x=\frac1x\qquad x\neq0$$
 
 > [!note] Osservazione
-> $x=|x|\operatorname{sgn}x$ per ogni $x\in\mathbb{R}$; è questa identità che permette di ottenere $\dfrac1{|x|}\operatorname{sgn}x=\dfrac1x$.
+> $x=|x|\operatorname{sgn}x$ per ogni $x\in\mathbb{R}$.
+
+> [!note] Osservazione (non presente negli appunti)
+> È questa identità che permette di ottenere $\dfrac1{|x|}\operatorname{sgn}x=\dfrac1x$.
 
 ## $f(x)=|x^2-2|$, $x\in\mathbb{R}$
 $$f'(x)=\operatorname{sgn}(x^2-2)\cdot2x\qquad\forall x:\ x^2-2\neq0,\ \text{cioè }\forall x\neq\pm\sqrt2$$

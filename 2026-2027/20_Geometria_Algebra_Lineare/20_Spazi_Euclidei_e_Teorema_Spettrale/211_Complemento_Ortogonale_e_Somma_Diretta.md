@@ -12,7 +12,8 @@ fonte: "GAL 2026-2027 - 20261209 - LEZIONE 31.pdf (slide 239)"
 
 **Risposta 1: $H\cap H^\perp=\{\underline 0\}$.** Sia $\underline v\in H\cap H^\perp$. Allora
 $$\begin{cases}\underline v\in H\\\underline v\in H^\perp\end{cases}\ \Rightarrow\ \langle\underline v,\underline v\rangle=0\ \Rightarrow\ \|\underline v\|^2=0\ \Rightarrow\ \underline v=\underline 0$$
-(il vettore sta in $H$ e quindi può essere usato come "$\underline w$" nella definizione di $H^\perp$, e per la positività del prodotto scalare $\|\underline v\|=0$ implica $\underline v=\underline 0$, [[194_Definizione_28_2_Norma]]).
+> [!note] Osservazione (non presente negli appunti)
+> Il vettore sta in $H$ e quindi può essere usato come "$\underline w$" nella definizione di $H^\perp$, e per la positività del prodotto scalare $\|\underline v\|=0$ implica $\underline v=\underline 0$, [[194_Definizione_28_2_Norma]].
 
 Per la [[135_Formula_di_Grassmann_Teorema_16_3|formula di Grassmann]], da $H\cap H^\perp=\{\underline 0\}$:
 $$\dim(H+H^\perp)=\dim(H)+\dim(H^\perp)$$

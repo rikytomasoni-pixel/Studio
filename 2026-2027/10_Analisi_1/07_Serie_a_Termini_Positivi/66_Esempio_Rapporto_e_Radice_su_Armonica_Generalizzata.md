@@ -24,7 +24,9 @@ $$\sqrt[n]{a_n}=e^{-\frac\alpha n\log n}\longrightarrow e^0=1$$
 > [!danger] Conclusione
 > Per ogni $\alpha\in\mathbb{R}$
 > $$\lim_{n\to\infty}\sqrt[n]{a_n}=1\qquad\lim_{n\to\infty}\frac{a_{n+1}}{a_n}=1$$
-> ma la serie converge per $\alpha>1$ e diverge per $\alpha\leq1$: i criteri del rapporto e della radice **non decidono** quando $\ell=1$.
+
+> [!note] Osservazione (non presente negli appunti)
+> Ma la serie converge per $\alpha>1$ e diverge per $\alpha\leq1$: i criteri del rapporto e della radice **non decidono** quando $\ell=1$.
 
 ## Note collegate
 - [[64_Criterio_del_Rapporto_per_Serie]]

@@ -21,7 +21,10 @@ Cioè $f$ giace interamente **sopra** (**sotto**) la retta tangente al suo grafi
 ![[rettaTangAConv.png]]
 
 > [!note] Osservazione
-> $f(x)=|x|$ è convessa in $\mathbb{R}$ anche se non è derivabile in $x_0=0$ ($x_0$ punto angoloso): l'ipotesi di derivabilità serve solo per scrivere la retta tangente nell'enunciato.
+> $f(x)=|x|$ è convessa in $\mathbb{R}$ anche se non è derivabile in $x_0=0$ ($x_0$ punto angoloso).
+
+> [!note] Osservazione (non presente negli appunti)
+> L'ipotesi di derivabilità serve solo per scrivere la retta tangente nell'enunciato.
 
 ## Note collegate
 - [[156_Funzioni_Convesse_e_Concave]]

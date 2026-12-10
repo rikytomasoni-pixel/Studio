@@ -18,6 +18,8 @@ fonte: "AM1 L22 26-27.pdf (pag. 6)"
 > [!info] Notazione
 > Se $F(x)$ è una primitiva di $f(x)$ nell'intervallo $I\subseteq\mathbb{R}$, spesso si scrive
 > $$\int f(x)\,dx=F(x)+c\qquad c\in\mathbb{R}\text{ arbitrario}$$
+
+> [!note] Osservazione (non presente negli appunti)
 > Questo è giustificato da [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]]: tutte le primitive differiscono per una costante.
 
 ## Note collegate

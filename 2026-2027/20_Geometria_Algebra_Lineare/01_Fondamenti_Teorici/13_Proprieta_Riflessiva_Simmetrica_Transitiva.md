@@ -9,21 +9,21 @@ fonte: "GAL_2026-2027_-_20260916_-_LEZIONE_0.pdf (slide 9-10)"
 
 Sia $R \subseteq A \times A$ (vedi [[12_Relazione_Binaria]]).
 
-> [!abstract] Teorema (Proprietà riflessiva)
+> [!warning] Def. Proprietà riflessiva
 > Una relazione soddisfa la proprietà riflessiva se ogni elemento è in relazione con se stesso.
 > $R \subseteq A \times A$ è **riflessiva** se $\forall\, a \in A,\ (a,a) \in R$.
 
 > [!example] Esempio
 > La relazione sopra [«stessa maglia»] è riflessiva.
 
-> [!abstract] Teorema (Proprietà simmetrica)
+> [!warning] Def. Proprietà simmetrica
 > Una relazione soddisfa la proprietà di simmetria se vale: $a$ in relazione con $b$ $\Rightarrow$ $b$ in relazione con $a$.
 > $R \subseteq A \times A$ è **simmetrica** se $(a,b) \in R \Rightarrow (b,a) \in R$.
 
 > [!example] Esempio
 > La relazione sopra è simmetrica.
 
-> [!abstract] Teorema (Proprietà transitiva)
+> [!warning] Def. Proprietà transitiva
 > Una relazione soddisfa la proprietà transitiva se vale:
 > $a$ in relazione con $b$ e $b$ in relazione con $c$ $\Rightarrow$ $a$ in relazione con $c$.
 > $R \subseteq A \times A$ è **transitiva** se $\left.\begin{matrix}(a,b) \in R \\ (b,c) \in R\end{matrix}\right\} \Rightarrow (a,c) \in R$.

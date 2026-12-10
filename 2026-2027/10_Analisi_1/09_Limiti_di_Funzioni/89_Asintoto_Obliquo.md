@@ -6,7 +6,7 @@ tags:
   - definizione
   - proposizione
 data: 2026-10-23
-fonte: "AM1 L13 26-27.pdf (pag. 15-16)"
+fonte: "AM1 L13 26-27.pdf (pag. 14-16)"
 ---
 
 # Asintoto obliquo

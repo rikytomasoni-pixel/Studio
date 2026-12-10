@@ -14,7 +14,7 @@ fonte: "GAL 2026-2027 - 20261126 - LEZIONE 26.pdf (slide 213)"
 Se $\lambda$ è semplice, da $1\le g_\lambda\le a_\lambda=1$ segue $g_\lambda=1=a_\lambda$:
 $$\text{semplice}\ \Longrightarrow\ \text{regolare}$$
 
-> [!tip] Collegamento al secondo criterio
+> [!note] Osservazione (non presente negli appunti)
 > Il [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita|secondo criterio]] dice che $A$ è diagonalizzabile su $\mathbb{K}$ se e solo se $\chi_A$ ha $n$ radici in $\mathbb{K}$ (con molteplicità) e **tutti gli autovalori sono regolari**.
 
 > [!note] Osservazione (non presente negli appunti)

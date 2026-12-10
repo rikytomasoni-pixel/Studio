@@ -23,14 +23,17 @@ Senza dimostrazione: la si vedrà solo nel caso in cui $f$ sia continua in $[a,b
 Esistono funzioni:
 - **non** Riemann integrabili in $[a,b]$ che **non** ammettono primitive in $[a,b]$;
 - **non** Riemann integrabili in $[a,b]$ che ammettono primitive in $[a,b]$;
-- Riemann integrabili in $[a,b]$ che **non** ammettono primitive in $[a,b]$ (ad esempio la funzione a salto di [[182_Funzione_a_Salto_senza_Primitive]]);
+- Riemann integrabili in $[a,b]$ che **non** ammettono primitive in $[a,b]$;
 - Riemann integrabili in $[a,b]$ che ammettono primitive in $[a,b]$.
 
 In particolare **tutte le funzioni continue** in $[a,b]$ sono Riemann integrabili in $[a,b]$ e ammettono primitive in $[a,b]$ (conseguenza del teorema fondamentale del calcolo integrale II).
 
+> [!note] Osservazione (non presente negli appunti)
+> Un esempio di funzione Riemann integrabile in $[a,b]$ che non ammette primitive in $[a,b]$ è la funzione a salto di [[182_Funzione_a_Salto_senza_Primitive]] (integrabile per [[210_Integrale_di_Funzioni_Continue_a_Tratti]]).
+
 ## Note collegate
 - [[181_Primitiva_di_una_Funzione]]
-- [[185_Dimostrazione_Struttura_dell_Integrale_Indefinito]]
+- [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo#Dimostrazione|Dimostrazione: struttura dell'insieme delle primitive (D25)]]
 - [[202_Classi_di_Funzioni_Integrabili]]
 - [[208_Integrale_per_Parti_per_l_Integrale_Definito]]
 - [[209_Integrale_per_Sostituzione_per_l_Integrale_Definito]]

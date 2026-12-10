@@ -34,13 +34,15 @@ $$\begin{array}{ccc}\mathbb{C}^2&\xrightarrow{\;A\;}&\mathbb{C}^2\\P\uparrow&&\u
 
 con $\mathcal{E}=\{\underline e_1,\underline e_2\}$ base canonica e $\mathcal{B}$ base di autovettori:
 $$D=M_{\mathcal{B}}^{\mathcal{B}}(L_A)=\begin{bmatrix}i&0\\0&-i\end{bmatrix},\qquad P=M_{\mathcal{B}}^{\mathcal{E}}(\mathrm{id})=\begin{bmatrix}i&-i\\1&1\end{bmatrix}$$
-(le colonne di $P$ sono i vettori della base di autovettori espressi nella base canonica; le colonne di $D$ sono le coordinate di $L_A$ sui due autovettori.)
+> [!note] Osservazione (non presente negli appunti)
+> Le colonne di $P$ sono i vettori della base di autovettori espressi nella base canonica; le colonne di $D$ sono le coordinate di $L_A$ sui due autovettori.
 
 Verifica delle colonne di $D$:
 $$L_A\left(\begin{bmatrix}i\\1\end{bmatrix}\right)=A\begin{bmatrix}i\\1\end{bmatrix}=(i\mathrm{Id})\begin{bmatrix}i\\1\end{bmatrix}=i\begin{bmatrix}i\\1\end{bmatrix}=i\begin{bmatrix}i\\1\end{bmatrix}+0\begin{bmatrix}-i\\1\end{bmatrix}$$
 $$L_A\left(\begin{bmatrix}-i\\1\end{bmatrix}\right)=A\begin{bmatrix}-i\\1\end{bmatrix}=(-i\mathrm{Id})\begin{bmatrix}-i\\1\end{bmatrix}=(-i)\begin{bmatrix}-i\\1\end{bmatrix}=0\begin{bmatrix}i\\1\end{bmatrix}+(-i)\begin{bmatrix}-i\\1\end{bmatrix}$$
 
-Quindi $A$ è diagonalizzabile su $\mathbb{C}$ ma non su $\mathbb{Q}$, $\mathbb{R}$: è la possibilità 3 di [[175_La_Diagonalizzabilita_Dipende_dal_Campo]].
+> [!note] Osservazione (non presente negli appunti)
+> Quindi $A$ è diagonalizzabile su $\mathbb{C}$ ma non su $\mathbb{Q}$, $\mathbb{R}$: è la possibilità 3 di [[175_La_Diagonalizzabilita_Dipende_dal_Campo]].
 
 ## Note collegate
 - [[183_Esempio_2_Rotazione_senza_Autovalori_su_Q_e_R]]

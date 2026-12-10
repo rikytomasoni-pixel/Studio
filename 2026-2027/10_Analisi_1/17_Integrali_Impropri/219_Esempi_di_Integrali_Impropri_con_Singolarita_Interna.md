@@ -16,11 +16,17 @@ $f:[-1,0)\cup(0,1]\to\mathbb{R}$, $f(x)=x^{-2/3}$; $f$ è continua sul suo domin
 $$\int_{-1}^0f(x)\,dx=\int_{-1}^0x^{-2/3}\,dx=\big[3x^{1/3}\big]_{-1}^0=0+3=3$$
 $$\int_0^1f(x)\,dx=\int_0^1x^{-2/3}\,dx=\big[3x^{1/3}\big]_0^1=3-0=3$$
 $$\Rightarrow\ \int_{-1}^1x^{-2/3}\,dx=\int_{-1}^0x^{-2/3}\,dx+\int_0^1x^{-2/3}\,dx=3+3=6$$
-Lo stesso risultato si ottiene direttamente: $\big[3x^{1/3}\big]_{-1}^1=3-(-3)=6$ ✓. (In questo caso la primitiva $3x^{1/3}$ è continua anche in $0$.)
+Lo stesso risultato si ottiene direttamente: $\big[3x^{1/3}\big]_{-1}^1=3-(-3)=6$ ✓.
+
+> [!note] Osservazione (non presente negli appunti)
+> In questo caso la primitiva $3x^{1/3}$ è continua anche in $0$.
 
 ## 2. $\int_{-1}^1\frac1x\,dx$ non esiste
 > [!danger] Errore da evitare
-> Calcolare $\big[\log|x|\big]_{-1}^1=0-0=0$ è **sbagliato** (nel quaderno: "NO…"): $\log|x|$ non è definita né continua in $0$, e $0$ è interno all'intervallo.
+> $\big[\log|x|\big]_{-1}^1=0-0=0$ — **NO…**
+
+> [!note] Osservazione (non presente negli appunti)
+> Il calcolo è sbagliato perché $\log|x|$ non è definita né continua in $0$, e $0$ è interno all'intervallo.
 
 $f:[-1,0)\cup(0,1]\to\mathbb{R}$, $f(x)=\dfrac1x$; $f$ è continua sul suo dominio.
 $$\int_{-1}^0f(x)\,dx=\int_{-1}^0\frac1x\,dx=\big[\log|x|\big]_{-1}^0=-\infty\qquad\int_0^1f(x)\,dx=\int_0^1\frac1x\,dx=\big[\log x\big]_0^1=+\infty$$

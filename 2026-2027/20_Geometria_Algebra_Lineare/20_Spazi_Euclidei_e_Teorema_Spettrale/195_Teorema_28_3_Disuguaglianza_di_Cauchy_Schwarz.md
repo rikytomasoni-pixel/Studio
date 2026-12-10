@@ -21,7 +21,7 @@ Sia $f(x)=\|\underline v+x\underline w\|^2=\|\underline w\|^2x^2+2\langle\underl
 - $f(x)\ge0$ per ogni $x$;
 - il grafico di $f$ è una parabola rivolta verso l'alto, che sta nel semipiano $y\ge0$.
 
-Devo evitare che abbia $2$ zeri distinti: $f(x)=0$ implica $\Delta\le0$:
+Devo evitare che ci siano $2$ zeri distinti: per $f(x)=0$ impongo che $\Delta\le0$:
 $$\Delta=(2\langle\underline v,\underline w\rangle)^2-4\|\underline w\|^2\|\underline v\|^2\le0\ \Rightarrow\ \langle\underline v,\underline w\rangle^2\le\|\underline w\|^2\|\underline v\|^2$$
 $$|\langle\underline v,\underline w\rangle|=\sqrt{\langle\underline v,\underline w\rangle^2}\le\sqrt{\|\underline w\|^2\|\underline v\|^2}=\|\underline w\|\cdot\|\underline v\|\qquad\blacksquare$$
 

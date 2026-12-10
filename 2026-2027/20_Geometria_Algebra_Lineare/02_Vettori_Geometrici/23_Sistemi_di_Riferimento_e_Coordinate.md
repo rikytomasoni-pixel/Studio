@@ -1,8 +1,8 @@
 ---
 tags: [GAL, vettori, geometria, coordinate, riferimento, lezione-2]
-data: 2026-09-17
+data: 2026-09-18
 lezione: 2
-fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf (p. 3-4)"
+fonte: "GAL_2026-2027_-_20260918_-_LEZIONE_2.pdf (p. 3-4)"
 ---
 
 # Sistemi di riferimento e coordinate

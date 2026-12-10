@@ -11,7 +11,8 @@ fonte: "AM1 L22 26-27.pdf (pag. 5)"
 
 # Primitive delle funzioni elementari
 
-Ogni riga si verifica derivando la primitiva (vedi [[128_Derivate_delle_Funzioni_Elementari]] e [[135_Derivate_di_arctan_log_arcsin]]).
+> [!note] Osservazione (non presente negli appunti)
+> Ogni riga si verifica derivando la primitiva (vedi [[128_Derivate_delle_Funzioni_Elementari]] e [[135_Derivate_di_arctan_log_arcsin]]).
 
 | $f(x)$ | $F(x)$ | Condizioni |
 |---|---|---|

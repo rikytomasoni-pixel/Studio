@@ -22,7 +22,7 @@ Gli autovettori di $L$ sono (con $\mathcal{P}_{\mathcal{B}}$ la mappa di paramet
 $$\mathcal{P}_{\mathcal{B}}\left(\begin{bmatrix}1\\0\\0\\0\end{bmatrix}\right)=1\ (\underline e_1),\qquad\mathcal{P}_{\mathcal{B}}\left(\begin{bmatrix}0\\0\\1\\0\end{bmatrix}\right)=t^2\ (\underline e_3)$$
 
 > [!info] Osservazione
-> Non ci sono altri autovettori di $L$ con $\lambda=0$ linearmente indipendenti da questi.
+> Non ci sono altri autovettori di $L$ con $\lambda=0$ linearmente indipendenti da questi (non ridondanti).
 
 ## Conclusione
 

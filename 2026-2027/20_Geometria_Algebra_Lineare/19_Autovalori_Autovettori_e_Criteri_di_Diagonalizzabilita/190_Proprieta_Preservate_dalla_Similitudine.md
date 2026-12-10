@@ -22,7 +22,7 @@ fonte: "GAL 2026-2027 - 20261126 - LEZIONE 26.pdf (slide 213-214)"
 
 Sia $A\in M_{\mathbb{K}}(n,n)$ diagonalizzabile su $\mathbb{K}$ e $D=\begin{bmatrix}d_{11}&&0\\&\ddots&\\0&&d_{nn}\end{bmatrix}$ una matrice diagonale simile ad $A$ (le $d_{ii}$ sono gli autovalori $\lambda_i$ di $A$). Allora:
 
-- $r(A)=r(D)=\#\text{autovalori}\ne0$
+- $r(A)=r(D)=\#\text{autovalori}\ne0$ (numero di autovalori non nulli)
 - $\det(A)=\det(D)=d_{11}d_{22}\cdots d_{nn}=\lambda_1\lambda_2\cdots\lambda_n$
 - $\mathrm{tr}(A)=\mathrm{tr}(D)=d_{11}+d_{22}+\dots+d_{nn}=\lambda_1+\dots+\lambda_n$
 
@@ -32,7 +32,9 @@ $A=\begin{bmatrix}0&-1\\1&0\end{bmatrix}$:
 $$\lambda_1\lambda_2=1,\qquad\lambda_1+\lambda_2=0$$
 Gli autovalori sono le radici di $x^2-(\lambda_1+\lambda_2)x+\lambda_1\lambda_2=0$, cioè di
 $$x^2+1=0$$
-che è proprio $\chi_A(x)=0$ ([[183_Esempio_2_Rotazione_senza_Autovalori_su_Q_e_R]], [[184_Esempio_2_Diagonalizzazione_della_Rotazione_su_C]]).
+
+> [!note] Osservazione (non presente negli appunti)
+> È proprio l'equazione caratteristica $\chi_A(x)=0$ ([[183_Esempio_2_Rotazione_senza_Autovalori_su_Q_e_R]], [[184_Esempio_2_Diagonalizzazione_della_Rotazione_su_C]]).
 
 ## Note collegate
 - [[172_Matrici_Simili_Definizione_23_2]]

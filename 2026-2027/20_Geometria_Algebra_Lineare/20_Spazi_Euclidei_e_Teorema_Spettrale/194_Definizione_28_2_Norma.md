@@ -14,7 +14,7 @@ fonte: "GAL 2026-2027 - 20261202 - LEZIONE 28.pdf (slide 219)"
 > Dato uno spazio euclideo $(V,\langle\cdot,\cdot\rangle)$, definiamo **norma** la funzione $\|\cdot\|:V\to\mathbb{R}$
 > $$\|\underline v\|=\sqrt{\langle\underline v,\underline v\rangle}$$
 
-La norma è uno strumento di **confronto** (misura di grandezza).
+**R:** la norma è una **misura di confronto**.
 
 ## Proprietà
 - $\|\underline v\|\ge0$ per ogni $\underline v\in V$, e $\|\underline v\|=0\Rightarrow\underline v=\underline 0$ (dalla definizione e dalla positività del prodotto scalare).

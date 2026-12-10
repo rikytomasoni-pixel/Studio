@@ -10,6 +10,8 @@ fonte: "GAL_2026-2027_-_20261028_-_LEZIONE_15.pdf (fac-simile, svolgimento pag. 
 Testo: [[126_Fac_simile_28_10_Esercizio_su_Sottospazi_Dimensione_e_Basi]]. Si usa la descrizione esplicita di $V$ vista in [[127_Fac_simile_i_V_e_un_Sottospazio_Due_Strategie]].
 
 ## Base e dimensione di $V$
+(Se non l'ho fatto al passo (i), esplicito la descrizione di $V$.)
+
 Risolvo il sistema lineare che descrive le relazioni tra le entrate della matrice $A=\begin{bmatrix}a&b\\c&d\end{bmatrix}\in V$ (incognite nell'ordine $a,b,c,d$):
 $$\left[\begin{array}{cccc|c}1&0&2&0&0\\0&1&0&2&0\\3&0&6&0&0\\0&3&0&6&0\end{array}\right]\xrightarrow[\ \mathrm{IV}-3\mathrm{II}\to\mathrm{IV}\ ]{\ \mathrm{III}-3\mathrm{I}\to\mathrm{III}\ }\left[\begin{array}{cccc|c}1&0&2&0&0\\0&1&0&2&0\\0&0&0&0&0\\0&0&0&0&0\end{array}\right]$$
 Le variabili libere sono $c$ e $d$: aggiungo le righe $c=t_1$, $d=t_2$ (come in [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]]):
@@ -17,7 +19,9 @@ $$\left[\begin{array}{cccc|c}1&0&2&0&0\\0&1&0&2&0\\0&0&1&0&t_1\\0&0&0&1&t_2\end{
 $$\begin{cases}a=-2t_1\\b=-2t_2\\c=t_1\\d=t_2\end{cases}\qquad\begin{bmatrix}a&b\\c&d\end{bmatrix}=\begin{bmatrix}-2t_1&-2t_2\\t_1&t_2\end{bmatrix}=t_1\begin{bmatrix}-2&0\\1&0\end{bmatrix}+t_2\begin{bmatrix}0&-2\\0&1\end{bmatrix}$$
 $$\Rightarrow\ V=\operatorname{Span}\left(\begin{bmatrix}-2&0\\1&0\end{bmatrix},\begin{bmatrix}0&-2\\0&1\end{bmatrix}\right)$$
 $$\boxed{\dim V=2\qquad\text{base di }V:\ \left\{\begin{bmatrix}-2&0\\1&0\end{bmatrix},\begin{bmatrix}0&-2\\0&1\end{bmatrix}\right\}}$$
-(I due generatori sono indipendenti perché hanno entrate $(c,d)=(1,0)$ e $(0,1)$.)
+
+> [!note] Osservazione (non presente negli appunti)
+> I due generatori sono indipendenti perché hanno entrate $(c,d)=(1,0)$ e $(0,1)$.
 
 ## Generatori di $W$
 $$BE_{11}=\begin{bmatrix}1&2\\3&6\end{bmatrix}\begin{bmatrix}1&0\\0&0\end{bmatrix}=\begin{bmatrix}1&0\\3&0\end{bmatrix}\qquad BE_{12}=\begin{bmatrix}1&2\\3&6\end{bmatrix}\begin{bmatrix}0&1\\0&0\end{bmatrix}=\begin{bmatrix}0&1\\0&3\end{bmatrix}$$

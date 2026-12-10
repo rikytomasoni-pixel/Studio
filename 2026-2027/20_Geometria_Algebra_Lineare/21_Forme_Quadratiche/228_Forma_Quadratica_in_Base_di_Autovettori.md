@@ -21,7 +21,8 @@ $$q_D(\underline y)=q_A(Q\underline y)=q_A(\underline x)=(Q\underline y)^TA(Q\un
 con $D=\begin{bmatrix}\lambda_1&&0\\&\ddots&\\0&&\lambda_n\end{bmatrix}$ ($\lambda_i$ autovalori di $A$). Quindi
 $$q_D(\underline y)=\begin{bmatrix}y_1&\dots&y_n\end{bmatrix}\begin{bmatrix}\lambda_1&&0\\&\ddots&\\0&&\lambda_n\end{bmatrix}\begin{bmatrix}y_1\\\vdots\\y_n\end{bmatrix}=\lambda_1y_1^2+\lambda_2y_2^2+\dots+\lambda_ny_n^2$$
 
-> [!important] In base di autovettori la forma quadratica è una **somma di quadrati pesati dagli autovalori**.
+> [!note] Osservazione (non presente negli appunti)
+> In base di autovettori la forma quadratica è una **somma di quadrati pesati dagli autovalori**.
 
 Si pone $\lambda_{\max}=\max\{\lambda_1,\dots,\lambda_n\}$ e $\lambda_{\min}=\min\{\lambda_1,\dots,\lambda_n\}$. Il confronto con $\|\underline y\|^2$ è in [[229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi]].
 

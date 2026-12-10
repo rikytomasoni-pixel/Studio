@@ -15,7 +15,9 @@ fonte: "GAL 2026-2027 - 20261209 - LEZIONE 31.pdf (slide 237)"
 ## Idea in $\mathbb{R}^3$
 Con $\mathbb{R}^3$ dei vettori geometrici e $S=\{\vec w\}$:
 $$S^\perp=\{\vec v\in\mathbb{R}^3\ |\ \langle\vec v,\vec w\rangle=0\}=\{\vec v\in\mathbb{R}^3\ |\ \vec v\perp\vec w\}$$
-è il piano dei vettori perpendicolari a $\vec w$.
+
+> [!note] Osservazione (non presente negli appunti)
+> È il piano dei vettori perpendicolari a $\vec w$.
 
 ![[ComplementoOrtogonaleVettoreW.png]]
 

@@ -6,7 +6,7 @@ tags:
   - teorema
 data: 2026-10-28
 lezione: 14
-fonte: "AM1 L14 26-27.pdf (pag. 21-22)"
+fonte: "AM1 L14 26-27.pdf (pag. 22-23)"
 ---
 
 # Teorema di permanenza del segno (per funzioni)
@@ -27,8 +27,8 @@ fonte: "AM1 L14 26-27.pdf (pag. 21-22)"
 - [[33_Teorema_Permanenza_del_Segno]] (versione per successioni)
 - [[99_Proprieta_Valida_Definitivamente]]
 - [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]]
-- [[224_Dimostrazione_del_Teorema_del_Confronto_per_Integrali_Impropri]]
+- [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione|Dimostrazione del teorema del confronto per integrali impropri (D28)]]
 - [[00_MOC_Analisi_1]]
-- [[144_Dimostrazione_del_Test_di_Monotonia]]
+- [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]]
 
 #AM1/limiti-di-funzioni/permanenza-del-segno

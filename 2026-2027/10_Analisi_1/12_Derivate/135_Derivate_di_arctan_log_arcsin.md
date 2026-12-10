@@ -25,7 +25,7 @@ $$(\log)'(y)=\frac1{(e^x)'}=\frac1{e^x}=\frac1y\qquad\forall y>0$$
 Qui $y=f(x)=\sin x$, $x\in\left[-\frac\pi2,\frac\pi2\right]$, e $x=f^{-1}(y)=\arcsin y$, $y\in[-1,1]$.
 $$(\arcsin)'(y)=\frac1{(\sin)'(x)}=\frac1{\cos x}=\frac1{+\sqrt{1-\sin^2x}}=\frac1{\sqrt{1-y^2}}\qquad\forall y\in(-1,1)$$
 
-> [!note] Osservazione
+> [!note] Osservazione (non presente negli appunti)
 > Il segno $+$ davanti alla radice è dovuto al fatto che $\cos x\ge0$ per $x\in\left[-\frac\pi2,\frac\pi2\right]$. La derivata è calcolata solo in $(-1,1)$ perché in $y=\pm1$ si avrebbe $\cos x=0$, cioè $f'(x)=0$ e il teorema non si applica.
 
 ## Note collegate

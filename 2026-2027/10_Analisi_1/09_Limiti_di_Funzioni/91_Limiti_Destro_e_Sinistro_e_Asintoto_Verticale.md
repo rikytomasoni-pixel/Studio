@@ -14,7 +14,7 @@ fonte: AM1 L14 26-27.pdf (pag. 3-6)
 
 # Limiti da destra e da sinistra e asintoto verticale
 
-Talvolta è necessario distinguere il comportamento al limite di $f$ a seconda che $x$ si avvicini a $x_0$ da destra o da sinistra.
+Talvolta è necessario distinguere il comportamento al limite di $f$ a seconda che $x$ si avvicini a $x_0$ da destra (per eccesso) o da sinistra (per difetto).
 
 > [!note] Osservazione (non presente negli appunti)
 > Nel quaderno, accanto a "da destra" e "da sinistra", compaiono tra parentesi "per eccesso" e "per difetto". Più avanti nella stessa lezione ([[92_Limite_Finito_in_un_Punto_Finito]]) le due coppie di nozioni vengono tenute distinte: **da destra/da sinistra** riguarda il modo in cui $x\to x_0^{\pm}$, **per eccesso/per difetto** ([[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]]) riguarda il lato da cui $f(x)$ si avvicina a $\ell$.

@@ -16,7 +16,7 @@ fonte: Lezione 6
 > $$x\in\mathcal{D}(f),\ y\in\operatorname{Im}f$$
 
 **Osservazione.** Calcolare la regola analitica di calcolo di $f^{-1}(y)$, $\forall\, y\in\operatorname{Im}f$, vuol dire risolvere l'equazione
-$$f(x)=y \qquad \forall\, x\in\mathcal{D}(f),\ y\in\operatorname{Im}f$$
+$$f(x)=y \qquad \text{in } x\in\mathcal{D}(f),\ \forall\, y\in\operatorname{Im}f$$
 
 **Esempio.** $f(x) = e^{x^3+2}$, $\operatorname{Im}f = (0,\infty)$
 
@@ -32,8 +32,8 @@ $$x = \sqrt[3]{\log y - 2} = f^{-1}(y)$$
 
 Infatti
 $$(a,b) \in \mathcal{G}(f) \ \Longleftrightarrow\ b=f(a),\ a\in\mathcal{D}(f),\ b\in\operatorname{Im}f$$
-$$\Rightarrow \quad f^{-1}(b)=a,\ b\in\mathcal{D}(f^{-1}),\ a\in\operatorname{Im}f^{-1}$$
-$$\Rightarrow \quad (b,a)\in\mathcal{G}(f^{-1})$$
+$$\Longleftrightarrow \quad f^{-1}(b)=a,\ b\in\mathcal{D}(f^{-1}),\ a\in\operatorname{Im}f^{-1}$$
+$$\Longleftrightarrow \quad (b,a)\in\mathcal{G}(f^{-1})$$
 
 cioè $(a,b)\in\mathcal{G}(f) \ \Longleftrightarrow\ (b,a)\in\mathcal{G}(f^{-1})$.
 
@@ -55,7 +55,7 @@ $f:\mathcal{D}(f)\subseteq\mathbb{R}\to\mathbb{R}$, $f(x)=\operatorname{tg}x$
 
 $$\mathcal{D}(f) = \left\{x\in\mathbb{R} : x\neq \dfrac{\pi}{2}+k\pi,\ k\in\mathbb{Z}\right\}, \qquad \operatorname{Im}f=\mathbb{R}$$
 
-$f$ non è iniettiva su tutto $\mathcal{D}(f)$.![[GraficoTgx.png]]
+$f$ è suriettiva, non è iniettiva (su tutto $\mathcal{D}(f)$).![[GraficoTgx.png]]
 
 $x = \arctan y$, $y\in\mathbb{R}$, è l'unica soluzione di $\operatorname{tg}x=y$ tale che $x\in\left(-\dfrac{\pi}{2},\dfrac{\pi}{2}\right)$.
 

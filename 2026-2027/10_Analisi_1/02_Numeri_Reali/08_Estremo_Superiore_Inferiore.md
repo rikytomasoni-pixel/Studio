@@ -60,7 +60,7 @@ fonte: Lezione 2
 > [!warning] Definizione — Proprietà dell'estremo superiore/inferiore
 > $X$ soddisfa la **proprietà dell'estremo superiore** (inferiore) se ogni sottoinsieme $E\subseteq X$ non vuoto e limitato dall'alto (dal basso) possiede estremo superiore $\sup E\in X$ (estremo inferiore $\inf E \in X$).
 
-> [!abstract] Teorema — Assiomatica di $\mathbb{R}$
+> [!warning] Definizione (assiomatica di $\mathbb{R}$)
 > $\mathbb{R}$ è l'**unico** campo ordinato che soddisfa la proprietà dell'estremo superiore (equivalentemente, dell'estremo inferiore).
 
 **Osservazione.** La proprietà dell'estremo superiore (inferiore), nella definizione assiomatica di $\mathbb{R}$, prende il nome di **assioma di continuità**.

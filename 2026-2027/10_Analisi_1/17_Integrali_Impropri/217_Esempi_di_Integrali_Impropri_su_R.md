@@ -11,7 +11,8 @@ fonte: "AM1 L24 26-27.pdf (pag. 7-9)"
 
 # Esempi di integrali impropri su $\mathbb{R}$
 
-I tre esempi realizzano i tre casi di [[216_Divergenza_e_Non_Esistenza_dell_Integrale_Improprio]]: convergenza, divergenza, non esistenza.
+> [!note] Osservazione (non presente negli appunti)
+> I tre esempi realizzano i tre casi di [[216_Divergenza_e_Non_Esistenza_dell_Integrale_Improprio]]: convergenza, divergenza, non esistenza.
 
 ## 1. $\int_{-\infty}^{\infty}\frac1{1+x^2}\,dx$ converge
 $f:\mathbb{R}\to\mathbb{R}$, $f(x)=\dfrac1{1+x^2}$ per ogni $x\in\mathbb{R}$. $f$ è continua, quindi integrabile in $[h,k]$ per ogni $h,k\in\mathbb{R}$, $h<k$. Fissato $c\in\mathbb{R}$:

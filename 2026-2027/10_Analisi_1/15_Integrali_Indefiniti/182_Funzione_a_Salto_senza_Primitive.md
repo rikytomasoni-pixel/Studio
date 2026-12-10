@@ -18,7 +18,10 @@ $$f:[-1,1]\to\mathbb{R},\qquad f(x)=\begin{cases}0&x\in[-1,0)\\1&x\in[0,1]\end{c
 
 ## Perché
 
-Per i teoremi visti sui punti di discontinuità delle funzioni che sono derivate di un'altra funzione su un intervallo ([[148_Teorema_di_Prolungamento_della_Derivata_Prima]], [[151_Discontinuita_della_Funzione_Derivata]]), $f$ **non può essere la derivata** di alcuna funzione $F:[-1,1]\to\mathbb{R}$ derivabile in $[-1,1]$: una derivata non ha discontinuità a salto (né eliminabili).
+Per i teoremi visti sui punti di discontinuità delle funzioni che sono derivate di un'altra funzione su un intervallo ([[148_Teorema_di_Prolungamento_della_Derivata_Prima]], [[151_Discontinuita_della_Funzione_Derivata]]), $f$ **non può essere la derivata** di alcuna funzione $F:[-1,1]\to\mathbb{R}$ derivabile in $[-1,1]$.
+
+> [!note] Osservazione (non presente negli appunti)
+> Una derivata su un intervallo non ha discontinuità a salto (né eliminabili).
 
 ## Note collegate
 - [[181_Primitiva_di_una_Funzione]]

@@ -20,7 +20,8 @@ $$\sum_{n=1}^\infty\frac1{n^\alpha}=\begin{cases}\text{converge}&\alpha>1\\[1mm]
 ## Richiamo: serie geometrica con $q\geq0$
 $$\sum_{n=1}^{\infty}q^{n}=\begin{cases}\text{converge a }\dfrac1{1-q} & 0\leq q<1\\[2 mm] \text{diverge a }+\infty & q\geq1\end{cases}$$
 
-Queste serie sono i termini di confronto più usati per il [[58_Criterio_del_Confronto_per_Serie]] e il [[62_Criterio_del_Confronto_Asintotico_per_Serie]].
+> [!note] Osservazione (non presente negli appunti)
+> Queste serie sono i termini di confronto più usati per il [[58_Criterio_del_Confronto_per_Serie]] e il [[62_Criterio_del_Confronto_Asintotico_per_Serie]].
 
 ## Note collegate
 - [[55_Serie_Armonica]]

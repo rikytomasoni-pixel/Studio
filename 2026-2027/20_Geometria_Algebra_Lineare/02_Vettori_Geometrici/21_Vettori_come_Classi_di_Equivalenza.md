@@ -1,8 +1,8 @@
 ---
 tags: [GAL, vettori, geometria, classi-di-equivalenza, lezione-2]
-data: 2026-09-17
+data: 2026-09-18
 lezione: 2
-fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf (p. 1-2)"
+fonte: "GAL_2026-2027_-_20260918_-_LEZIONE_2.pdf (p. 1-2)"
 ---
 
 # Vettori come classi di equivalenza

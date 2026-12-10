@@ -20,7 +20,8 @@ V&\xrightarrow{\ \ L\ \ }&W\\
 > [!tip] Idea
 > Devo scegliere $A$ affinché i percorsi $\to\downarrow$ (destro, basso) e $\downarrow\to$ (basso, destro) producano lo stesso effetto!
 
-Cioè $L_A$ è l'applicazione $\mathbb{K}^n\to\mathbb{K}^m$ che "imita" $L$ passando dalle coordinate ([[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]]). La costruzione di $A$ non è data in questa lezione: è stata completata nella [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma|lezione 22]].
+> [!note] Osservazione (non presente negli appunti)
+> Cioè $L_A$ è l'applicazione $\mathbb{K}^n\to\mathbb{K}^m$ che "imita" $L$ passando dalle coordinate ([[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]]). La costruzione di $A$ non è data in questa lezione: è stata completata nella [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma|lezione 22]].
 
 ## Note collegate
 - [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma]]
