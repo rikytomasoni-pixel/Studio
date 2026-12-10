@@ -32,6 +32,7 @@ $$\mathcal{B}=\mathcal{B}_{V_{\lambda_1}}\cup\mathcal{B}_{V_{\lambda_2}}\cup\dot
 - [[205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche]]
 - [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali]]
 - [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita]]
+- [[220_La_Proiezione_Ortogonale_e_Ortogonalmente_Diagonalizzabile]]
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei/diagonalizzazione

@@ -27,6 +27,7 @@ $$\|\sin x\|=\sqrt{\langle\sin x,\sin x\rangle}=\sqrt{\int_0^{2\pi}\sin^2x\,dx}=
 - [[199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato]]
 - [[202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale]]
 - [[100_Base_di_uno_Spazio_Vettoriale]]
+- [[216_Algoritmo_di_Gram_Schmidt]]
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei

@@ -35,6 +35,7 @@ $$\{\underline v_1,\dots,\underline v_{g_\lambda},\underline w_1,\dots,\underlin
 - [[135_Formula_di_Grassmann_Teorema_16_3]]
 - [[133_Intersezione_di_Sottospazi_Vettoriali]]
 - [[134_Unione_di_Sottospazi_e_Sottospazio_Somma]]
+- [[219_Autovalori_e_Autovettori_della_Proiezione_Ortogonale]]
 - Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
 - [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali]]
 

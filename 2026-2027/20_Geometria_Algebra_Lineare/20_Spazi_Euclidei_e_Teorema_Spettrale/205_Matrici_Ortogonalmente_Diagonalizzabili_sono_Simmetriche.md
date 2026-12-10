@@ -21,6 +21,7 @@ Il viceversa è il [[206_Teorema_29_6_Teorema_Spettrale|teorema spettrale]].
 ## Note collegate
 - [[204_Definizione_29_5_Matrice_Ortogonalmente_Diagonalizzabile]]
 - [[206_Teorema_29_6_Teorema_Spettrale]]
+- [[221_Matrici_Rappresentative_della_Proiezione_Ortogonale]]
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei/diagonalizzazione

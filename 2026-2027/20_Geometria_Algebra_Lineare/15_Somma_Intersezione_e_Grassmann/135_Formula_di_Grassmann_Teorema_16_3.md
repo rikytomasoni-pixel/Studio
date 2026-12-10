@@ -60,6 +60,7 @@ Quindi $\{\underline{v}_1,\dots,\underline{v}_n,\underline{w}_1,\dots,\underline
 - [[125_Completamento_ad_una_Base]]
 - [[100_Base_di_uno_Spazio_Vettoriale]]
 - [[98_Vettori_Linearmente_Indipendenti]]
+- [[211_Complemento_Ortogonale_e_Somma_Diretta]]
 - Indice: [[17_Indice_Lezione_16]] · [[00_MOC_GAL]]
 
 #GAL/sottospazi/grassmann

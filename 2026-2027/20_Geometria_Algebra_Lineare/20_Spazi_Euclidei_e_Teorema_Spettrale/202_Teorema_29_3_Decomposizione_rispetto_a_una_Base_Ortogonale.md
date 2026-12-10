@@ -29,6 +29,7 @@ Esempio in [[203_Esempio_Coefficienti_di_Fourier_in_R2_e_Esercizio_per_Casa]].
 - [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale]]
 - [[203_Esempio_Coefficienti_di_Fourier_in_R2_e_Esercizio_per_Casa]]
 - [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]]
+- [[213_Dimostrazione_Esistenza_e_Unicita_della_Proiezione_Ortogonale]]
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei

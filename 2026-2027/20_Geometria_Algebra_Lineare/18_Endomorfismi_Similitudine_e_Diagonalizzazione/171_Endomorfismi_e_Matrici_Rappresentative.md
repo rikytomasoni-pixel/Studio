@@ -27,6 +27,7 @@ $$A=P\,B\,P^{-1}\qquad\qquad B=P^{-1}A\,P$$
 - [[169_Esempio_Cambio_di_Base_per_la_Simmetria_Assiale]]
 - [[172_Matrici_Simili_Definizione_23_2]]
 - [[141_Composizione_e_Inversione_di_Applicazioni_Lineari]]
+- [[217_Proiezione_Ortogonale_come_Endomorfismo]]
 - Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
 
 #GAL/endomorfismi/matrici-rappresentative

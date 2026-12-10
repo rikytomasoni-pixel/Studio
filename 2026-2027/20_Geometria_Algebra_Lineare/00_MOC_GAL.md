@@ -1,8 +1,8 @@
 ---
 tags: [GAL, MOC, indice-generale, guida-studio]
-data: 2026-12-03
-lezione: 0-29
-fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22-26, 28-29)"
+data: 2026-12-10
+lezione: 0-31
+fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22-26, 28-29, 31)"
 ---
 
 # Geometria e Algebra Lineare — MOC e guida allo studio
@@ -19,7 +19,7 @@ Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Linea cr
 > - Le note segnate *(esercizio)* sono esercizi svolti: provali prima da solo, poi confronta.
 
 > [!info] Stato del corso
-> Ultima lezione integrata: **L29** (03-12-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21, 24 e 27 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L26 termina a 214 e L28 inizia a 215). Il corso è ora su **spazi euclidei, basi ortonormali e teorema spettrale**.
+> Ultima lezione integrata: **L31** (09-12-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21, 24, 27 e 30 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L26 termina a 214 e L28 inizia a 215; L29 termina a 235 e L31 inizia a 236). Il corso è ora su **spazi euclidei, complemento ortogonale, proiezione ortogonale e teorema spettrale**.
 
 ## Dashboard
 
@@ -612,7 +612,7 @@ flowchart TD
 
 ## 17 · Spazi euclidei e teorema spettrale
 
-*Lezioni 28 → 29 (02-12 → 03-12)*
+*Lezioni 28 → 31 (02-12 → 09-12)*
 
 > [!abstract] Stai per affrontare
 > Si arricchisce lo spazio vettoriale reale con un **prodotto scalare**: nascono norma, angoli e ortogonalità. Le basi **ortogonali/ortonormali** semplificano il calcolo delle coordinate e il cambio di base ($P^{-1}=P^T$); si arriva al **teorema spettrale**: le matrici simmetriche reali sono ortogonalmente diagonalizzabili.
@@ -623,6 +623,8 @@ flowchart TD
 > - **Angolo** tra vettori e **ortogonalità**.
 > - **Pitagora generalizzato** (ortogonali $\Rightarrow$ indipendenti); basi ortogonali/ortonormali; **coefficienti di Fourier**.
 > - **Matrici ortogonalmente diagonalizzabili**, $P^{-1}=P^T$, $A=A^T$; **teorema spettrale**; autovettori di autovalori distinti ortogonali.
+- **Complemento ortogonale** $H^\perp$ (Def. 31.1), $H\oplus H^\perp=V$; **teorema della proiezione ortogonale** (Teo. 31.2: esistenza, unicità, minima distanza); **Gram-Schmidt**.
+- **Proiezione ortogonale $P_H$** come endomorfismo: $\mathrm{Im}=H$, $\mathrm{Ker}=H^\perp$, autovalori $0$ e $1$, ortogonalmente diagonalizzabile, matrice simmetrica.
 
 > [!question] Checkpoint
 > Sai verificare che un prodotto è scalare, calcolare norma e angolo, trovare le coordinate rispetto a una base ortogonale con i coefficienti di Fourier, e spiegare perché una matrice ortogonalmente diagonalizzabile è simmetrica?
@@ -650,6 +652,22 @@ flowchart TD
 - [ ] [[206_Teorema_29_6_Teorema_Spettrale]] — Teo. 29.6 *(L29)*
 - [ ] [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali]] — proposizione con dimostrazione *(L29)*
 - [ ] [[208_Obiettivo_Algoritmo_di_Gram_Schmidt]] — anticipazione *(L29)*
+
+*Lezione 31 (09-12)*
+
+- [ ] [[209_Definizione_31_1_Complemento_Ortogonale]] — Def. 31.1, $S^\perp$ sottospazio *(L31)*
+- [ ] [[210_Complemento_Ortogonale_di_uno_Span_ed_Esempio]] — $H^\perp$ dai generatori, esempio in $\mathbb{R}^3$ *(L31)*
+- [ ] [[211_Complemento_Ortogonale_e_Somma_Diretta]] — $H\cap H^\perp=\{0\}$, somma diretta *(L31)*
+- [ ] [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale]] — Teo. 31.2 (enunciato) *(L31)*
+- [ ] [[213_Dimostrazione_Esistenza_e_Unicita_della_Proiezione_Ortogonale]] — dimostrazione TH1 *(L31)*
+- [ ] [[214_Dimostrazione_della_Proprieta_di_Minima_Distanza_della_Proiezione]] — dimostrazione TH2 (minima distanza) *(L31)*
+- [ ] [[215_Conseguenze_del_Teorema_della_Proiezione_Ortogonale]] — $H\oplus H^\perp=V$, $\dim H^\perp$ *(L31)*
+- [ ] [[216_Algoritmo_di_Gram_Schmidt]] — Gram-Schmidt come proiezioni *(L31)*
+- [ ] [[217_Proiezione_Ortogonale_come_Endomorfismo]] — $P_H$ endomorfismo, esempi *(L31)*
+- [ ] [[218_Nucleo_e_Immagine_della_Proiezione_Ortogonale]] — $\mathrm{Im}\,P_H=H$, $\mathrm{Ker}\,P_H=H^\perp$ *(L31)*
+- [ ] [[219_Autovalori_e_Autovettori_della_Proiezione_Ortogonale]] — autovalori $0,1$, diagonalizzabile *(L31)*
+- [ ] [[220_La_Proiezione_Ortogonale_e_Ortogonalmente_Diagonalizzabile]] — ortogonalmente diagonalizzabile *(L31)*
+- [ ] [[221_Matrici_Rappresentative_della_Proiezione_Ortogonale]] — matrice simmetrica, $\mathrm{diag}(1,\dots,0)$ *(L31)*
 
 ---
 
@@ -689,6 +707,8 @@ flowchart TD
 | 27 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L26 termina a 214 e L28 inizia a 215) | — |
 | 28 | 2026-12-02 | Spazio euclideo; norma; Cauchy-Schwarz e disuguaglianza triangolare; angolo; vettori ortogonali | [[29_Indice_Lezione_28]] |
 | 29 | 2026-12-03 | Pitagora generalizzato; basi ortogonali/ortonormali; decomposizione; ortogonale diagonalizzazione; teorema spettrale | [[30_Indice_Lezione_29]] |
+| 30 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L29 termina a 235 e L31 inizia a 236) | — |
+| 31 | 2026-12-09 | Complemento ortogonale; teorema della proiezione ortogonale; Gram-Schmidt; proprietà dell'endomorfismo di proiezione ortogonale | [[32_Indice_Lezione_31]] |
 
 ## Organizzazione del corso
 - [[10_Organizzazione_del_Corso]]
@@ -715,6 +735,6 @@ flowchart TD
 | 14 · Matrice rappresentativa e cambio di base | `20_Geometria_Algebra_Lineare/17_Matrice_Rappresentativa_e_Cambio_di_Base` | 9 | 164 è in `16_Applicazioni_Lineari` |
 | 15 · Endomorfismi, simili, diagonalizzabilità | `20_Geometria_Algebra_Lineare/18_Endomorfismi_Similitudine_e_Diagonalizzazione` | 4 |  |
 | 16 · Autovalori, autovettori, criteri di diagonalizzabilità | `20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita` | 16 |  |
-| 17 · Spazi euclidei e teorema spettrale | `20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale` | 18 | 191-208 (L28-L29) |
+| 17 · Spazi euclidei e teorema spettrale | `20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale` | 31 | 191-221 (L28-L31) |
 
 #GAL/moc

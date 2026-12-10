@@ -35,6 +35,7 @@ Esempio: [[200_Esempio_sin_e_cos_Linearmente_Indipendenti_in_C0]].
 - [[200_Esempio_sin_e_cos_Linearmente_Indipendenti_in_C0]]
 - [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale]]
 - [[98_Vettori_Linearmente_Indipendenti]]
+- [[214_Dimostrazione_della_Proprieta_di_Minima_Distanza_della_Proiezione]]
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei

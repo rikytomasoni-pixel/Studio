@@ -25,6 +25,7 @@ $$\begin{bmatrix}-t_1-t_3&t_1\\t_2&t_3\end{bmatrix}$$
 - [[197_Definizione_28_4_Angolo_tra_Vettori]]
 - [[193_Prodotto_Scalare_tra_Matrici_e_Traccia]]
 - [[199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato]]
+- [[209_Definizione_31_1_Complemento_Ortogonale]]
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei
