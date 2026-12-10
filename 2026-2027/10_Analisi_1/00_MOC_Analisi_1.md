@@ -374,14 +374,14 @@ flowchart TD
 > - **Asintoti**: orizzontale, verticale, obliquo.
 > - Unicità del limite; uso della def. successionale per mostrare la **non esistenza**.
 
-- [ ] [[82_Intorni_di_un_Punto_e_di_Infinito]] — intorni *(L13)*
-- [ ] [[83_Punti_di_Accumulazione]] — punti di accumulazione *(L13)*
-- [ ] [[84_Definizione_Successionale_di_Limite]] — def. successionale *(L13)*
-- [ ] [[85_Teorema_di_Unicita_del_Limite]] — unicità *(L13)*
-- [ ] [[86_Definizione_Topologica_di_Limite]] — def. topologica *(L13)*
-- [ ] [[87_Definizioni_Metriche_di_Limite_all_Infinito]] — def. metriche *(L13)*
-- [ ] [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]] — asintoto orizzontale *(L13)*
-- [ ] [[89_Asintoto_Obliquo]] — asintoto obliquo *(L13)*
+- [x] [[82_Intorni_di_un_Punto_e_di_Infinito]] — intorni *(L13)* ✅ 2026-12-10
+- [x] [[83_Punti_di_Accumulazione]] — punti di accumulazione *(L13)* ✅ 2026-12-10
+- [x] [[84_Definizione_Successionale_di_Limite]] — def. successionale *(L13)* ✅ 2026-12-10
+- [x] [[85_Teorema_di_Unicita_del_Limite]] — unicità *(L13)* ✅ 2026-12-10
+- [x] [[86_Definizione_Topologica_di_Limite]] — def. topologica *(L13)* ✅ 2026-12-10
+- [x] [[87_Definizioni_Metriche_di_Limite_all_Infinito]] — def. metriche *(L13)* ✅ 2026-12-10
+- [x] [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]] — asintoto orizzontale *(L13)* ✅ 2026-12-10
+- [x] [[89_Asintoto_Obliquo]] — asintoto obliquo *(L13)* ✅ 2026-12-10
 - [ ] [[90_Limite_Infinito_in_un_Punto_Finito]] — limite infinito in un punto *(L14)*
 - [ ] [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]] — destro/sinistro, asintoto verticale *(L14)*
 - [ ] [[92_Limite_Finito_in_un_Punto_Finito]] — limite finito in un punto *(L14)*

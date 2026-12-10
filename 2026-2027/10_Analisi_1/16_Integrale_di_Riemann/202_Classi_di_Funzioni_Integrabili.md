@@ -30,8 +30,6 @@ fonte: "AM1 L23 26-27.pdf (pag. 8-10)"
 
 *Osservazione.* Vale un risultato analogo anche nel caso di un numero finito di punti $c_1,\dots,c_N\in(a,b)$, con $N\ge1$ (applicato in [[210_Integrale_di_Funzioni_Continue_a_Tratti]]).
 
-*(Enunciato; la dimostrazione non è stata svolta negli appunti.)*
-
 ## Note collegate
 - [[198_Definizione_di_Integrale_di_Riemann]]
 - [[201_Funzioni_non_Integrabili_secondo_Riemann]]

@@ -251,5 +251,199 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
   {s:"Permanenza del segno ⇒ 0≤∫f≤∫g",
    f:String.raw`Passando al limite in $0\le F(k)\le G(k)$ (permanenza del segno): $0\le\int_a^bf(x)\,dx\le\int_a^bg(x)\,dx$. $\square$`}
  ]
+},
+{
+ id:"am-unicita", mat:"AM1", code:"Teo", titolo:"Unicità del limite (funzioni)", nota:"85_Teorema_di_Unicita_del_Limite", lez:"L13",
+ deps:[],
+ enun:String.raw`Data $f:I\subseteq\mathbb{R}\to\mathbb{R}$ e $x_0\in\overline{\mathbb{R}}$ punto di accumulazione per $I$, se esiste $\lim_{x\to x_0}f(x)=\ell\in\overline{\mathbb{R}}$ allora tale limite è unico.`,
+ trap:String.raw`Si passa dalla definizione successionale: tutto si riduce all'unicità del limite per successioni.`,
+ passi:[
+  {s:"Per assurdo: due limiti ℓ₁≠ℓ₂",
+   f:String.raw`Per assurdo esistono $\ell_1\ne\ell_2$ in $\overline{\mathbb{R}}$ con $\lim_{x\to x_0}f(x)=\ell_1$ e $\lim_{x\to x_0}f(x)=\ell_2$.`},
+  {s:"Definizione successionale: per ogni xₙ→x₀ (xₙ≠x₀) f(xₙ)→ℓ₁ e f(xₙ)→ℓ₂",
+   f:String.raw`Per ogni successione $\{x_n\}\subset I$ con $x_n\ne x_0$ e $x_n\to x_0$ deve essere contemporaneamente $\lim f(x_n)=\ell_1$ e $\lim f(x_n)=\ell_2$.`},
+  {s:"Assurdo per l'unicità del limite delle successioni",
+   f:String.raw`Ciò contraddice l'unicità del limite per successioni. $\square$`}
+ ]
+},
+{
+ id:"am-algcont", mat:"AM1", code:"Teo", titolo:"Algebra delle funzioni continue", nota:"103_Algebra_delle_Funzioni_Continue", lez:"L15",
+ deps:[],
+ enun:String.raw`Se $f,g$ sono continue in $x_0$, allora sono continue in $x_0$ anche $f\pm g$, $f\cdot g$, $f/g$ (se $g(x_0)\ne0$) e $f^\alpha$ (se ben definita in un intorno di $x_0$).`,
+ trap:String.raw`Non c'è nulla di nuovo da dimostrare: i limiti esistono e sono finiti, quindi si applica l'algebra dei limiti.`,
+ passi:[
+  {s:"Continuità ⇒ i limiti esistono finiti: ℓ₁=f(x₀), ℓ₂=g(x₀)",
+   f:String.raw`$\ell_1=\lim_{x\to x_0}f(x)=f(x_0)\in\mathbb{R}$ e $\ell_2=\lim_{x\to x_0}g(x)=g(x_0)\in\mathbb{R}$.`},
+  {s:"Algebra dei limiti ⇒ tesi",
+   f:String.raw`Per l'algebra dei limiti $\lim(f\pm g)=\ell_1\pm\ell_2=f(x_0)\pm g(x_0)$, e così per prodotto, quoziente ($g(x_0)\ne0$) e potenza. $\square$`}
+ ]
+},
+{
+ id:"am-compcont", mat:"AM1", code:"Cor", titolo:"Continuità della funzione composta", nota:"105_Continuita_della_Funzione_Composta", lez:"L15",
+ deps:[],
+ enun:String.raw`Se $g$ è continua in $x_0$ e $f$ è continua in $t_0=g(x_0)$, allora $f\circ g$ è definita in un intorno di $x_0$ ed è continua in $x_0$: $\lim_{x\to x_0}f(g(x))=f(g(x_0))$.`,
+ trap:String.raw`Serve la continuità di $f$ in $t_0$: è quella che permette di "portare il limite dentro" $f$.`,
+ passi:[
+  {s:"Cambio di variabile t=g(x), con t→t₀=g(x₀)",
+   f:String.raw`Per il teorema di cambio di variabile, poiché $g(x)\to g(x_0)=t_0$: $\lim_{x\to x_0}f(g(x))\overset{t=g(x)}{=}\lim_{t\to t_0}f(t)$.`},
+  {s:"f continua in t₀ ⇒ il limite vale f(t₀)=f(g(x₀))",
+   f:String.raw`$\lim_{t\to t_0}f(t)=f(t_0)=f(g(x_0))$. $\square$`}
+ ]
+},
+{
+ id:"am-asint", mat:"AM1", code:"Prop", titolo:"Proprietà dell'asintotico (funzioni)", nota:"107_Proprieta_degli_Asintotici_per_Funzioni", lez:"L15",
+ deps:[],
+ enun:String.raw`1) Se $f_1\sim f_2$ e $g_1\sim g_2$ per $x\to x_0$, allora $f_1g_1\sim f_2g_2$, $\frac{f_1}{g_1}\sim\frac{f_2}{g_2}$, $f_1^\alpha\sim f_2^\alpha$. 2) Se $f\sim g$, allora $\lim f$ esiste in $\overline{\mathbb{R}}$ se e solo se esiste $\lim g$, e in tal caso sono uguali.`,
+ trap:String.raw`L'asintotico NON passa a somme, differenze, logaritmi ed esponenziali.`,
+ passi:[
+  {s:"Prodotto: (f₁g₁)/(f₂g₂)=(f₁/f₂)(g₁/g₂)→1·1",
+   f:String.raw`$\dfrac{f_1g_1}{f_2g_2}=\Big(\dfrac{f_1}{f_2}\Big)\Big(\dfrac{g_1}{g_2}\Big)\to1\cdot1=1$, quindi $f_1g_1\sim f_2g_2$.`},
+  {s:"Quoziente e potenza allo stesso modo",
+   f:String.raw`$\dfrac{f_1/g_1}{f_2/g_2}=\Big(\dfrac{f_1}{f_2}\Big)\Big(\dfrac{g_1}{g_2}\Big)^{-1}\to1$ e $\dfrac{f_1^\alpha}{f_2^\alpha}=\Big(\dfrac{f_1}{f_2}\Big)^\alpha\to1$.`},
+  {s:"Punto 2: f=(f/g)·g, con f/g→1",
+   f:String.raw`Scrivo $f(x)=\dfrac{f(x)}{g(x)}\cdot g(x)$. Se $g\to\ell\in\overline{\mathbb{R}}$, per l'algebra dei limiti $f\to1\cdot\ell=\ell$.`},
+  {s:"Scambio i ruoli di f e g ⇒ «se e solo se»",
+   f:String.raw`Invertendo $f$ e $g$: se $f\to\ell$ allora $g\to\ell$. $\square$`}
+ ]
+},
+{
+ id:"am-sinx", mat:"AM1", code:"Lim", titolo:"Limite notevole sin x / x", nota:"108_Limiti_Notevoli_di_Funzioni", lez:"L17",
+ deps:[],
+ enun:String.raw`$\displaystyle\lim_{x\to0}\frac{\sin x}{x}=1$.`,
+ trap:String.raw`La disuguaglianza $\sin x\le x\le\tan x$ vale per $x\in[0,\pi/2)$: per $x<0$ si usa che $\frac{\sin x}{x}$ è pari.`,
+ passi:[
+  {s:"Dalla figura: 0≤sin x≤x≤tan x per x∈[0,π/2)",
+   f:String.raw`Con $\overline{OP}=1$, $\overline{PH}=\sin x$, $\overline{TA}=\tan x$, $\widehat{PA}=x$: $0\le\sin x\le x\le\tan x$ per $x\in[0,\frac\pi2)$.`},
+  {s:"Divido per sin x>0: cos x ≤ sin x/x ≤ 1",
+   f:String.raw`Dividendo per $\sin x>0$ e usando $\tan x=\frac{\sin x}{\cos x}$: $\cos x\le\dfrac{\sin x}{x}\le1$ per $x\in(0,\frac\pi2)$.`},
+  {s:"Parità ⇒ la stessa stima vale in (−π/2,π/2)∖{0}",
+   f:String.raw`$\frac{\sin x}{x}$ è pari, quindi $\cos x\le\frac{\sin x}{x}\le1$ in $(-\frac\pi2,\frac\pi2)\setminus\{0\}$.`},
+  {s:"Carabinieri con cos x→1",
+   f:String.raw`Poiché $\cos x\to1$ per $x\to0$, per il teorema del confronto $\lim_{x\to0}\frac{\sin x}{x}=1$. $\square$`}
+ ]
+},
+{
+ id:"am-cosx", mat:"AM1", code:"Lim", titolo:"Limite notevole (1 − cos x) / x²", nota:"108_Limiti_Notevoli_di_Funzioni", lez:"L17",
+ deps:["am-sinx"],
+ enun:String.raw`$\displaystyle\lim_{x\to0}\frac{1-\cos x}{x^2}=\frac12$.`,
+ trap:String.raw`Si riconduce a $\frac{\sin t}{t}\to1$ con il cambio di variabile $t=\frac x2$ (oppure moltiplicando per il coniugato).`,
+ passi:[
+  {s:"Bisezione: cos x = 1 − 2 sin²(x/2)",
+   f:String.raw`$\dfrac{1-\cos x}{x^2}=\dfrac{2\sin^2\frac x2}{x^2}=2\cdot\dfrac{\sin\frac x2}{\frac x2}\cdot\dfrac{\sin\frac x2}{\frac x2}\cdot\dfrac14$.`},
+  {s:"sin(x/2)/(x/2)→1 (cambio di variabile t=x/2) ⇒ 2·1·1·¼=½",
+   f:String.raw`Con $t=\frac x2\to0$, $\frac{\sin t}{t}\to1$, quindi il limite vale $2\cdot1\cdot1\cdot\frac14=\frac12$. $\square$`}
+ ]
+},
+{
+ id:"am-limlog", mat:"AM1", code:"Lim", titolo:"Limiti notevoli di log, esponenziale e potenza", nota:"108_Limiti_Notevoli_di_Funzioni", lez:"L16",
+ deps:[],
+ enun:String.raw`$\displaystyle\lim_{x\to0}\frac{\log(1+x)}{x}=1,\quad\lim_{x\to0}\frac{e^x-1}{x}=1,\quad\lim_{x\to0}\frac{(1+x)^\alpha-1}{x}=\alpha\ \ (\alpha\in\mathbb{R})$.`,
+ trap:String.raw`Tutto discende dal limite di Nepero $\lim_{x\to\pm\infty}(1+\frac1x)^x=e$, enunciato ma non dimostrato, più cambi di variabile.`,
+ passi:[
+  {s:"Nepero: (1+1/t)ᵗ→e per t→±∞",
+   f:String.raw`Per la definizione successionale, $\lim_{x\to\pm\infty}(1+\frac1x)^x=e$ equivale a $(1+\frac1{c_n})^{c_n}\to e$ per ogni $c_n\to\pm\infty$ (risultato enunciato con la definizione di $e$).`},
+  {s:"log continuo ⇒ t·log(1+1/t)→1; con x=1/t: log(1+x)/x→1",
+   f:String.raw`$\log$ è continua, quindi $t\log(1+\frac1t)\to\log e=1$. Con $x=\frac1t$: $\lim_{x\to0^\pm}\frac{\log(1+x)}{x}=1$.`},
+  {s:"t=eˣ−1 ⇒ (eˣ−1)/x = t/log(1+t)→1",
+   f:String.raw`Con $e^x-1=t$, $x=\log(1+t)$: $\lim_{x\to0}\frac{e^x-1}{x}=\lim_{t\to0}\Big(\frac{\log(1+t)}{t}\Big)^{-1}=1$.`},
+  {s:"(1+x)^α−1 = e^{α log(1+x)}−1: spezzo e uso i due limiti precedenti",
+   f:String.raw`Per $\alpha\ne0$: $\dfrac{(1+x)^\alpha-1}{x}=\dfrac{e^{\alpha\log(1+x)}-1}{\alpha\log(1+x)}\cdot\dfrac{\alpha\log(1+x)}{x}\to1\cdot\alpha\cdot1=\alpha$ (con $t=\alpha\log(1+x)\to0$). Ovvio se $\alpha=0$. $\square$`}
+ ]
+},
+{
+ id:"am-gerarchia", mat:"AM1", code:"Teo", titolo:"Gerarchia degli infiniti (funzioni)", nota:"109_Gerarchia_degli_Infiniti_per_Funzioni", lez:"L15-L19",
+ deps:[],
+ enun:String.raw`Siano $a>1$, $\alpha,\beta>0$. Allora per $x\to+\infty$: $(\log_ax)^\alpha=o(x^\beta)$ e $x^\beta=o(a^x)$.`,
+ trap:String.raw`De l'Hôpital si usa solo sui casi base $x/e^{\beta x}$ e $\log_ax/x^\beta$; le potenze si gestiscono con la continuità di $t\mapsto t^\alpha$.`,
+ passi:[
+  {s:"Passo 1: x/e^{βx}→0 (de l'Hôpital una volta)",
+   f:String.raw`$\lim_{x\to+\infty}\frac{x}{e^{\beta x}}\overset{H}{=}\lim\frac{1}{\beta e^{\beta x}}=0$ per ogni $\beta>0$.`},
+  {s:"Passo 2: x^α/aˣ = (x/e^{(log a/α)x})^α → 0^α = 0",
+   f:String.raw`$\dfrac{x^\alpha}{a^x}=\Big(\dfrac{x}{e^{\frac{\log a}{\alpha}x}}\Big)^\alpha$; per il passo 1 con $\beta=\frac{\log a}\alpha>0$ e la continuità di $t^\alpha$, tende a $0^\alpha=0$.`},
+  {s:"Passo 3: log_a x / x^β → 0 (de l'Hôpital)",
+   f:String.raw`$\lim\frac{\log_ax}{x^\beta}\overset{H}{=}\lim\frac{\log_ae\cdot\frac1x}{\beta x^{\beta-1}}=\lim\frac{\log_ae}{\beta}\cdot\frac1{x^\beta}=0$.`},
+  {s:"Passo 4: (log_a x)^α / x^γ = (log_a x / x^{γ/α})^α → 0",
+   f:String.raw`$\dfrac{(\log_ax)^\alpha}{x^\gamma}=\Big(\dfrac{\log_ax}{x^{\gamma/\alpha}}\Big)^\alpha\to0^\alpha=0$ per il passo 3 con $\beta=\frac\gamma\alpha$. $\square$`}
+ ]
+},
+{
+ id:"am-immagine", mat:"AM1", code:"Cor", titolo:"Immagine di una funzione continua su [a,b]", nota:"114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso", lez:"L16",
+ deps:["am-weier","am-valint"],
+ enun:String.raw`Se $f:[a,b]\to\mathbb{R}$ è continua, allora $\operatorname{Im}f=[m,M]$ con $m=\min_{[a,b]}f$ e $M=\max_{[a,b]}f$.`,
+ trap:String.raw`Weierstrass dà gli estremi (assunti), i valori intermedi danno tutto ciò che sta in mezzo.`,
+ passi:[
+  {s:"Weierstrass: esistono m=f(x_m) e M=f(x_M)",
+   f:String.raw`Per Weierstrass esistono $m=\min f=f(x_m)$ e $M=\max f=f(x_M)$ con $x_m,x_M\in[a,b]$: in particolare $m,M\in\operatorname{Im}f$ e $m=\inf f$, $M=\sup f$, quindi $\operatorname{Im}f\subseteq[m,M]$.`},
+  {s:"Valori intermedi: ogni y∈[m,M] è assunto ⇒ Im f=[m,M]",
+   f:String.raw`Per il teorema dei valori intermedi ogni valore tra $m$ e $M$ è assunto, quindi $[m,M]=\operatorname{Im}f$. $\square$`}
+ ]
+},
+{
+ id:"am-prolung", mat:"AM1", code:"Teo", titolo:"Prolungamento della derivata prima", nota:"148_Teorema_di_Prolungamento_della_Derivata_Prima", lez:"L19",
+ deps:["am-lagrange"],
+ enun:String.raw`Sia $f:[a,b)\to\mathbb{R}$ continua in $[a,b)$ e derivabile in $(a,b)$, e supponiamo esista $m=\lim_{x\to a^+}f'(x)\in\overline{\mathbb{R}}$. Allora esiste $f'_+(a)=\lim_{h\to0^+}\frac{f(a+h)-f(a)}h=m$.`,
+ trap:String.raw`Serve la continuità di $f$ in $a$ (per applicare Lagrange su $[a,a+h]$); il punto $c_h$ dipende da $h$.`,
+ passi:[
+  {s:"h>0 piccolo: f continua in [a,a+h], derivabile in (a,a+h)",
+   f:String.raw`Per $h>0$ con $a+h\in(a,b)$, $f$ è continua in $[a,a+h]\subset[a,b)$ e derivabile in $(a,a+h)$.`},
+  {s:"Lagrange: ∃c_h∈(a,a+h) con rapporto incrementale = f′(c_h)",
+   f:String.raw`Per Lagrange esiste $c_h\in(a,a+h)$ con $\dfrac{f(a+h)-f(a)}{h}=f'(c_h)$.`},
+  {s:"a<c_h<a+h ⇒ c_h→a⁺ (carabinieri)",
+   f:String.raw`Per il teorema dei due carabinieri $c_h\to a^+$ per $h\to0^+$.`},
+  {s:"Cambio di variabile t=c_h ⇒ il limite è m",
+   f:String.raw`$\lim_{h\to0^+}\frac{f(a+h)-f(a)}h=\lim_{h\to0^+}f'(c_h)\overset{t=c_h}{=}\lim_{t\to a^+}f'(t)=m$. $\square$`}
+ ]
+},
+{
+ id:"am-discder", mat:"AM1", code:"Cor", titolo:"Discontinuità della funzione derivata", nota:"151_Discontinuita_della_Funzione_Derivata", lez:"L19",
+ deps:["am-prolung"],
+ enun:String.raw`Sia $I$ intervallo e $f$ derivabile in ogni punto di $I$. Allora $f':I\to\mathbb{R}$ può avere solo discontinuità di II specie (niente discontinuità eliminabili né a salto).`,
+ trap:String.raw`Esempio di discontinuità di II specie: $x^2\sin\frac1x$, dove $f'$ contiene $\cos\frac1x$ che non ha limite.`,
+ passi:[
+  {s:"Se esistono i limiti destro/sinistro di f′, per il prolungamento valgono f′₊(x₀), f′₋(x₀)",
+   f:String.raw`Se esistono $\lim_{x\to x_0^\pm}f'(x)$, per il teorema di prolungamento coincidono con $f'_\pm(x_0)$; se $x_0$ è interno, con $f'(x_0)$.`},
+  {s:"Quindi niente eliminabili (limiti uguali ma ≠f′(x₀))",
+   f:String.raw`Non può accadere che i limiti esistano finiti e uguali ma diversi da $f'(x_0)$.`},
+  {s:"E niente salti (limiti finiti diversi)",
+   f:String.raw`Né che esistano finiti ma diversi tra loro. Restano solo discontinuità di II specie. $\square$`}
+ ]
+},
+{
+ id:"am-eulero", mat:"AM1", code:"Teo", titolo:"Formula di Eulero", nota:"180_Esponenziale_Complesso_e_Formula_di_Eulero", lez:"L21",
+ deps:[],
+ enun:String.raw`Con $e^z=\sum_{k=0}^\infty\frac{z^k}{k!}$ (serie assolutamente convergente in $\mathbb{C}$): $e^{i\theta}=\cos\theta+i\sin\theta$ per ogni $\theta\in\mathbb{R}$.`,
+ trap:String.raw`Separare termini pari e dispari è lecito solo perché la serie converge assolutamente.`,
+ passi:[
+  {s:"Scrivo e^{iθ} come serie",
+   f:String.raw`$e^{i\theta}=\sum_{k=0}^\infty\frac{(i\theta)^k}{k!}=\sum_{k=0}^\infty\frac{i^k\theta^k}{k!}$.`},
+  {s:"Convergenza assoluta ⇒ separo indici pari (k=2j) e dispari (k=2j+1)",
+   f:String.raw`Poiché la serie converge assolutamente: $e^{i\theta}=\sum_j\frac{i^{2j}\theta^{2j}}{(2j)!}+\sum_j\frac{i^{2j+1}\theta^{2j+1}}{(2j+1)!}$.`},
+  {s:"i^{2j}=(−1)ʲ, i^{2j+1}=i(−1)ʲ ⇒ serie di cos e sin",
+   f:String.raw`$e^{i\theta}=\sum_j(-1)^j\frac{\theta^{2j}}{(2j)!}+i\sum_j(-1)^j\frac{\theta^{2j+1}}{(2j+1)!}=\cos\theta+i\sin\theta$. $\square$`}
+ ]
+},
+{
+ id:"am-parti", mat:"AM1", code:"Prop", titolo:"Integrazione per parti", nota:"189_Integrazione_per_Parti", lez:"L22",
+ deps:["am-primitive"],
+ enun:String.raw`Siano $f,g$ derivabili nell'intervallo $I$. Allora $\int f'g\,dx=fg-\int fg'\,dx$: se $H$ è primitiva di $fg'$ in $I$, allora $fg-H$ è primitiva di $f'g$.`,
+ trap:String.raw`È solo la regola del prodotto letta al contrario.`,
+ passi:[
+  {s:"fg−H è derivabile; derivo con la regola del prodotto",
+   f:String.raw`$(fg-H)'(x)=f'(x)g(x)+f(x)g'(x)-H'(x)$.`},
+  {s:"H′=fg′ ⇒ resta f′g ⇒ fg−H è primitiva di f′g",
+   f:String.raw`Poiché $H'=fg'$: $(fg-H)'=f'g$ in $I$, quindi per definizione $fg-H$ è primitiva di $f'g$. $\square$`}
+ ]
+},
+{
+ id:"am-sostit", mat:"AM1", code:"Prop", titolo:"Integrazione per sostituzione", nota:"190_Integrazione_per_Sostituzione", lez:"L22",
+ deps:["am-primitive"],
+ enun:String.raw`Sia $f:I\to\mathbb{R}$ e $\psi:J\to I$ derivabile ($I,J$ intervalli). Se $F$ è primitiva di $f$ in $I$, allora $F\circ\psi$ è primitiva di $(f\circ\psi)\psi'$ in $J$: $\int f(\psi(t))\psi'(t)\,dt=\int f(x)\,dx$ con $x=\psi(t)$.`,
+ trap:String.raw`Per tornare indietro (sostituzione "inversa") serve $\psi$ invertibile con $\psi'\ne0$.`,
+ passi:[
+  {s:"F∘ψ è derivabile; regola della catena",
+   f:String.raw`$(F\circ\psi)'(t)=F'(\psi(t))\,\psi'(t)$ per ogni $t\in J$.`},
+  {s:"F′=f ⇒ (F∘ψ)′=(f∘ψ)ψ′ ⇒ primitiva",
+   f:String.raw`Poiché $F'=f$: $(F\circ\psi)'(t)=f(\psi(t))\psi'(t)$, quindi $F\circ\psi$ è primitiva di $(f\circ\psi)\psi'$ in $J$. $\square$`}
+ ]
 }
 ]);

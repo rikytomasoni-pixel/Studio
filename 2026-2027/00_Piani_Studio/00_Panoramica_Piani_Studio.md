@@ -28,10 +28,10 @@ ore_pianificate: 227.5
 
 | Data | Giorno | Libere | Pianificate | AM1 | GAL | FdI | Note |
 |---|---|---|---|---|---|---|---|
-| 10/12 | Gio | 6 h | 5 h | 2,5 h | 2,5 h | · |  |
+| 10/12 | Gio | 4 h | 2,2 h | 2,2 h | · | · | fatto: L13 (82–89); fisioterapia 17:45, riunione dalle 21:00 |
 | 11/12 | Ven | 2 h | 1 h | 1 h | · | · |  |
-| 12/12 | Sab | 8 h | 6 h | 3,5 h | 2,5 h | · |  |
-| 13/12 | Dom | 9 h | 6 h | 3 h | 2 h | 1 h |  |
+| 12/12 | Sab | 8 h | 7,5 h | 3,5 h | 4 h | · |  |
+| 13/12 | Dom | 9 h | 7,3 h | 3,3 h | 3 h | 1 h |  |
 | 14/12 | Lun | 5 h | 4 h | 2,5 h | 1,5 h | · |  |
 | 15/12 | Mar | 6,5 h | 5,5 h | 3,5 h | 2 h | · |  |
 | 16/12 | Mer | 7 h | 6 h | 3,5 h | 2,5 h | · |  |

@@ -27,8 +27,6 @@ flowchart LR
     J -- "(f∘ψ)·ψ'" --> R
 ```
 
-*(Enunciato; la dimostrazione non è stata svolta negli appunti.)*
-
 > [!note] Osservazione (non presente negli appunti)
 > Versione definita di [[190_Integrazione_per_Sostituzione]]: gli estremi di integrazione cambiano insieme alla variabile.
 

@@ -38,12 +38,12 @@ ore_pianificate: 0
 
 | Data | Giorno | Impegni | Finestre libere | Ore libere (stima) |
 |---|---|---|---|---|
-| 10/12 | Gio | Libero dalla fine del pranzo | 14:00–19:00, 20:30–21:30 | 6 h |
+| 10/12 | Gio | Fisioterapia alle 17:45, riunione dalle 21:00 | 14:00–17:30 | 3,5 h |
 | 11/12 | Ven | Occupato fino alle ~18:00 | 18:00–19:00, 20:30–21:30 | 2 h |
 | 12/12 | Sab | Occupato 11:00–12:00 | 9:00–11:00, 14:00–19:00, 20:30–21:30 | 8 h |
 | 13/12 | Dom | Libero | 9:00–12:00, 14:00–19:00, 20:30–21:30 | 9 h |
 | 14/12 | Lun | Occupato 11:20–pranzo e 15:40–cena | 9:00–11:20, 14:00–15:40, 20:30–21:30 | 5 h |
-| 15/12 | Mar | Occupato dalle 16:30 a cena | 9:00–12:00, 14:00–16:30, 20:30–21:30 | 6,5 h |
+| 15/12 | Mar | Occupato dalle 16:30 a cena; fisioterapia alle 18:30 | 9:00–12:00, 14:00–16:30, 20:30–21:30 | 6,5 h |
 | 16/12 | Mer | Occupato dalle 18:00 | 9:00–12:00, 14:00–18:00 | 7 h |
 | 17/12 | Gio | Occupato 8:30–15:00 | 15:00–19:00, 20:30–21:30 | 5 h |
 | 18/12 | Ven | Occupato dalle 15:00 a cena | 9:00–12:00, 14:00–15:00, 20:30–21:30 | 5 h |

@@ -23,8 +23,6 @@ fonte: "AM1 L23 26-27.pdf (pag. 10-11)"
 > [!info] Convenzione
 > Se $a<b$ si pone $\displaystyle\int_b^af(x)\,dx=-\int_a^bf(x)\,dx$. Con questa convenzione la formula $(*)$ vale **qualunque sia l'ordinamento** di $a,b,c\in\mathbb{R}$ ($f$ integrabile).
 
-*(Enunciato; la dimostrazione non è stata svolta negli appunti.)*
-
 > [!note] Osservazione (non presente negli appunti)
 > Non va confusa con la [[188_Linearita_dell_Integrale_Indefinito|linearità dell'integrale indefinito]] (primitive).
 

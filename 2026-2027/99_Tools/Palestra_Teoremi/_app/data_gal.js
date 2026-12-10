@@ -263,5 +263,241 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
   {s:"Pitagora ⇒ ‖v−w‖²≥‖v−v_H‖²",
    f:String.raw`Per Pitagora $\|\underline v-\underline w\|^2=\|\underline v-\underline v_H\|^2+\|\underline v_H-\underline w\|^2\ge\|\underline v-\underline v_H\|^2$, cioè $\|\underline v-\underline w\|\ge\|\underline v-\underline v_H\|$. $\blacksquare$`}
  ]
+},
+{
+ id:"gal-prodint", mat:"GAL", code:"Prop", titolo:"Prodotto interno in coordinate", nota:"26_Prodotto_Interno_in_Coordinate", lez:"L2",
+ deps:[],
+ enun:String.raw`Fissato un riferimento cartesiano, se $u=(x_1,x_2,x_3)^T$ e $v=(y_1,y_2,y_3)^T$, allora $u\cdot v=x_1y_1+x_2y_2+x_3y_3$.`,
+ trap:String.raw`Si usa che la base $e_1,e_2,e_3$ è ortonormale: $e_i\cdot e_j=0$ se $i\ne j$ e $e_i\cdot e_i=1$.`,
+ passi:[
+  {s:"Scrivo u=Σxᵢeᵢ e v=Σyⱼeⱼ",
+   f:String.raw`$u=x_1e_1+x_2e_2+x_3e_3$, $v=y_1e_1+y_2e_2+y_3e_3$.`},
+  {s:"Bilinearità: u·v=Σᵢⱼ xᵢyⱼ(eᵢ·eⱼ)",
+   f:String.raw`$u\cdot v=\Big(\sum_ix_ie_i\Big)\cdot\Big(\sum_jy_je_j\Big)=\sum_{i,j}x_iy_j\,(e_i\cdot e_j)$.`},
+  {s:"eᵢ·eⱼ=0 (i≠j), eᵢ·eᵢ=1 ⇒ Σxᵢyᵢ",
+   f:String.raw`Restano solo i termini con $i=j$, con $e_i\cdot e_i=1$: $u\cdot v=\sum_{i=1}^3x_iy_i$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-invunica", mat:"GAL", code:"Prop 6.2", titolo:"Unicità e bilateralità dell'inversa", nota:"61_Unicita_e_Bilateralita_dell_Inversa", lez:"L6",
+ deps:[],
+ enun:String.raw`Sia $A$ invertibile. (TH1) L'inverso destro è uguale all'inverso sinistro. (TH2) L'inverso è unico.`,
+ trap:String.raw`Vale per matrici invertibili da entrambi i lati: con il solo inverso destro (matrici non quadrate) l'inverso non è unico.`,
+ passi:[
+  {s:"A invertibile: ∃B con AB=Id e ∃C con CA=Id",
+   f:String.raw`Per definizione esistono $B$ con $AB=\mathrm{Id}_m$ (1) e $C$ con $CA=\mathrm{Id}_n$ (2).`},
+  {s:"TH1: B=Id·B=(CA)B=C(AB)=C·Id=C",
+   f:String.raw`$B=\mathrm{Id}_nB\overset{(2)}{=}(CA)B\overset{\text{ass.}}{=}C(AB)\overset{(1)}{=}C\,\mathrm{Id}_m=C$.`},
+  {s:"TH2: due inverse B, C: una come destra, l'altra come sinistra ⇒ B=C",
+   f:String.raw`Se $B$ e $C$ sono entrambe inverse, interpreto $B$ come inverso destro e $C$ come sinistro e ripeto l'argomento: $B=C$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-dettriang", mat:"GAL", code:"Teo", titolo:"Determinante di una matrice triangolare", nota:"66_Matrici_Triangolari", lez:"L6",
+ deps:[],
+ enun:String.raw`Se $T$ è triangolare superiore, $\det(T)=t_{11}t_{22}\cdots t_{nn}$.`,
+ trap:String.raw`Si sviluppa lungo la prima colonna, dove c'è un solo elemento non nullo; la sottomatrice resta triangolare.`,
+ passi:[
+  {s:"Laplace lungo la colonna j=1: sopravvive solo t₁₁",
+   f:String.raw`$\det(T)\overset{j=1}{=}\sum_i(-1)^{i+1}t_{i1}\det(\hat T_{i1})=t_{11}\det(\hat T_{11})+0+\dots+0$.`},
+  {s:"T̂₁₁ è ancora triangolare superiore ⇒ ripeto",
+   f:String.raw`$\hat T_{11}$ (righe/colonne $2..n$) è triangolare superiore: ripetendo, $\det(T)=t_{11}t_{22}\cdots t_{nn}$.`}
+ ]
+},
+{
+ id:"gal-esinv", mat:"GAL", code:"Teo", titolo:"Esistenza della matrice inversa (MEG)", nota:"72_Esistenza_della_Matrice_Inversa", lez:"L7",
+ deps:[],
+ enun:String.raw`Se $A\overset{T}{\leadsto}U\overset{Z}{\leadsto}A$ (MEG codificato con prodotti a sinistra e reversibile), allora $ZT=TZ=\mathrm{Id}_m$, cioè $Z=T^{-1}$ e $T=Z^{-1}$: le matrici invertibili esistono.`,
+ trap:String.raw`L'uguaglianza $(ZT)A=A$ vale per ogni $A$: è questo che permette di concludere $ZT=\mathrm{Id}_m$.`,
+ passi:[
+  {s:"U=TA e A=ZU (MEG reversibile e codificato)",
+   f:String.raw`$U=TA$, $A=ZU$ con $T,Z\in M_{\mathbb K}(m,m)$.`},
+  {s:"A=Z(TA)=(ZT)A per ogni A ⇒ ZT=Id",
+   f:String.raw`$A=Z(TA)=(ZT)A$ per ogni $A$, quindi $ZT=\mathrm{Id}_m$: $Z$ è inverso sinistro di $T$.`},
+  {s:"U=T(ZU)=(TZ)U ⇒ TZ=Id",
+   f:String.raw`$U=TA=T(ZU)=(TZ)U$, quindi $TZ=\mathrm{Id}_m$: $Z$ è anche inverso destro di $T$.`},
+  {s:"Conclusione: Z=T⁻¹, T=Z⁻¹",
+   f:String.raw`$T$ è l'inverso di $Z$ e viceversa: $Z=T^{-1}$, $T=Z^{-1}$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-righeuguali", mat:"GAL", code:"Prop", titolo:"Determinante con due righe uguali", nota:"79_Determinante_con_Righe_Uguali", lez:"L7",
+ deps:[],
+ enun:String.raw`Se una matrice ha due righe (o due colonne) uguali, il determinante è $0$.`,
+ trap:String.raw`Si usa l'alternanza: scambiare due righe cambia segno al determinante.`,
+ passi:[
+  {s:"Scambio le due righe uguali: la matrice non cambia (B′=B)",
+   f:String.raw`Scambiando le due righe uguali si ottiene $B'=B$.`},
+  {s:"Alternanza: det B′=−det B",
+   f:String.raw`Per l'alternanza $\det(B')=-\det(B)$.`},
+  {s:"det B=−det B ⇒ 2 det B=0 ⇒ det B=0",
+   f:String.raw`Quindi $\det(B)=-\det(B)$, $2\det(B)=0$, $\det(B)=0$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-invertib", mat:"GAL", code:"Teo 10.3", titolo:"Teorema sull'invertibilità della matrice", nota:"88_Teorema_sull_Invertibilita_della_Matrice", lez:"L10",
+ deps:["gal-invunica","gal-dettriang"],
+ enun:String.raw`Per $A\in M_{\mathbb K}(n,n)$ sono equivalenti: (I) $A$ invertibile; (II) $r(A)=n$; (III) $\det(A)\ne0$.`,
+ trap:String.raw`Si dimostra il ciclo I⇒III⇒II⇒I. In II⇒I Cramer dà subito l'inverso destro; Binet serve a farlo funzionare anche a sinistra.`,
+ passi:[
+  {s:"I⇒III: Binet su A⁻¹A=Id ⇒ det(A⁻¹)det(A)=1 ⇒ det A≠0",
+   f:String.raw`$\det(A^{-1}A)=\det(\mathrm{Id}_n)\Rightarrow\det(A^{-1})\det(A)=1$: $\det(A)$ è invertibile nel campo, quindi $\det(A)\ne0$.`},
+  {s:"III⇒II: MEG → U a scala, det U≠0, U triangolare ⇒ uᵢᵢ≠0 tutti pivot",
+   f:String.raw`$\det(A)\ne0\iff\det(U)\ne0$ e $U$ a scala è triangolare: $\det(U)=u_{11}\cdots u_{nn}\ne0\Rightarrow u_{ii}\ne0$ per ogni $i$, sono pivot: $r(A)=r(U)=n$.`},
+  {s:"II⇒I: Cramer risolve gli n sistemi Ax=eᵢ ⇒ B con AB=Id",
+   f:String.raw`$r(A)=n$ è l'ipotesi di Cramer: risolvo gli $n$ sistemi $A\underline x=\underline e_i$ e ottengo $B$ con $AB=\mathrm{Id}_n$.`},
+  {s:"Binet: det B≠0 ⇒ r(B)=n ⇒ B ha inverso destro C",
+   f:String.raw`$\det(A)\det(B)=1\Rightarrow\det(B)\ne0\overset{\mathrm{III}\Rightarrow\mathrm{II}}{\Longrightarrow}r(B)=n$; per Cramer esiste $C$ con $BC=\mathrm{Id}_n$.`},
+  {s:"B ha inverso sinistro A e destro C ⇒ A=C ⇒ BA=Id",
+   f:String.raw`$AB=\mathrm{Id}_n$ e $BC=\mathrm{Id}_n$: per la Prop. 6.2 $A=C$, quindi $BA=\mathrm{Id}_n$ e $B=A^{-1}$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-unicrap", mat:"GAL", code:"Teo 13.5", titolo:"Unicità della rappresentazione rispetto a una base", nota:"101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base", lez:"L13",
+ deps:[],
+ enun:String.raw`Se $\{\underline v_1,\dots,\underline v_n\}$ è una base di $V$, ogni $\underline v\in V$ si scrive in modo unico come combinazione lineare di $\underline v_1,\dots,\underline v_n$.`,
+ trap:String.raw`Esistenza dai generatori, unicità dall'indipendenza lineare.`,
+ passi:[
+  {s:"Esistenza: i vettori generano V",
+   f:String.raw`$V=\mathrm{Span}(\underline v_1,\dots,\underline v_n)$, quindi $\underline v=\lambda_1\underline v_1+\dots+\lambda_n\underline v_n$ per opportuni $\lambda_i$.`},
+  {s:"Due rappresentazioni: la differenza dà 0=Σ(λᵢ−μᵢ)vᵢ",
+   f:String.raw`Se anche $\underline v=\sum\mu_i\underline v_i$: $\underline 0=\underline v-\underline v=\sum(\lambda_i-\mu_i)\underline v_i$.`},
+  {s:"Indipendenza lineare ⇒ λᵢ=μᵢ",
+   f:String.raw`Per l'indipendenza lineare $\lambda_i-\mu_i=0$ per ogni $i$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-defL", mat:"GAL", code:"Prop 17.2", titolo:"Come definire un'applicazione lineare", nota:"142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2", lez:"L17",
+ deps:["gal-unicrap"],
+ enun:String.raw`Siano $V,W$ finitamente generati, $\{\underline v_1,\dots,\underline v_n\}$ base di $V$ e $\underline w_1,\dots,\underline w_n\in W$. Esiste un'unica applicazione lineare $L:V\to W$ con $L(\underline v_i)=\underline w_i$ per ogni $i$.`,
+ trap:String.raw`L'ordine conta. Basta controllare un numero finito di vettori: l'immagine di ogni $\underline v$ è forzata dalla linearità.`,
+ passi:[
+  {s:"(I) v=Σλᵢvᵢ in modo unico (base)",
+   f:String.raw`$\underline v=\lambda_1\underline v_1+\dots+\lambda_n\underline v_n$, rappresentazione unica.`},
+  {s:"(II) additività e omogeneità: L(v)=ΣλᵢL(vᵢ)",
+   f:String.raw`$L(\underline v)\overset{\text{ADD}}{=}\sum L(\lambda_i\underline v_i)\overset{\text{OMO}}{=}\sum\lambda_iL(\underline v_i)$.`},
+  {s:"(III) uso L(vᵢ)=wᵢ: L(v)=Σλᵢwᵢ",
+   f:String.raw`$L(\underline v)=\lambda_1\underline w_1+\dots+\lambda_n\underline w_n$: l'immagine è determinata (unicità) e questa formula definisce $L$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-imgen", mat:"GAL", code:"Prop 19.1", titolo:"Immagine di un insieme di generatori", nota:"148_Proposizione_19_1_Immagine_dei_Generatori", lez:"L19",
+ deps:[],
+ enun:String.raw`Se $L:V\to W$ è lineare e $\{\underline v_1,\dots,\underline v_n\}$ genera $V$, allora $\{L(\underline v_1),\dots,L(\underline v_n)\}$ genera $\mathrm{im}(L)$.`,
+ trap:String.raw`Si dimostrano le due inclusioni $\mathrm{im}(L)\supseteq\mathrm{Span}$ e $\mathrm{im}(L)\subseteq\mathrm{Span}$.`,
+ passi:[
+  {s:"⊇: ogni L(vᵢ) sta in im L, che è un sottospazio",
+   f:String.raw`$L(\underline v_i)\in\mathrm{im}(L)$ per ogni $i$, quindi $\mathrm{Span}(L(\underline v_1),\dots,L(\underline v_n))\subseteq\mathrm{im}(L)$.`},
+  {s:"⊆: w=L(v), v=Σλᵢvᵢ ⇒ w=ΣλᵢL(vᵢ)",
+   f:String.raw`Se $\underline w=L(\underline v)$, scrivo $\underline v=\sum\lambda_i\underline v_i$: $\underline w=\sum\lambda_iL(\underline v_i)\in\mathrm{Span}(L(\underline v_1),\dots,L(\underline v_n))$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-injind", mat:"GAL", code:"Cor 20.2", titolo:"Iniettività e indipendenza lineare", nota:"154_Corollario_20_2_Iniettivita_e_Indipendenza_Lineare", lez:"L20",
+ deps:["gal-inj"],
+ enun:String.raw`Se $L:V\to W$ è lineare e iniettiva e $\underline v_1,\dots,\underline v_n$ sono linearmente indipendenti, allora $L(\underline v_1),\dots,L(\underline v_n)$ sono linearmente indipendenti.`,
+ trap:String.raw`Si usa il criterio di iniettività: $\ker(L)=\{\underline 0\}$.`,
+ passi:[
+  {s:"ΣλᵢL(vᵢ)=0 ⇔ L(Σλᵢvᵢ)=0 ⇔ Σλᵢvᵢ∈ker L",
+   f:String.raw`$\sum\lambda_iL(\underline v_i)=\underline 0_W\iff L(\sum\lambda_i\underline v_i)=\underline 0_W\iff\sum\lambda_i\underline v_i\in\ker(L)$.`},
+  {s:"L iniettiva ⇒ Σλᵢvᵢ=0 ⇒ λᵢ=0 (ind. lin.)",
+   f:String.raw`$\ker(L)=\{\underline 0_V\}$, quindi $\sum\lambda_i\underline v_i=\underline 0_V$ e per l'indipendenza $\lambda_1=\dots=\lambda_n=0$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-isomorf", mat:"GAL", code:"Teo 20.5", titolo:"Teorema di isomorfismo (spazi fin. generati)", nota:"157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Generati", lez:"L20",
+ deps:["gal-defL"],
+ enun:String.raw`Per $V,W$ finitamente generati sono equivalenti: (I) $V$ e $W$ sono isomorfi; (II) $\dim V=\dim W$.`,
+ trap:String.raw`Ogni spazio di dimensione $n$ è isomorfo a $\mathbb K^n$.`,
+ passi:[
+  {s:"I⇒II: L invertibile manda una base di V in una base di W",
+   f:String.raw`Se $L:V\to W$ è lineare invertibile e $\{\underline v_1,\dots,\underline v_n\}$ è base di $V$, $\{L(\underline v_1),\dots,L(\underline v_n)\}$ è base di $W$: $\dim W=n$.`},
+  {s:"II⇒I: basi B di V e C di W con lo stesso numero di elementi",
+   f:String.raw`Prendo basi $\{\underline v_1,\dots,\underline v_n\}$ di $V$ e $\{\underline w_1,\dots,\underline w_n\}$ di $W$.`},
+  {s:"Prop. 17.2: definisco L(vᵢ)=wᵢ; manda base in base ⇒ invertibile",
+   f:String.raw`Per la Prop. 17.2 esiste $L$ lineare con $L(\underline v_i)=\underline w_i$; trasforma una base in una base, quindi è invertibile: $V\cong W$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-triang", mat:"GAL", code:"Cor", titolo:"Disuguaglianza triangolare", nota:"196_Corollario_Disuguaglianza_Triangolare", lez:"L28",
+ deps:["gal-cs"],
+ enun:String.raw`In uno spazio euclideo, per ogni $\underline v,\underline w$: $\|\underline v+\underline w\|\le\|\underline v\|+\|\underline w\|$.`,
+ trap:String.raw`Si lavora con i quadrati e alla fine si passa alla radice (entrambi i membri sono $\ge0$).`,
+ passi:[
+  {s:"Sviluppo ‖v+w‖² con la bilinearità",
+   f:String.raw`$\|\underline v+\underline w\|^2=\langle\underline v+\underline w,\underline v+\underline w\rangle=\|\underline v\|^2+2\langle\underline v,\underline w\rangle+\|\underline w\|^2$.`},
+  {s:"⟨v,w⟩≤|⟨v,w⟩|≤‖v‖‖w‖ (Cauchy-Schwarz)",
+   f:String.raw`$\le\|\underline v\|^2+2|\langle\underline v,\underline w\rangle|+\|\underline w\|^2\le\|\underline v\|^2+2\|\underline v\|\|\underline w\|+\|\underline w\|^2=(\|\underline v\|+\|\underline w\|)^2$.`},
+  {s:"Radice quadrata ⇒ tesi",
+   f:String.raw`$\|\underline v+\underline w\|^2\le(\|\underline v\|+\|\underline w\|)^2$ e passando alla radice $\|\underline v+\underline w\|\le\|\underline v\|+\|\underline w\|$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-fourier", mat:"GAL", code:"Teo 29.3", titolo:"Decomposizione rispetto a una base ortogonale", nota:"202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale", lez:"L29",
+ deps:["gal-unicrap"],
+ enun:String.raw`Se $\{\underline b_1,\dots,\underline b_h\}$ è una base ortogonale di $H$, per ogni $\underline v\in H$: $\underline v=\sum_{i=1}^h\dfrac{\langle\underline v,\underline b_i\rangle}{\|\underline b_i\|^2}\underline b_i$ (coefficienti di Fourier).`,
+ trap:String.raw`Niente sistema lineare: l'ortogonalità fa sparire tutti i termini tranne uno.`,
+ passi:[
+  {s:"Esiste un'unica combinazione v=Σxⱼbⱼ",
+   f:String.raw`Per l'unicità della rappresentazione $\underline v=x_1\underline b_1+\dots+x_h\underline b_h$.`},
+  {s:"Faccio il prodotto scalare con bᵢ: restano solo xᵢ‖bᵢ‖²",
+   f:String.raw`$\langle\underline b_i,\underline v\rangle=\sum_jx_j\langle\underline b_i,\underline b_j\rangle=x_i\|\underline b_i\|^2$ perché $\langle\underline b_i,\underline b_j\rangle=0$ per $j\ne i$.`},
+  {s:"xᵢ=⟨bᵢ,v⟩/‖bᵢ‖²",
+   f:String.raw`$x_i=\dfrac{\langle\underline b_i,\underline v\rangle}{\|\underline b_i\|^2}$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-hperp", mat:"GAL", code:"Prop", titolo:"H ∩ H⊥ = {0}: la somma è diretta", nota:"211_Complemento_Ortogonale_e_Somma_Diretta", lez:"L31",
+ deps:[],
+ enun:String.raw`Per ogni sottospazio $H$ di uno spazio euclideo $V$: $H\cap H^\perp=\{\underline 0\}$, quindi $H+H^\perp=H\oplus H^\perp$ e $\dim(H+H^\perp)=\dim H+\dim H^\perp$.`,
+ trap:String.raw`Che $H\oplus H^\perp$ sia tutto $V$ lo dice solo il teorema della proiezione ortogonale.`,
+ passi:[
+  {s:"v∈H∩H⊥ ⇒ ⟨v,v⟩=0",
+   f:String.raw`Se $\underline v\in H$ e $\underline v\in H^\perp$, posso prendere $\underline v$ stesso nella definizione di $H^\perp$: $\langle\underline v,\underline v\rangle=0$.`},
+  {s:"‖v‖²=0 ⇒ v=0 (positività)",
+   f:String.raw`$\|\underline v\|^2=0\Rightarrow\underline v=\underline 0$.`},
+  {s:"Grassmann con intersezione nulla ⇒ somma diretta",
+   f:String.raw`Per Grassmann $\dim(H+H^\perp)=\dim H+\dim H^\perp$: la somma è diretta, $H\oplus H^\perp$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-gs", mat:"GAL", code:"Alg", titolo:"Algoritmo di Gram-Schmidt", nota:"216_Algoritmo_di_Gram_Schmidt", lez:"L31",
+ deps:["gal-proiez"],
+ enun:String.raw`Da una base $\{\underline v_1,\dots,\underline v_k\}$ si ottiene una base ortogonale dello stesso spazio: $\underline b_1=\underline v_1$, $\underline b_2=\underline v_2-\frac{\langle\underline v_2,\underline b_1\rangle}{\|\underline b_1\|^2}\underline b_1$, $\underline b_3=\underline v_3-\frac{\langle\underline v_3,\underline b_1\rangle}{\|\underline b_1\|^2}\underline b_1-\frac{\langle\underline v_3,\underline b_2\rangle}{\|\underline b_2\|^2}\underline b_2$, $\dots$ Ogni termine sottratto è la proiezione ortogonale di $\underline v_j$ su $\mathrm{Span}(\underline b_1,\dots,\underline b_{j-1})$.`,
+ trap:String.raw`Gli $\underline b_i$ non sono normalizzati: per una base ortonormale si divide ciascuno per la sua norma. A lezione l'algoritmo non è stato dimostrato.`,
+ noProof:true,
+ passi:[]
+},
+{
+ id:"gal-stimaq", mat:"GAL", code:"Prop", titolo:"λ_min‖x‖² ≤ q_A(x) ≤ λ_max‖x‖²", nota:"229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi", lez:"L32",
+ deps:["gal-spettrale"],
+ enun:String.raw`Sia $A$ simmetrica con autovalori $\lambda_{\min}\le\dots\le\lambda_{\max}$. Allora $\lambda_{\min}\|\underline x\|^2\le q_A(\underline x)\le\lambda_{\max}\|\underline x\|^2$; per $\underline x\ne\underline 0$, $\frac{q_A(\underline x)}{\|\underline x\|^2}\in[\lambda_{\min},\lambda_{\max}]$.`,
+ trap:String.raw`Il passaggio chiave è che $Q$ ortogonale conserva le norme ($Q$ è un'isometria): $\|\underline y\|=\|\underline x\|$.`,
+ passi:[
+  {s:"Base ortonormale di autovettori: x=Qy, q_A(x)=q_D(y)=Σλᵢyᵢ²",
+   f:String.raw`Con $D=Q^TAQ$ e $\underline x=Q\underline y$: $q_A(\underline x)=q_D(\underline y)=\lambda_1y_1^2+\dots+\lambda_ny_n^2$.`},
+  {s:"λ_min≤λᵢ≤λ_max e yᵢ²≥0 ⇒ λ_min‖y‖²≤q_D(y)≤λ_max‖y‖²",
+   f:String.raw`$\lambda_{\min}\sum y_i^2\le\sum\lambda_iy_i^2\le\lambda_{\max}\sum y_i^2$, cioè $\lambda_{\min}\|\underline y\|^2\le q_D(\underline y)\le\lambda_{\max}\|\underline y\|^2$.`},
+  {s:"Q conserva le norme: ‖y‖²=xᵀQQᵀx=‖x‖²",
+   f:String.raw`$\|\underline y\|^2=\|Q^T\underline x\|^2=\underline x^TQQ^T\underline x=\underline x^T\underline x=\|\underline x\|^2$.`},
+  {s:"Sostituisco e divido per ‖x‖²≠0",
+   f:String.raw`$\lambda_{\min}\|\underline x\|^2\le q_A(\underline x)\le\lambda_{\max}\|\underline x\|^2$ e per $\underline x\ne\underline 0$: $\lambda_{\min}\le\frac{q_A(\underline x)}{\|\underline x\|^2}\le\lambda_{\max}$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-classq", mat:"GAL", code:"Prop", titolo:"Classificazione delle forme quadratiche con gli autovalori", nota:"230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori", lez:"L32",
+ deps:["gal-stimaq"],
+ enun:String.raw`$q_A$ è definita positiva $\iff$ tutti gli autovalori sono $>0$; definita negativa $\iff$ tutti $<0$; semidefinita positiva $\iff$ tutti $\ge0$ (almeno uno $=0$); semidefinita negativa $\iff$ tutti $\le0$ (almeno uno $=0$); indefinita $\iff\lambda_{\min}<0<\lambda_{\max}$.`,
+ trap:String.raw`Il segno di $q_A(\underline x)$ è il segno del quoziente $q_A(\underline x)/\|\underline x\|^2$, che varia in $[\lambda_{\min},\lambda_{\max}]$ e assume gli estremi sugli autovettori.`,
+ passi:[
+  {s:"Per x≠0 il segno di q_A(x) è quello di q_A(x)/‖x‖² ∈ [λ_min,λ_max]",
+   f:String.raw`Per $\underline x\ne\underline 0$: $q_A(\underline x)\gtrless0\iff\frac{q_A(\underline x)}{\|\underline x\|^2}\gtrless0$, e il quoziente sta in $[\lambda_{\min},\lambda_{\max}]$.`},
+  {s:"Definita positiva/negativa: intervallo tutto a destra/sinistra di 0",
+   f:String.raw`Definita positiva $\iff\lambda_{\min}>0$ (tutti gli autovalori positivi); definita negativa $\iff\lambda_{\max}<0$.`},
+  {s:"Semidefinite: un estremo dell'intervallo in 0",
+   f:String.raw`Semidefinita positiva $\iff\lambda_{\min}=0$; semidefinita negativa $\iff\lambda_{\max}=0$.`},
+  {s:"Indefinita: 0 interno all'intervallo",
+   f:String.raw`Indefinita $\iff\lambda_{\min}<0$ e $\lambda_{\max}>0$. $\blacksquare$`}
+ ]
 }
 ]);

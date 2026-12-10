@@ -55,6 +55,12 @@ I numeri 69, 118-120, 144, 149, 155, 170, 185, 224 restano liberi.
 - [[157_Studio_del_Grafico_di_una_Funzione]]: il vecchio todo "convessità non ancora trattata" ora rimanda a 162-165.
 
 ## Cose da controllare
+
+> [!done] Decisi il 10-12 sera
+> - **03, 05:** variabile $n$ come nel PDF (fatto).
+> - **31:** tenute entrambe le versioni: enunciato con $l^\mp$ (L6) + riquadro "Come è scritto a L7".
+> - **223:** i tre incisi della dimostrazione sono ora in un callout Osservazione.
+> - **202-209:** tolte le righe "(Enunciato; la dimostrazione non è stata svolta negli appunti.)".
 | PDF | Dubbio | Nota |
 |---|---|---|
 | L1 | il PDF usa $n$, le note $m$ (teoremi pari/dispari, induzione, Bernoulli): uniformare? | [[03_Dimostrazioni]], [[05_Dimostrazione_per_Induzione]] |

@@ -53,7 +53,7 @@ Tutte le altre dimostrazioni erano già nella nota del teorema. Link reindirizza
 ## Cose da controllare
 | Slide | Dubbio | Nota |
 |---|---|---|
-| EE1 pag. 1 | **errore di calcolo negli appunti**: IV−2II scritto $(0,0,-1)$, il conto dà $(0,0,3)$; le note hanno i valori corretti + callout. Tenere questi o quelli del quaderno? | [[109_EE1_Riduzione_a_Scala_di_A]], [[110_EE1_Fattorizzazione_con_Matrici_Elementari]], [[111_EE1_Somma_di_Tre_Matrici_di_Rango_1]] |
+| EE1 pag. 1 | **errore di calcolo negli appunti**: IV−2II scritto $(0,0,-1)$, il conto dà $(0,0,3)$; le note hanno i valori corretti + callout. **Deciso:** restano i valori corretti con il callout. | [[109_EE1_Riduzione_a_Scala_di_A]], [[110_EE1_Fattorizzazione_con_Matrici_Elementari]], [[111_EE1_Somma_di_Tre_Matrici_di_Rango_1]] |
 | L2 pag. 1 | l'intestazione OneNote sembra "25 September", il file dice 18-09 (seguito il file) | [[03_Indice_Lezione_2]] |
 | slide 15-17 | proprietà $\#F=\#A$ ripetuta in due note | [[16_Funzioni]], [[17_Excursus_Logico_Negazione_Implicazione]] |
 | slide 78 | $\underline v_i$ sembrano in $\mathbb K^m$, la nota (correttamente) $\mathbb K^n$ | [[82_Teorema_di_Rouche_Capelli]] |
@@ -65,7 +65,7 @@ Tutte le altre dimostrazioni erano già nella nota del teorema. Link reindirizza
 | slide 210 | secondo generatore di $V_0$: $[0,0,1,3]$ o $[0,0,1,0]$ (lasciato 0, come confermato da te il 26-11) | 186 |
 | slide 214 | refuso "$\lambda_1+\lambda_1$" nel PDF | 190 |
 
-I recap precedenti `Recap_2026-12-10_GAL_L31` e `..._L32` restano: il dubbio di slide 255 è ora risolto; le note 213-214 citate lì sono diventate sezioni di [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale]].
+I recap precedenti GAL L31 e L32 sono stati eliminati (superati da questo).
 
 ## Altro aggiornato
 - [[00_MOC_GAL]]: callout sulla revisione, data della L2, conteggi delle cartelle.

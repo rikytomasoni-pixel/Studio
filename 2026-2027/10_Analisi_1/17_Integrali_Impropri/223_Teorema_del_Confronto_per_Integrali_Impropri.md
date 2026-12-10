@@ -39,20 +39,23 @@ Per semplicità supponiamo $a=x_0$, cioè
 $$0\le f(x)\le g(x)\quad\text{in }[a,b)$$
 Allora
 $$F(k)=\int_a^kf(x)\,dx\qquad G(k)=\int_a^kg(x)\,dx$$
-sono funzioni **monotone crescenti** per $k\in(a,b)$ (perché $f,g\ge0$). Inoltre, per [[205_Positivita_e_Monotonia_dell_Integrale|monotonia e positività]] dell'integrale di Riemann,
+sono funzioni **monotone crescenti** per $k\in(a,b)$. Inoltre, per [[205_Positivita_e_Monotonia_dell_Integrale|monotonia e positività]] dell'integrale di Riemann,
 $$0\le\int_a^kf(x)\,dx\le\int_a^kg(x)\,dx\qquad\forall k\in(a,b)$$
 Per il [[115_Teorema_sui_Limiti_di_Funzioni_Monotone|teorema di esistenza del limite per funzioni monotone in intervalli]]:
 $$\exists\int_a^bf(x)\,dx=\lim_{k\to b^-}\int_a^kf(x)\,dx\qquad\exists\int_a^bg(x)\,dx=\lim_{k\to b^-}\int_a^kg(x)\,dx$$
 
-**2)** Se $\int_a^bf(x)\,dx$ diverge, per il [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni|teorema del confronto per limiti di funzioni divergenti]] (essendo $F(k)\le G(k)$) deve divergere anche $\int_a^bg(x)\,dx$.
+**2)** Se $\int_a^bf(x)\,dx$ diverge, per il [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni|teorema del confronto per limiti di funzioni divergenti]] deve divergere anche $\int_a^bg(x)\,dx$.
 
 **1)** Se $\int_a^bg(x)\,dx$ converge, allora
 $$\int_a^bg(x)\,dx=\lim_{k\to b^-}\int_a^kg(x)\,dx=\sup_{k\in(a,b)}\int_a^kg(x)\,dx\in\mathbb{R}$$
-(il limite di una funzione crescente è l'estremo superiore). Dunque
+Dunque
 $$0\le\int_a^kf(x)\,dx\le\int_a^kg(x)\,dx\le\int_a^bg(x)\,dx\in\mathbb{R}\qquad\forall k\in(a,b)$$
 cioè $\int_a^kf(x)\,dx$ è una funzione **monotona e limitata** per $k\in(a,b)$, quindi il limite
 $$\int_a^bf(x)\,dx=\lim_{k\to b^-}\int_a^kf(x)\,dx$$
 che esiste, è **finito**: $\int_a^bf(x)\,dx\in\mathbb{R}$ converge.
+
+> [!note] Osservazione (non presente negli appunti)
+> Tre giustificazioni sottintese negli appunti: $F$ e $G$ sono crescenti perché $f,g\ge0$; il confronto nel punto 2 usa $F(k)\le G(k)$; nel punto 1, il limite di una funzione crescente è il suo estremo superiore.
 
 **Disuguaglianza finale.** Poiché $\int_a^bf(x)\,dx$ e $\int_a^bg(x)\,dx$ esistono e poiché $0\le\int_a^kf(x)\,dx\le\int_a^kg(x)\,dx$ per ogni $k\in(a,b)$, per [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni|permanenza del segno]]
 $$0\le\int_a^bf(x)\,dx\le\int_a^bg(x)\,dx\qquad\square$$

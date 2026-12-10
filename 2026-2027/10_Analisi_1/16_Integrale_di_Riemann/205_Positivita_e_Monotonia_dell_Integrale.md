@@ -18,8 +18,6 @@ fonte: "AM1 L23 26-27.pdf (pag. 12)"
 > 3. Se $f:[a,b]\to\mathbb{R}$ è Riemann integrabile in $[a,b]$, allora **$|f|$ è Riemann integrabile** in $[a,b]$ e
 > $$\left|\int_a^bf(x)\,dx\right|\le\int_a^b|f(x)|\,dx$$
 
-*(Enunciato; la dimostrazione non è stata svolta negli appunti.)*
-
 > [!note] Osservazione (non presente negli appunti)
 > Il punto 2 è usato nella dimostrazione della [[206_Teorema_della_Media_Integrale|media integrale]]; il punto 3 è coerente con la differenza tra area con segno e area geometrica ([[199_Area_Sottesa_e_Area_con_Segno]]).
 

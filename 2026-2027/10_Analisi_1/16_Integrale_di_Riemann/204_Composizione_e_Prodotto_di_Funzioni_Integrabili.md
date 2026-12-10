@@ -22,8 +22,6 @@ fonte: "AM1 L23 26-27.pdf (pag. 11-12)"
 > [!abstract] Corollario (prodotto)
 > Se $f,g:[a,b]\to\mathbb{R}$ sono Riemann integrabili in $[a,b]$, allora lo è anche $f\cdot g$.
 
-*(Enunciato; la dimostrazione non è stata svolta negli appunti.)*
-
 ## Note collegate
 - [[203_Linearita_e_Additivita_dell_Integrale_di_Riemann]]
 - [[205_Positivita_e_Monotonia_dell_Integrale]]
