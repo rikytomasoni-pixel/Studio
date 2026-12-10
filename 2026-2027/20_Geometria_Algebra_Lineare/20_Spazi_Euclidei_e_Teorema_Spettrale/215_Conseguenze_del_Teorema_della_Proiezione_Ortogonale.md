@@ -20,7 +20,7 @@ $$\boxed{\dim(H^\perp)=\dim(V)-\dim(H)}$$
 ## Commenti
 - $(H^\perp)^\perp=H$.
 
-![[Pasted image 20261210142830.png]]
+![[ComplementoDelComplementoOrtogonale.png]]
 
 > [!note] Osservazione (non presente negli appunti)
 > Sulla slide $(H^\perp)^\perp=H$ è solo enunciato con l'idea in $\mathbb{R}^2$. Si può giustificare così: ogni $\underline h\in H$ è ortogonale a ogni elemento di $H^\perp$, quindi $H\subseteq(H^\perp)^\perp$; inoltre $\dim((H^\perp)^\perp)=\dim V-\dim H^\perp=\dim H$, per cui i due sottospazi coincidono.

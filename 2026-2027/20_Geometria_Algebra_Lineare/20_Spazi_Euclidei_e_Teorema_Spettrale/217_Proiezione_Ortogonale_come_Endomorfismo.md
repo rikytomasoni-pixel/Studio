@@ -17,7 +17,7 @@ $$P_H:V\to V\qquad\forall\underline v\in V\quad P_H(\underline v)=\underline v_H
 ## Esempio 1
 $V$ spazio dei vettori geometrici, $H$ un piano: $P_H(\underline v)$ è il "piede" della perpendicolare da $\underline v$ a $H$.
 
-![[Pasted image 20261210143256.png]]
+![[ProiezioneSuPianoEndomorfismo.png]]
 
 ## Esempio 2
 In $\mathbb{R}^n$ con $H=\mathrm{Span}(\underline e_1)$:

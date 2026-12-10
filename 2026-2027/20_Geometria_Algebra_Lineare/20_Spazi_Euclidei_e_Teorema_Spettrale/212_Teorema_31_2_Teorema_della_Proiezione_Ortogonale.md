@@ -14,7 +14,7 @@ fonte: "GAL 2026-2027 - 20261209 - LEZIONE 31.pdf (slide 239)"
 
 Il vettore $\underline v_H$ si chiama **proiezione ortogonale** di $\underline v$ su $H$. TH2 dice che $\underline v_H$ è il punto di $H$ **più vicino** a $\underline v$.
 
-![[Pasted image 20261210142602.png]]
+![[ProiezioneOrtogonaleSuH.png]]
 
 Dimostrazioni:
 - TH1 (esistenza e unicità): [[213_Dimostrazione_Esistenza_e_Unicita_della_Proiezione_Ortogonale]]

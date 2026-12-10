@@ -26,7 +26,7 @@ la matrice rappresentativa è diagonale:
 $$M_{\mathcal{B}}^{\mathcal{B}}(P_H)=\begin{bmatrix}1&&&&&\\&\ddots&&&0&\\&&1&&&\\&&&0&&\\&0&&&\ddots&\\&&&&&0\end{bmatrix}$$
 con $h$ uni (le colonne sono $P_H(\underline b_1),\dots,P_H(\underline b_h),P_H(\underline b_{h+1}),\dots,P_H(\underline b_n)$) seguiti da $n-h$ zeri.
 
-![[Pasted image 20261210143352.png]]
+![[MatriceRappresentativaProiezione.png]]
 
 ## Note collegate
 - [[220_La_Proiezione_Ortogonale_e_Ortogonalmente_Diagonalizzabile]]

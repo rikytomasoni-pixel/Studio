@@ -11,14 +11,12 @@
             "id": "68cbbb12d5188766",
             "type": "leaf",
             "state": {
-              "type": "markdown",
+              "type": "pdf",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori.md",
-                "mode": "source",
-                "source": false
+                "file": "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf"
               },
-              "icon": "lucide-file",
-              "title": "230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori"
+              "icon": "lucide-file-text",
+              "title": "AM1 L13 26-27"
             }
           },
           {
@@ -33,8 +31,7 @@
               "title": "GAL 2026-2027 - 20261210 - LEZIONE 32"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -216,35 +213,38 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "813195a1d18df6c8",
+  "active": "68cbbb12d5188766",
   "lastOpenFiles": [
-    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori.md",
-    "Pasted image 20261210143820.png",
+    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi.md",
+    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriIndefinita.png",
+    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriSemidefinitaNegativa.png",
+    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriSemidefinitaPositiva.png",
+    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriDefinitaNegativa.png",
+    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriDefinitaPositiva.png",
+    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/DiagrammaFormaQuadraticaAutovettori.png",
+    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche",
+    "99_Tools/Screenshots/GAL/20_Spazi_Euclidei_e_Teorema_Spettrale/MatriceRappresentativaProiezione.png",
+    "99_Tools/Screenshots/GAL/20_Spazi_Euclidei_e_Teorema_Spettrale/NucleoImmagineProiezione.png",
+    "99_Tools/Screenshots/GAL/20_Spazi_Euclidei_e_Teorema_Spettrale/ProiezioneSuPianoEndomorfismo.png",
+    "99_Tools/Screenshots/GAL/20_Spazi_Euclidei_e_Teorema_Spettrale/GramSchmidtProiezioni.png",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261210 - LEZIONE 32.pdf",
-    "Pasted image 20261210143806.png",
     "00_Claude_Workspace/Recap_2026-12-10_GAL_L32.md",
+    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/228_Forma_Quadratica_in_Base_di_Autovettori.md",
-    "Pasted image 20261210143717.png",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261209 - LEZIONE 31.pdf",
     "00_Claude_Workspace/Recap_2026-12-10_GAL_L31.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/221_Matrici_Rappresentative_della_Proiezione_Ortogonale.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/216_Algoritmo_di_Gram_Schmidt.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/210_Complemento_Ortogonale_di_uno_Span_ed_Esempio.md",
-    "Pasted image 20261210143352.png",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/218_Nucleo_e_Immagine_della_Proiezione_Ortogonale.md",
-    "Pasted image 20261210143319.png",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/217_Proiezione_Ortogonale_come_Endomorfismo.md",
-    "Pasted image 20261210143256.png",
-    "Pasted image 20261210143021.png",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/215_Conseguenze_del_Teorema_della_Proiezione_Ortogonale.md",
-    "Pasted image 20261210142830.png",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/214_Dimostrazione_della_Proprieta_di_Minima_Distanza_della_Proiezione.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale.md",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/213_Dimostrazione_Esistenza_e_Unicita_della_Proiezione_Ortogonale.md",
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/33_Indice_Lezione_32.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/232_Tabella_di_Classificazione_delle_Forme_Quadratiche.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/231_Definizione_32_3_Segnatura.md",
-    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/227_Definizione_32_2_Forme_Quadratiche_Semidefinite_e_Indefinite.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/226_Definizione_32_2_Forme_Quadratiche_Definite_Positive_e_Negative.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/225_Definizione_32_1_Forma_Quadratica.md",
@@ -252,8 +252,6 @@
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/223_Prodotto_Scalare_Non_Standard_su_R_n.md",
     "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/222_Esempio_Matrice_della_Proiezione_Ortogonale_ed_Esercizio_per_Casa.md",
-    "Pasted image 20261210142639.png",
-    "Pasted image 20261210142602.png",
     "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/209_Definizione_31_1_Complemento_Ortogonale.md",
     "00_Claude_Workspace/Piani_Studio_Sessione_2027/02_Piano_Analisi_1.md",
     "00_Claude_Workspace/Piani_Studio_Sessione_2027",
@@ -262,7 +260,6 @@
     "20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue",
     "10_Analisi_1/10_Continuita",
-    "99_Tools/Screenshots/GAL/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita",
     "Senza nome.canvas"
   ]
 }

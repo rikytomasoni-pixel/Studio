@@ -12,7 +12,7 @@ $$\boxed{\mathrm{Im}(P_H)=H}\qquad\boxed{\mathrm{Ker}(P_H)=H^\perp}$$
 - $P_H(\underline v)=\underline v_H\in H$, e per $\underline v\in H$ vale $P_H(\underline v)=\underline v$: l'immagine è tutto $H$.
 - $P_H(\underline v)=\underline 0\iff\underline v_H=\underline 0\iff\underline v-\underline 0=\underline v\in H^\perp$: i vettori mandati in $\underline 0$ sono quelli di $H^\perp$.
 
-![[Pasted image 20261210143319.png]]
+![[NucleoImmagineProiezione.png]]
 
 Di conseguenza
 $$\dim(H)=\dim\mathrm{Im}(P_H)\qquad\dim(H^\perp)=\dim\mathrm{Ker}(P_H)$$

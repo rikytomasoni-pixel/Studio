@@ -10,7 +10,7 @@ fonte: "GAL 2026-2027 - 20261209 - LEZIONE 31.pdf (slide 242)"
 Risponde all'[[208_Obiettivo_Algoritmo_di_Gram_Schmidt|obiettivo annunciato a L29]]: trasformare una base qualsiasi $\{\underline v_1,\dots,\underline v_k\}$ in una base ortogonale $\{\underline b_1,\dots,\underline b_k\}$ dello stesso spazio.
 $$\{\underline v_1,\dots,\underline v_k\}\ \rightsquigarrow\ \{\underline b_1,\dots,\underline b_k\}$$
 $$\begin{aligned}\underline b_1&=\underline v_1\\\underline b_2&=\underline v_2-\frac{\langle\underline v_2,\underline b_1\rangle}{\|\underline b_1\|^2}\,\underline b_1\\\underline b_3&=\underline v_3-\frac{\langle\underline v_3,\underline b_1\rangle}{\|\underline b_1\|^2}\,\underline b_1-\frac{\langle\underline v_3,\underline b_2\rangle}{\|\underline b_2\|^2}\,\underline b_2\\&\ \vdots\end{aligned}$$
-![[Pasted image 20261210143021.png]]
+![[GramSchmidtProiezioni.png]]
 ## Interpretazione con la proiezione ortogonale
 - Il termine $\dfrac{\langle\underline v_2,\underline b_1\rangle}{\|\underline b_1\|^2}\underline b_1$ in $\underline b_2$ è la **proiezione ortogonale di $\underline v_2$ su $\mathrm{Span}(\underline b_1)=\mathrm{Span}(\underline v_1)$**. Quindi $\underline b_2=\underline v_2-(\underline v_2)_{\mathrm{Span}(\underline v_1)}$ è ortogonale a $\underline b_1$ per [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale|TH1]].
 - La somma dei due termini in $\underline b_3$ è la **proiezione ortogonale di $\underline v_3$ su $\mathrm{Span}(\underline b_1,\underline b_2)=\mathrm{Span}(\underline v_1,\underline v_2)$**: $\underline b_3$ è $\underline v_3$ meno la sua proiezione, quindi ortogonale a $\underline b_1,\underline b_2$.

@@ -9,7 +9,7 @@ fonte: "GAL 2026-2027 - 20261209 - LEZIONE 31.pdf (slide 241)"
 
 Enunciato: [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale]].
 
-![[Pasted image 20261210142639.png]]
+![[MinimaDistanzaProiezione.png]]
 
 ## Dimostrazione
 Sia $\underline w\in H$. Scrivo

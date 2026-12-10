@@ -14,7 +14,7 @@ Sia $Q$ la matrice di cambio di base ortonormale che diagonalizza $A$, con $D=Q^
 $$\underline x=Q\underline y,\qquad\underline y=Q^T\underline x$$
 e due forme quadratiche, $q_A$ (nelle coordinate $\underline x$) e $q_D$ (nelle coordinate $\underline y$).
 
-![[Pasted image 20261210143717.png]]
+![[DiagrammaFormaQuadraticaAutovettori.png]]
 
 ## Calcolo
 $$q_D(\underline y)=q_A(Q\underline y)=q_A(\underline x)=(Q\underline y)^TA(Q\underline y)=\underline y^T\underbrace{(Q^TAQ)}_{D}\underline y=\underline y^TD\,\underline y$$
