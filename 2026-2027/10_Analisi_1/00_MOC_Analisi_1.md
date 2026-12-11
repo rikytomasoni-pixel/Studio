@@ -382,9 +382,9 @@ flowchart TD
 - [x] [[87_Definizioni_Metriche_di_Limite_all_Infinito]] — def. metriche *(L13)* ✅ 2026-12-10
 - [x] [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto]] — asintoto orizzontale *(L13)* ✅ 2026-12-10
 - [x] [[89_Asintoto_Obliquo]] — asintoto obliquo *(L13)* ✅ 2026-12-10
-- [ ] [[90_Limite_Infinito_in_un_Punto_Finito]] — limite infinito in un punto *(L14)*
-- [ ] [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]] — destro/sinistro, asintoto verticale *(L14)*
-- [ ] [[92_Limite_Finito_in_un_Punto_Finito]] — limite finito in un punto *(L14)*
+- [x] [[90_Limite_Infinito_in_un_Punto_Finito]] — limite infinito in un punto *(L14)* ✅ 2026-12-11
+- [x] [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]] — destro/sinistro, asintoto verticale *(L14)* ✅ 2026-12-11
+- [x] [[92_Limite_Finito_in_un_Punto_Finito]] — limite finito in un punto *(L14)* ✅ 2026-12-11
 - [ ] [[99_Proprieta_Valida_Definitivamente]] — "definitivamente" per funzioni *(L14)*
 
 ### 9.2 · Teoremi sui limiti
@@ -441,9 +441,9 @@ flowchart TD
 > [!question] Checkpoint
 > Data $f$ definita a tratti con un parametro, sai trovare i valori che la rendono continua e classificare le discontinuità restanti?
 
-- [ ] [[93_Continuita_in_un_Punto]] — definizione *(L14)*
-- [ ] [[94_Esempio_Continuita_di_e_alla_x]] — esempio *(L14)*
-- [ ] [[95_Funzione_di_Dirichlet]] — Dirichlet (mai continua) *(L14)*
+- [x] [[93_Continuita_in_un_Punto]] — definizione *(L14)* ✅ 2026-12-11
+- [x] [[94_Esempio_Continuita_di_e_alla_x]] — esempio *(L14)* ✅ 2026-12-11
+- [x] [[95_Funzione_di_Dirichlet]] — Dirichlet (mai continua) *(L14)* ✅ 2026-12-11
 - [ ] [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita]] — eliminabile *(L14)*
 - [ ] [[97_Discontinuita_di_Prima_Specie_a_Salto]] — salto *(L14)*
 - [ ] [[98_Discontinuita_di_Seconda_Specie]] — seconda specie *(L14)*
