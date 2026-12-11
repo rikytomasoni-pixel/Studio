@@ -19,7 +19,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 > **Se non passa:** appello completo del **02/02** su tutto il programma, vedi [[#Piano B — appello completo del 02/02]].
 
 > [!warning] Da verificare
-> - Il programma del parziale è confermato: dal blocco 9 (limiti di funzioni) in poi, come nel [[00_MOC_Analisi_1]].
+> - Il programma del parziale è confermato dal PDF ufficiale (capitoli 5–9, pagine 131–328): dal blocco 9 (limiti di funzioni) in poi, come nel [[00_MOC_Analisi_1]]. D15–D28 è l'elenco delle dimostrazioni da sapere.
 > - Se vuoi fare il parziale, all'iscrizione al primo appello scegli la **seconda prova in itinere**, non l'appello completo: la scelta è vincolante.
 > - Le note su funzione integrale, TFC (D27) e confronto asintotico/assoluta integrabilità sono arrivate con la L25 (232-237 e 226-231): sono già al loro posto il 07/01 e il 09/01.
 
@@ -32,7 +32,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 ## Fasi
 | Fase | Periodo | Ore | Obiettivo |
 |---|---|---|---|
-| Fase 1 — Blocchi 9–12: limiti di funzioni, continuità, derivate | 10/12 – 16/12 | 19,5 h | Prima lettura con esercizi dei blocchi dichiarati non fatti, con D15–D17 e D19 |
+| Fase 1 — Blocchi 9–12: limiti di funzioni, continuità, derivate | 10/12 – 16/12 | 19,5 h | Prima lettura con esercizi dei blocchi dichiarati non fatti, con D15–D19 |
 | Fase 2 — Teoremi del calcolo differenziale, de l'Hôpital, convessità, Taylor | 17/12 – 26/12 | 17 h | Fermat, Rolle, Lagrange (D20–D23), de l'Hôpital, convessità, Taylor–Peano (D24) |
 | Fase 3 — Integrali: indefiniti, Riemann, impropri | 03/01 – 09/01 | 26,5 h | Integrali indefiniti, Riemann, TFC (D25–D27), impropri e confronto (D28); le due note ancora da creare entrano qui |
 | Fase 4 — Ripasso, dimostrazioni, simulazioni | 10/01 – 13/01 | 18,5 h | D15–D28 senza appunti, blocchi 9–12, due simulazioni da 1 ora |
@@ -41,7 +41,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 
 ### Fase 1 — Blocchi 9–12: limiti di funzioni, continuità, derivate
 
-*10/12 – 16/12 · 19,5 h pianificate · Prima lettura con esercizi dei blocchi dichiarati non fatti, con D15–D17 e D19*
+*10/12 – 16/12 · 19,5 h pianificate · Prima lettura con esercizi dei blocchi dichiarati non fatti, con D15–D19*
 
 - [x] **Gio 10/12** · 2,2 h · Teoria 📅 2026-12-10 ✅ 2026-12-10
   - **Teoria** (2,2 h): [[82_Intorni_di_un_Punto_e_di_Infinito|82 Intorni di un Punto e]] · [[83_Punti_di_Accumulazione|83 Punti di Accumulazione]] · [[84_Definizione_Successionale_di_Limite|84 Definizione Successionale di Limite]] · [[85_Teorema_di_Unicita_del_Limite|85 Teorema di Unicita del Limite]] · [[86_Definizione_Topologica_di_Limite|86 Definizione Topologica di Limite]] · [[87_Definizioni_Metriche_di_Limite_all_Infinito|87 Definizioni Metriche di Limite all]] · [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto|88 Asintoto Orizzontale e Limiti per]] · [[89_Asintoto_Obliquo|89 Asintoto Obliquo]] — limiti di funzioni: definizioni e primi risultati
@@ -64,7 +64,8 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Dimostrazioni** (0,3 h): D19 scritta a mano
 - [ ] **Mer 16/12** · 3,5 h · Teoria, Esercizi, Ripasso 📅 2026-12-16
   - **Teoria** (1,8 h): [[129_Derivabilita_e_Continuita|129 Derivabilita e Continuita]] · [[130_Classificazione_dei_Punti_di_Non_Derivabilita|130 Classificazione dei Punti di Non]] · [[128_Derivate_delle_Funzioni_Elementari|128 Derivate delle Funzioni Elementari]] · [[131_Algebra_delle_Derivate|131 Algebra delle Derivate]] · [[132_Regola_della_Catena|132 Regola della Catena]] · [[133_Derivate_con_Valore_Assoluto_e_Segno|133 Derivate con Valore Assoluto e]] · [[134_Teorema_della_Derivata_della_Funzione_Inversa|134 Teorema della Derivata della Funzione]] · [[135_Derivate_di_arctan_log_arcsin|135 Derivate di arctan log arcsin]] — derivabilità e continuità (D18), algebra delle derivate, regola della catena
-  - **Esercizi** (1,4 h): derivate composte, punti angolosi, derivabilità di funzioni a tratti
+  - **Esercizi** (1,1 h): derivate composte, punti angolosi, derivabilità di funzioni a tratti
+  - **Dimostrazioni** (0,3 h): D18 scritta a mano, senza appunti
   - **Ripasso** (0,3 h): Flashcard D15–D19
 
 ### Fase 2 — Teoremi del calcolo differenziale, de l'Hôpital, convessità, Taylor
@@ -151,6 +152,7 @@ Riscrivile a mano senza appunti: il giorno dello studio, poi di nuovo il 10/01 (
 | D15 | Esistenza degli zeri | [[111_Teorema_degli_Zeri|111 Teorema degli Zeri]] | 10/12 | 10/01 |
 | D16 | Valori intermedi | [[113_Teorema_dei_Valori_Intermedi|113 Teorema dei Valori Intermedi]] | 10/12 | 10/01 |
 | D17 | Weierstrass | [[112_Teorema_di_Weierstrass|112 Teorema di Weierstrass]] | 10/12 | 10/01 |
+| D18 | Derivabilità implica continuità | [[129_Derivabilita_e_Continuita|129 Derivabilita e Continuita]] | 16/12 | 10/01 |
 | D19 | Derivabilità ⇔ differenziabilità | [[127_Differenziabilita_e_Approssimazione_Lineare|127 Differenziabilita e Approssimazione Lineare]] | 10/12 | 10/01 |
 | D20 | Fermat | [[137_Teorema_di_Fermat|137 Teorema di Fermat]] | 12/12 | 10/01 |
 | D21 | Rolle | [[141_Teorema_di_Rolle|141 Teorema di Rolle]] | 12/12 | 10/01 |
