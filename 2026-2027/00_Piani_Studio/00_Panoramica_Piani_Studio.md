@@ -11,7 +11,7 @@ ore_pianificate: 227.5
 # Piani di studio — sessione gennaio-febbraio 2027
 
 > [!info] Cosa trovi qui
-> Tre piani, uno per esame, tarati sulle tue disponibilità: [[02_Piano_Analisi_1]], [[03_Piano_GAL]], [[04_Piano_FdI]]. Le disponibilità sono in [[01_Disponibilita_e_Impegni]]; ogni giorno è una task con data, quindi la vedi nelle query Tasks qui sotto.
+> Tre piani, uno per esame, tarati sulle tue disponibilità: [[02_Piano_Analisi_1]], [[03_Piano_GAL]], [[04_Piano_FdI]]. Analisi 1 e GAL seguono l'**ordine delle lezioni** (L14, L15… con «parte 1/2», PDF e pagine); FdI segue l'ordine delle note. Le disponibilità sono in [[01_Disponibilita_e_Impegni]]; ogni giorno è una task con data, quindi la vedi nelle query Tasks qui sotto.
 
 ## Il quadro
 

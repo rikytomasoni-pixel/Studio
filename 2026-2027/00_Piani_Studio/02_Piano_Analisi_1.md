@@ -23,6 +23,9 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 > - Se vuoi fare il parziale, all'iscrizione al primo appello scegli la **seconda prova in itinere**, non l'appello completo: la scelta è vincolante.
 > - Le note su funzione integrale, TFC (D27) e confronto asintotico/assoluta integrabilità sono arrivate con la L25 (232-237 e 226-231): sono già al loro posto il 07/01 e il 09/01.
 
+> [!info] Ordine delle lezioni (aggiornato 11/12)
+> I giorni seguono l'ordine cronologico delle lezioni. Ogni voce di teoria indica **lezione, parte, PDF e pagine/slide** da consultare con le note da studiare. «Parte 2/3» significa seconda delle tre sessioni su quella lezione. Dove la lezione ha esercizi o dimostrazioni, trovi le voci dedicate.
+
 ## Metodo
 - **Ogni giorno:** teoria nuova, poi subito esercizi sullo stesso argomento. Le dimostrazioni D15–D28 si riscrivono a mano il giorno stesso e si ripassano a voce 2–3 giorni dopo.
 - **Dal 10/01 niente teoria nuova:** ripasso, dimostrazioni senza appunti e due simulazioni da 1 ora (11 e 12/01).
@@ -32,97 +35,102 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 ## Fasi
 | Fase | Periodo | Ore | Obiettivo |
 |---|---|---|---|
-| Fase 1 — Blocchi 9–12: limiti di funzioni, continuità, derivate | 10/12 – 16/12 | 19,5 h | Prima lettura con esercizi dei blocchi dichiarati non fatti, con D15–D19 |
-| Fase 2 — Teoremi del calcolo differenziale, de l'Hôpital, convessità, Taylor | 17/12 – 26/12 | 17 h | Fermat, Rolle, Lagrange (D20–D23), de l'Hôpital, convessità, Taylor–Peano (D24) |
-| Fase 3 — Integrali: indefiniti, Riemann, impropri | 03/01 – 09/01 | 26,5 h | Integrali indefiniti, Riemann, TFC (D25–D27), impropri e confronto (D28); le due note ancora da creare entrano qui |
+| Fase 1 — Lezioni L14–L17: limiti di funzioni, continuità, derivate | 10/12 – 17/12 | 22 h | Limiti, teoremi sui limiti, continuità, Weierstrass, derivate (D15–D19) |
+| Fase 2 — Lezioni L18–L21: teoremi del calcolo differenziale, de l'Hôpital, convessità, Taylor | 18/12 – 03/01 | 18 h | Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24) |
+| Fase 3 — Lezioni L22–L25: integrali | 04/01 – 09/01 | 23 h | Integrali indefiniti, Riemann, TFC, impropri, funzione integrale (D25–D28) |
 | Fase 4 — Ripasso, dimostrazioni, simulazioni | 10/01 – 13/01 | 18,5 h | D15–D28 senza appunti, blocchi 9–12, due simulazioni da 1 ora |
 
 ## Programma giorno per giorno
 
-### Fase 1 — Blocchi 9–12: limiti di funzioni, continuità, derivate
+### Fase 1 — Lezioni L14–L17: limiti di funzioni, continuità, derivate
 
-*10/12 – 16/12 · 19,5 h pianificate · Prima lettura con esercizi dei blocchi dichiarati non fatti, con D15–D19*
+*10/12 – 17/12 · 22 h pianificate · Limiti, teoremi sui limiti, continuità, Weierstrass, derivate (D15–D19)*
 
-- [x] **Gio 10/12** · 2,2 h · Teoria 📅 2026-12-10 ✅ 2026-12-10
-  - **Teoria** (2,2 h): [[82_Intorni_di_un_Punto_e_di_Infinito|82 Intorni di un Punto e]] · [[83_Punti_di_Accumulazione|83 Punti di Accumulazione]] · [[84_Definizione_Successionale_di_Limite|84 Definizione Successionale di Limite]] · [[85_Teorema_di_Unicita_del_Limite|85 Teorema di Unicita del Limite]] · [[86_Definizione_Topologica_di_Limite|86 Definizione Topologica di Limite]] · [[87_Definizioni_Metriche_di_Limite_all_Infinito|87 Definizioni Metriche di Limite all]] · [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto|88 Asintoto Orizzontale e Limiti per]] · [[89_Asintoto_Obliquo|89 Asintoto Obliquo]] — limiti di funzioni: definizioni e primi risultati
-- [ ] **Ven 11/12** · 1 h · Teoria 📅 2026-12-11
-  - **Teoria** (1 h): [[90_Limite_Infinito_in_un_Punto_Finito|90 Limite Infinito in un Punto]] · [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale|91 Limiti Destro e Sinistro e]] · [[92_Limite_Finito_in_un_Punto_Finito|92 Limite Finito in un Punto]] · [[99_Proprieta_Valida_Definitivamente|99 Proprieta Valida Definitivamente]] — limiti di funzioni: primi risultati
-- [ ] **Sab 12/12** · 3,5 h · Teoria, Esercizi 📅 2026-12-12
-  - **Teoria** (3,2 h): [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni|100 Teorema del Confronto per Limiti]] · [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni|101 Teorema di Permanenza del Segno]] · [[102_Algebra_dei_Limiti_di_Funzioni|102 Algebra dei Limiti di Funzioni]] · [[104_Cambio_di_Variabile_nei_Limiti|104 Cambio di Variabile nei Limiti]] — teoremi sui limiti; [[106_Asintotico_e_o_piccolo_per_Funzioni|106 Asintotico e o piccolo per]] · [[107_Proprieta_degli_Asintotici_per_Funzioni|107 Proprieta degli Asintotici per Funzioni]] · [[108_Limiti_Notevoli_di_Funzioni|108 Limiti Notevoli di Funzioni]] · [[109_Gerarchia_degli_Infiniti_per_Funzioni|109 Gerarchia degli Infiniti per Funzioni]] · [[110_Grafici_Locali_e_Grafici_Probabili|110 Grafici Locali e Grafici Probabili]] · [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione dei limiti notevoli di logaritmo, esponenziale e potenza|108 · dimostrazione dei limiti notevoli di logaritmo, esponenziale e potenza]] · [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione del limite notevole di sin x su x|108 · dimostrazione del limite notevole di sin x su x]] · [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione del limite notevole di 1 - cos x su x quadro|108 · dimostrazione del limite notevole di 1 - cos x su x quadro]] — asintotici, limiti notevoli, grafici
-  - **Esercizi** (0,3 h): limiti notevoli e confronti asintotici
-- [ ] **Dom 13/12** · 3,3 h · Teoria, Esercizi 📅 2026-12-13
-  - **Teoria** (2,2 h): [[93_Continuita_in_un_Punto|93 Continuita in un Punto]] · [[94_Esempio_Continuita_di_e_alla_x|94 Esempio Continuita di e alla]] · [[95_Funzione_di_Dirichlet|95 Funzione di Dirichlet]] · [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita|96 Discontinuita Eliminabile e Prolungamento per]] · [[97_Discontinuita_di_Prima_Specie_a_Salto|97 Discontinuita di Prima Specie a]] · [[98_Discontinuita_di_Seconda_Specie|98 Discontinuita di Seconda Specie]] · [[103_Algebra_delle_Funzioni_Continue|103 Algebra delle Funzioni Continue]] · [[105_Continuita_della_Funzione_Composta|105 Continuita della Funzione Composta]] · [[117_Continuita_delle_Funzioni_Elementari|117 Continuita delle Funzioni Elementari]] · [[116_Continuita_e_Invertibilita|116 Continuita e Invertibilita]] — continuità
-  - **Esercizi** (0,8 h): continuità, tipi di discontinuità, parametri
-  - **Esercizi** (0,3 h, recuperati dal 10/12): limiti con la definizione e limiti elementari
-- [ ] **Lun 14/12** · 2,5 h · Teoria, Dimostrazioni, Esercizi 📅 2026-12-14
-  - **Teoria** (1,9 h): [[111_Teorema_degli_Zeri|111 Teorema degli Zeri]] · [[113_Teorema_dei_Valori_Intermedi|113 Teorema dei Valori Intermedi]] · [[112_Teorema_di_Weierstrass|112 Teorema di Weierstrass]] · [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso|114 Immagine di una Funzione Continua]] · [[115_Teorema_sui_Limiti_di_Funzioni_Monotone|115 Teorema sui Limiti di Funzioni]] — zeri, valori intermedi, Weierstrass (D15–D17), funzioni monotone
-  - **Dimostrazioni** (0,3 h): Riscrivi a mano, senza appunti, D15, D16, D17
-  - **Esercizi** (0,3 h): esistenza di zeri e immagine di una funzione continua
-- [ ] **Mar 15/12** · 3,5 h · Teoria, Esercizi, Dimostrazioni 📅 2026-12-15
-  - **Teoria** (2,2 h): [[121_Problemi_Motivanti_delle_Derivate|121 Problemi Motivanti delle Derivate]] · [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto|122 Rapporto Incrementale e Derivata in]] · [[123_Esempi_di_Derivata_e_Retta_Tangente|123 Esempi di Derivata e Retta]] · [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore|124 Funzione Derivata e Derivate di]] · [[125_Derivata_Infinita_e_Tangente_Verticale|125 Derivata Infinita e Tangente Verticale]] · [[126_Interpretazione_della_Derivata_nelle_Applicazioni|126 Interpretazione della Derivata nelle Applicazioni]] · [[127_Differenziabilita_e_Approssimazione_Lineare|127 Differenziabilita e Approssimazione Lineare]] — derivate: definizione, calcolo, differenziabilità (D19)
-  - **Esercizi** (1 h): calcolo di derivate, rette tangenti
-  - **Dimostrazioni** (0,3 h): D19 scritta a mano
-- [ ] **Mer 16/12** · 3,5 h · Teoria, Esercizi, Ripasso 📅 2026-12-16
-  - **Teoria** (1,8 h): [[129_Derivabilita_e_Continuita|129 Derivabilita e Continuita]] · [[130_Classificazione_dei_Punti_di_Non_Derivabilita|130 Classificazione dei Punti di Non]] · [[128_Derivate_delle_Funzioni_Elementari|128 Derivate delle Funzioni Elementari]] · [[131_Algebra_delle_Derivate|131 Algebra delle Derivate]] · [[132_Regola_della_Catena|132 Regola della Catena]] · [[133_Derivate_con_Valore_Assoluto_e_Segno|133 Derivate con Valore Assoluto e]] · [[134_Teorema_della_Derivata_della_Funzione_Inversa|134 Teorema della Derivata della Funzione]] · [[135_Derivate_di_arctan_log_arcsin|135 Derivate di arctan log arcsin]] — derivabilità e continuità (D18), algebra delle derivate, regola della catena
-  - **Esercizi** (1,1 h): derivate composte, punti angolosi, derivabilità di funzioni a tratti
-  - **Dimostrazioni** (0,3 h): D18 scritta a mano, senza appunti
-  - **Ripasso** (0,3 h): Flashcard D15–D19
+- [x] **Gio 10/12** · 2,2 h · L13 📅 2026-12-10 ✅ 2026-12-10
+  - **Teoria** (2,2 h): **L13** — `AM1 L13 26-27.pdf` · pag. 2–16 — [[82_Intorni_di_un_Punto_e_di_Infinito|82 Intorni di un Punto e]] · [[83_Punti_di_Accumulazione|83 Punti di Accumulazione]] · [[84_Definizione_Successionale_di_Limite|84 Definizione Successionale di Limite]] · [[85_Teorema_di_Unicita_del_Limite|85 Teorema di Unicita del Limite]] · [[86_Definizione_Topologica_di_Limite|86 Definizione Topologica di Limite]] · [[87_Definizioni_Metriche_di_Limite_all_Infinito|87 Definizioni Metriche di Limite all]] · [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto|88 Asintoto Orizzontale e Limiti per]] · [[89_Asintoto_Obliquo|89 Asintoto Obliquo]]
+- [ ] **Ven 11/12** · 1 h · L14 · parte 1/2 📅 2026-12-11
+  - **Teoria** (1 h): **L14 · parte 1/2** — `AM1 L14 26-27.pdf` · pag. 2–8 — [[90_Limite_Infinito_in_un_Punto_Finito|90 Limite Infinito in un Punto]] · [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale|91 Limiti Destro e Sinistro e]] · [[92_Limite_Finito_in_un_Punto_Finito|92 Limite Finito in un Punto]]
+- [ ] **Sab 12/12** · 3,5 h · L14 · parte 2/2, L15 · parte 1/3, Esercizi 📅 2026-12-12
+  - **Teoria** (3 h): **L14 · parte 2/2** — `AM1 L14 26-27.pdf` · pag. 8–24 — [[93_Continuita_in_un_Punto|93 Continuita in un Punto]] · [[94_Esempio_Continuita_di_e_alla_x|94 Esempio Continuita di e alla]] · [[95_Funzione_di_Dirichlet|95 Funzione di Dirichlet]] · [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita|96 Discontinuita Eliminabile e Prolungamento per]] · [[97_Discontinuita_di_Prima_Specie_a_Salto|97 Discontinuita di Prima Specie a]] · [[98_Discontinuita_di_Seconda_Specie|98 Discontinuita di Seconda Specie]] · [[99_Proprieta_Valida_Definitivamente|99 Proprieta Valida Definitivamente]] · [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni|100 Teorema del Confronto per Limiti]] · [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni|101 Teorema di Permanenza del Segno]] · [[102_Algebra_dei_Limiti_di_Funzioni|102 Algebra dei Limiti di Funzioni]]
+  - **Teoria** (0,2 h): **L15 · parte 1/3** — `AM1 L15 26-27.pdf` · pag. 2–3 — [[103_Algebra_delle_Funzioni_Continue|103 Algebra delle Funzioni Continue]]
+  - **Esercizi** (0,3 h): esercizi sugli argomenti di oggi: limiti di funzioni con la definizione, limiti destro e sinistro, confronto e permanenza del segno; continuità della funzione composta, cambio di variabile, limiti notevoli, confronti asintotici
+- [ ] **Dom 13/12** · 3,3 h · L15 · parte 2/3, Esercizi 📅 2026-12-13
+  - **Teoria** (2,2 h): **L15 · parte 2/3** — `AM1 L15 26-27.pdf` · pag. 3–17 — [[104_Cambio_di_Variabile_nei_Limiti|104 Cambio di Variabile nei Limiti]] · [[105_Continuita_della_Funzione_Composta|105 Continuita della Funzione Composta]] · [[106_Asintotico_e_o_piccolo_per_Funzioni|106 Asintotico e o piccolo per]] · [[107_Proprieta_degli_Asintotici_per_Funzioni|107 Proprieta degli Asintotici per Funzioni]] · [[108_Limiti_Notevoli_di_Funzioni|108 Limiti Notevoli di Funzioni]] · [[109_Gerarchia_degli_Infiniti_per_Funzioni|109 Gerarchia degli Infiniti per Funzioni]]
+  - **Esercizi** (1,1 h): esercizi sugli argomenti di oggi: continuità della funzione composta, cambio di variabile, limiti notevoli, confronti asintotici
+- [ ] **Lun 14/12** · 2,5 h · L15 · parte 3/3, L16 · parte 1/2, Dimostrazioni 📅 2026-12-14
+  - **Teoria** (0,8 h): **L15 · parte 3/3** — `AM1 L15 26-27.pdf` · pag. 18–26 — [[110_Grafici_Locali_e_Grafici_Probabili|110 Grafici Locali e Grafici Probabili]] · [[111_Teorema_degli_Zeri|111 Teorema degli Zeri]]
+  - **Teoria** (1,1 h): **L16 · parte 1/2** — `AM1 L16 26-27.pdf` · pag. 2–10 — [[112_Teorema_di_Weierstrass|112 Teorema di Weierstrass]] · [[113_Teorema_dei_Valori_Intermedi|113 Teorema dei Valori Intermedi]] · [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso|114 Immagine di una Funzione Continua]]
+  - **Dimostrazioni** (0,6 h): scrivi a mano senza appunti: D15, D16, D17
+- [ ] **Mar 15/12** · 3,5 h · L16 · parte 2/2, L17 · parte 1/3, Esercizi 📅 2026-12-15
+  - **Teoria** (1,1 h): **L16 · parte 2/2** — `AM1 L16 26-27.pdf` · pag. 10–18 — [[115_Teorema_sui_Limiti_di_Funzioni_Monotone|115 Teorema sui Limiti di Funzioni]] · [[116_Continuita_e_Invertibilita|116 Continuita e Invertibilita]] · [[117_Continuita_delle_Funzioni_Elementari|117 Continuita delle Funzioni Elementari]]
+  - **Teoria** (1,1 h): **L17 · parte 1/3** — `AM1 L17 26-27.pdf` · pag. 4–11 — [[121_Problemi_Motivanti_delle_Derivate|121 Problemi Motivanti delle Derivate]] · [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto|122 Rapporto Incrementale e Derivata in]] · [[123_Esempi_di_Derivata_e_Retta_Tangente|123 Esempi di Derivata e Retta]]
+  - **Esercizi** (1,3 h): esercizi sugli argomenti di oggi: teorema degli zeri e dei valori intermedi, immagine di una funzione continua, continuità delle funzioni elementari; calcolo di derivate, rette tangenti, punti di non derivabilità, regola della catena
+- [ ] **Mer 16/12** · 3,5 h · L17 · parte 2/3, Dimostrazioni, Esercizi 📅 2026-12-16
+  - **Teoria** (1,8 h): **L17 · parte 2/3** — `AM1 L17 26-27.pdf` · pag. 12–25 — [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore|124 Funzione Derivata e Derivate di]] · [[125_Derivata_Infinita_e_Tangente_Verticale|125 Derivata Infinita e Tangente Verticale]] · [[126_Interpretazione_della_Derivata_nelle_Applicazioni|126 Interpretazione della Derivata nelle Applicazioni]] · [[127_Differenziabilita_e_Approssimazione_Lineare|127 Differenziabilita e Approssimazione Lineare]] · [[128_Derivate_delle_Funzioni_Elementari|128 Derivate delle Funzioni Elementari]] · [[129_Derivabilita_e_Continuita|129 Derivabilita e Continuita]]
+  - **Dimostrazioni** (0,6 h): scrivi a mano senza appunti: D18, D19
+  - **Esercizi** (1,1 h): esercizi sugli argomenti di oggi: calcolo di derivate, rette tangenti, punti di non derivabilità, regola della catena
+- [ ] **Gio 17/12** · 2,5 h · L17 · parte 3/3, L18 · parte 1/3, Esercizi 📅 2026-12-17
+  - **Teoria** (1,1 h): **L17 · parte 3/3** — `AM1 L17 26-27.pdf` · pag. 25–33 — [[130_Classificazione_dei_Punti_di_Non_Derivabilita|130 Classificazione dei Punti di Non]] · [[131_Algebra_delle_Derivate|131 Algebra delle Derivate]] · [[132_Regola_della_Catena|132 Regola della Catena]]
+  - **Teoria** (1,1 h): **L18 · parte 1/3** — `AM1 L18 26-27.pdf` · pag. 2–8 — [[133_Derivate_con_Valore_Assoluto_e_Segno|133 Derivate con Valore Assoluto e]] · [[134_Teorema_della_Derivata_della_Funzione_Inversa|134 Teorema della Derivata della Funzione]] · [[135_Derivate_di_arctan_log_arcsin|135 Derivate di arctan log arcsin]] · [[136_Massimi_e_Minimi_Locali_e_Globali|136 Massimi e Minimi Locali e]]
+  - **Esercizi** (0,3 h): esercizi sugli argomenti di oggi: calcolo di derivate, rette tangenti, punti di non derivabilità, regola della catena; massimi e minimi su [a,b], Fermat, Rolle, Lagrange, test di monotonia
 
-### Fase 2 — Teoremi del calcolo differenziale, de l'Hôpital, convessità, Taylor
+### Fase 2 — Lezioni L18–L21: teoremi del calcolo differenziale, de l'Hôpital, convessità, Taylor
 
-*17/12 – 26/12 · 17 h pianificate · Fermat, Rolle, Lagrange (D20–D23), de l'Hôpital, convessità, Taylor–Peano (D24)*
+*18/12 – 03/01 · 18 h pianificate · Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24)*
 
-- [ ] **Gio 17/12** · 2,5 h · Teoria, Dimostrazioni 📅 2026-12-17
-  - **Teoria** (2,2 h): [[136_Massimi_e_Minimi_Locali_e_Globali|136 Massimi e Minimi Locali e]] · [[137_Teorema_di_Fermat|137 Teorema di Fermat]] · [[138_Punti_Stazionari_e_Punti_Critici|138 Punti Stazionari e Punti Critici]] · [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso|139 Ricerca di Massimi e Minimi]] · [[141_Teorema_di_Rolle|141 Teorema di Rolle]] · [[142_Teorema_di_Lagrange|142 Teorema di Lagrange]] — estremi locali e globali, Fermat (D20), punti stazionari, max/min assoluti, Rolle (D21), Lagrange (D22)
-  - **Dimostrazioni** (0,3 h): D20, D21, D22 a voce
-- [ ] **Ven 18/12** · 2 h · Teoria, Dimostrazioni 📅 2026-12-18
-  - **Teoria** (1,7 h): [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|143 Caratterizzazione delle Funzioni Costanti su]] · [[140_Test_di_Monotonia|140 Test di Monotonia]] · [[140_Test_di_Monotonia#Dimostrazione|140 · dimostrazione]] · [[145_Test_di_Monotonia_Controesempi_e_Osservazioni|145 Test di Monotonia Controesempi e]] · [[146_Test_di_Monotonia_e_Estremi_Locali|146 Test di Monotonia e Estremi]] · [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili|147 Monotonia di Successioni tramite Funzioni]] — funzioni costanti e test di monotonia (D23), estremi locali, successioni tramite funzioni
-  - **Dimostrazioni** (0,3 h): D23 scritta a mano
-- [ ] **Sab 19/12** · 3 h · Teoria, Esercizi 📅 2026-12-19
-  - **Teoria** (2,6 h): [[148_Teorema_di_Prolungamento_della_Derivata_Prima|148 Teorema di Prolungamento della Derivata]] · [[148_Teorema_di_Prolungamento_della_Derivata_Prima#Dimostrazione|148 · dimostrazione]] · [[150_Osservazioni_sul_Prolungamento_della_Derivata|150 Osservazioni sul Prolungamento della Derivata]] · [[151_Discontinuita_della_Funzione_Derivata|151 Discontinuita della Funzione Derivata]] — prolungamento della derivata; [[152_Teorema_di_de_l_Hopital|152 Teorema di de l Hopital]] · [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente|153 Controesempio de l Hopital Limite]] · [[154_Esempi_di_Applicazione_de_l_Hopital|154 Esempi di Applicazione de l]] · [[109_Gerarchia_degli_Infiniti_per_Funzioni#Dimostrazione (con de l Hopital)|109 · dimostrazione (con de l Hopital)]] — de l'Hôpital
-  - **Esercizi** (0,4 h): limiti con de l'Hôpital (forme $\frac00$, $\frac\infty\infty$, $0\cdot\infty$, $\infty-\infty$, $1^\infty$)
-- [ ] **Lun 21/12** · 2 h · Teoria, Esercizi 📅 2026-12-21
-  - **Teoria** (1,6 h): [[156_Funzioni_Convesse_e_Concave|156 Funzioni Convesse e Concave]] · [[158_Segmento_e_Retta_per_due_Punti|158 Segmento e Retta per due]] · [[159_Interpretazione_Geometrica_della_Convessita|159 Interpretazione Geometrica della Convessita]] · [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse|160 Teorema di Regolarita delle Funzioni]] · [[161_Convessita_e_Rette_Tangenti|161 Convessita e Rette Tangenti]] · [[162_Test_di_Convessita|162 Test di Convessita]] — convessità: definizione, corde, regolarità, tangenti, test
-  - **Esercizi** (0,4 h): convessità con $f''$
-- [ ] **Mar 22/12** · 3 h · Teoria, Esercizi 📅 2026-12-22
-  - **Teoria** (2,5 h): [[163_Punti_di_Flesso|163 Punti di Flesso]] · [[164_Punti_di_Cambio_di_Concavita|164 Punti di Cambio di Concavita]] · [[165_Flessi_e_Derivata_Seconda|165 Flessi e Derivata Seconda]] — flessi; [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno|166 Approssimazioni Polinomiali e Sviluppo del]] · [[167_Polinomio_di_Taylor|167 Polinomio di Taylor]] · [[168_Teorema_di_Taylor_con_Resto_di_Peano|168 Teorema di Taylor con Resto]] · [[169_Derivata_del_Polinomio_di_Taylor|169 Derivata del Polinomio di Taylor]] — approssimazioni polinomiali, Taylor, resto di Peano
-  - **Esercizi** (0,5 h): flessi e sviluppi di Maclaurin al 3° ordine
-- [ ] **Gio 24/12** · 1,5 h · Teoria 📅 2026-12-24
-  - **Teoria** (1,5 h): [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione|168 · dimostrazione]] · [[171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore|171 Corollario Taylor Punti Stazionari di]] · [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos|172 Sviluppi di Maclaurin di e]] · [[173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive|173 Taylor Peano Unicita e Controesempio]] — dimostrazione Taylor–Peano (D24), corollario, Maclaurin, unicità
-- [ ] **Sab 26/12** · 3 h · Teoria, Esercizi 📅 2026-12-26
-  - **Teoria** (2 h): [[174_Teorema_di_Taylor_con_Resto_di_Lagrange|174 Teorema di Taylor con Resto]] · [[175_Esempio_Stima_del_Resto_di_e_alla_x|175 Esempio Stima del Resto di]] · [[178_Algebra_degli_o_piccoli|178 Algebra degli o piccoli]] · [[176_Esempio_Limite_con_Sviluppi_di_Taylor|176 Esempio Limite con Sviluppi di]] · [[177_Esempio_Sviluppo_di_e_alla_x_quadro|177 Esempio Sviluppo di e alla]] · [[179_Serie_di_Taylor|179 Serie di Taylor]] · [[180_Esponenziale_Complesso_e_Formula_di_Eulero|180 Esponenziale Complesso e Formula di]] — resto di Lagrange, stima, o-piccoli, limiti con Taylor, serie di Taylor, Eulero
-  - **Teoria** (0,5 h): [[157_Studio_del_Grafico_di_una_Funzione|157 Studio del Grafico di una]] — schema in 10 punti dello studio di funzione
-  - **Esercizi** (0,5 h): limiti con Taylor e uno studio di funzione
+- [ ] **Ven 18/12** · 2 h · L18 · parte 2/3, Dimostrazioni 📅 2026-12-18
+  - **Teoria** (1,7 h): **L18 · parte 2/3** — `AM1 L18 26-27.pdf` · pag. 8–16 — [[137_Teorema_di_Fermat|137 Teorema di Fermat]] · [[138_Punti_Stazionari_e_Punti_Critici|138 Punti Stazionari e Punti Critici]] · [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso|139 Ricerca di Massimi e Minimi]] · [[140_Test_di_Monotonia|140 Test di Monotonia]] · [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|143 Caratterizzazione delle Funzioni Costanti su]]
+  - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D20, D23
+- [ ] **Sab 19/12** · 3 h · L18 · parte 3/3, L19 · parte 1/3, Dimostrazioni 📅 2026-12-19
+  - **Teoria** (0,6 h): **L18 · parte 3/3** — `AM1 L18 26-27.pdf` · pag. 17–20 — [[141_Teorema_di_Rolle|141 Teorema di Rolle]] · [[142_Teorema_di_Lagrange|142 Teorema di Lagrange]]
+  - **Teoria** (2 h): **L19 · parte 1/3** — `AM1 L19 26-27.pdf` · pag. 2–16 — [[145_Test_di_Monotonia_Controesempi_e_Osservazioni|145 Test di Monotonia Controesempi e]] · [[146_Test_di_Monotonia_e_Estremi_Locali|146 Test di Monotonia e Estremi]] · [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili|147 Monotonia di Successioni tramite Funzioni]] · [[157_Studio_del_Grafico_di_una_Funzione|157 Studio del Grafico di una]] · [[152_Teorema_di_de_l_Hopital|152 Teorema di de l Hopital]] · [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente|153 Controesempio de l Hopital Limite]]
+  - **Dimostrazioni** (0,4 h): scrivi a mano senza appunti: D21, D22
+- [ ] **Lun 21/12** · 2 h · L19 · parte 2/3, Esercizi 📅 2026-12-21
+  - **Teoria** (1,6 h): **L19 · parte 2/3** — `AM1 L19 26-27.pdf` · pag. 17–25 — [[154_Esempi_di_Applicazione_de_l_Hopital|154 Esempi di Applicazione de l]] · [[148_Teorema_di_Prolungamento_della_Derivata_Prima|148 Teorema di Prolungamento della Derivata]] · [[150_Osservazioni_sul_Prolungamento_della_Derivata|150 Osservazioni sul Prolungamento della Derivata]] · [[151_Discontinuita_della_Funzione_Derivata|151 Discontinuita della Funzione Derivata]]
+  - **Esercizi** (0,4 h): esercizi sugli argomenti di oggi: monotonia ed estremi, de l'Hôpital, prolungamento della derivata
+- [ ] **Mar 22/12** · 3 h · L19 · parte 3/3, L20 · parte 1/2, Esercizi 📅 2026-12-22
+  - **Teoria** (0,3 h): **L19 · parte 3/3** — `AM1 L19 26-27.pdf` · pag. 26 — [[156_Funzioni_Convesse_e_Concave|156 Funzioni Convesse e Concave]]
+  - **Teoria** (2,2 h): **L20 · parte 1/2** — `AM1 L20 26-27.pdf` · pag. 2–15 — [[158_Segmento_e_Retta_per_due_Punti|158 Segmento e Retta per due]] · [[159_Interpretazione_Geometrica_della_Convessita|159 Interpretazione Geometrica della Convessita]] · [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse|160 Teorema di Regolarita delle Funzioni]] · [[161_Convessita_e_Rette_Tangenti|161 Convessita e Rette Tangenti]] · [[162_Test_di_Convessita|162 Test di Convessita]] · [[163_Punti_di_Flesso|163 Punti di Flesso]] · [[164_Punti_di_Cambio_di_Concavita|164 Punti di Cambio di Concavita]] · [[165_Flessi_e_Derivata_Seconda|165 Flessi e Derivata Seconda]]
+  - **Esercizi** (0,5 h): esercizi sugli argomenti di oggi: monotonia ed estremi, de l'Hôpital, prolungamento della derivata; convessità, flessi, approssimazioni polinomiali
+- [ ] **Gio 24/12** · 1,5 h · L20 · parte 2/2, L21 · parte 1/3 📅 2026-12-24
+  - **Teoria** (1,3 h): **L20 · parte 2/2** — `AM1 L20 26-27.pdf` · pag. 16–21 — [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno|166 Approssimazioni Polinomiali e Sviluppo del]] · [[167_Polinomio_di_Taylor|167 Polinomio di Taylor]] · [[168_Teorema_di_Taylor_con_Resto_di_Peano|168 Teorema di Taylor con Resto]]
+  - **Teoria** (0,2 h): **L21 · parte 1/3** — `AM1 L21 26-27.pdf` · pag. 2–3 — [[169_Derivata_del_Polinomio_di_Taylor|169 Derivata del Polinomio di Taylor]]
+- [ ] **Sab 26/12** · 3 h · L21 · parte 2/3, Esercizi 📅 2026-12-26
+  - **Teoria** (2,5 h): **L21 · parte 2/3** — `AM1 L21 26-27.pdf` · pag. 3–19 — [[173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive|173 Taylor Peano Unicita e Controesempio]] · [[171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore|171 Corollario Taylor Punti Stazionari di]] · [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos|172 Sviluppi di Maclaurin di e]] · [[174_Teorema_di_Taylor_con_Resto_di_Lagrange|174 Teorema di Taylor con Resto]] · [[175_Esempio_Stima_del_Resto_di_e_alla_x|175 Esempio Stima del Resto di]] · [[176_Esempio_Limite_con_Sviluppi_di_Taylor|176 Esempio Limite con Sviluppi di]] · [[177_Esempio_Sviluppo_di_e_alla_x_quadro|177 Esempio Sviluppo di e alla]] · [[178_Algebra_degli_o_piccoli|178 Algebra degli o piccoli]] · [[179_Serie_di_Taylor|179 Serie di Taylor]]
+  - **Esercizi** (0,5 h): esercizi sugli argomenti di oggi: sviluppi di Taylor–Maclaurin, limiti con Taylor, resto di Lagrange
+- [ ] **Dom 03/01** · 3,5 h · L21 · parte 3/3, L22 · parte 1/2, Dimostrazioni, Esercizi 📅 2027-01-03
+  - **Teoria** (0,8 h): **L21 · parte 3/3** — `AM1 L21 26-27.pdf` · pag. 19–23 — [[180_Esponenziale_Complesso_e_Formula_di_Eulero|180 Esponenziale Complesso e Formula di]] · [[181_Primitiva_di_una_Funzione|181 Primitiva di una Funzione]] · [[182_Funzione_a_Salto_senza_Primitive|182 Funzione a Salto senza Primitive]] · [[183_Funzione_Discontinua_con_Primitiva|183 Funzione Discontinua con Primitiva]]
+  - **Teoria** (2,2 h): **L22 · parte 1/2** — `AM1 L22 26-27.pdf` · pag. 2–16 — [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo|184 Caratterizzazione delle Primitive su un]] · [[186_Primitive_delle_Funzioni_Elementari|186 Primitive delle Funzioni Elementari]] · [[187_Integrale_Indefinito|187 Integrale Indefinito]] · [[188_Linearita_dell_Integrale_Indefinito|188 Linearita dell Integrale Indefinito]] · [[189_Integrazione_per_Parti|189 Integrazione per Parti]] · [[190_Integrazione_per_Sostituzione|190 Integrazione per Sostituzione]] · [[191_Esempi_Integrali_con_Linearita_e_per_Parti|191 Esempi Integrali con Linearita e]] · [[192_Esempi_di_Integrazione_per_Sostituzione|192 Esempi di Integrazione per Sostituzione]] · [[193_Integrali_di_Funzioni_Razionali_Fratti_Semplici|193 Integrali di Funzioni Razionali Fratti]]
+  - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D25
+  - **Esercizi** (0,2 h): esercizi sugli argomenti di oggi: sviluppi di Taylor–Maclaurin, limiti con Taylor, resto di Lagrange; integrali indefiniti: per parti, sostituzione, fratti semplici
 
-### Fase 3 — Integrali: indefiniti, Riemann, impropri
+### Fase 3 — Lezioni L22–L25: integrali
 
-*03/01 – 09/01 · 26,5 h pianificate · Integrali indefiniti, Riemann, TFC (D25–D27), impropri e confronto (D28); le due note ancora da creare entrano qui*
+*04/01 – 09/01 · 23 h pianificate · Integrali indefiniti, Riemann, TFC, impropri, funzione integrale (D25–D28)*
 
-- [ ] **Dom 03/01** · 3,5 h · Teoria, Esercizi 📅 2027-01-03
-  - **Teoria** (3 h): [[181_Primitiva_di_una_Funzione|181 Primitiva di una Funzione]] · [[182_Funzione_a_Salto_senza_Primitive|182 Funzione a Salto senza Primitive]] · [[183_Funzione_Discontinua_con_Primitiva|183 Funzione Discontinua con Primitiva]] · [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo|184 Caratterizzazione delle Primitive su un]] · [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo#Dimostrazione|184 · dimostrazione]] · [[186_Primitive_delle_Funzioni_Elementari|186 Primitive delle Funzioni Elementari]] · [[187_Integrale_Indefinito|187 Integrale Indefinito]] · [[188_Linearita_dell_Integrale_Indefinito|188 Linearita dell Integrale Indefinito]] · [[189_Integrazione_per_Parti|189 Integrazione per Parti]] · [[190_Integrazione_per_Sostituzione|190 Integrazione per Sostituzione]] — primitive, struttura dell'integrale indefinito (D25), tabella, per parti, per sostituzione
-  - **Esercizi** (0,5 h): integrali immediati e per parti
-- [ ] **Lun 04/01** · 3,5 h · Teoria, Esercizi 📅 2027-01-04
-  - **Teoria** (1,4 h): [[191_Esempi_Integrali_con_Linearita_e_per_Parti|191 Esempi Integrali con Linearita e]] · [[192_Esempi_di_Integrazione_per_Sostituzione|192 Esempi di Integrazione per Sostituzione]] · [[193_Integrali_di_Funzioni_Razionali_Fratti_Semplici|193 Integrali di Funzioni Razionali Fratti]] · [[194_Fratti_Semplici_Radice_Doppia|194 Fratti Semplici Radice Doppia]] · [[195_Fratti_Semplici_Denominatore_Irriducibile|195 Fratti Semplici Denominatore Irriducibile]] — esempi, fratti semplici ($\Delta>0$, $\Delta=0$, $\Delta<0$)
-  - **Esercizi** (2,1 h): integrali indefiniti: per parti, sostituzione, funzioni razionali (8–10 esercizi)
-- [ ] **Mar 05/01** · 3,5 h · Teoria, Esercizi 📅 2027-01-05
-  - **Teoria** (2,8 h): [[196_Problema_dell_Area_Sottesa_al_Grafico|196 Problema dell Area Sottesa al]] · [[197_Somma_di_Cauchy_Riemann|197 Somma di Cauchy Riemann]] · [[198_Definizione_di_Integrale_di_Riemann|198 Definizione di Integrale di Riemann]] · [[199_Area_Sottesa_e_Area_con_Segno|199 Area Sottesa e Area con]] · [[200_Integrale_della_Funzione_Costante|200 Integrale della Funzione Costante]] · [[201_Funzioni_non_Integrabili_secondo_Riemann|201 Funzioni non Integrabili secondo Riemann]] · [[202_Classi_di_Funzioni_Integrabili|202 Classi di Funzioni Integrabili]] · [[203_Linearita_e_Additivita_dell_Integrale_di_Riemann|203 Linearita e Additivita dell Integrale]] · [[204_Composizione_e_Prodotto_di_Funzioni_Integrabili|204 Composizione e Prodotto di Funzioni]] · [[205_Positivita_e_Monotonia_dell_Integrale|205 Positivita e Monotonia dell Integrale]] — area sottesa, somme di Cauchy–Riemann, integrale, integrabilità, linearità, monotonia
-  - **Esercizi** (0,7 h): domande di teoria su integrabilità, con esempi e controesempi
-- [ ] **Mer 06/01** · 3,5 h · Teoria, Esercizi, Dimostrazioni 📅 2027-01-06
-  - **Teoria** (2 h): [[206_Teorema_della_Media_Integrale|206 Teorema della Media Integrale]] · [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I|207 Teorema Fondamentale del Calcolo Integrale]] · [[208_Integrale_per_Parti_per_l_Integrale_Definito|208 Integrale per Parti per l]] · [[209_Integrale_per_Sostituzione_per_l_Integrale_Definito|209 Integrale per Sostituzione per l]] · [[210_Integrale_di_Funzioni_Continue_a_Tratti|210 Integrale di Funzioni Continue a]] — media integrale (D26), TFC I (D27), per parti e sostituzione nel definito, funzioni a tratti
-  - **Esercizi** (1,2 h): integrali definiti, area, valor medio
-  - **Dimostrazioni** (0,3 h): D26 e D27 (parte I)
-- [ ] **Gio 07/01** · 4 h · Teoria, Esercizi 📅 2027-01-07
-  - **Teoria** (1,1 h): funzione integrale e teoremi fondamentali: [[232_Funzione_Integrale|232]] · [[233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue|233 TFC per continue (D27)]] · [[234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale|234]] · [[235_Teorema_Fondamentale_del_Calcolo_Integrale_II|235 TFC II]] · [[236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili|236]]
-  - **Teoria** (1 h): [[211_Integrali_Impropri_Funzioni_Illimitate_in_a_b|211 Integrali Impropri Funzioni Illimitate in]] · [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro|212 Integrali Impropri Funzioni Illimitate in]] · [[213_Esempio_Integrale_Improprio_di_sin_x_su_0_Infinito|213 Esempio Integrale Improprio di sin]] · [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1|214 Integrale Improprio di 1 su]] — impropri con funzioni illimitate, $\int_0^1 x^{-\alpha}\,dx$
-  - **Esercizi** (1,9 h): funzione integrale: derivata di $F(x)=\int_a^x f$, studio di $F$ (modello: [[237_Esempi_di_Studio_di_Funzioni_Integrali|237]])
-- [ ] **Ven 08/01** · 4 h · Teoria, Esercizi 📅 2027-01-08
-  - **Teoria** (2,2 h): [[215_Integrale_Improprio_in_a_b_Doppio_Limite|215 Integrale Improprio in a b]] · [[216_Divergenza_e_Non_Esistenza_dell_Integrale_Improprio|216 Divergenza e Non Esistenza dell]] · [[217_Esempi_di_Integrali_Impropri_su_R|217 Esempi di Integrali Impropri su]] · [[218_Integrali_Impropri_con_piu_Punti_Singolari|218 Integrali Impropri con piu Punti]] · [[219_Esempi_di_Integrali_Impropri_con_Singolarita_Interna|219 Esempi di Integrali Impropri con]] · [[220_Integrale_Improprio_di_1_su_x_alla_alpha_in_1_Infinito|220 Integrale Improprio di 1 su]] · [[221_Proprieta_degli_Integrali_Impropri|221 Proprieta degli Integrali Impropri]] · [[222_Integrale_Improprio_di_Funzioni_Positive|222 Integrale Improprio di Funzioni Positive]] — impropri su $(a,b)$ e su $\mathbb{R}$, più punti singolari, proprietà, funzioni positive
-  - **Esercizi** (1,8 h): integrali impropri: calcolo e convergenza
-- [ ] **Sab 09/01** · 4,5 h · Teoria, Esercizi, Dimostrazioni 📅 2027-01-09
-  - **Teoria** (1,1 h): [[223_Teorema_del_Confronto_per_Integrali_Impropri|223 Teorema del Confronto per Integrali]] · [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione|223 · dimostrazione]] · [[225_Integrali_Impropri_di_Riferimento|225 Integrali Impropri di Riferimento]] — teorema del confronto (D28), integrali di riferimento
-  - **Teoria** (0,9 h): confronto asintotico e assoluta integrabilità per impropri: [[226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri|226]] · [[227_Esempio_Confronto_Asintotico_con_Tre_Integrali_Impropri|227]] · [[228_Assoluta_Integrabilita_e_Criterio_di_Convergenza_Assoluta|228]] · [[229_Esempio_Convergenza_Assoluta_sin_x_arctan_su_1_piu_x_quadro|229]] · [[230_Criterio_del_Confronto_Integrale_per_Serie|230]] · [[231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale|231]]
-  - **Esercizi** (2,2 h): impropri con parametro (convergenza al variare di $\alpha$)
-  - **Dimostrazioni** (0,3 h): D28 scritta a mano
+- [ ] **Lun 04/01** · 3,5 h · L22 · parte 2/2, L23 · parte 1/3, Esercizi 📅 2027-01-04
+  - **Teoria** (0,9 h): **L22 · parte 2/2** — `AM1 L22 26-27.pdf` · pag. 16–23 — [[194_Fratti_Semplici_Radice_Doppia|194 Fratti Semplici Radice Doppia]] · [[195_Fratti_Semplici_Denominatore_Irriducibile|195 Fratti Semplici Denominatore Irriducibile]] · [[196_Problema_dell_Area_Sottesa_al_Grafico|196 Problema dell Area Sottesa al]] · [[197_Somma_di_Cauchy_Riemann|197 Somma di Cauchy Riemann]]
+  - **Teoria** (0,5 h): **L23 · parte 1/3** — `AM1 L23 26-27.pdf` · pag. 2–5 — [[198_Definizione_di_Integrale_di_Riemann|198 Definizione di Integrale di Riemann]] · [[199_Area_Sottesa_e_Area_con_Segno|199 Area Sottesa e Area con]]
+  - **Esercizi** (2,1 h): esercizi sugli argomenti di oggi: integrali indefiniti: per parti, sostituzione, fratti semplici; integrali definiti: area, media integrale, TFC I, per parti e sostituzione
+- [ ] **Mar 05/01** · 3,5 h · L23 · parte 2/3, Dimostrazioni, Esercizi 📅 2027-01-05
+  - **Teoria** (2,8 h): **L23 · parte 2/3** — `AM1 L23 26-27.pdf` · pag. 5–21 — [[200_Integrale_della_Funzione_Costante|200 Integrale della Funzione Costante]] · [[201_Funzioni_non_Integrabili_secondo_Riemann|201 Funzioni non Integrabili secondo Riemann]] · [[202_Classi_di_Funzioni_Integrabili|202 Classi di Funzioni Integrabili]] · [[203_Linearita_e_Additivita_dell_Integrale_di_Riemann|203 Linearita e Additivita dell Integrale]] · [[204_Composizione_e_Prodotto_di_Funzioni_Integrabili|204 Composizione e Prodotto di Funzioni]] · [[205_Positivita_e_Monotonia_dell_Integrale|205 Positivita e Monotonia dell Integrale]] · [[206_Teorema_della_Media_Integrale|206 Teorema della Media Integrale]] · [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I|207 Teorema Fondamentale del Calcolo Integrale]] · [[208_Integrale_per_Parti_per_l_Integrale_Definito|208 Integrale per Parti per l]] · [[209_Integrale_per_Sostituzione_per_l_Integrale_Definito|209 Integrale per Sostituzione per l]] · [[210_Integrale_di_Funzioni_Continue_a_Tratti|210 Integrale di Funzioni Continue a]] · [[211_Integrali_Impropri_Funzioni_Illimitate_in_a_b|211 Integrali Impropri Funzioni Illimitate in]]
+  - **Dimostrazioni** (0,6 h): scrivi a mano senza appunti: D26, D27
+  - **Esercizi** (0,1 h): esercizi sugli argomenti di oggi: integrali definiti: area, media integrale, TFC I, per parti e sostituzione
+- [ ] **Mer 06/01** · 3,5 h · L23 · parte 3/3, L24 · parte 1/2, Esercizi 📅 2027-01-06
+  - **Teoria** (0,9 h): **L23 · parte 3/3** — `AM1 L23 26-27.pdf` · pag. 21–26 — [[212_Integrali_Impropri_Funzioni_Illimitate_in_a_b_Estremo_Sinistro|212 Integrali Impropri Funzioni Illimitate in]] · [[213_Esempio_Integrale_Improprio_di_sin_x_su_0_Infinito|213 Esempio Integrale Improprio di sin]] · [[214_Integrale_Improprio_di_1_su_x_alla_alpha_in_0_1|214 Integrale Improprio di 1 su]]
+  - **Teoria** (1,1 h): **L24 · parte 1/2** — `AM1 L24 26-27.pdf` · pag. 2–7 — [[220_Integrale_Improprio_di_1_su_x_alla_alpha_in_1_Infinito|220 Integrale Improprio di 1 su]] · [[215_Integrale_Improprio_in_a_b_Doppio_Limite|215 Integrale Improprio in a b]] · [[216_Divergenza_e_Non_Esistenza_dell_Integrale_Improprio|216 Divergenza e Non Esistenza dell]]
+  - **Esercizi** (1,5 h): esercizi sugli argomenti di oggi: integrali definiti: area, media integrale, TFC I, per parti e sostituzione; integrali impropri: calcolo e convergenza
+- [ ] **Gio 07/01** · 4 h · L24 · parte 2/2, Dimostrazioni, Esercizi 📅 2027-01-07
+  - **Teoria** (2,1 h): **L24 · parte 2/2** — `AM1 L24 26-27.pdf` · pag. 7–19 — [[217_Esempi_di_Integrali_Impropri_su_R|217 Esempi di Integrali Impropri su]] · [[218_Integrali_Impropri_con_piu_Punti_Singolari|218 Integrali Impropri con piu Punti]] · [[219_Esempi_di_Integrali_Impropri_con_Singolarita_Interna|219 Esempi di Integrali Impropri con]] · [[221_Proprieta_degli_Integrali_Impropri|221 Proprieta degli Integrali Impropri]] · [[222_Integrale_Improprio_di_Funzioni_Positive|222 Integrale Improprio di Funzioni Positive]] · [[223_Teorema_del_Confronto_per_Integrali_Impropri|223 Teorema del Confronto per Integrali]] · [[225_Integrali_Impropri_di_Riferimento|225 Integrali Impropri di Riferimento]]
+  - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D28
+  - **Esercizi** (1,6 h): esercizi sugli argomenti di oggi: integrali impropri: calcolo e convergenza
+- [ ] **Ven 08/01** · 4 h · L25 · parte 1/2, Esercizi 📅 2027-01-08
+  - **Teoria** (2,2 h): **L25 · parte 1/2** — `AM1 L25 26-27.pdf` · pag. 2–15 — [[226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri|226]] · [[227_Esempio_Confronto_Asintotico_con_Tre_Integrali_Impropri|227]] · [[228_Assoluta_Integrabilita_e_Criterio_di_Convergenza_Assoluta|228]] · [[229_Esempio_Convergenza_Assoluta_sin_x_arctan_su_1_piu_x_quadro|229]] · [[230_Criterio_del_Confronto_Integrale_per_Serie|230]] · [[231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale|231]]
+  - **Esercizi** (1,8 h): esercizi sugli argomenti di oggi: funzione integrale e TFC II, confronto asintotico per impropri, assoluta integrabilità
+- [ ] **Sab 09/01** · 4,5 h · L25 · parte 2/2, Dimostrazioni, Esercizi 📅 2027-01-09
+  - **Teoria** (2 h): **L25 · parte 2/2** — `AM1 L25 26-27.pdf` · pag. 16–27 — [[232_Funzione_Integrale|232]] · [[233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue|233 TFC per continue (D27)]] · [[234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale|234]] · [[235_Teorema_Fondamentale_del_Calcolo_Integrale_II|235 TFC II]] · [[236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili|236]] · [[237_Esempi_di_Studio_di_Funzioni_Integrali|237]]
+  - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D27 (parte II)
+  - **Esercizi** (2,2 h): esercizi sugli argomenti di oggi: funzione integrale e TFC II, confronto asintotico per impropri, assoluta integrabilità
 
 ### Fase 4 — Ripasso, dimostrazioni, simulazioni
 
@@ -145,24 +153,24 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 
 ## Tracker delle dimostrazioni
 
-Riscrivile a mano senza appunti: il giorno dello studio, poi di nuovo il 10/01 (due passate) e nelle simulazioni.
+Riscrivile a mano senza appunti: il giorno dello studio (ordine delle lezioni), poi di nuovo il 10/01 (due passate) e nelle simulazioni.
 
 | D | Dimostrazione | Nota | Studio | Ripasso completo |
 |---|---|---|---|---|
-| D15 | Esistenza degli zeri | [[111_Teorema_degli_Zeri|111 Teorema degli Zeri]] | 10/12 | 10/01 |
-| D16 | Valori intermedi | [[113_Teorema_dei_Valori_Intermedi|113 Teorema dei Valori Intermedi]] | 10/12 | 10/01 |
-| D17 | Weierstrass | [[112_Teorema_di_Weierstrass|112 Teorema di Weierstrass]] | 10/12 | 10/01 |
+| D15 | Esistenza degli zeri | [[111_Teorema_degli_Zeri|111 Teorema degli Zeri]] | 14/12 | 10/01 |
+| D16 | Valori intermedi | [[113_Teorema_dei_Valori_Intermedi|113 Teorema dei Valori Intermedi]] | 14/12 | 10/01 |
+| D17 | Weierstrass | [[112_Teorema_di_Weierstrass|112 Teorema di Weierstrass]] | 14/12 | 10/01 |
 | D18 | Derivabilità implica continuità | [[129_Derivabilita_e_Continuita|129 Derivabilita e Continuita]] | 16/12 | 10/01 |
-| D19 | Derivabilità ⇔ differenziabilità | [[127_Differenziabilita_e_Approssimazione_Lineare|127 Differenziabilita e Approssimazione Lineare]] | 10/12 | 10/01 |
-| D20 | Fermat | [[137_Teorema_di_Fermat|137 Teorema di Fermat]] | 12/12 | 10/01 |
-| D21 | Rolle | [[141_Teorema_di_Rolle|141 Teorema di Rolle]] | 12/12 | 10/01 |
-| D22 | Lagrange | [[142_Teorema_di_Lagrange|142 Teorema di Lagrange]] | 12/12 | 10/01 |
-| D23 | Test di monotonia e funzioni costanti | [[140_Test_di_Monotonia#Dimostrazione\|140 · dimostrazione]] · [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|143 Caratterizzazione delle Funzioni Costanti su]] | 13/12 | 10/01 |
-| D24 | Taylor con resto di Peano | [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione\|168 · dimostrazione]] | 19/12 | 10/01 |
-| D25 | Struttura dell'integrale indefinito | [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo#Dimostrazione\|184 · dimostrazione]] | 24/12 | 10/01 |
+| D19 | Derivabilità ⇔ differenziabilità | [[127_Differenziabilita_e_Approssimazione_Lineare|127 Differenziabilita e Approssimazione Lineare]] | 16/12 | 10/01 |
+| D20 | Fermat | [[137_Teorema_di_Fermat|137 Teorema di Fermat]] | 18/12 | 10/01 |
+| D21 | Rolle | [[141_Teorema_di_Rolle|141 Teorema di Rolle]] | 19/12 | 10/01 |
+| D22 | Lagrange | [[142_Teorema_di_Lagrange|142 Teorema di Lagrange]] | 19/12 | 10/01 |
+| D23 | Test di monotonia e funzioni costanti | [[140_Test_di_Monotonia#Dimostrazione\|140 · dimostrazione]] · [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|143 Caratterizzazione delle Funzioni Costanti su]] | 18/12 | 10/01 |
+| D24 | Taylor con resto di Peano | [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione\|168 · dimostrazione]] | 24/12 | 10/01 |
+| D25 | Struttura dell'integrale indefinito | [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo#Dimostrazione\|184 · dimostrazione]] | 03/01 | 10/01 |
 | D26 | Media integrale | [[206_Teorema_della_Media_Integrale|206 Teorema della Media Integrale]] | 05/01 | 10/01 |
-| D27 | TFC (parte I e II) | [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I|207 Teorema Fondamentale del Calcolo Integrale]] | 05/01 (parte II dopo la lezione) | 10/01 |
-| D28 | Confronto per integrali impropri | [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione\|223 · dimostrazione]] | 08/01 | 10/01 |
+| D27 | TFC (parte I e II) | [[207_Teorema_Fondamentale_del_Calcolo_Integrale_I|207 Teorema Fondamentale del Calcolo Integrale]] · [[235_Teorema_Fondamentale_del_Calcolo_Integrale_II|235 TFC II]] | 05/01 (parte I) · 09/01 (parte II) | 10/01 |
+| D28 | Confronto per integrali impropri | [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione\|223 · dimostrazione]] | 07/01 | 10/01 |
 
 ## Piano B — appello completo del 02/02
 
