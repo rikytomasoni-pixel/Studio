@@ -20,7 +20,7 @@ fonte: "AM1 L25 26-27.pdf (pag. 2-3)"
 > allora $\int_a^bf(x)\,dx$, $\int_a^bg(x)\,dx$ esistono in $\overline{\mathbb{R}}$ e divergono entrambi a $+\infty$ oppure esistono entrambi finiti
 > (cioè $\int_a^bf(x)\,dx$, $\int_a^bg(x)\,dx$ hanno lo **stesso carattere**).
 
-![[Pasted image 20261210200921.png]]
+![[ConfrontoAsintoticoImpropriFeG.png]]
 
 > [!note] Osservazione
 > I criteri del confronto ([[223_Teorema_del_Confronto_per_Integrali_Impropri]]) e del confronto asintotico valgono anche per funzioni $f,g:(a,b]\to\mathbb{R}$ con $b\in\mathbb{R}$, $a\in\mathbb{R}\cup\{-\infty\}$, $a<b$ e $f,g$ integrabili secondo Riemann in senso proprio in $[h,b]$ $\forall h\in(a,b)$, quando si considerano gli integrali impropri

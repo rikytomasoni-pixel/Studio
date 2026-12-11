@@ -18,8 +18,7 @@ fonte: "AM1 L25 26-27.pdf (pag. 16-18)"
 > $$F(x)=\int_{x_0}^xf(t)\,dt\qquad\forall x\in I$$
 > $F$ si dice **funzione integrale** di $f$ (in generale $F$ non è primitiva).
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 16: grafico di $f$ su $I=[a,b]$ ($a,b\in\mathbb{R}$) con i punti $x_0$ e $x$ sull'asse; l'area tratteggiata in verde tra $x_0$ e $x$ (in parte sotto e in parte sopra l'asse) è il valore $F(x)$.
+![[FunzioneIntegraleArea.png]]
 
 ## Esempi
 **1.** $f(x)=x^2$, $x_0=0$:

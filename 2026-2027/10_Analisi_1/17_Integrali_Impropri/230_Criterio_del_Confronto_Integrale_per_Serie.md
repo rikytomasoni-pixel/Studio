@@ -17,7 +17,7 @@ fonte: "AM1 L25 26-27.pdf (pag. 11-14)"
 > C'è un collegamento tra serie e integrali di Riemann impropri (idea...)
 > $$\sum_{n=0}^\infty a_n\ \longleftrightarrow\ \int_0^\infty g(x)\,dx$$
 
-![[Pasted image 20261210201005.png]]
+![[FunzioneAScalaSerie.png]]
 
 Data la serie $\sum_{n=0}^\infty a_n$, si definisce la funzione "a scala"
 $$g(x)=a_n\qquad\text{se }x\in[n,n+1),\ \forall n\in\mathbb{N}$$
@@ -32,10 +32,10 @@ Si dimostra che $\sum_{n=0}^\infty a_n$ converge/diverge se e solo se $\int_0^\i
 > $$\int_M^\infty f(x)\,dx\ \overset{①}{\le}\ \sum_{n=M}^\infty f(n)\ \overset{②}{\le}\ f(M)+\int_M^\infty f(x)\,dx$$
 
 
-![[Pasted image 20261210201133.png]]
+![[RettangoliSopraConfrontoIntegrale.png]]
 Serve per dimostrare ①: la somma delle aree dei rettangoli è più grande dell'area sottesa al grafico di $f$.
 
-![[Pasted image 20261210201232.png]]
+![[RettangoliSottoConfrontoIntegrale.png]]
 Serve per verificare ②: la somma delle aree dei rettangoli è più piccola dell'area sottesa al grafico di $f$.
 
 > [!note] Osservazione

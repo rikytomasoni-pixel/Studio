@@ -30,8 +30,7 @@ $$\cos x^3\ge0$$
 $$-\frac\pi2+2k\pi\le x^3\le\frac\pi2+2k\pi\qquad k\in\mathbb{Z}$$
 $$\Big(-\frac\pi2+2k\pi\Big)^{1/3}\le x\le\Big(\frac\pi2+2k\pi\Big)^{1/3}\qquad k\in\mathbb{Z}$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Pag. 27: schema del segno di $F'$ su una retta: tratto continuo ($F'\ge0$, $F$ crescente) tra $(-\frac\pi2+2k\pi)^{1/3}$ e $(\frac\pi2+2k\pi)^{1/3}$, tratteggiato fuori; con "$\vee$" sotto il primo punto (minimo) e "$\wedge$" sotto il secondo (massimo).
+![[SegnoDerivataFunzioneIntegrale.png]]
 
 $\forall k\in\mathbb{Z}$:
 - $\big(\frac\pi2+2k\pi\big)^{1/3}$ massimi locali

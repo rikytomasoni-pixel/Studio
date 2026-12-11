@@ -16,7 +16,7 @@ $$\int_0^\infty\frac{e^x\sin(e^{-2x})}{\sqrt[3]{(x-1)^2}}\,dx\qquad f(x)=\frac{e
 
 $f:[0,1)\cup(1,\infty)\to\mathbb{R}$ continua, Riemann integrabile in $[h,k]$, purché tale intervallo non contenga $1$.
 
-![[Pasted image 20261210200944.png]]
+![[AsintotoVerticaleInUnoEsempioL25.png]]
 
 Si spezza l'integrale nei punti singolari ($1$ e $+\infty$), usando un punto intermedio ($18$):
 $$\int_0^\infty f(x)\,dx=\underbrace{\int_0^1f(x)\,dx}_{\lim_{k\to1^-}\int_0^kf(x)\,dx}+\underbrace{\int_1^{18}f(x)\,dx}_{\lim_{h\to1^+}\int_h^{18}f(x)\,dx}+\underbrace{\int_{18}^{+\infty}f(x)\,dx}_{\lim_{k\to\infty}\int_{18}^kf(x)\,dx}$$

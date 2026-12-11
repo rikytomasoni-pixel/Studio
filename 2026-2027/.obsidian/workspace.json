@@ -4,33 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "8c86cdca5bc77a4d",
+        "id": "331d3a875c806081",
         "type": "tabs",
         "children": [
           {
-            "id": "68cbbb12d5188766",
+            "id": "0ae8bd4b096aea19",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00_Claude_Workspace/Recap_2026-12-10_AM1_L25.md",
-                "mode": "preview",
-                "source": false
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Recap_2026-12-10_AM1_L25"
-            }
-          },
-          {
-            "id": "813195a1d18df6c8",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "AM1 L25 26-27"
+              "title": "Nuova scheda"
             }
           }
         ]
@@ -215,19 +199,26 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "68cbbb12d5188766",
+  "active": "0ae8bd4b096aea19",
   "lastOpenFiles": [
+    "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/SegnoDerivataFunzioneIntegrale.png",
+    "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/FunzioneIntegraleArea.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/RettangoliSottoConfrontoIntegrale.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/RettangoliSopraConfrontoIntegrale.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/FunzioneAScalaSerie.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/AsintotoVerticaleInUnoEsempioL25.png",
+    "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/ConfrontoAsintoticoImpropriFeG.png",
+    "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf",
+    "10_Analisi_1/16_Integrale_di_Riemann/237_Esempi_di_Studio_di_Funzioni_Integrali.md",
+    "Pasted image 20261210201415.png",
+    "00_Claude_Workspace/Recap_2026-12-10_AM1_L25.md",
+    "10_Analisi_1/16_Integrale_di_Riemann/232_Funzione_Integrale.md",
+    "Pasted image 20261210201331.png",
     "10_Analisi_1/17_Integrali_Impropri/230_Criterio_del_Confronto_Integrale_per_Serie.md",
     "Pasted image 20261210201232.png",
-    "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf",
     "Pasted image 20261210201133.png",
-    "Pasted image 20261210201032.png",
-    "Pasted image 20261210201005.png",
-    "00_Claude_Workspace/Recap_2026-12-10_AM1_L25.md",
     "10_Analisi_1/17_Integrali_Impropri/227_Esempio_Confronto_Asintotico_con_Tre_Integrali_Impropri.md",
-    "Pasted image 20261210200944.png",
     "10_Analisi_1/17_Integrali_Impropri/226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri.md",
-    "Pasted image 20261210200921.png",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261210 - LEZIONE 32.pdf",
     "00_Claude_Workspace/Recap_2026-12-10_GAL_Revisione_Completa.md",
     "00_Claude_Workspace/Recap_2026-12-10_AM1_Revisione_Completa.md",
@@ -235,12 +226,10 @@
     "00_Piani_Studio/sedsPwECh",
     "00_Claude_Workspace/NotebookLM/AM1/AM1_L25_2026-12-09.md",
     "99_Tools/Palestra_Teoremi/sedYrwrmv",
-    "10_Analisi_1/16_Integrale_di_Riemann/237_Esempi_di_Studio_di_Funzioni_Integrali.md",
     "10_Analisi_1/16_Integrale_di_Riemann/236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili.md",
     "10_Analisi_1/16_Integrale_di_Riemann/235_Teorema_Fondamentale_del_Calcolo_Integrale_II.md",
     "10_Analisi_1/16_Integrale_di_Riemann/234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale.md",
     "10_Analisi_1/16_Integrale_di_Riemann/233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue.md",
-    "10_Analisi_1/16_Integrale_di_Riemann/232_Funzione_Integrale.md",
     "10_Analisi_1/17_Integrali_Impropri/231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale.md",
     "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L17extra 26-27.pdf",
@@ -258,10 +247,6 @@
     "00_Piani_Studio/sedtfXfqF",
     "00_Piani_Studio/sedhY8bZb",
     "00_Claude_Workspace/NotebookLM/GAL/GAL_L32_2026-12-10.md",
-    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriIndefinita.png",
-    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriSemidefinitaNegativa.png",
-    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriSemidefinitaPositiva.png",
-    "99_Tools/Screenshots/GAL/21_Forme_Quadratiche/IntervalloAutovaloriDefinitaNegativa.png",
     "Senza nome.canvas"
   ]
 }
