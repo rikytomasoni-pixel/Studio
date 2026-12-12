@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/03_Matrici/30_Matrici_come_Rappresentazione_di_Funzioni.md",
+                "file": "20_Geometria_Algebra_Lineare/03_Matrici/33_Matrici_Casi_Speciali.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "30_Matrici_come_Rappresentazione_di_Funzioni"
+              "title": "33_Matrici_Casi_Speciali"
             }
           }
         ],
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/03_Matrici/30_Matrici_come_Rappresentazione_di_Funzioni.md",
+                "file": "20_Geometria_Algebra_Lineare/03_Matrici/33_Matrici_Casi_Speciali.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -220,6 +220,10 @@
   "active": "e588f676505b965f",
   "lastOpenFiles": [
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/04_Indice_Lezione_3.md",
+    "20_Geometria_Algebra_Lineare/03_Matrici/32_Definizione_di_Matrice.md",
+    "20_Geometria_Algebra_Lineare/03_Matrici/33_Matrici_Casi_Speciali.md",
+    "20_Geometria_Algebra_Lineare/03_Matrici/30_Matrici_come_Rappresentazione_di_Funzioni.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/31_Il_Campo_F2.md",
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/03_Indice_Lezione_2.md",
     "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/27_Prodotto_Esterno.md",
     "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/20_Segmenti_Orientati_ed_Equipollenza.md",
@@ -241,10 +245,6 @@
     "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/15_Relazione_di_Ordine.md",
     "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/13_Proprieta_Riflessiva_Simmetrica_Transitiva.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
-    "00_Piani_Studio/03_Piano_GAL.md",
-    "00_Piani_Studio/02_Piano_Analisi_1.md",
-    "00_Piani_Studio/04_Piano_FdI.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/92_Limite_Finito_in_un_Punto_Finito.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/SegnoDerivataFunzioneIntegrale.png",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/FunzioneIntegraleArea.png",
