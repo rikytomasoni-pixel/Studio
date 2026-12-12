@@ -210,10 +210,10 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 - [x] [[40_Opposto_di_una_Matrice]] — opposta *(L4)* ✅ 2026-12-12
 - [x] [[41_Prodotto_Matriciale_Righe_per_Colonne]] — prodotto righe per colonne *(L4)* ✅ 2026-12-12
-- [ ] [[42_Prodotto_e_Composizione_di_Funzioni]] — prodotto e composizione *(L4)*
-- [ ] [[43_PageRank_e_Matrice_di_Google]] — applicazione: PageRank *(L4)*
-- [ ] [[44_Proprieta_del_Prodotto_Matriciale]] — proprietà *(L4)*
-- [ ] [[45_Matrice_Identita_e_Matrici_Diagonali]] — identità e diagonali *(L4)*
+- [x] [[42_Prodotto_e_Composizione_di_Funzioni]] — prodotto e composizione *(L4)*
+- [x] [[43_PageRank_e_Matrice_di_Google]] — applicazione: PageRank *(L4)*
+- [x] [[44_Proprieta_del_Prodotto_Matriciale]] — proprietà *(L4)* ✅ 2026-12-12
+- [x] [[45_Matrice_Identita_e_Matrici_Diagonali]] — identità e diagonali *(L4)* ✅ 2026-12-12
 
 ---
 
