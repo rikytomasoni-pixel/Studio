@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
+                "file": "00_Piani_Studio/03_Piano_GAL.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02_Piano_Analisi_1"
+              "title": "03_Piano_GAL"
             }
           },
           {
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_MOC_Analisi_1"
+              "title": "00_MOC_GAL"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -162,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "00_Piani_Studio/03_Piano_GAL.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -217,13 +216,17 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "e588f676505b965f",
+  "active": "0ae8bd4b096aea19",
   "lastOpenFiles": [
-    "10_Analisi_1/09_Limiti_di_Funzioni/87_Definizioni_Metriche_di_Limite_all_Infinito.md",
+    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "00_Piani_Studio/03_Piano_GAL.md",
+    "00_Piani_Studio/02_Piano_Analisi_1.md",
+    "00_Piani_Studio/04_Piano_FdI.md",
+    "10_Analisi_1/09_Limiti_di_Funzioni/92_Limite_Finito_in_un_Punto_Finito.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/09_Limiti_di_Funzioni/87_Definizioni_Metriche_di_Limite_all_Infinito.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/86_Definizione_Topologica_di_Limite.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/84_Definizione_Successionale_di_Limite.md",
-    "00_Piani_Studio/02_Piano_Analisi_1.md",
     "10_Analisi_1/10_Continuita/96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita.md",
     "10_Analisi_1/10_Continuita/97_Discontinuita_di_Prima_Specie_a_Salto.md",
     "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
@@ -232,7 +235,6 @@
     "10_Analisi_1/10_Continuita/93_Continuita_in_un_Punto.md",
     "10_Analisi_1/10_Continuita/94_Esempio_Continuita_di_e_alla_x.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/99_Proprieta_Valida_Definitivamente.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/92_Limite_Finito_in_un_Punto_Finito.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/90_Limite_Infinito_in_un_Punto_Finito.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
@@ -255,11 +257,8 @@
     "10_Analisi_1/17_Integrali_Impropri/226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri.md",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261210 - LEZIONE 32.pdf",
     "00_Claude_Workspace/Recap_2026-12-10_GAL_Revisione_Completa.md",
-    "00_Claude_Workspace/Recap_2026-12-10_AM1_Revisione_Completa.md",
     "00_Piani_Studio/sedsPwECh",
-    "00_Claude_Workspace/NotebookLM/AM1/AM1_L25_2026-12-09.md",
     "99_Tools/Palestra_Teoremi/sedYrwrmv",
-    "10_Analisi_1/16_Integrale_di_Riemann/236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili.md",
     "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L17extra 26-27.pdf",
     "00_Claude_Workspace/sedK1913K",
