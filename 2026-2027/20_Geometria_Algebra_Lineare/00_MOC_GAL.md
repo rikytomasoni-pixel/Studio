@@ -7,15 +7,15 @@ fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22
 
 # Geometria e Algebra Lineare — MOC e guida allo studio
 
-Mappa del corso e percorso di studio in un unico punto. I **macroargomenti** seguono la dipendenza logica tra i temi (non solo l'ordine cronologico); per ognuno trovi cosa stai per affrontare, i contenuti fondamentali, un checkpoint e l'elenco delle note con la lezione in cui sono state trattate. In fondo trovi la linea cronologica (con gli indici delle lezioni) e la mappa delle cartelle.
+Mappa del corso e percorso di studio in un unico punto, **organizzati per lezione**: ogni sezione raccoglie le note di una lezione (con data, argomenti e indice) nell'ordine in cui sono state trattate. Quando in una lezione inizia un nuovo argomento trovi, chiusi, i riquadri *Stai per affrontare*, *Da imparare* e *Checkpoint* dell'argomento. La [[#Mappa degli argomenti]] dice in quali lezioni si sviluppa ciascun tema; in fondo c'è la mappa delle cartelle.
 
-Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Linea cronologica]] · [[#Struttura delle cartelle]] · [[10_Organizzazione_del_Corso]]
+Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Mappa degli argomenti]] · [[#Struttura delle cartelle]] · [[10_Organizzazione_del_Corso]]
 
 > [!tip] Come usarlo
 > - Spunta `- [x]` quando hai **studiato e capito** la nota: dashboard e barre di progresso si aggiornano da sole.
-> - Tra parentesi, in corsivo, la lezione in cui la nota è stata trattata *(L5)*; sotto ogni titolo l'intervallo di lezioni del blocco.
+> - Ogni sezione è una lezione: la dashboard mostra il progresso lezione per lezione. Tra parentesi, in corsivo, resta la lezione della nota *(L5)*.
+> - I riquadri chiusi all'inizio di una lezione sono la guida dell'argomento che comincia lì: aprili con un clic.
 > - Nel flowchart, per segnare un blocco come fatto togli i `%%` dalla riga `class ... fatto` e aggiungi gli id dei blocchi.
-> - La cronologia completa delle lezioni e la mappa delle cartelle sono in fondo alla nota.
 > - Le note segnate *(esercizio)* sono esercizi svolti: provali prima da solo, poi confronta.
 
 > [!info] Stato del corso
@@ -34,7 +34,7 @@ for (const t of dv.current().file.tasks) {
   const r = rows[idx.get(k)]; r.n++; if (t.completed) r.d++;
 }
 const tot = rows.reduce((a, r) => a + r.n, 0), done = rows.reduce((a, r) => a + r.d, 0);
-dv.table(["Blocco", "Fatte", "Progresso"],
+dv.table(["Lezione", "Fatte", "Progresso"],
   rows.map(r => [r.k, `${r.d} / ${r.n}`, `<progress value="${r.d}" max="${r.n}" style="width:140px"></progress>`]));
 dv.paragraph(`**Totale:** ${done} / ${tot} voci (${tot ? Math.round(100 * done / tot) : 0}%) <progress value="${done}" max="${tot}" style="width:240px"></progress>`);
 ```
@@ -83,53 +83,84 @@ flowchart TD
     %% class G3 corso
 ```
 
+## Mappa degli argomenti
+
+In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare alla sezione).
+
+| Argomento | Lezioni |
+|---|---|
+| 1 · Fondamenti teorici | [[#Lezione 0 · 16-09-2026\|L0]] · [[#Lezione 1 · 17-09-2026\|L1]] · [[#Lezione 3 · 30-09-2026\|L3]] |
+| 2 · Vettori geometrici | [[#Lezione 2 · 18-09-2026\|L2]] |
+| 3 · Matrici e prodotto matriciale | [[#Lezione 3 · 30-09-2026\|L3]] · [[#Lezione 4 · 01-10-2026\|L4]] |
+| 4 · Matrice inversa | [[#Lezione 6 · 07-10-2026\|L6]] · [[#Lezione 7 · 08-10-2026\|L7]] |
+| 5 · Metodo di eliminazione di Gauss (MEG) | [[#Lezione 6 · 07-10-2026\|L6]] · [[#Lezione 7 · 08-10-2026\|L7]] |
+| 6 · Rango | [[#Lezione 6 · 07-10-2026\|L6]] · [[#Lezione 7 · 08-10-2026\|L7]] · [[#Esercitazione · 09-10-2026\|Es. 09-10]] · [[#Lezione 16 · 04-11-2026\|L16]] |
+| 7 · Determinante | [[#Lezione 6 · 07-10-2026\|L6]] · [[#Lezione 7 · 08-10-2026\|L7]] · [[#Esercitazione · 09-10-2026\|Es. 09-10]] |
+| 8 · Sistemi lineari | [[#Lezione 9 · 12-10-2026\|L9]] · [[#Lezione 10 · 14-10-2026\|L10]] · [[#Esercitazione · 27-10-2026\|Es. 27-10]] |
+| 9 · Spazi affini | [[#Lezione 11 · 15-10-2026\|L11]] |
+| 10 · Spazi vettoriali | [[#Lezione 11 · 15-10-2026\|L11]] · [[#Lezione 13 · 19-10-2026\|L13]] |
+| 11 · Indipendenza lineare, basi e dimensione | [[#Lezione 13 · 19-10-2026\|L13]] · [[#Lezione 15 · 28-10-2026\|L15]] · [[#Lezione 16 · 04-11-2026\|L16]] |
+| 12 · Somma, intersezione e formula di Grassmann | [[#Lezione 16 · 04-11-2026\|L16]] |
+| 13 · Applicazioni lineari | [[#Lezione 17 · 05-11-2026\|L17]] · [[#Lezione 19 · 11-11-2026\|L19]] · [[#Lezione 20 · 12-11-2026\|L20]] · [[#Lezione 22 · 18-11-2026\|L22]] |
+| 14 · Matrice rappresentativa e cambio di base | [[#Lezione 22 · 18-11-2026\|L22]] · [[#Lezione 23 · 19-11-2026\|L23]] |
+| 15 · Endomorfismi, matrici simili e diagonalizzabilità | [[#Lezione 23 · 19-11-2026\|L23]] |
+| 16 · Autovalori, autovettori e criteri di diagonalizzabilità | [[#Lezione 25 · 25-11-2026\|L25]] · [[#Lezione 26 · 26-11-2026\|L26]] |
+| 17 · Spazi euclidei e teorema spettrale | [[#Lezione 28 · 02-12-2026\|L28]] · [[#Lezione 29 · 03-12-2026\|L29]] · [[#Lezione 31 · 09-12-2026\|L31]] · [[#Lezione 32 · 10-12-2026\|L32]] |
+| 18 · Forme quadratiche | [[#Lezione 32 · 10-12-2026\|L32]] |
+
 ---
 
-## 1 · Fondamenti teorici
+## Lezione 0 · 16-09-2026
 
-*Lezioni 0 → 3 (16-09 → 30-09)*
+*Introduzione al corso; prodotto cartesiano; relazione binaria; relazione di equivalenza* · Indice: [[01_Indice_Lezione_0]]
 
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 1 · Fondamenti teorici
 > Il linguaggio di base: prodotto cartesiano, relazioni (in particolare di equivalenza e d'ordine) e funzioni. Servono per capire cosa sono i vettori geometrici (classi di equivalenza) e cosa significa "invertibile".
 
-> [!important] Da imparare
+> [!important]- Da imparare — 1 · Fondamenti teorici
 > - Prodotto cartesiano e relazione binaria; proprietà riflessiva, simmetrica, transitiva.
 > - **Relazione di equivalenza**, classi di equivalenza, partizione.
 > - Relazione d'ordine.
 > - Funzioni: **iniettiva, suriettiva, biettiva**; come si nega un'implicazione.
 > - Il campo $\mathbb{F}_2=\{0,1\}$ con le sue operazioni.
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 1 · Fondamenti teorici
 > Sai dire se una relazione data è di equivalenza e descriverne le classi? Sai scrivere la negazione di "$f$ è iniettiva"?
 
 - [x] [[11_Prodotto_Cartesiano]] — prodotto cartesiano *(L0)* ✅ 2026-12-12
-- [x] [[19_Prodotto_Cartesiano_di_Piu_Insiemi]] — più insiemi *(L1)* ✅ 2026-12-12
 - [x] [[12_Relazione_Binaria]] — relazione binaria *(L0)* ✅ 2026-12-12
 - [x] [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]] — proprietà *(L0)* ✅ 2026-12-12
 - [x] [[14_Relazione_di_Equivalenza]] — equivalenza e classi *(L0)* ✅ 2026-12-12
+
+---
+
+## Lezione 1 · 17-09-2026
+
+*Relazioni d'ordine; funzioni; iniettività e suriettività; prodotto cartesiano di più insiemi* · Indice: [[02_Indice_Lezione_1]]
+
 - [x] [[15_Relazione_di_Ordine]] — ordine *(L1)* ✅ 2026-12-12
 - [x] [[16_Funzioni]] — funzioni *(L1)* ✅ 2026-12-12
 - [x] [[17_Excursus_Logico_Negazione_Implicazione]] — negazione di un'implicazione *(L1)* ✅ 2026-12-12
 - [x] [[18_Iniettivita_Suriettivita_Biettivita]] — iniettiva, suriettiva, biettiva *(L1)* ✅ 2026-12-12
-- [x] [[31_Il_Campo_F2]] — $\mathbb{F}_2$ *(L3)* ✅ 2026-12-12
+- [x] [[19_Prodotto_Cartesiano_di_Piu_Insiemi]] — più insiemi *(L1)* ✅ 2026-12-12
 
 ---
 
-## 2 · Vettori geometrici
+## Lezione 2 · 18-09-2026
 
-*Lezione 2 (18-09)*
+*Vettori geometrici (appunti OneNote «Vettori»): equipollenza, operazioni, coordinate, prodotto interno ed esterno, determinanti* · Indice: [[03_Indice_Lezione_2]]
 
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 2 · Vettori geometrici
 > Il modello geometrico intuitivo da cui nasce l'idea di spazio vettoriale: frecce nel piano/spazio, somma e moltiplicazione per scalare, prodotto interno ed esterno.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 2 · Vettori geometrici
 > - Segmenti orientati, **equipollenza**, vettori come classi di equivalenza.
 > - Somma di vettori e prodotto per scalare: proprietà.
 > - Sistema di riferimento e **coordinate**.
 > - **Prodotto interno** (ortogonalità) e **prodotto esterno** in coordinate.
 > - Determinanti $2\times2$ e $3\times3$ (area/volume).
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 2 · Vettori geometrici
 > Sai calcolare angolo tra due vettori, verificare ortogonalità e area di un parallelogramma?
 
 - [x] [[20_Segmenti_Orientati_ed_Equipollenza]] — equipollenza *(L2)* ✅ 2026-12-12
@@ -144,14 +175,14 @@ flowchart TD
 
 ---
 
-## 3 · Matrici e prodotto matriciale
+## Lezione 3 · 30-09-2026
 
-*Lezioni 3 → 4 (30-09 → 01-10)*
+*Matrici: definizione ed esempi; campo F2; somma tra matrici; prodotto tra uno scalare e una matrice* · Indice: [[04_Indice_Lezione_3]]
 
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 3 · Matrici e prodotto matriciale
 > Le matrici come oggetti algebrici e come modo di **codificare funzioni**. Il punto chiave: il prodotto righe per colonne è costruito perché corrisponda alla **composizione**.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 3 · Matrici e prodotto matriciale
 > - Definizione di matrice, casi speciali, uguaglianza.
 > - Somma, opposta, prodotto per scalare.
 > - **Prodotto righe per colonne** e compatibilità delle dimensioni.
@@ -159,92 +190,124 @@ flowchart TD
 > - Proprietà (associativa, distributiva) e **non commutatività**.
 > - Matrice identità e matrici diagonali.
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 3 · Matrici e prodotto matriciale
 > Sai moltiplicare due matrici a mano e spiegare perché $AB\ne BA$ in generale?
 
 - [x] [[30_Matrici_come_Rappresentazione_di_Funzioni]] — matrici e funzioni *(L3)* ✅ 2026-12-12
+- [x] [[31_Il_Campo_F2]] — $\mathbb{F}_2$ *(L3)* ✅ 2026-12-12
 - [x] [[32_Definizione_di_Matrice]] — definizione *(L3)* ✅ 2026-12-12
 - [x] [[33_Matrici_Casi_Speciali]] — casi speciali *(L3)* ✅ 2026-12-12
 - [x] [[34_Confronto_e_Uguaglianza_tra_Matrici]] — uguaglianza *(L3)* ✅ 2026-12-12
 - [x] [[35_Somma_tra_Matrici]] — somma *(L3)* ✅ 2026-12-12
-- [ ] [[40_Opposto_di_una_Matrice]] — opposta *(L4)*
 - [x] [[36_Prodotto_di_una_Matrice_per_uno_Scalare]] — per uno scalare *(L3)* ✅ 2026-12-12
 - [x] [[37_Efficienza_Computazionale]] — efficienza *(L3)* ✅ 2026-12-12
-- [ ] [[41_Prodotto_Matriciale_Righe_per_Colonne]] — prodotto righe per colonne *(L4)*
-- [ ] [[42_Prodotto_e_Composizione_di_Funzioni]] — prodotto e composizione *(L4)*
-- [ ] [[44_Proprieta_del_Prodotto_Matriciale]] — proprietà *(L4)*
-- [ ] [[45_Matrice_Identita_e_Matrici_Diagonali]] — identità e diagonali *(L4)*
-- [ ] [[43_PageRank_e_Matrice_di_Google]] — applicazione: PageRank *(L4)*
 
 ---
 
-## 4 · Matrice inversa
+## Lezione 4 · 01-10-2026
 
-*Lezioni 6 → 7 (07-10 → 08-10)*
+*Prodotto matriciale righe per colonne; il prodotto codifica la composizione di funzioni; PageRank (parte 1); identità e diagonali* · Indice: [[05_Indice_Lezione_4]]
 
-> [!abstract] Stai per affrontare
+- [x] [[40_Opposto_di_una_Matrice]] — opposta *(L4)* ✅ 2026-12-12
+- [x] [[41_Prodotto_Matriciale_Righe_per_Colonne]] — prodotto righe per colonne *(L4)* ✅ 2026-12-12
+- [ ] [[42_Prodotto_e_Composizione_di_Funzioni]] — prodotto e composizione *(L4)*
+- [ ] [[43_PageRank_e_Matrice_di_Google]] — applicazione: PageRank *(L4)*
+- [ ] [[44_Proprieta_del_Prodotto_Matriciale]] — proprietà *(L4)*
+- [ ] [[45_Matrice_Identita_e_Matrici_Diagonali]] — identità e diagonali *(L4)*
+
+---
+
+## Lezione 6 · 07-10-2026
+
+*Matrice invertibile; rango; determinante (sviluppo di Laplace); matrici triangolari; metodo di eliminazione di Gauss; pivot e matrice a scala* · Indice: [[07_Indice_Lezione_6]]
+
+> [!abstract]- Stai per affrontare — 4 · Matrice inversa
 > L'analogo matriciale del reciproco: quando una matrice ha un'inversa e quali proprietà ha.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 4 · Matrice inversa
 > - Definizione di matrice **invertibile**; l'inversa è **unica** e bilatera.
 > - Non commutatività del prodotto e conseguenze sull'inversa.
 > - Condizioni di esistenza (si completeranno con rango e determinante).
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 4 · Matrice inversa
 > Se $AB=I$, perché anche $BA=I$? E perché $(AB)^{-1}=B^{-1}A^{-1}$?
 
-- [ ] [[60_Matrice_Invertibile]] — definizione *(L6)*
-- [ ] [[61_Unicita_e_Bilateralita_dell_Inversa]] — unicità *(L6)*
-- [ ] [[62_Non_Commutativita_del_Prodotto_Matriciale]] — non commutatività *(L6)*
-- [ ] [[72_Esistenza_della_Matrice_Inversa]] — esistenza *(L7)*
-
----
-
-## 5 · Metodo di eliminazione di Gauss (MEG)
-
-*Lezioni 6 → 7 (07-10 → 08-10)*
-
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 5 · Metodo di eliminazione di Gauss (MEG)
 > L'algoritmo centrale del corso: trasformare una matrice in forma a scala con operazioni elementari. Serve per rango, determinante, sistemi, inversa e basi.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 5 · Metodo di eliminazione di Gauss (MEG)
 > - Le tre **operazioni elementari** sulle righe.
 > - **Pivot** e matrice a scala.
 > - **Reversibilità** delle operazioni.
 > - Ogni operazione elementare è un prodotto per una matrice elementare.
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 5 · Metodo di eliminazione di Gauss (MEG)
 > Sai ridurre a scala una matrice $4\times5$ senza errori di segno e individuare i pivot?
 
-- [ ] [[67_Operazioni_Elementari_sulle_Righe]] — operazioni elementari *(L6)*
-- [ ] [[68_Metodo_di_Eliminazione_di_Gauss]] — MEG *(L6)*
-- [ ] [[69_Pivot_e_Matrice_a_Scala]] — pivot e scala *(L6)*
-- [ ] [[70_Reversibilita_del_MEG]] — reversibilità *(L7)*
-- [ ] [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]] — MEG come prodotto *(L7)*
-
----
-
-## 6 · Rango
-
-*Lezioni 6 → 16 (07-10 → 04-11)*
-
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 6 · Rango
 > Una misura di "quanta informazione indipendente" c'è in una matrice. Le definizioni di rango (righe, colonne, pivot) coincidono: è un risultato chiave.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 6 · Rango
 > - Definizione di rango e calcolo con il MEG.
 > - **Rango per righe = rango per colonne**.
 > - Spazio delle righe e delle colonne.
 > - Rango e matrici di rango 1 (somma di $r$ matrici di rango 1).
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 6 · Rango
 > Sai calcolare il rango di una matrice con parametro e dire per quali valori cambia?
 
+> [!abstract]- Stai per affrontare — 7 · Determinante
+> Un numero associato a una matrice quadrata che dice se è invertibile, e come cambia il volume. Si studia sia con lo sviluppo di Laplace sia con il MEG.
+
+> [!important]- Da imparare — 7 · Determinante
+> - **Sviluppo di Laplace** e matrici triangolari.
+> - Proprietà: normalizzato, **alternante**, **multilineare**; righe uguali ⇒ $\det=0$.
+> - Effetto delle operazioni elementari sul determinante.
+> - **Teorema di Binet**: $\det(AB)=\det A\det B$.
+> - Calcolo con il MEG vs Laplace vs metodo misto.
+
+> [!question]- Checkpoint — 7 · Determinante
+> Sai calcolare un determinante $4\times4$ con il metodo misto e dire perché scambiare due righe cambia il segno?
+
+- [ ] [[60_Matrice_Invertibile]] — definizione *(L6)*
+- [ ] [[61_Unicita_e_Bilateralita_dell_Inversa]] — unicità *(L6)*
+- [ ] [[62_Non_Commutativita_del_Prodotto_Matriciale]] — non commutatività *(L6)*
 - [ ] [[63_Rango_di_una_Matrice]] — rango *(L6)*
 - [ ] [[64_Rango_e_Matrice_di_Probabilita_Congiunta]] — applicazione probabilistica *(L6)*
+- [ ] [[65_Determinante_Sviluppo_di_Laplace]] — Laplace *(L6)*
+- [ ] [[66_Matrici_Triangolari]] — triangolari *(L6)*
+- [ ] [[67_Operazioni_Elementari_sulle_Righe]] — operazioni elementari *(L6)*
+- [ ] [[68_Metodo_di_Eliminazione_di_Gauss]] — MEG *(L6)*
+- [ ] [[69_Pivot_e_Matrice_a_Scala]] — pivot e scala *(L6)*
+
+---
+
+## Lezione 7 · 08-10-2026
+
+*Reversibilità del MEG; codifica del MEG con il prodotto matriciale; rango con il MEG; teorema di Binet; determinante con il MEG; proprietà del determinante* · Indice: [[08_Indice_Lezione_7]]
+
+- [ ] [[70_Reversibilita_del_MEG]] — reversibilità *(L7)*
+- [ ] [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]] — MEG come prodotto *(L7)*
+- [ ] [[72_Esistenza_della_Matrice_Inversa]] — esistenza *(L7)*
 - [ ] [[73_MEG_e_Rango]] — MEG e rango *(L7)*
-- [ ] [[130_Riepilogo_sulle_Definizioni_di_Rango]] — riepilogo *(L16)*
-- [ ] [[131_Spazio_delle_Righe_e_delle_Colonne]] — spazio righe/colonne *(L16)*
+- [ ] [[74_Teorema_di_Binet]] — Binet *(L7)*
+- [ ] [[75_Calcolo_del_Determinante_con_il_MEG]] — calcolo con il MEG *(L7)*
+- [ ] [[76_Determinante_Normalizzato_e_Alternante]] — normalizzato, alternante *(L7)*
+- [ ] [[77_Determinante_Multilineare]] — multilineare *(L7)*
+- [ ] [[78_Determinante_e_Sostituzione]] — sostituzione *(L7)*
+- [ ] [[79_Determinante_con_Righe_Uguali]] — righe uguali *(L7)*
+
+---
+
+## Esercitazione · 09-10-2026
+
+*Esercizi 5.1 (calcolo del determinante con MEG, Laplace e metodo misto) ed EE1 (matrice come somma di matrici di rango 1)*
+
+- [ ] [[103_Esercizio_5_1_Calcolo_del_Determinante]] — *(esercizio)* Es. 5.1
+- [ ] [[104_Determinante_con_il_MEG_Esempio_con_Scambio_di_Righe]] — *(esercizio)*
+- [ ] [[105_Determinante_Laplace_Esempio_3x3_Riga_3]] — *(esercizio)*
+- [ ] [[106_Determinante_Metodo_Misto_MEG_e_Laplace]] — *(esercizio)*
+- [ ] [[107_Confronto_Metodi_Calcolo_Determinante]] — confronto *(esercizi 09-10)*
 - [ ] [[108_Esercizio_EE1_Somma_di_Matrici_di_Rango_1]] — *(esercizio)* EE1
 - [ ] [[109_EE1_Riduzione_a_Scala_di_A]] — *(esercizio)*
 - [ ] [[110_EE1_Fattorizzazione_con_Matrici_Elementari]] — *(esercizio)* $A=PLU$
@@ -252,47 +315,14 @@ flowchart TD
 
 ---
 
-## 7 · Determinante
+## Lezione 9 · 12-10-2026
 
-*Lezioni 6 → 7 (07-10 → 08-10)*
+*Rappresentazioni matriciali di un sistema lineare; risoluzione via MEG; teorema di Rouché-Capelli* · Indice: [[10_Indice_Lezione_9]]
 
-> [!abstract] Stai per affrontare
-> Un numero associato a una matrice quadrata che dice se è invertibile, e come cambia il volume. Si studia sia con lo sviluppo di Laplace sia con il MEG.
-
-> [!important] Da imparare
-> - **Sviluppo di Laplace** e matrici triangolari.
-> - Proprietà: normalizzato, **alternante**, **multilineare**; righe uguali ⇒ $\det=0$.
-> - Effetto delle operazioni elementari sul determinante.
-> - **Teorema di Binet**: $\det(AB)=\det A\det B$.
-> - Calcolo con il MEG vs Laplace vs metodo misto.
-
-> [!question] Checkpoint
-> Sai calcolare un determinante $4\times4$ con il metodo misto e dire perché scambiare due righe cambia il segno?
-
-- [ ] [[65_Determinante_Sviluppo_di_Laplace]] — Laplace *(L6)*
-- [ ] [[66_Matrici_Triangolari]] — triangolari *(L6)*
-- [ ] [[76_Determinante_Normalizzato_e_Alternante]] — normalizzato, alternante *(L7)*
-- [ ] [[77_Determinante_Multilineare]] — multilineare *(L7)*
-- [ ] [[78_Determinante_e_Sostituzione]] — sostituzione *(L7)*
-- [ ] [[79_Determinante_con_Righe_Uguali]] — righe uguali *(L7)*
-- [ ] [[74_Teorema_di_Binet]] — Binet *(L7)*
-- [ ] [[75_Calcolo_del_Determinante_con_il_MEG]] — calcolo con il MEG *(L7)*
-- [ ] [[103_Esercizio_5_1_Calcolo_del_Determinante]] — *(esercizio)* Es. 5.1
-- [ ] [[104_Determinante_con_il_MEG_Esempio_con_Scambio_di_Righe]] — *(esercizio)*
-- [ ] [[105_Determinante_Laplace_Esempio_3x3_Riga_3]] — *(esercizio)*
-- [ ] [[106_Determinante_Metodo_Misto_MEG_e_Laplace]] — *(esercizio)*
-- [ ] [[107_Confronto_Metodi_Calcolo_Determinante]] — confronto *(esercizi 09-10)*
-
----
-
-## 8 · Sistemi lineari
-
-*Lezioni 9 → 10 (12-10 → 14-10)*
-
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 8 · Sistemi lineari
 > Il problema pratico che motiva tutta la teoria: risolvere $A\underline{x}=\underline{b}$. Qui convergono MEG, rango, determinante e matrice inversa.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 8 · Sistemi lineari
 > - Rappresentazioni matriciali di un sistema.
 > - Risoluzione con il MEG.
 > - **Teorema di Rouché–Capelli**: esistenza e numero di soluzioni.
@@ -301,18 +331,93 @@ flowchart TD
 > - Ricerca dell'inversa con il MEG e teorema sull'invertibilità.
 > - Sistemi con **parametro**.
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 8 · Sistemi lineari
 > Dato un sistema con parametro $k$, sai dire per quali $k$ ha 0, 1 o $\infty^m$ soluzioni e descriverle?
 
 - [ ] [[80_Rappresentazioni_Matriciali_di_un_Sistema_Lineare]] — forma matriciale *(L9)*
 - [ ] [[81_Risoluzione_di_un_Sistema_con_MEG_Esempio_Parametrico]] — risoluzione con il MEG *(L9)*
 - [ ] [[82_Teorema_di_Rouche_Capelli]] — Rouché–Capelli *(L9)*
+
+---
+
+## Lezione 10 · 14-10-2026
+
+*Commenti a Rouché-Capelli; nucleo; teorema di struttura; teorema di Cramer; ricerca della matrice inversa; teorema sull'invertibilità* · Indice: [[11_Indice_Lezione_10]]
+
 - [ ] [[83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli]] — esempio con $k$ *(L10)*
 - [ ] [[84_Nucleo_e_Sistema_Omogeneo_Associato]] — nucleo, omogeneo *(L10)*
 - [ ] [[85_Teorema_di_Struttura_delle_Soluzioni]] — struttura *(L10)*
 - [ ] [[86_Teorema_di_Cramer]] — Cramer *(L10)*
 - [ ] [[87_Ricerca_della_Matrice_Inversa]] — ricerca dell'inversa *(L10)*
 - [ ] [[88_Teorema_sull_Invertibilita_della_Matrice]] — invertibilità *(L10)*
+
+---
+
+## Lezione 11 · 15-10-2026
+
+*Spazi affini (cartesiane e parametriche); spazio vettoriale: definizione ed esempi; sottospazi vettoriali* · Indice: [[12_Indice_Lezione_11]]
+
+> [!abstract]- Stai per affrontare — 9 · Spazi affini
+> L'interpretazione geometrica delle soluzioni: l'insieme delle soluzioni di un sistema è un "sottospazio traslato". È il ponte verso gli spazi vettoriali astratti.
+
+> [!important]- Da imparare — 9 · Spazi affini
+> - Equazioni cartesiane e parametriche.
+> - Perché le soluzioni di un sistema **omogeneo** sono chiuse per somma e scalari.
+
+> [!abstract]- Stai per affrontare — 10 · Spazi vettoriali
+> La struttura astratta: un insieme con somma e prodotto per scalare che rispetta gli assiomi. Da qui il corso diventa teorico: dimostrare da definizioni.
+
+> [!important]- Da imparare — 10 · Spazi vettoriali
+> - **Assiomi** di spazio vettoriale e proprietà che ne seguono.
+> - Esempi: $\mathbb{K}^n$, matrici, polinomi, funzioni.
+> - **Sottospazi**: criterio per riconoscerli.
+> - **Combinazioni lineari**, **span**, insiemi di **generatori**.
+
+> [!question]- Checkpoint — 10 · Spazi vettoriali
+> Sai mostrare in tre righe che un insieme dato è (o non è) un sottospazio?
+
+- [ ] [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini]] — interpretazione geometrica *(L11)*
+- [ ] [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]] — chiusura *(L11)*
+- [ ] [[91_Spazio_Vettoriale_Definizione]] — definizione *(L11)*
+- [ ] [[92_Esempi_di_Spazi_Vettoriali]] — esempi *(L11)*
+- [ ] [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)*
+- [ ] [[94_Sottospazi_Vettoriali]] — sottospazi *(L11)*
+
+---
+
+## Lezione 13 · 19-10-2026
+
+*Combinazioni lineari e span; generatori; vettori linearmente indipendenti; base; teorema di unicità della rappresentazione; dimensione* · Indice: [[14_Indice_Lezione_13]]
+
+> [!abstract]- Stai per affrontare — 11 · Indipendenza lineare, basi e dimensione
+> Il cuore della teoria: quanti vettori servono davvero per descrivere uno spazio? Risposta: la **dimensione**, ben definita grazie al lemma fondamentale.
+
+> [!important]- Da imparare — 11 · Indipendenza lineare, basi e dimensione
+> - **Indipendenza/dipendenza lineare**, vettori ridondanti.
+> - **Base**; unicità della rappresentazione rispetto a una base.
+> - **Lemma fondamentale** e **teorema della dimensione**.
+> - Dimensione: massimo numero di indipendenti, minimo numero di generatori.
+> - Basi canoniche; **estrazione** di una base da un insieme di generatori e **completamento**.
+> - Calcolo pratico con il MEG (righe / pivot delle colonne).
+
+> [!question]- Checkpoint — 11 · Indipendenza lineare, basi e dimensione
+> Dati dei vettori di $\mathbb{R}^4$, sai estrarne una base e completarla a base di $\mathbb{R}^4$?
+
+- [ ] [[95_Combinazioni_Lineari_e_Span]] — combinazioni e span *(L13)*
+- [ ] [[96_Insieme_di_Generatori]] — generatori *(L13)*
+- [ ] [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple]] — esempio *(L13)*
+- [ ] [[98_Vettori_Linearmente_Indipendenti]] — indipendenza *(L13)*
+- [ ] [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]] — dipendenza *(L13)*
+- [ ] [[100_Base_di_uno_Spazio_Vettoriale]] — base *(L13)*
+- [ ] [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]] — unicità della rappresentazione *(L13)*
+- [ ] [[102_Dimensione_di_uno_Spazio_Vettoriale]] — dimensione *(L13)*
+
+---
+
+## Esercitazione · 27-10-2026
+
+*Esercizio 5.4: sistemi lineari con parametro (determinante, Cramer, caso singolare)*
+
 - [ ] [[112_Esercizio_5_4_Sistemi_con_Parametro]] — *(esercizio)* Es. 5.4
 - [ ] [[113_Esercizio_5_4_i_Determinante_Sempre_Nullo]] — *(esercizio)* (i)
 - [ ] [[114_Esercizio_5_4_ii_Cramer_e_Caso_Singolare]] — *(esercizio)* (ii)
@@ -321,75 +426,13 @@ flowchart TD
 
 ---
 
-## 9 · Spazi affini
+## Lezione 15 · 28-10-2026
 
-*Lezione 11 (15-10)*
+*Lemma fondamentale; teorema della dimensione; significato della dimensione; spazi finitamente generati; basi canoniche; estrazione e completamento di una base; fac-simile d'esame* · Indice: [[16_Indice_Lezione_15]]
 
-> [!abstract] Stai per affrontare
-> L'interpretazione geometrica delle soluzioni: l'insieme delle soluzioni di un sistema è un "sottospazio traslato". È il ponte verso gli spazi vettoriali astratti.
-
-> [!important] Da imparare
-> - Equazioni cartesiane e parametriche.
-> - Perché le soluzioni di un sistema **omogeneo** sono chiuse per somma e scalari.
-
-- [ ] [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini]] — interpretazione geometrica *(L11)*
-- [ ] [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]] — chiusura *(L11)*
-
----
-
-## 10 · Spazi vettoriali
-
-*Lezioni 11 → 13 (15-10 → 19-10)*
-
-> [!abstract] Stai per affrontare
-> La struttura astratta: un insieme con somma e prodotto per scalare che rispetta gli assiomi. Da qui il corso diventa teorico: dimostrare da definizioni.
-
-> [!important] Da imparare
-> - **Assiomi** di spazio vettoriale e proprietà che ne seguono.
-> - Esempi: $\mathbb{K}^n$, matrici, polinomi, funzioni.
-> - **Sottospazi**: criterio per riconoscerli.
-> - **Combinazioni lineari**, **span**, insiemi di **generatori**.
-
-> [!question] Checkpoint
-> Sai mostrare in tre righe che un insieme dato è (o non è) un sottospazio?
-
-- [ ] [[91_Spazio_Vettoriale_Definizione]] — definizione *(L11)*
-- [ ] [[92_Esempi_di_Spazi_Vettoriali]] — esempi *(L11)*
-- [ ] [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)*
-- [ ] [[94_Sottospazi_Vettoriali]] — sottospazi *(L11)*
-- [ ] [[95_Combinazioni_Lineari_e_Span]] — combinazioni e span *(L13)*
-- [ ] [[96_Insieme_di_Generatori]] — generatori *(L13)*
-- [ ] [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple]] — esempio *(L13)*
-
----
-
-## 11 · Indipendenza lineare, basi e dimensione
-
-*Lezioni 13 → 16 (19-10 → 04-11)*
-
-> [!abstract] Stai per affrontare
-> Il cuore della teoria: quanti vettori servono davvero per descrivere uno spazio? Risposta: la **dimensione**, ben definita grazie al lemma fondamentale.
-
-> [!important] Da imparare
-> - **Indipendenza/dipendenza lineare**, vettori ridondanti.
-> - **Base**; unicità della rappresentazione rispetto a una base.
-> - **Lemma fondamentale** e **teorema della dimensione**.
-> - Dimensione: massimo numero di indipendenti, minimo numero di generatori.
-> - Basi canoniche; **estrazione** di una base da un insieme di generatori e **completamento**.
-> - Calcolo pratico con il MEG (righe / pivot delle colonne).
-
-> [!question] Checkpoint
-> Dati dei vettori di $\mathbb{R}^4$, sai estrarne una base e completarla a base di $\mathbb{R}^4$?
-
-- [ ] [[98_Vettori_Linearmente_Indipendenti]] — indipendenza *(L13)*
-- [ ] [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]] — dipendenza *(L13)*
-- [ ] [[100_Base_di_uno_Spazio_Vettoriale]] — base *(L13)*
-- [ ] [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]] — unicità della rappresentazione *(L13)*
-- [ ] [[102_Dimensione_di_uno_Spazio_Vettoriale]] — dimensione *(L13)*
 - [ ] [[117_Lemma_Fondamentale_Teorema_15_1]] — lemma fondamentale *(L15)*
 - [ ] [[118_Teorema_della_Dimensione_Teorema_15_2]] — teorema della dimensione *(L15)*
 - [ ] [[119_Significato_della_Dimensione_Massimo_Indipendenti_e_Minimo_Generatori]] — significato *(L15)*
-- [ ] [[132_Significato_della_Dimensione_Seconda_Parte]] — la dimensione come misura *(L16)*
 - [ ] [[120_Spazi_Vettoriali_Finitamente_Generati_e_Non]] — finitamente generati *(L15)*
 - [ ] [[121_Basi_Canoniche]] — basi canoniche *(L15)*
 - [ ] [[122_Estrazione_e_Completamento_Due_Problemi_Classici]] — estrazione e completamento *(L15)*
@@ -403,39 +446,38 @@ flowchart TD
 
 ---
 
-## 12 · Somma, intersezione e formula di Grassmann
+## Lezione 16 · 04-11-2026
 
-*Lezione 16 (04-11)*
+*Riepilogo sul rango; spazio delle righe e delle colonne; la dimensione come misura; intersezione e somma di sottospazi; formula di Grassmann* · Indice: [[17_Indice_Lezione_16]]
 
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 12 · Somma, intersezione e formula di Grassmann
 > Come si combinano due sottospazi: l'intersezione resta un sottospazio, l'unione no, e si introduce il sottospazio somma. La formula di Grassmann lega le dimensioni.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 12 · Somma, intersezione e formula di Grassmann
 > - Intersezione di sottospazi (è un sottospazio).
 > - Perché l'**unione** in generale non lo è; sottospazio **somma** $U+W$.
 > - **Formula di Grassmann**: $\dim(U+W)=\dim U+\dim W-\dim(U\cap W)$.
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 12 · Somma, intersezione e formula di Grassmann
 > Sai calcolare base e dimensione di $U\cap W$ e di $U+W$ per due sottospazi di $\mathbb{R}^4$?
 
+- [ ] [[130_Riepilogo_sulle_Definizioni_di_Rango]] — riepilogo *(L16)*
+- [ ] [[131_Spazio_delle_Righe_e_delle_Colonne]] — spazio righe/colonne *(L16)*
+- [ ] [[132_Significato_della_Dimensione_Seconda_Parte]] — la dimensione come misura *(L16)*
 - [ ] [[133_Intersezione_di_Sottospazi_Vettoriali]] — intersezione *(L16)*
 - [ ] [[134_Unione_di_Sottospazi_e_Sottospazio_Somma]] — unione e somma *(L16)*
 - [ ] [[135_Formula_di_Grassmann_Teorema_16_3]] — Grassmann *(L16)*
 
 ---
 
-## 13 · Applicazioni lineari
+## Lezione 17 · 05-11-2026
 
-*Lezioni 17 → 22 (05-11 → 18-11)*
+*Applicazioni lineari (definizione, esempi, proprietà); composizione e inversione; come definire un'applicazione lineare su una base* · Indice: [[18_Indice_Lezione_17]]
 
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 13 · Applicazioni lineari
 > Le funzioni "compatibili" con la struttura vettoriale. Sono il vero oggetto del corso e le matrici ne saranno la rappresentazione.
 
-### 13.1 · Definizione, esempi e proprietà
-
-*Lezione 17 (05-11)*
-
-> [!important] Da imparare
+> [!important]- Da imparare — 13.1 · Definizione, esempi e proprietà
 > - Definizione: additività e omogeneità; **$L(\underline0)=\underline0$**.
 > - Esempi e **controesempi**: $L_A$, trasposizione, traccia, derivata.
 > - Composizione e inversione.
@@ -452,11 +494,13 @@ flowchart TD
 - [ ] [[143_Esempio_Applicazione_Lineare_da_Polinomi_a_Matrici]] — esempio *(L17)*
 - [ ] [[144_Applicazioni_Lineari_da_Kn_a_Km_e_Matrice_Associata]] — $\mathbb{K}^n\to\mathbb{K}^m$ *(L17)*
 
-### 13.2 · Immagine e suriettività
+---
 
-*Lezione 19 (11-11)*
+## Lezione 19 · 11-11-2026
 
-> [!important] Da imparare
+*Immagine e controimmagine di sottospazi; immagine di un'applicazione lineare; suriettività* · Indice: [[20_Indice_Lezione_19]]
+
+> [!important]- Da imparare — 13.2 · Immagine e suriettività
 > - Immagine e controimmagine di sottospazi (sono sottospazi).
 > - $\operatorname{Im}L$ e **suriettività**.
 > - **Prop. 19.1**: l'immagine dei generatori genera l'immagine.
@@ -468,36 +512,33 @@ flowchart TD
 - [ ] [[149_Conseguenze_della_Suriettivita_Generatori_e_Dimensione]] — conseguenze *(L19)*
 - [ ] [[150_Suriettivita_di_L_A_e_Spazio_delle_Colonne]] — $L_A$ e $\operatorname{col}(A)$ *(L19)*
 
-### 13.3 · Nucleo e iniettività
+---
 
-*Lezione 20 (12-11)*
+## Lezione 20 · 12-11-2026
 
-> [!important] Da imparare
+*Nucleo e criterio di iniettività; teorema della fibra; isomorfismi; teorema di isomorfismo; mappa delle coordinate e di parametrizzazione* · Indice: [[21_Indice_Lezione_20]]
+
+> [!important]- Da imparare — 13.3 · Nucleo e iniettività
 > - **Nucleo** $\ker L$.
 > - **Teorema 20.1**: $L$ iniettiva $\iff\ker L=\{\underline0\}$.
 > - Per $L_A$: iniettiva $\iff r(A)=n$.
 > - **Cor. 20.2**: iniettività e indipendenza lineare.
 > - **Teorema della fibra** (20.3): le controimmagini sono "nucleo traslato".
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 13.3 · Nucleo e iniettività
 > Sai calcolare nucleo e immagine di $L_A$ e dedurne iniettività/suriettività dal rango?
+
+> [!important]- Da imparare — 13.4 · Isomorfismi e coordinate
+> - **Isomorfismo** (Def. 20.4): lineare e biettiva; conserva le basi.
+> - **Teorema 20.5**: spazi finitamente generati sono isomorfi $\iff$ hanno la stessa dimensione.
+> - **Mappa delle coordinate** e **mappa di parametrizzazione** (Def. 20.6).
+> - Il **paradigma**: rappresentare $L$ con una matrice rispetto a due basi.
 
 - [ ] [[151_Nucleo_di_una_Applicazione_Lineare]] — nucleo *(L20)*
 - [ ] [[152_Teorema_20_1_Criterio_di_Iniettivita]] — Teorema 20.1 *(L20)*
 - [ ] [[153_Conseguenze_del_Criterio_di_Iniettivita_L_A_e_Rango]] — $L_A$ e rango *(L20)*
 - [ ] [[154_Corollario_20_2_Iniettivita_e_Indipendenza_Lineare]] — Cor. 20.2 *(L20)*
 - [ ] [[155_Teorema_20_3_Teorema_della_Fibra]] — fibra *(L20)*
-
-### 13.4 · Isomorfismi e coordinate
-
-*Lezione 20 (12-11)*
-
-> [!important] Da imparare
-> - **Isomorfismo** (Def. 20.4): lineare e biettiva; conserva le basi.
-> - **Teorema 20.5**: spazi finitamente generati sono isomorfi $\iff$ hanno la stessa dimensione.
-> - **Mappa delle coordinate** e **mappa di parametrizzazione** (Def. 20.6).
-> - Il **paradigma**: rappresentare $L$ con una matrice rispetto a due basi.
-
 - [ ] [[156_Isomorfismi_Definizione_20_4_e_Conservazione_delle_Basi]] — isomorfismi *(L20)*
 - [ ] [[157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Generati]] — Teorema 20.5 *(L20)*
 - [ ] [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]] — coordinate e parametrizzazione *(L20)*
@@ -506,63 +547,56 @@ flowchart TD
 
 ---
 
-### 13.5 · Teorema di nullità più rango
+## Lezione 22 · 18-11-2026
 
-*Lezione 22 (18-11)*
+*Matrice rappresentativa; teorema di nullità più rango; dipendenza della matrice rappresentativa dalle basi; simmetria assiale* · Indice: [[23_Indice_Lezione_22]]
 
-> [!important] Da imparare
+> [!important]- Da imparare — 13.5 · Teorema di nullità più rango
 > - **Teorema 22.2**: $\dim V=\dim\ker L+\dim\operatorname{im}L$.
 > - Dimostrazione: si porta tutto in $\mathbb{K}^n$ con le mappe delle coordinate e si usa Rouché–Capelli ($\dim\ker A=n-r(A)$).
 
-- [ ] [[164_Teorema_22_2_Teorema_di_Nullita_piu_Rango]] — nullità + rango *(L22)*
-
----
-
-## 14 · Matrice rappresentativa e cambio di base
-
-*Lezioni 22 → 23 (18-11 → 19-11)*
-
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 14 · Matrice rappresentativa e cambio di base
 > Il completamento del paradigma: costruire concretamente la matrice $A$ di $L$ rispetto a due basi, vedere che dipende dalle basi scelte e capire come si passa da una matrice rappresentativa a un'altra con la **matrice del cambio di base**. L'esempio guida è la simmetria assiale in $\mathbb{R}^2$.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 14 · Matrice rappresentativa e cambio di base
 > - Come si costruisce $A=M_{\mathcal{B}}^{\mathcal{C}}(L)$: le colonne sono $\mathcal{X}_{\mathcal{C}}(L(\underline v_j))$.
 > - **Def. 22.1** (matrice rappresentativa) e notazione $M_{\mathcal{B}}^{\mathcal{C}}(L)$.
 > - Ogni applicazione lineare ha infinite matrici rappresentative; si può scegliere la base "più favorevole" (matrice diagonale: meno memoria, meno calcoli).
 > - **Def. 23.1**: matrice del cambio di base $M_{\mathcal{B}_2}^{\mathcal{B}_1}(\mathrm{id})$, invertibile con inversa $M_{\mathcal{B}_1}^{\mathcal{B}_2}(\mathrm{id})$.
 > - Relazione $A=PBP^{-1}$ e conseguenza $\det A=\det B$.
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 14 · Matrice rappresentativa e cambio di base
 > Sai scrivere la matrice rappresentativa di una $L$ data rispetto a due basi, e la matrice del cambio di base tra le due?
 
 - [ ] [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma]] — obiettivo e costruzione di $A$ *(L22)*
 - [ ] [[162_Matrice_Rappresentativa_Definizione_22_1]] — Def. 22.1 *(L22)*
 - [ ] [[163_Esempio_Matrice_Rappresentativa_del_Prodotto_a_Sinistra_per_una_Matrice]] — *(esempio)* $X\mapsto BX$ su $M_{\mathbb{R}}(2,2)$ *(L22)*
+- [ ] [[164_Teorema_22_2_Teorema_di_Nullita_piu_Rango]] — nullità + rango *(L22)*
 - [ ] [[165_Dipendenza_della_Matrice_Rappresentativa_dalle_Basi]] — dipendenza dalle basi, D1 e D2 *(L22)*
 - [ ] [[166_Esempio_Simmetria_Assiale_Matrice_nella_Base_Canonica]] — *(esempio)* simmetria assiale, base canonica *(L22)*
-- [ ] [[167_Simmetria_Assiale_Base_Adattata_e_Matrice_Diagonale]] — *(esempio)* base adattata, matrice diagonale *(L23)*
-- [ ] [[168_Matrice_del_Cambio_di_Base_Definizione_23_1]] — matrice del cambio di base *(L23)*
-- [ ] [[169_Esempio_Cambio_di_Base_per_la_Simmetria_Assiale]] — *(esempio)* $A=PBP^{-1}$ *(L23)*
-- [ ] [[170_Determinante_e_Matrici_Rappresentative_della_Stessa_Applicazione_Lineare]] — $\det A=\det B$ *(L23)*
 
 ---
 
-## 15 · Endomorfismi, matrici simili e diagonalizzabilità
+## Lezione 23 · 19-11-2026
 
-*Lezione 23 (19-11)*
+*Simmetria assiale in base adattata; matrice del cambio di base; $\det A=\det B$; endomorfismi; matrici simili; matrici diagonalizzabili* · Indice: [[24_Indice_Lezione_23]]
 
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 15 · Endomorfismi, matrici simili e diagonalizzabilità
 > Il caso $L:V\to V$: le matrici rappresentative sono quadrate e rappresentare lo stesso endomorfismo equivale a essere **simili**. La similitudine è una relazione di equivalenza; si cerca nello "strato" di $A$ la matrice migliore, cioè diagonale.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 15 · Endomorfismi, matrici simili e diagonalizzabilità
 > - **Endomorfismo**; $A=PBP^{-1}$, $B=P^{-1}AP$.
 > - **Def. 23.2**: matrici simili.
 > - La similitudine è riflessiva, simmetrica, transitiva: classi di similitudine $[A]$.
 > - **Def. 23.3**: matrice diagonalizzabile.
 
-> [!info] Nota
-> La ricerca di $P$ e $D$ (autovalori/autovettori) è trattata nel blocco successivo: [[#16 · Autovalori, autovettori e criteri di diagonalizzabilità]].
+> [!info]- Nota — 15 · Endomorfismi, matrici simili e diagonalizzabilità
+> La ricerca di $P$ e $D$ (autovalori/autovettori) è trattata a partire dalla [[#Lezione 25 · 25-11-2026|Lezione 25]].
 
+- [ ] [[167_Simmetria_Assiale_Base_Adattata_e_Matrice_Diagonale]] — *(esempio)* base adattata, matrice diagonale *(L23)*
+- [ ] [[168_Matrice_del_Cambio_di_Base_Definizione_23_1]] — matrice del cambio di base *(L23)*
+- [ ] [[169_Esempio_Cambio_di_Base_per_la_Simmetria_Assiale]] — *(esempio)* $A=PBP^{-1}$ *(L23)*
+- [ ] [[170_Determinante_e_Matrici_Rappresentative_della_Stessa_Applicazione_Lineare]] — $\det A=\det B$ *(L23)*
 - [ ] [[171_Endomorfismi_e_Matrici_Rappresentative]] — endomorfismi *(L23)*
 - [ ] [[172_Matrici_Simili_Definizione_23_2]] — Def. 23.2 *(L23)*
 - [ ] [[173_La_Similitudine_tra_Matrici_e_una_Relazione_di_Equivalenza]] — similitudine come equivalenza *(L23)*
@@ -570,14 +604,14 @@ flowchart TD
 
 ---
 
-## 16 · Autovalori, autovettori e criteri di diagonalizzabilità
+## Lezione 25 · 25-11-2026
 
-*Lezioni 25 → 26 (25-11 → 26-11)*
+*Dipendenza dal campo; autovettore e autovalore; primo criterio di diagonalizzabilità; ricerca degli autovettori* · Indice: [[26_Indice_Lezione_25]]
 
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 16 · Autovalori, autovettori e criteri di diagonalizzabilità
 > Come si **trova** una rappresentazione diagonale: gli **autovettori** sono i vettori su cui $L$ agisce come un prodotto per uno scalare; $A$ è diagonalizzabile se esiste una base di autovettori. Si ricavano gli autovalori dal **polinomio caratteristico**, si introducono le **molteplicità** algebrica e geometrica e si dimostrano due criteri di diagonalizzabilità. Si vede anche che la diagonalizzabilità **dipende dal campo** ($\mathbb{Q},\mathbb{R},\mathbb{C}$).
 
-> [!important] Da imparare
+> [!important]- Da imparare — 16 · Autovalori, autovettori e criteri di diagonalizzabilità
 > - **Def. 25.1**: autovettore e autovalore; $L(\underline v)=\lambda\underline v$, $\underline v\ne\underline 0$.
 > - **Teo. 25.2** (primo criterio): $A$ diagonalizzabile $\iff$ esiste una base di $\mathbb{K}^n$ di autovettori (con dimostrazione).
 > - $\lambda$ autovalore $\iff\det(A-\lambda\mathrm{Id})=0$ (sistema omogeneo, Rouché-Capelli, teorema di invertibilità).
@@ -587,10 +621,8 @@ flowchart TD
 > - **Teo. 26.3** (secondo criterio): $\sum a_{\lambda_i}=n$ e $g_{\lambda_i}=a_{\lambda_i}$ per ogni $i$.
 > - Autovalori **semplici** ($a_\lambda=1$) e **regolari** ($g_\lambda=a_\lambda$); proprietà preservate dalla similitudine.
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 16 · Autovalori, autovettori e criteri di diagonalizzabilità
 > Data una matrice quadrata, sai calcolare $\chi_A$, autovalori, autospazi, e decidere se è diagonalizzabile (e su quale campo)? Sai trovare $P$ e $D$?
-
-*Lezione 25 (25-11)*
 
 - [ ] [[175_La_Diagonalizzabilita_Dipende_dal_Campo]] — dipendenza dal campo, tre domande *(L25)*
 - [ ] [[176_Obiettivo_1_Azione_di_L_sulla_Base_Diagonalizzante]] — $L(\underline v_i)=d_{ii}\underline v_i$ *(L25)*
@@ -601,7 +633,11 @@ flowchart TD
 - [ ] [[181_Autovettori_come_Soluzioni_Non_Nulle_del_Sistema_Omogeneo_A_meno_lambda_Id]] — $\det(A-\lambda\mathrm{Id})=0$ *(L25)*
 - [ ] [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilita]] — *(esempio)* nucleo, non diagonalizzabile *(L25)*
 
-*Lezione 26 (26-11)*
+---
+
+## Lezione 26 · 26-11-2026
+
+*Rotazione su $\mathbb{Q},\mathbb{R},\mathbb{C}$; polinomio caratteristico; molteplicità algebrica/geometrica, autospazi; secondo criterio; autovalori semplici/regolari; proprietà della similitudine* · Indice: [[27_Indice_Lezione_26]]
 
 - [ ] [[183_Esempio_2_Rotazione_senza_Autovalori_su_Q_e_R]] — *(esempio)* rotazione di $\pi/2$ su $\mathbb{Q},\mathbb{R}$ *(L26)*
 - [ ] [[184_Esempio_2_Diagonalizzazione_della_Rotazione_su_C]] — *(esempio)* diagonalizzazione su $\mathbb{C}$ *(L26)*
@@ -614,26 +650,24 @@ flowchart TD
 
 ---
 
-## 17 · Spazi euclidei e teorema spettrale
+## Lezione 28 · 02-12-2026
 
-*Lezioni 28 → 32 (02-12 → 10-12)*
+*Spazio euclideo; norma; Cauchy-Schwarz e disuguaglianza triangolare; angolo; vettori ortogonali* · Indice: [[29_Indice_Lezione_28]]
 
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 17 · Spazi euclidei e teorema spettrale
 > Si arricchisce lo spazio vettoriale reale con un **prodotto scalare**: nascono norma, angoli e ortogonalità. Le basi **ortogonali/ortonormali** semplificano il calcolo delle coordinate e il cambio di base ($P^{-1}=P^T$); si arriva al **teorema spettrale**: le matrici simmetriche reali sono ortogonalmente diagonalizzabili.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 17 · Spazi euclidei e teorema spettrale
 > - **Def. 28.1**: spazio euclideo (commutatività, bilinearità, positività); esempi: $\mathbb{R}^n$, $\mathcal{C}^0([a,b])$, $M_{\mathbb{R}}(n,n)$ con $\mathrm{tr}(B^TA)$.
 > - **Norma** $\|\underline v\|=\sqrt{\langle\underline v,\underline v\rangle}$; **Cauchy-Schwarz** (con dimostrazione) e disuguaglianza triangolare.
 > - **Angolo** tra vettori e **ortogonalità**.
 > - **Pitagora generalizzato** (ortogonali $\Rightarrow$ indipendenti); basi ortogonali/ortonormali; **coefficienti di Fourier**.
 > - **Matrici ortogonalmente diagonalizzabili**, $P^{-1}=P^T$, $A=A^T$; **teorema spettrale**; autovettori di autovalori distinti ortogonali.
-- **Complemento ortogonale** $H^\perp$ (Def. 31.1), $H\oplus H^\perp=V$; **teorema della proiezione ortogonale** (Teo. 31.2: esistenza, unicità, minima distanza); **Gram-Schmidt**.
-- **Proiezione ortogonale $P_H$** come endomorfismo: $\mathrm{Im}=H$, $\mathrm{Ker}=H^\perp$, autovalori $0$ e $1$, ortogonalmente diagonalizzabile, matrice simmetrica.
+> - **Complemento ortogonale** $H^\perp$ (Def. 31.1), $H\oplus H^\perp=V$; **teorema della proiezione ortogonale** (Teo. 31.2: esistenza, unicità, minima distanza); **Gram-Schmidt**.
+> - **Proiezione ortogonale $P_H$** come endomorfismo: $\mathrm{Im}=H$, $\mathrm{Ker}=H^\perp$, autovalori $0$ e $1$, ortogonalmente diagonalizzabile, matrice simmetrica.
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 17 · Spazi euclidei e teorema spettrale
 > Sai verificare che un prodotto è scalare, calcolare norma e angolo, trovare le coordinate rispetto a una base ortogonale con i coefficienti di Fourier, e spiegare perché una matrice ortogonalmente diagonalizzabile è simmetrica?
-
-*Lezione 28 (02-12)*
 
 - [ ] [[191_Definizione_28_1_Spazio_Euclideo]] — Def. 28.1 *(L28)*
 - [ ] [[192_Esempi_di_Spazi_Euclidei_R_n_e_Funzioni_Continue]] — *(esempi)* $\mathbb{R}^n$, $\mathcal{C}^0$ *(L28)*
@@ -644,7 +678,11 @@ flowchart TD
 - [ ] [[197_Definizione_28_4_Angolo_tra_Vettori]] — Def. 28.4 *(L28)*
 - [ ] [[198_Definizione_28_5_Vettori_Ortogonali]] — Def. 28.5 ed esempio *(L28)*
 
-*Lezione 29 (03-12)*
+---
+
+## Lezione 29 · 03-12-2026
+
+*Pitagora generalizzato; basi ortogonali/ortonormali; decomposizione; ortogonale diagonalizzazione; teorema spettrale* · Indice: [[30_Indice_Lezione_29]]
 
 - [ ] [[199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato]] — Teo. 29.1 *(L29)*
 - [ ] [[200_Esempio_sin_e_cos_Linearmente_Indipendenti_in_C0]] — *(esempio)* *(L29)*
@@ -657,7 +695,11 @@ flowchart TD
 - [ ] [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali]] — proposizione con dimostrazione *(L29)*
 - [ ] [[208_Obiettivo_Algoritmo_di_Gram_Schmidt]] — anticipazione *(L29)*
 
-*Lezione 31 (09-12)*
+---
+
+## Lezione 31 · 09-12-2026
+
+*Complemento ortogonale; teorema della proiezione ortogonale; Gram-Schmidt; proprietà dell'endomorfismo di proiezione ortogonale* · Indice: [[32_Indice_Lezione_31]]
 
 - [ ] [[209_Definizione_31_1_Complemento_Ortogonale]] — Def. 31.1, $S^\perp$ sottospazio *(L31)*
 - [ ] [[210_Complemento_Ortogonale_di_uno_Span_ed_Esempio]] — $H^\perp$ dai generatori, esempio in $\mathbb{R}^3$ *(L31)*
@@ -673,28 +715,25 @@ flowchart TD
 - [ ] [[220_La_Proiezione_Ortogonale_e_Ortogonalmente_Diagonalizzabile]] — ortogonalmente diagonalizzabile *(L31)*
 - [ ] [[221_Matrici_Rappresentative_della_Proiezione_Ortogonale]] — matrice simmetrica, $\mathrm{diag}(1,\dots,0)$ *(L31)*
 
-*Lezione 32 (10-12)*
-
-- [ ] [[222_Esempio_Matrice_della_Proiezione_Ortogonale_ed_Esercizio_per_Casa]] — *(esempio)* matrice di $P_H$ con Gram-Schmidt + per casa *(L32)*
-
 ---
 
-## 18 · Forme quadratiche
+## Lezione 32 · 10-12-2026
 
-*Lezione 32 (10-12)*
+*Matrice della proiezione ortogonale (esempio); prodotto scalare non standard; forme quadratiche; segnatura; classificazione* · Indice: [[33_Indice_Lezione_32]]
 
-> [!abstract] Stai per affrontare
+> [!abstract]- Stai per affrontare — 18 · Forme quadratiche
 > Si cerca quali matrici $A$ definiscono un prodotto scalare non standard $\langle\underline v,\underline w\rangle_A=\underline v^TA\underline w$: servono $A$ simmetrica e positività. Si introducono le **forme quadratiche** $q_A(\underline x)=\underline x^TA\underline x$ e si classificano (definite, semidefinite, indefinite) con gli **autovalori** di $A$ grazie al teorema spettrale.
 
-> [!important] Da imparare
+> [!important]- Da imparare — 18 · Forme quadratiche
 > - **Def. 32.1**: forma quadratica $q_A$ con $A$ simmetrica; legame polinomio omogeneo di grado 2 $\leftrightarrow$ matrice simmetrica.
 > - **Def. 32.2**: definita positiva/negativa, semidefinita positiva/negativa, indefinita.
 > - In base di autovettori $q_A=\lambda_1y_1^2+\dots+\lambda_ny_n^2$; $\lambda_{\min}\|\underline x\|^2\le q_A(\underline x)\le\lambda_{\max}\|\underline x\|^2$.
 > - **Def. 32.3**: segnatura $(p,q)$ e tabella di classificazione.
 
-> [!question] Checkpoint
+> [!question]- Checkpoint — 18 · Forme quadratiche
 > Data una matrice simmetrica, sai classificare la forma quadratica associata dagli autovalori e scriverne la segnatura?
 
+- [ ] [[222_Esempio_Matrice_della_Proiezione_Ortogonale_ed_Esercizio_per_Casa]] — *(esempio)* matrice di $P_H$ con Gram-Schmidt + per casa *(L32)*
 - [ ] [[223_Prodotto_Scalare_Non_Standard_su_R_n]] — $\langle\underline v,\underline w\rangle_A$ *(L32)*
 - [ ] [[224_Condizioni_su_A_per_un_Prodotto_Scalare_Bilinearita_Simmetria_Positivita]] — bilinearità, simmetria, positività *(L32)*
 - [ ] [[225_Definizione_32_1_Forma_Quadratica]] — Def. 32.1 *(L32)*
@@ -705,48 +744,7 @@ flowchart TD
 - [ ] [[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori]] — classificazione *(L32)*
 - [ ] [[231_Definizione_32_3_Segnatura]] — Def. 32.3 *(L32)*
 - [ ] [[232_Tabella_di_Classificazione_delle_Forme_Quadratiche]] — tabella riassuntiva *(L32)*
-
 ---
-
-## Linea cronologica
-
-| Lezione | Data | Argomenti principali | Link |
-|---|---|---|---|
-| 0 | 2026-09-16 | Introduzione al corso; prodotto cartesiano; relazione binaria; relazione di equivalenza | [[01_Indice_Lezione_0]] |
-| 1 | 2026-09-17 | Relazioni d'ordine; funzioni; iniettività e suriettività; prodotto cartesiano di più insiemi | [[02_Indice_Lezione_1]] |
-| 2 | 2026-09-18 | Vettori geometrici (appunti OneNote «Vettori»): equipollenza, operazioni, coordinate, prodotto interno ed esterno, determinanti | [[03_Indice_Lezione_2]] |
-| 3 | 2026-09-30 | Matrici: definizione ed esempi; campo F2; somma tra matrici; prodotto tra uno scalare e una matrice | [[04_Indice_Lezione_3]] |
-| 4 | 2026-10-01 | Prodotto matriciale righe per colonne; il prodotto codifica la composizione di funzioni; PageRank (parte 1); identità e diagonali | [[05_Indice_Lezione_4]] |
-| 5 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L4 termina a 44 e L6 inizia a 45) | — |
-| 6 | 2026-10-07 | Matrice invertibile; rango; determinante (sviluppo di Laplace); matrici triangolari; metodo di eliminazione di Gauss; pivot e matrice a scala | [[07_Indice_Lezione_6]] |
-| 7 | 2026-10-08 | Reversibilità del MEG; codifica del MEG con il prodotto matriciale; rango con il MEG; teorema di Binet; determinante con il MEG; proprietà del determinante | [[08_Indice_Lezione_7]] |
-| Es. 5.1 | 2026-10-09 | Esercizi: calcolo del determinante con MEG, Laplace e metodo misto (solo matrice A svolta) | [[103_Esercizio_5_1_Calcolo_del_Determinante]] |
-| Es. EE1 | 2026-10-09 | Esercizio: matrice come somma di $r$ matrici di rango 1 (MEG, matrici elementari, $A=PLU$) | [[108_Esercizio_EE1_Somma_di_Matrici_di_Rango_1]] |
-| 8 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L7 termina a 72 e L9 inizia a 73) | — |
-| 9 | 2026-10-12 | Rappresentazioni matriciali di un sistema lineare; risoluzione via MEG; teorema di Rouché-Capelli | [[10_Indice_Lezione_9]] |
-| 10 | 2026-10-14 | Commenti a Rouché-Capelli; nucleo; teorema di struttura; teorema di Cramer; ricerca della matrice inversa; teorema sull'invertibilità | [[11_Indice_Lezione_10]] |
-| 11 | 2026-10-15 | Spazi affini (cartesiane e parametriche); spazio vettoriale: definizione ed esempi; sottospazi vettoriali | [[12_Indice_Lezione_11]] |
-| 12 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L11 termina a 107 e L13 inizia a 108) | — |
-| 13 | 2026-10-19 | Combinazioni lineari e span; generatori; vettori linearmente indipendenti; base; teorema di unicità della rappresentazione; dimensione | [[14_Indice_Lezione_13]] |
-| 14 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L13 termina a 118 e L15 inizia a 119) | — |
-| 15 | 2026-10-28 | Lemma fondamentale; teorema della dimensione; significato della dimensione; spazi finitamente generati; basi canoniche; estrazione e completamento di una base; fac-simile d'esame | [[16_Indice_Lezione_15]] |
-| 16 | 2026-11-04 | Riepilogo sul rango; spazio delle righe e delle colonne; la dimensione come misura; intersezione e somma di sottospazi; formula di Grassmann | [[17_Indice_Lezione_16]] |
-| 17 | 2026-11-05 | Applicazioni lineari (definizione, esempi, proprietà); composizione e inversione; come definire un'applicazione lineare su una base | [[18_Indice_Lezione_17]] |
-| 18 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L17 termina a 155 e L19 inizia a 156) | — |
-| 19 | 2026-11-11 | Immagine e controimmagine di sottospazi; immagine di un'applicazione lineare; suriettività | [[20_Indice_Lezione_19]] |
-| 20 | 2026-11-12 | Nucleo e criterio di iniettività; teorema della fibra; isomorfismi; teorema di isomorfismo; mappa delle coordinate e di parametrizzazione | [[21_Indice_Lezione_20]] |
-| 21 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L20 termina a 174 e L22 inizia a 175) | — |
-| 22 | 2026-11-18 | Matrice rappresentativa; teorema di nullità più rango; dipendenza della matrice rappresentativa dalle basi; simmetria assiale | [[23_Indice_Lezione_22]] |
-| 23 | 2026-11-19 | Simmetria assiale in base adattata; matrice del cambio di base; $\det A=\det B$; endomorfismi; matrici simili; matrici diagonalizzabili | [[24_Indice_Lezione_23]] |
-| 24 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L23 termina a 194 e L25 inizia a 195) | — |
-| 25 | 2026-11-25 | Dipendenza dal campo; autovettore e autovalore; primo criterio di diagonalizzabilità; ricerca degli autovettori | [[26_Indice_Lezione_25]] |
-| 26 | 2026-11-26 | Rotazione su $\mathbb{Q},\mathbb{R},\mathbb{C}$; polinomio caratteristico; molteplicità algebrica/geometrica, autospazi; secondo criterio; autovalori semplici/regolari; proprietà della similitudine | [[27_Indice_Lezione_26]] |
-| 27 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L26 termina a 214 e L28 inizia a 215) | — |
-| 28 | 2026-12-02 | Spazio euclideo; norma; Cauchy-Schwarz e disuguaglianza triangolare; angolo; vettori ortogonali | [[29_Indice_Lezione_28]] |
-| 29 | 2026-12-03 | Pitagora generalizzato; basi ortogonali/ortonormali; decomposizione; ortogonale diagonalizzazione; teorema spettrale | [[30_Indice_Lezione_29]] |
-| 30 | — | (nessun PDF fornito: la numerazione delle slide prosegue senza interruzione, L29 termina a 235 e L31 inizia a 236) | — |
-| 31 | 2026-12-09 | Complemento ortogonale; teorema della proiezione ortogonale; Gram-Schmidt; proprietà dell'endomorfismo di proiezione ortogonale | [[32_Indice_Lezione_31]] |
-| 32 | 2026-12-10 | Matrice della proiezione ortogonale (esempio); prodotto scalare non standard; forme quadratiche; segnatura; classificazione | [[33_Indice_Lezione_32]] |
 
 ## Organizzazione del corso
 - [[10_Organizzazione_del_Corso]]
