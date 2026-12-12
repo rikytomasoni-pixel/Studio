@@ -445,8 +445,8 @@ flowchart TD
 - [x] [[94_Esempio_Continuita_di_e_alla_x]] — esempio *(L14)* ✅ 2026-12-11
 - [x] [[95_Funzione_di_Dirichlet]] — Dirichlet (mai continua) *(L14)* ✅ 2026-12-11
 - [ ] [[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita]] — eliminabile *(L14)*
-- [ ] [[97_Discontinuita_di_Prima_Specie_a_Salto]] — salto *(L14)*
-- [ ] [[98_Discontinuita_di_Seconda_Specie]] — seconda specie *(L14)*
+- [x] [[97_Discontinuita_di_Prima_Specie_a_Salto]] — salto *(L14)* ✅ 2026-12-12
+- [x] [[98_Discontinuita_di_Seconda_Specie]] — seconda specie *(L14)* ✅ 2026-12-12
 - [ ] [[103_Algebra_delle_Funzioni_Continue]] — algebra *(L15)*
 - [ ] [[105_Continuita_della_Funzione_Composta]] — composta *(L15)*
 - [ ] [[117_Continuita_delle_Funzioni_Elementari]] — elementari *(L16)*
