@@ -44,8 +44,6 @@ $$T = \begin{bmatrix} 0 & 1 & 0 \\ \tfrac12 & 0 & 1 \\ \tfrac12 & 0 & 0 \end{bma
 > [!example] Esempio (Python)
 > Simulazione dell'evoluzione del PageRank su un grafo di 5 pagine (nodi 0-4): iterazione 0, iterazione 3, iterazione 10.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 42 (in alto): tre grafi «Evoluzione PageRank - Iterazione 0 / 3 / 10» con 5 nodi colorati secondo il valore di PageRank (scala di colore a lato). All'iterazione 0 i nodi hanno tutti lo stesso valore; nelle iterazioni successive i colori si differenziano e si stabilizzano.
 
 **Domande**
 - È sempre vero che questo processo si stabilizza?

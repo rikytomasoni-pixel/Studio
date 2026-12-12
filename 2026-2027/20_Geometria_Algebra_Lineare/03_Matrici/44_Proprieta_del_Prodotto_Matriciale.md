@@ -13,13 +13,9 @@ fonte: "GAL_2026-2027_-_20261001_-_LEZIONE_4.pdf (slide 42-43)"
 > - **Proprietà distributiva a destra** $\forall A \in M_{\mathbb{K}}(m,n)$, $\forall B, C \in M_{\mathbb{K}}(n,p)$:
 > $$A(B+C) = AB + AC$$
 > ($B+C \in M_{\mathbb{K}}(n,p)$; $AB, AC \in M_{\mathbb{K}}(m,p)$)
-
-**Attenzione all'efficienza computazionale:** ([[37_Efficienza_Computazionale]])
-
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 42 (in basso): due grafici. «Confronto tra le strategie» (tipo delle matrici: $(500,750)$ e $(750,650)$): tempo in secondi in funzione del numero di ripetizioni per $A(B+C)$ (blu) e $AB+AC$ (arancione); $AB+AC$ richiede circa il doppio del tempo. «Rapporto tra i tempi di esecuzione»: Strategia 2 / Strategia 1, con valori tra circa $1.6$ e $2.2$.
-
-> [!abstract] Teorema (Proprietà)
+> 
+>**Attenzione all'efficienza computazionale:** ([[37_Efficienza_Computazionale]])
+>
 > - **Proprietà distributiva a sinistra** $\forall A, B \in M_{\mathbb{K}}(m,n)$, $\forall C \in M_{\mathbb{K}}(n,p)$:
 > $$(A+B)C = AC + BC$$
 > - **Proprietà associativa** $\forall A \in M_{\mathbb{K}}(m,n)$, $\forall B \in M_{\mathbb{K}}(n,p)$, $\forall C \in M_{\mathbb{K}}(p,q)$:
