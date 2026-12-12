@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/16_Funzioni.md",
+                "file": "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/20_Segmenti_Orientati_ed_Equipollenza.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "16_Funzioni"
+              "title": "20_Segmenti_Orientati_ed_Equipollenza"
             }
           }
         ],
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/16_Funzioni.md",
+                "file": "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/20_Segmenti_Orientati_ed_Equipollenza.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -219,11 +219,17 @@
   },
   "active": "e588f676505b965f",
   "lastOpenFiles": [
-    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/12_Relazione_Binaria.md",
-    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/11_Prodotto_Cartesiano.md",
-    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/16_Funzioni.md",
+    "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/03_Indice_Lezione_2.md",
+    "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/21_Vettori_come_Classi_di_Equivalenza.md",
+    "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/20_Segmenti_Orientati_ed_Equipollenza.md",
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/02_Indice_Lezione_1.md",
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/01_Indice_Lezione_0.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/19_Prodotto_Cartesiano_di_Piu_Insiemi.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/18_Iniettivita_Suriettivita_Biettivita.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/17_Excursus_Logico_Negazione_Implicazione.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/16_Funzioni.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/12_Relazione_Binaria.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/11_Prodotto_Cartesiano.md",
     "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/14_Relazione_di_Equivalenza.md",
     "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/15_Relazione_di_Ordine.md",
     "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/13_Proprieta_Riflessiva_Simmetrica_Transitiva.md",
@@ -239,12 +245,6 @@
     "10_Analisi_1/10_Continuita/96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita.md",
     "10_Analisi_1/10_Continuita/97_Discontinuita_di_Prima_Specie_a_Salto.md",
     "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
-    "00_Piani_Studio/01_Disponibilita_e_Impegni.md",
-    "10_Analisi_1/10_Continuita/95_Funzione_di_Dirichlet.md",
-    "10_Analisi_1/10_Continuita/93_Continuita_in_un_Punto.md",
-    "10_Analisi_1/10_Continuita/94_Esempio_Continuita_di_e_alla_x.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/99_Proprieta_Valida_Definitivamente.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/SegnoDerivataFunzioneIntegrale.png",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/FunzioneIntegraleArea.png",
