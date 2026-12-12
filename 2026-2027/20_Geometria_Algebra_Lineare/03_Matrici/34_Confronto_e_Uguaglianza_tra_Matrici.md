@@ -11,7 +11,8 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 29)"
 > D. a cosa servono le matrici? cosa ce ne facciamo?
 > R. per esprimere l'utilità dobbiamo arricchire un po' la storia!
 
-Torniamo all'interpretazione delle matrici come funzioni. Cosa siete soliti fare con funzioni di tipo $f : \mathbb{R} \to \mathbb{R}$?
+Torniamo all'interpretazione delle matrici come funzioni. Cosa siete soliti fare con funzioni di tipo
+$f : \mathbb{R} \to \mathbb{R}$?
 - confrontare / distinguere le funzioni → questa nota
 - somma di funzioni → [[35_Somma_tra_Matrici]]
 - prodotto di funzioni (moltiplicazione di una funzione e di un numero) → [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
