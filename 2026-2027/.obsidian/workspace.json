@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/20_Segmenti_Orientati_ed_Equipollenza.md",
+                "file": "20_Geometria_Algebra_Lineare/03_Matrici/30_Matrici_come_Rappresentazione_di_Funzioni.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "20_Segmenti_Orientati_ed_Equipollenza"
+              "title": "30_Matrici_come_Rappresentazione_di_Funzioni"
             }
           }
         ],
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/20_Segmenti_Orientati_ed_Equipollenza.md",
+                "file": "20_Geometria_Algebra_Lineare/03_Matrici/30_Matrici_come_Rappresentazione_di_Funzioni.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -219,9 +219,16 @@
   },
   "active": "e588f676505b965f",
   "lastOpenFiles": [
+    "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/04_Indice_Lezione_3.md",
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/03_Indice_Lezione_2.md",
-    "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/21_Vettori_come_Classi_di_Equivalenza.md",
+    "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/27_Prodotto_Esterno.md",
     "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/20_Segmenti_Orientati_ed_Equipollenza.md",
+    "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/23_Sistemi_di_Riferimento_e_Coordinate.md",
+    "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/22_Operazioni_tra_Vettori.md",
+    "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/21_Vettori_come_Classi_di_Equivalenza.md",
+    "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/25_Prodotto_Interno_e_Ortogonalita.md",
+    "20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale/197_Definizione_28_4_Angolo_tra_Vettori.md",
+    "20_Geometria_Algebra_Lineare/02_Vettori_Geometrici/24_Proprieta_delle_Operazioni_tra_Vettori.md",
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/02_Indice_Lezione_1.md",
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/01_Indice_Lezione_0.md",
     "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/19_Prodotto_Cartesiano_di_Piu_Insiemi.md",
@@ -238,13 +245,6 @@
     "00_Piani_Studio/02_Piano_Analisi_1.md",
     "00_Piani_Studio/04_Piano_FdI.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/92_Limite_Finito_in_un_Punto_Finito.md",
-    "10_Analisi_1/00_MOC_Analisi_1.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/87_Definizioni_Metriche_di_Limite_all_Infinito.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/86_Definizione_Topologica_di_Limite.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/84_Definizione_Successionale_di_Limite.md",
-    "10_Analisi_1/10_Continuita/96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita.md",
-    "10_Analisi_1/10_Continuita/97_Discontinuita_di_Prima_Specie_a_Salto.md",
-    "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/SegnoDerivataFunzioneIntegrale.png",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/FunzioneIntegraleArea.png",
