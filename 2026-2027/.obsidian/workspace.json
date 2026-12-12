@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/03_Matrici/33_Matrici_Casi_Speciali.md",
+                "file": "20_Geometria_Algebra_Lineare/03_Matrici/34_Confronto_e_Uguaglianza_tra_Matrici.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "33_Matrici_Casi_Speciali"
+              "title": "34_Confronto_e_Uguaglianza_tra_Matrici"
             }
           }
         ],
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/03_Matrici/33_Matrici_Casi_Speciali.md",
+                "file": "20_Geometria_Algebra_Lineare/03_Matrici/34_Confronto_e_Uguaglianza_tra_Matrici.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -220,8 +220,8 @@
   "active": "e588f676505b965f",
   "lastOpenFiles": [
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/04_Indice_Lezione_3.md",
-    "20_Geometria_Algebra_Lineare/03_Matrici/32_Definizione_di_Matrice.md",
     "20_Geometria_Algebra_Lineare/03_Matrici/33_Matrici_Casi_Speciali.md",
+    "20_Geometria_Algebra_Lineare/03_Matrici/32_Definizione_di_Matrice.md",
     "20_Geometria_Algebra_Lineare/03_Matrici/30_Matrici_come_Rappresentazione_di_Funzioni.md",
     "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/31_Il_Campo_F2.md",
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/03_Indice_Lezione_2.md",
