@@ -35,7 +35,8 @@
               "title": "00_MOC_Analisi_1"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -161,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_Claude_Workspace/Piani_Studio_Sessione_2027/00_Panoramica_Piani_Studio.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -199,8 +200,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 313.72711181640625,
-    "collapsed": true
+    "width": 313.72711181640625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -217,10 +217,10 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "0ae8bd4b096aea19",
+  "active": "e588f676505b965f",
   "lastOpenFiles": [
-    "10_Analisi_1/10_Continuita/96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
+    "10_Analisi_1/10_Continuita/96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita.md",
     "10_Analisi_1/10_Continuita/97_Discontinuita_di_Prima_Specie_a_Salto.md",
     "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",

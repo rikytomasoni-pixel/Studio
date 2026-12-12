@@ -385,7 +385,7 @@ flowchart TD
 - [x] [[90_Limite_Infinito_in_un_Punto_Finito]] — limite infinito in un punto *(L14)* ✅ 2026-12-11
 - [x] [[91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale]] — destro/sinistro, asintoto verticale *(L14)* ✅ 2026-12-11
 - [x] [[92_Limite_Finito_in_un_Punto_Finito]] — limite finito in un punto *(L14)* ✅ 2026-12-11
-- [ ] [[99_Proprieta_Valida_Definitivamente]] — "definitivamente" per funzioni *(L14)*
+- [x] [[99_Proprieta_Valida_Definitivamente]] — "definitivamente" per funzioni *(L14)* ✅ 2026-12-12
 
 ### 9.2 · Teoremi sui limiti
 
@@ -395,9 +395,9 @@ flowchart TD
 > - **Permanenza del segno**, **confronto** (carabinieri), **algebra** dei limiti e forme indeterminate.
 > - **Cambio di variabile** nel limite.
 
-- [ ] [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]] — confronto *(L14)*
-- [ ] [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]] — permanenza del segno *(L14)*
-- [ ] [[102_Algebra_dei_Limiti_di_Funzioni]] — algebra dei limiti *(L14)*
+- [x] [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]] — confronto *(L14)* ✅ 2026-12-12
+- [x] [[101_Teorema_di_Permanenza_del_Segno_per_Funzioni]] — permanenza del segno *(L14)* ✅ 2026-12-12
+- [x] [[102_Algebra_dei_Limiti_di_Funzioni]] — algebra dei limiti *(L14)* ✅ 2026-12-12
 - [ ] [[104_Cambio_di_Variabile_nei_Limiti]] — cambio di variabile *(L15)*
 
 ### 9.3 · Asintotici, limiti notevoli e grafici
