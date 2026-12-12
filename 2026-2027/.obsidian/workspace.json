@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/09_Limiti_di_Funzioni/84_Definizione_Successionale_di_Limite.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "84_Definizione_Successionale_di_Limite"
+              "title": "00_MOC_Analisi_1"
             }
           }
         ],
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/09_Limiti_di_Funzioni/84_Definizione_Successionale_di_Limite.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -219,7 +219,10 @@
   },
   "active": "e588f676505b965f",
   "lastOpenFiles": [
+    "10_Analisi_1/09_Limiti_di_Funzioni/87_Definizioni_Metriche_di_Limite_all_Infinito.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/09_Limiti_di_Funzioni/86_Definizione_Topologica_di_Limite.md",
+    "10_Analisi_1/09_Limiti_di_Funzioni/84_Definizione_Successionale_di_Limite.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
     "10_Analisi_1/10_Continuita/96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita.md",
     "10_Analisi_1/10_Continuita/97_Discontinuita_di_Prima_Specie_a_Salto.md",
@@ -233,7 +236,6 @@
     "10_Analisi_1/09_Limiti_di_Funzioni/91_Limiti_Destro_e_Sinistro_e_Asintoto_Verticale.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/90_Limite_Infinito_in_un_Punto_Finito.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
-    "10_Analisi_1/09_Limiti_di_Funzioni/87_Definizioni_Metriche_di_Limite_all_Infinito.md",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/SegnoDerivataFunzioneIntegrale.png",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/FunzioneIntegraleArea.png",
     "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/RettangoliSottoConfrontoIntegrale.png",
@@ -258,8 +260,6 @@
     "00_Claude_Workspace/NotebookLM/AM1/AM1_L25_2026-12-09.md",
     "99_Tools/Palestra_Teoremi/sedYrwrmv",
     "10_Analisi_1/16_Integrale_di_Riemann/236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili.md",
-    "10_Analisi_1/16_Integrale_di_Riemann/235_Teorema_Fondamentale_del_Calcolo_Integrale_II.md",
-    "10_Analisi_1/16_Integrale_di_Riemann/234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale.md",
     "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L17extra 26-27.pdf",
     "00_Claude_Workspace/sedK1913K",
