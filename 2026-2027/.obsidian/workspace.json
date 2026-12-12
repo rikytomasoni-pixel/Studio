@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
+                "file": "10_Analisi_1/10_Continuita/96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_Panoramica_Piani_Studio"
+              "title": "96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita"
             }
           },
           {
@@ -35,8 +35,7 @@
               "title": "00_MOC_Analisi_1"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -218,10 +217,10 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "e588f676505b965f",
+  "active": "0ae8bd4b096aea19",
   "lastOpenFiles": [
-    "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
+    "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "00_Piani_Studio/01_Disponibilita_e_Impegni.md",
     "10_Analisi_1/10_Continuita/95_Funzione_di_Dirichlet.md",
