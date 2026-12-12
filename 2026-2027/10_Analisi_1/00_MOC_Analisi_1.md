@@ -489,7 +489,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > [!question]- Checkpoint — 11 · Proprietà globali delle funzioni continue
 > Sai dimostrare con lo teorema degli zeri che $x^3+x-1=0$ ha una soluzione in $[0,1]$ e spiegare perché Weierstrass fallisce su $(0,1]$ per $1/x$?
 
-- [ ] [[103_Algebra_delle_Funzioni_Continue]] — algebra *(L15)*
+- [x] [[103_Algebra_delle_Funzioni_Continue]] — algebra *(L15)* ✅ 2026-12-12
 - [ ] [[104_Cambio_di_Variabile_nei_Limiti]] — cambio di variabile *(L15)*
 - [ ] [[105_Continuita_della_Funzione_Composta]] — composta *(L15)*
 - [ ] [[106_Asintotico_e_o_piccolo_per_Funzioni]] — $\sim$ e $o$ per funzioni *(L15)*
