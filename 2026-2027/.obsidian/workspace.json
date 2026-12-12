@@ -13,27 +13,30 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
+                "file": "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02_Piano_Analisi_1"
+              "title": "00_Panoramica_Piani_Studio"
             }
           },
           {
-            "id": "94193fa764a004bc",
+            "id": "e588f676505b965f",
             "type": "leaf",
             "state": {
-              "type": "pdf",
+              "type": "markdown",
               "state": {
-                "file": "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf"
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "lucide-file-text",
-              "title": "AM1 L14 26-27"
+              "icon": "lucide-file",
+              "title": "00_MOC_Analisi_1"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -215,11 +218,14 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "0ae8bd4b096aea19",
+  "active": "e588f676505b965f",
   "lastOpenFiles": [
+    "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
+    "00_Piani_Studio/02_Piano_Analisi_1.md",
+    "10_Analisi_1/00_MOC_Analisi_1.md",
+    "00_Piani_Studio/01_Disponibilita_e_Impegni.md",
     "10_Analisi_1/10_Continuita/95_Funzione_di_Dirichlet.md",
     "10_Analisi_1/10_Continuita/93_Continuita_in_un_Punto.md",
-    "00_Piani_Studio/02_Piano_Analisi_1.md",
     "10_Analisi_1/10_Continuita/94_Esempio_Continuita_di_e_alla_x.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/99_Proprieta_Valida_Definitivamente.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/92_Limite_Finito_in_un_Punto_Finito.md",
@@ -227,7 +233,6 @@
     "10_Analisi_1/09_Limiti_di_Funzioni/90_Limite_Infinito_in_un_Punto_Finito.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
     "10_Analisi_1/09_Limiti_di_Funzioni/87_Definizioni_Metriche_di_Limite_all_Infinito.md",
-    "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/SegnoDerivataFunzioneIntegrale.png",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/FunzioneIntegraleArea.png",
     "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/RettangoliSottoConfrontoIntegrale.png",
@@ -258,8 +263,6 @@
     "10_Analisi_1/17_Integrali_Impropri/231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale.md",
     "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L17extra 26-27.pdf",
-    "20_Geometria_Algebra_Lineare/21_Forme_Quadratiche/229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi.md",
-    "10_Analisi_1/17_Integrali_Impropri/229_Esempio_Convergenza_Assoluta_sin_x_arctan_su_1_piu_x_quadro.md",
     "00_Claude_Workspace/sedK1913K",
     "00_Piani_Studio/sedtfXfqF",
     "00_Piani_Studio/sedhY8bZb",
