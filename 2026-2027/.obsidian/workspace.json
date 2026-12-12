@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+                "file": "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/16_Funzioni.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_MOC_GAL"
+              "title": "16_Funzioni"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -161,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_Piani_Studio/03_Piano_GAL.md",
+                "file": "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/16_Funzioni.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -216,9 +217,16 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "0ae8bd4b096aea19",
+  "active": "e588f676505b965f",
   "lastOpenFiles": [
+    "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/02_Indice_Lezione_1.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/15_Relazione_di_Ordine.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/01_Indice_Lezione_0.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/14_Relazione_di_Equivalenza.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/13_Proprieta_Riflessiva_Simmetrica_Transitiva.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/12_Relazione_Binaria.md",
+    "20_Geometria_Algebra_Lineare/01_Fondamenti_Teorici/11_Prodotto_Cartesiano.md",
     "00_Piani_Studio/03_Piano_GAL.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
     "00_Piani_Studio/04_Piano_FdI.md",
@@ -246,17 +254,10 @@
     "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/AsintotoVerticaleInUnoEsempioL25.png",
     "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/ConfrontoAsintoticoImpropriFeG.png",
     "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf",
-    "10_Analisi_1/16_Integrale_di_Riemann/237_Esempi_di_Studio_di_Funzioni_Integrali.md",
     "Pasted image 20261210201415.png",
-    "00_Claude_Workspace/Recap_2026-12-10_AM1_L25.md",
-    "10_Analisi_1/16_Integrale_di_Riemann/232_Funzione_Integrale.md",
     "Pasted image 20261210201331.png",
-    "10_Analisi_1/17_Integrali_Impropri/230_Criterio_del_Confronto_Integrale_per_Serie.md",
     "Pasted image 20261210201232.png",
-    "10_Analisi_1/17_Integrali_Impropri/227_Esempio_Confronto_Asintotico_con_Tre_Integrali_Impropri.md",
-    "10_Analisi_1/17_Integrali_Impropri/226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri.md",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261210 - LEZIONE 32.pdf",
-    "00_Claude_Workspace/Recap_2026-12-10_GAL_Revisione_Completa.md",
     "00_Piani_Studio/sedsPwECh",
     "99_Tools/Palestra_Teoremi/sedYrwrmv",
     "90_Lezioni_pdf/A1/AM1 L13 26-27.pdf",
