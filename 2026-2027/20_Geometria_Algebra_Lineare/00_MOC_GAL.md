@@ -269,9 +269,9 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > [!question]- Checkpoint — 7 · Determinante
 > Sai calcolare un determinante $4\times4$ con il metodo misto e dire perché scambiare due righe cambia il segno?
 
-- [ ] [[60_Matrice_Invertibile]] — definizione *(L6)*
-- [ ] [[61_Unicita_e_Bilateralita_dell_Inversa]] — unicità *(L6)*
-- [ ] [[62_Non_Commutativita_del_Prodotto_Matriciale]] — non commutatività *(L6)*
+- [x] [[60_Matrice_Invertibile]] — definizione *(L6)* ✅ 2026-12-13
+- [x] [[61_Unicita_e_Bilateralita_dell_Inversa]] — unicità *(L6)* ✅ 2026-12-13
+- [x] [[62_Non_Commutativita_del_Prodotto_Matriciale]] — non commutatività *(L6)* ✅ 2026-12-13
 - [ ] [[63_Rango_di_una_Matrice]] — rango *(L6)*
 - [ ] [[64_Rango_e_Matrice_di_Probabilita_Congiunta]] — applicazione probabilistica *(L6)*
 - [ ] [[65_Determinante_Sviluppo_di_Laplace]] — Laplace *(L6)*
