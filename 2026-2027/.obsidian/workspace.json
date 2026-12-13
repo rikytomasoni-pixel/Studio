@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
+                "file": "10_Analisi_1/09_Limiti_di_Funzioni/109_Gerarchia_degli_Infiniti_per_Funzioni.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02_Piano_Analisi_1"
+              "title": "109_Gerarchia_degli_Infiniti_per_Funzioni"
             }
           },
           {
@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_MOC_Analisi_1"
+              "title": "02_Piano_Analisi_1"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -217,11 +218,12 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "0ae8bd4b096aea19",
+  "active": "e588f676505b965f",
   "lastOpenFiles": [
     "10_Analisi_1/00_MOC_Analisi_1.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/108_Limiti_Notevoli_di_Funzioni.md",
+    "10_Analisi_1/09_Limiti_di_Funzioni/109_Gerarchia_degli_Infiniti_per_Funzioni.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
+    "10_Analisi_1/09_Limiti_di_Funzioni/108_Limiti_Notevoli_di_Funzioni.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/107_Proprieta_degli_Asintotici_per_Funzioni.md",
     "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf",
     "10_Analisi_1/09_Limiti_di_Funzioni/106_Asintotico_e_o_piccolo_per_Funzioni.md",
@@ -249,7 +251,6 @@
     "00_Claude_Workspace/Backup_MOC_2026-12-12/00_MOC_GAL.md.bak",
     "00_Claude_Workspace/Backup_MOC_2026-12-12",
     "20_Geometria_Algebra_Lineare/03_Matrici/40_Opposto_di_una_Matrice.md",
-    "20_Geometria_Algebra_Lineare/03_Matrici/37_Efficienza_Computazionale.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/SegnoDerivataFunzioneIntegrale.png",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/FunzioneIntegraleArea.png",
