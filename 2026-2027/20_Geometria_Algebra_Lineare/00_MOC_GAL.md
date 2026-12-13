@@ -278,7 +278,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[66_Matrici_Triangolari]] — triangolari *(L6)* ✅ 2026-12-13
 - [x] [[67_Operazioni_Elementari_sulle_Righe]] — operazioni elementari *(L6)* ✅ 2026-12-13
 - [x] [[68_Metodo_di_Eliminazione_di_Gauss]] — MEG *(L6)* ✅ 2026-12-13
-- [ ] [[69_Pivot_e_Matrice_a_Scala]] — pivot e scala *(L6)*
+- [x] [[69_Pivot_e_Matrice_a_Scala]] — pivot e scala *(L6)* ✅ 2026-12-13
 
 ---
 
