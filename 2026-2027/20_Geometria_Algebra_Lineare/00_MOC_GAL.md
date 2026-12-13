@@ -272,8 +272,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[60_Matrice_Invertibile]] — definizione *(L6)* ✅ 2026-12-13
 - [x] [[61_Unicita_e_Bilateralita_dell_Inversa]] — unicità *(L6)* ✅ 2026-12-13
 - [x] [[62_Non_Commutativita_del_Prodotto_Matriciale]] — non commutatività *(L6)* ✅ 2026-12-13
-- [ ] [[63_Rango_di_una_Matrice]] — rango *(L6)*
-- [ ] [[64_Rango_e_Matrice_di_Probabilita_Congiunta]] — applicazione probabilistica *(L6)*
+- [x] [[63_Rango_di_una_Matrice]] — rango *(L6)* ✅ 2026-12-13
+- [x] [[64_Rango_e_Matrice_di_Probabilita_Congiunta]] — applicazione probabilistica *(L6)* ✅ 2026-12-13
 - [ ] [[65_Determinante_Sviluppo_di_Laplace]] — Laplace *(L6)*
 - [ ] [[66_Matrici_Triangolari]] — triangolari *(L6)*
 - [ ] [[67_Operazioni_Elementari_sulle_Righe]] — operazioni elementari *(L6)*
