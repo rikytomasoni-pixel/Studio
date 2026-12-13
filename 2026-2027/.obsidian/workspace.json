@@ -27,15 +27,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "10_Analisi_1/09_Limiti_di_Funzioni/104_Cambio_di_Variabile_nei_Limiti.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_MOC_Analisi_1"
+              "title": "104_Cambio_di_Variabile_nei_Limiti"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -113,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
+                "file": "10_Analisi_1/09_Limiti_di_Funzioni/104_Cambio_di_Variabile_nei_Limiti.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -161,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
+                "file": "10_Analisi_1/09_Limiti_di_Funzioni/104_Cambio_di_Variabile_nei_Limiti.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -216,12 +217,13 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "0ae8bd4b096aea19",
+  "active": "e588f676505b965f",
   "lastOpenFiles": [
-    "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
-    "00_Piani_Studio/02_Piano_Analisi_1.md",
-    "00_Piani_Studio/03_Piano_GAL.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "00_Piani_Studio/02_Piano_Analisi_1.md",
+    "10_Analisi_1/09_Limiti_di_Funzioni/104_Cambio_di_Variabile_nei_Limiti.md",
+    "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
+    "00_Piani_Studio/03_Piano_GAL.md",
     "10_Analisi_1/10_Continuita/103_Algebra_delle_Funzioni_Continue.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/102_Algebra_dei_Limiti_di_Funzioni.md",
     "20_Geometria_Algebra_Lineare/03_Matrici/45_Matrice_Identita_e_Matrici_Diagonali.md",
@@ -247,7 +249,6 @@
     "20_Geometria_Algebra_Lineare/03_Matrici/35_Somma_tra_Matrici.md",
     "20_Geometria_Algebra_Lineare/03_Matrici/34_Confronto_e_Uguaglianza_tra_Matrici.md",
     "20_Geometria_Algebra_Lineare/03_Matrici/33_Matrici_Casi_Speciali.md",
-    "20_Geometria_Algebra_Lineare/03_Matrici/32_Definizione_di_Matrice.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/SegnoDerivataFunzioneIntegrale.png",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/FunzioneIntegraleArea.png",
