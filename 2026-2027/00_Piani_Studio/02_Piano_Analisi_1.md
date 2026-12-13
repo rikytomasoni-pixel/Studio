@@ -55,6 +55,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Teoria** (0,2 h): **L15 · parte 1/3** — `AM1 L15 26-27.pdf` · pag. 2–3 — [[103_Algebra_delle_Funzioni_Continue|103 Algebra delle Funzioni Continue]]
   - *Esercizi spostati al 13/12 mattina (12/12 troppo stanco).*
 - [ ] **Dom 13/12** · 3,6 h · L15 · parte 2/3, Esercizi 📅 2026-12-13
+  - ⏰ *Orari (sveglia tardi):* 10:30–10:50 esercizi di recupero · 10:50–12:00 e 14:00–15:00 teoria · 15:00–16:05 esercizi
   - **Esercizi — recupero del 12/12, da fare per primi in mattinata** (0,3 h): L14 e inizio L15: limiti con la definizione (anche in un punto finito), limiti destro e sinistro e asintoti verticali, continuità e classificazione delle discontinuità, confronto, permanenza del segno e algebra dei limiti
   - **Teoria** (2,2 h): **L15 · parte 2/3** — `AM1 L15 26-27.pdf` · pag. 3–17 — [[104_Cambio_di_Variabile_nei_Limiti|104 Cambio di Variabile nei Limiti]] · [[105_Continuita_della_Funzione_Composta|105 Continuita della Funzione Composta]] · [[106_Asintotico_e_o_piccolo_per_Funzioni|106 Asintotico e o piccolo per]] · [[107_Proprieta_degli_Asintotici_per_Funzioni|107 Proprieta degli Asintotici per Funzioni]] · [[108_Limiti_Notevoli_di_Funzioni|108 Limiti Notevoli di Funzioni]] · [[109_Gerarchia_degli_Infiniti_per_Funzioni|109 Gerarchia degli Infiniti per Funzioni]]
   - **Esercizi** (1,1 h): esercizi sugli argomenti di oggi: continuità della funzione composta, cambio di variabile, limiti notevoli, confronti asintotici e gerarchia degli infiniti

@@ -43,6 +43,7 @@ ore_recupero: 48 h (09–16/02)
 *13/12 – 26/12 · 5 h pianificate · Blocchi 1–5 già fatti: da qui blocchi 6–10 a piccole dosi, con esercizi su carta*
 
 - [ ] **Dom 13/12** · 1 h · Esercizi 📅 2026-12-13
+  - ⏰ *Orari (sveglia tardi):* 20:30–21:30; se sei troppo stanco spostala a sabato 19/12
   - **Esercizi** (1 h): codifica: conversioni tra basi 2, 8, 10, 16 e complemento a 2, su carta (teoria già fatta)
 - [ ] **Ven 18/12** · 0,5 h · Teoria 📅 2026-12-18
   - **Teoria** (0,5 h): [[13_Typedef|13 Typedef]] · [[14_Struct|14 Struct]] — `typedef` e `struct`
