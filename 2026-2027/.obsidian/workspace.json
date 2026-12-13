@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/09_Limiti_di_Funzioni/106_Asintotico_e_o_piccolo_per_Funzioni.md",
+                "file": "10_Analisi_1/09_Limiti_di_Funzioni/108_Limiti_Notevoli_di_Funzioni.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "106_Asintotico_e_o_piccolo_per_Funzioni"
+              "title": "108_Limiti_Notevoli_di_Funzioni"
             }
           }
         ],
@@ -114,7 +114,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "10_Analisi_1/09_Limiti_di_Funzioni/106_Asintotico_e_o_piccolo_per_Funzioni.md",
+                "file": "10_Analisi_1/09_Limiti_di_Funzioni/108_Limiti_Notevoli_di_Funzioni.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/09_Limiti_di_Funzioni/106_Asintotico_e_o_piccolo_per_Funzioni.md",
+                "file": "10_Analisi_1/09_Limiti_di_Funzioni/108_Limiti_Notevoli_di_Funzioni.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -200,7 +200,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 313.72711181640625
+    "width": 313.72711181640625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -220,9 +221,12 @@
   "active": "e588f676505b965f",
   "lastOpenFiles": [
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/09_Limiti_di_Funzioni/107_Proprieta_degli_Asintotici_per_Funzioni.md",
+    "00_Piani_Studio/02_Piano_Analisi_1.md",
+    "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf",
+    "10_Analisi_1/09_Limiti_di_Funzioni/106_Asintotico_e_o_piccolo_per_Funzioni.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/104_Cambio_di_Variabile_nei_Limiti.md",
     "10_Analisi_1/10_Continuita/105_Continuita_della_Funzione_Composta.md",
-    "00_Piani_Studio/02_Piano_Analisi_1.md",
     "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "00_Piani_Studio/03_Piano_GAL.md",
     "10_Analisi_1/10_Continuita/103_Algebra_delle_Funzioni_Continue.md",
@@ -246,9 +250,6 @@
     "00_Claude_Workspace/Backup_MOC_2026-12-12",
     "20_Geometria_Algebra_Lineare/03_Matrici/40_Opposto_di_una_Matrice.md",
     "20_Geometria_Algebra_Lineare/03_Matrici/37_Efficienza_Computazionale.md",
-    "20_Geometria_Algebra_Lineare/03_Matrici/36_Prodotto_di_una_Matrice_per_uno_Scalare.md",
-    "20_Geometria_Algebra_Lineare/03_Matrici/35_Somma_tra_Matrici.md",
-    "20_Geometria_Algebra_Lineare/03_Matrici/34_Confronto_e_Uguaglianza_tra_Matrici.md",
     "90_Lezioni_pdf/A1/AM1 L14 26-27.pdf",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/SegnoDerivataFunzioneIntegrale.png",
     "99_Tools/Screenshots/Analisi1/16_Integrale_di_Riemann/FunzioneIntegraleArea.png",
@@ -257,7 +258,6 @@
     "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/FunzioneAScalaSerie.png",
     "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/AsintotoVerticaleInUnoEsempioL25.png",
     "99_Tools/Screenshots/Analisi1/17_Integrali_Impropri/ConfrontoAsintoticoImpropriFeG.png",
-    "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf",
     "Pasted image 20261210201415.png",
     "Pasted image 20261210201331.png",
     "Pasted image 20261210201232.png",

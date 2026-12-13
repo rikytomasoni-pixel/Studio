@@ -492,8 +492,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[103_Algebra_delle_Funzioni_Continue]] — algebra *(L15)* ✅ 2026-12-12
 - [x] [[104_Cambio_di_Variabile_nei_Limiti]] — cambio di variabile *(L15)* ✅ 2026-12-13
 - [x] [[105_Continuita_della_Funzione_Composta]] — composta *(L15)* ✅ 2026-12-13
-- [ ] [[106_Asintotico_e_o_piccolo_per_Funzioni]] — $\sim$ e $o$ per funzioni *(L15)*
-- [ ] [[107_Proprieta_degli_Asintotici_per_Funzioni]] — proprietà *(L15)*
+- [x] [[106_Asintotico_e_o_piccolo_per_Funzioni]] — $\sim$ e $o$ per funzioni *(L15)* ✅ 2026-12-13
+- [x] [[107_Proprieta_degli_Asintotici_per_Funzioni]] — proprietà *(L15)* ✅ 2026-12-13
 - [ ] [[108_Limiti_Notevoli_di_Funzioni]] — limiti notevoli *(L15)*
 - [ ] [[109_Gerarchia_degli_Infiniti_per_Funzioni]] — gerarchia *(L15)*
 - [ ] [[110_Grafici_Locali_e_Grafici_Probabili]] — grafici locali *(L15)*
