@@ -495,7 +495,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[106_Asintotico_e_o_piccolo_per_Funzioni]] — $\sim$ e $o$ per funzioni *(L15)* ✅ 2026-12-13
 - [x] [[107_Proprieta_degli_Asintotici_per_Funzioni]] — proprietà *(L15)* ✅ 2026-12-13
 - [x] [[108_Limiti_Notevoli_di_Funzioni]] — limiti notevoli *(L15)* ✅ 2026-12-13
-- [ ] [[109_Gerarchia_degli_Infiniti_per_Funzioni]] — gerarchia *(L15)*
+- [x] [[109_Gerarchia_degli_Infiniti_per_Funzioni]] — gerarchia *(L15)*
 - [ ] [[110_Grafici_Locali_e_Grafici_Probabili]] — grafici locali *(L15)*
 - [ ] [[111_Teorema_degli_Zeri]] — zeri (D15) *(L15)*
 - [ ] [[112_Teorema_di_Weierstrass]] — Weierstrass (D17) *(L15, L16)*
