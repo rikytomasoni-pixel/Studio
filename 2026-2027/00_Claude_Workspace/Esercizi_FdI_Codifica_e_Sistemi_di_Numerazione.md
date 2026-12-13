@@ -12,7 +12,8 @@ fonte: "Codifica dell'informazione (note 01_Introduzione_e_Codifica)"
 # Esercizi tipo — Codifica e sistemi di numerazione
 
 > [!info] Come usarli
-> Da fare **su carta**, senza calcolatrice, come all'esame. Circa 1 h: **A** 25 min · **B** 15 min · **C** 15 min · **D** 5 min. Poi controlla con le soluzioni in fondo a ogni parte (chiuse: aprile solo a fine esercizio).
+> Da fare **su carta**, senza calcolatrice, come all'esame. Circa 1 h: **A** 25 min · **B** 15 min · **C** 15 min · **D** 5 min. Poi controlla con le soluzioni in fondo a ogni parte (chiuse: aprile solo dopo aver finito la parte).
+> 
 > Convenzione: i numeri in base diversa da 10 hanno il pedice, es. $(101)_2$, $(7A3)_{16}$. In **C2** si lavora su **8 bit** se non indicato altro.
 
 > [!tip] Dove metterla
@@ -32,6 +33,7 @@ fonte: "Codifica dell'informazione (note 01_Introduzione_e_Codifica)"
 10. Converti $245_{10}$ in ottale, binario ed esadecimale.
 
 > [!success]- Soluzioni A
+>
 > 1. $37 = 32+4+1 \Rightarrow (100101)_2$
 > 2. $100 = 64+32+4 \Rightarrow (1100100)_2$
 > 3. $217 = 128+64+16+8+1 \Rightarrow (11011001)_2 = (331)_8 = (D9)_{16}$
@@ -52,7 +54,8 @@ fonte: "Codifica dell'informazione (note 01_Introduzione_e_Codifica)"
 15. Calcola l'opposto di $25$ in C2 a 8 bit con la regola «inverti e somma 1».
 
 > [!success]- Soluzioni B
-> 11. $45 = 00101101 \to$ inverto $11010010 \to +1 = $ **`11010011`** $(-45)$. $100 = $ **`01100100`**. $-128 = $ **`10000000`**. $-1 = $ **`11111111`**.
+>
+> 11. $45 = 00101101$; inverto i bit: `11010010`; sommo 1: **`11010011`**, quindi $-45 =$ **`11010011`**. $100 =$ **`01100100`**. $-128 =$ **`10000000`**. $-1 =$ **`11111111`**.
 > 12. `10110010`: $-128+32+16+2 = -78$. `11110000`: $-128+64+32+16 = -16$. `01111111`: $127$. `11001001`: $-128+64+8+1 = -55$.
 > 13. Intervallo $[-2^{n-1},\ 2^{n-1}-1]$: $n=4$: $[-8,\,7]$ · $n=8$: $[-128,\,127]$ · $n=16$: $[-32768,\,32767]$.
 > 14. `1011` $= -8+2+1 = -5$. **Estensione del segno**: si ripete il bit di segno a sinistra: `11111011`, che vale ancora $-5$.
@@ -70,6 +73,7 @@ Per ogni somma scrivi i due addendi in C2, esegui l'addizione bit a bit, indica 
 21. $(-35) + (-20)$
 
 > [!success]- Soluzioni C
+>
 > | # | Addendi in C2 | Somma (8 bit) | Carry | Valore | Overflow? |
 > |---|---|---|---|---|---|
 > | 16 | `00101101` + `00111100` | `01101001` | 0 | $105$ | no |
@@ -89,10 +93,11 @@ Per ogni somma scrivi i due addendi in C2, esegui l'addizione bit a bit, indica 
 25. Cosa succede se calcoli l'opposto di $-128$ su 8 bit con «inverti e somma 1»?
 
 > [!success]- Soluzioni D
+>
 > 22. Se i due addendi hanno **segno concorde** e il risultato ha **segno discorde**. Con addendi di segno discorde l'overflow non può avvenire.
 > 23. $2^n$ configurazioni: $2^{n-1}$ negativi, $2^{n-1}-1$ positivi e **un solo zero**. Per questo l'intervallo è asimmetrico ($-128$ ha l'opposto fuori range).
 > 24. Lo zero è unico (in modulo e segno ci sono $+0$ e $-0$) e **la stessa addizione bit a bit funziona** per numeri positivi e negativi, quindi la sottrazione diventa una somma con l'opposto.
-> 25. $-128 = $ `10000000` $\to$ inverto `01111111` $\to +1 =$ `10000000`: si ottiene di nuovo $-128$, perché $+128$ non è rappresentabile su 8 bit (overflow).
+> 25. $-128 =$ `10000000`; inverto: `01111111`; sommo 1: `10000000`: si ottiene di nuovo $-128$, perché $+128$ non è rappresentabile su 8 bit (overflow).
 
 ## Note collegate
 - [[00_MOC_FdI]] · [[04_Piano_FdI]]
