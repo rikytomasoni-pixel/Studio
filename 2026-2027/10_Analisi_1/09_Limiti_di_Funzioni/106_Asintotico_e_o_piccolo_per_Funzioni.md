@@ -31,7 +31,10 @@ Estensione ai limiti di funzioni di quanto visto per le successioni ([[40_Confro
 
 > [!note] Osservazione — asintotico e o piccolo
 > $f(x)\sim g(x)$ per $x\to x_0$ se e solo se $f(x)=g(x)+o(g(x))$ per $x\to x_0$. Infatti
-> $$f\sim g\iff\lim\frac{f}{g}=1\iff\lim\Big(\frac fg-1\Big)=0\iff\lim\frac{f-g}{g}=0\iff f-g=o(g)\iff f=g+o(g)$$
+> $$\begin{aligned}
+> f\sim g &\iff \lim\frac{f}{g}=1 \iff \lim\Big(\frac fg-1\Big)=0 \\
+> &\iff \lim\frac{f-g}{g}=0 \iff f-g=o(g) \iff f=g+o(g)
+> \end{aligned}$$
 > (tutti i limiti per $x\to x_0$).
 
 ## Note collegate

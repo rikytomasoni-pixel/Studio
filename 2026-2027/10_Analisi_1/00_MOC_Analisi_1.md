@@ -490,8 +490,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > Sai dimostrare con lo teorema degli zeri che $x^3+x-1=0$ ha una soluzione in $[0,1]$ e spiegare perché Weierstrass fallisce su $(0,1]$ per $1/x$?
 
 - [x] [[103_Algebra_delle_Funzioni_Continue]] — algebra *(L15)* ✅ 2026-12-12
-- [ ] [[104_Cambio_di_Variabile_nei_Limiti]] — cambio di variabile *(L15)*
-- [ ] [[105_Continuita_della_Funzione_Composta]] — composta *(L15)*
+- [x] [[104_Cambio_di_Variabile_nei_Limiti]] — cambio di variabile *(L15)* ✅ 2026-12-13
+- [x] [[105_Continuita_della_Funzione_Composta]] — composta *(L15)* ✅ 2026-12-13
 - [ ] [[106_Asintotico_e_o_piccolo_per_Funzioni]] — $\sim$ e $o$ per funzioni *(L15)*
 - [ ] [[107_Proprieta_degli_Asintotici_per_Funzioni]] — proprietà *(L15)*
 - [ ] [[108_Limiti_Notevoli_di_Funzioni]] — limiti notevoli *(L15)*
