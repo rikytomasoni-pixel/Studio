@@ -4,51 +4,66 @@
     "type": "split",
     "children": [
       {
-        "id": "331d3a875c806081",
+        "id": "d748d46d1c02dbdb",
         "type": "tabs",
         "children": [
           {
-            "id": "e588f676505b965f",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "30_Fondamenti_Informatica/01_Introduzione_e_Codifica/Codifica dell'informazione.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Codifica dell'informazione"
-            }
-          },
-          {
-            "id": "da06d7d52d2d8afd",
+            "id": "b5a9eb9e41d0f8bf",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "30_Fondamenti_Informatica/00_MOC_FdI.md",
+                "file": "00_Piani_Studio/03_Piano_GAL.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_MOC_FdI"
+              "title": "03_Piano_GAL"
             }
           },
           {
-            "id": "ac25d749f2bbf173",
+            "id": "5e998e52bf826e33",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Claude_Workspace/Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione.md",
+                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione"
+              "title": "02_Piano_Analisi_1"
+            }
+          },
+          {
+            "id": "a81d2d7778951ea5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00_MOC_Analisi_1"
+            }
+          },
+          {
+            "id": "fead40086be14b12",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00_MOC_GAL"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -174,7 +189,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "30_Fondamenti_Informatica/00_MOC_FdI.md",
+                "file": "00_Piani_Studio/03_Piano_GAL.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -229,14 +244,19 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "da06d7d52d2d8afd",
+  "active": "b5a9eb9e41d0f8bf",
   "lastOpenFiles": [
-    "00_Piani_Studio/04_Piano_FdI.md",
+    "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
+    "00_Piani_Studio/02_Piano_Analisi_1.md",
+    "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/112_Teorema_di_Weierstrass.md",
+    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
     "00_Claude_Workspace/Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione.md",
+    "30_Fondamenti_Informatica/00_MOC_FdI.md",
+    "00_Piani_Studio/04_Piano_FdI.md",
     "30_Fondamenti_Informatica/01_Introduzione_e_Codifica/Codifica dell'informazione.md",
     "30_Fondamenti_Informatica/01_Introduzione_e_Codifica/Introduzione, flow chart e algebra di Boole.md",
     "00_Piani_Studio/03_Piano_GAL.md",
-    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
     "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/69_Pivot_e_Matrice_a_Scala.md",
     "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/68_Metodo_di_Eliminazione_di_Gauss.md",
     "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/67_Operazioni_Elementari_sulle_Righe.md",
@@ -250,16 +270,11 @@
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/87_Ricerca_della_Matrice_Inversa.md",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20260930 - LEZIONE 3.pdf",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261001 - LEZIONE 4.pdf",
-    "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
-    "10_Analisi_1/00_MOC_Analisi_1.md",
-    "00_Piani_Studio/02_Piano_Analisi_1.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/110_Grafici_Locali_e_Grafici_Probabili.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/109_Gerarchia_degli_Infiniti_per_Funzioni.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/108_Limiti_Notevoli_di_Funzioni.md",
     "10_Analisi_1/09_Limiti_di_Funzioni/107_Proprieta_degli_Asintotici_per_Funzioni.md",
     "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf",
-    "10_Analisi_1/09_Limiti_di_Funzioni/106_Asintotico_e_o_piccolo_per_Funzioni.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/104_Cambio_di_Variabile_nei_Limiti.md",
     "20_Geometria_Algebra_Lineare/sed2a0MSN",
     "00_Claude_Workspace/Backup_MOC_2026-12-12/00_MOC_Analisi_1.md.bak",
     "00_Claude_Workspace/Backup_MOC_2026-12-12/00_MOC_GAL.md.bak",
