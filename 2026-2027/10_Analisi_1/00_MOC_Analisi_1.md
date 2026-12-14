@@ -510,8 +510,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [ ] [[113_Teorema_dei_Valori_Intermedi]] — valori intermedi (D16) *(L16)*
 - [x] [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]] — immagine $[\min,\max]$ *(L16)* ✅ 2026-12-14
 - [x] [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]] — limiti di monotone *(L16)* ✅ 2026-12-14
-- [ ] [[116_Continuita_e_Invertibilita]] — continuità e inversa *(L16)*
-- [ ] [[117_Continuita_delle_Funzioni_Elementari]] — elementari *(L16)*
+- [x] [[116_Continuita_e_Invertibilita]] — continuità e inversa *(L16)* ✅ 2026-12-14
+- [x] [[117_Continuita_delle_Funzioni_Elementari]] — elementari *(L16)* ✅ 2026-12-14
 
 > [!example]- Trattate anche in questa lezione
 > [[112_Teorema_di_Weierstrass]] (dimostrazione)
