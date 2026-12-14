@@ -6,7 +6,7 @@ data: 2026-12-10
 materia: Fondamenti di Informatica
 esame: 2027-01-29
 tipo: primo appello
-ore_pianificate: 71.5
+ore_pianificate: 72.5
 ore_recupero: 48 h (09–16/02)
 ---
 
@@ -14,7 +14,7 @@ ore_recupero: 48 h (09–16/02)
 
 > [!info] In sintesi
 > **Prova:** primo appello del **29/01/2027**; secondo appello 17/02 (solo se serve).
-> **Tempo:** **71,5 h** pianificate dal 13/12 al 28/01. Fino al 20/01 sono solo 17,5 h a piccole dosi; dal 21/01 FdI diventa l'unica materia, 7 h al giorno.
+> **Tempo:** **72,5 h** pianificate dal 13/12 al 28/01. Fino al 20/01 sono solo 17,5 h a piccole dosi; dal 21/01 FdI diventa l'unica materia, 7 h al giorno.
 > **Da fare:** [[00_MOC_FdI]]: blocchi 1–5 (fino agli array) segnati come fatti, restano le note 13–30, pratica di scrittura di codice su carta e conversioni di base.
 
 > [!warning] Da verificare
@@ -47,9 +47,11 @@ ore_recupero: 48 h (09–16/02)
   - **Esercizi** (1 h): codifica: conversioni tra basi 2, 8, 10, 16 e complemento a 2, su carta (teoria già fatta)
 - [ ] **Ven 18/12** · 0,5 h · Teoria 📅 2026-12-18
   - **Teoria** (0,5 h): [[13_Typedef|13 Typedef]] · [[14_Struct|14 Struct]] — `typedef` e `struct`
-- [ ] **Sab 19/12** · 1 h · Teoria, Esercizi 📅 2026-12-19
+- [ ] **Sab 19/12** · 2 h · Teoria, Esercizi 📅 2026-12-19
   - **Teoria** (0,7 h): [[15_Condizione_if_else|15 Condizione if else]] · [[16_Cicli_Iterativi|16 Cicli Iterativi]] · [[17_Numeri_di_Kaprekar|17 Numeri di Kaprekar]] · [[18_Switch|18 Switch]] — if-else, cicli, Kaprekar, switch
   - **Esercizi** (0,3 h): scrivi a mano un programma con cicli annidati (es. cifre di un numero, numeri primi)
+  - **Teoria** (0,5 h, recupero codifica): numeri con la virgola in binario: conversione della parte frazionaria (base 10 ↔ base 2) e virgola mobile, float/double, standard IEEE 754 — sezione «Virgola mobile» di `Codifica dell'informazione`
+  - **Esercizi** (0,5 h, recupero codifica): le parti **C** (addizioni in C2, carry e overflow) e **D** (teoria) di [[Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione]]; poi 2–3 conversioni di numeri frazionari in base 2
 - [ ] **Lun 21/12** · 0,5 h · Teoria 📅 2026-12-21
   - **Teoria** (0,5 h): [[19_Sottoprogrammi_Funzioni|19 Sottoprogrammi Funzioni]] · [[21_Regole_di_Visibilità|21 Regole di Visibilità]] — funzioni e regole di visibilità
 - [ ] **Mar 22/12** · 0,5 h · Teoria 📅 2026-12-22

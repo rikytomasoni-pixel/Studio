@@ -19,7 +19,7 @@ ore_pianificate: 227.5
 |---|---|---|---|
 | [[02_Piano_Analisi_1\|Analisi 1]] — secondo parziale | 13/01 | 81,5 h | Teoria fino al 09/01, ripasso e simulazioni dal 10/01 |
 | [[03_Piano_GAL\|GAL]] — primo appello | 20/01 | 75 h | 25 h a dicembre (blocchi 1–13), prima lettura a gennaio, studio profondo 14–19/01 |
-| [[04_Piano_FdI\|FdI]] — primo appello | 29/01 | 71,5 h | Blocchi 1–5 già fatti: piccole dosi fino al 20/01, poi 7 h al giorno dal 21/01 |
+| [[04_Piano_FdI\|FdI]] — primo appello | 29/01 | 72,5 h | Blocchi 1–5 già fatti: piccole dosi fino al 20/01, poi 7 h al giorno dal 21/01 |
 
 > [!note] Perché questo ordine
 > Analisi 1 è la prima scadenza e ha il materiale più pesante da fare (integrali), quindi prende la maggior parte delle ore fino al 12/01. GAL ha 118 note e molti esercizi, ma ha 7 giorni pieni dopo il parziale (14–19/01). FdI è la scadenza più lontana e quella che si prepara meglio con pratica quotidiana: tiene una dose piccola a dicembre e poi riceve 8 giorni interi (21–28/01).
@@ -32,12 +32,12 @@ ore_pianificate: 227.5
 | 11/12 | Ven | 2 h | 1 h | 1 h | · | · |  |
 | 12/12 | Sab | 8 h | 7,2 h | 3,2 h | 4 h | · | esercizi AM1 spostati al 13/12 |
 | 13/12 | Dom | 7,5 h | 7,3 h | 3,6 h | 2,7 h | 1 h | sveglia tardi (dalle 10:30): AM1 10:30–16:05, GAL 16:15–19:00, FdI 20:30–21:30 |
-| 14/12 | Lun | 5 h | 4,3 h | 2,5 h | 1,8 h | · | +0,3 h esercizi GAL del 13/12 |
-| 15/12 | Mar | 6,5 h | 5,5 h | 3,5 h | 2 h | · |  |
+| 14/12 | Lun | 7 h | 6,4 h | 4,6 h | 1,8 h | · | +0,3 h esercizi GAL del 13/12; libero 16–18: 1 h esercizi a discrezione + L16 parte 2/2 anticipata dal 15/12 |
+| 15/12 | Mar | 6,5 h | 4,4 h | 2,4 h | 2 h | · | L16 parte 2/2 anticipata al 14/12 |
 | 16/12 | Mer | 7 h | 6 h | 3,5 h | 2,5 h | · |  |
 | 17/12 | Gio | 5 h | 4 h | 2,5 h | 1,5 h | · |  |
 | 18/12 | Ven | 5 h | 4 h | 2 h | 1,5 h | 0,5 h |  |
-| 19/12 | Sab | 9 h | 6 h | 3 h | 2 h | 1 h |  |
+| 19/12 | Sab | 9 h | 7 h | 3 h | 2 h | 2 h | FdI: +1 h recupero codifica (virgola mobile, addizioni C2) |
 | 20/12 | Dom | — | · | · | · | · | occupato |
 | 21/12 | Lun | 5 h | 4 h | 2 h | 1,5 h | 0,5 h |  |
 | 22/12 | Mar | 9 h | 6 h | 3 h | 2,5 h | 0,5 h |  |

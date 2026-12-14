@@ -11,6 +11,12 @@ fonte: "Codifica dell'informazione (note 01_Introduzione_e_Codifica)"
 
 # Esercizi tipo — Codifica e sistemi di numerazione
 
+> [!todo] Stato (13/12)
+> - [x] **A** Conversioni e **B** Complemento a 2: fatte il 13/12
+> - [ ] **C** Addizioni in C2 (carry e overflow): da fare, previste il 19/12
+> - [ ] **D** Domande di teoria: da fare, previste il 19/12
+> - [ ] **Numeri con la virgola in binario**: teoria ancora da vedere (19/12), esercizi il 18/01 e il 28/01
+
 > [!info] Come usarli
 > Da fare **su carta**, senza calcolatrice, come all'esame. Circa 1 h: **A** 25 min · **B** 15 min · **C** 15 min · **D** 5 min. Poi controlla con le soluzioni in fondo a ogni parte (chiuse: aprile solo dopo aver finito la parte).
 > 

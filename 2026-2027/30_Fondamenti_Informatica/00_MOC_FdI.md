@@ -122,7 +122,7 @@ flowchart LR
 > [!question] Checkpoint
 > Sai convertire un numero da decimale a binario ed esadecimale e viceversa?
 
-- [x] [[Codifica dell'informazione]] — basi, interi, reali, caratteri ✅ 2026-12-10
+- [ ] [[Codifica dell'informazione]] — basi, interi, reali, caratteri
 
 > [!note] Nota Excalidraw
 > Anche questo appunto è un file Excalidraw lasciato intatto.
