@@ -59,7 +59,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Esercizi — recupero del 12/12, da fare per primi in mattinata** (0,3 h): L14 e inizio L15: limiti con la definizione (anche in un punto finito), limiti destro e sinistro e asintoti verticali, continuità e classificazione delle discontinuità, confronto, permanenza del segno e algebra dei limiti
   - **Teoria** (2,2 h): **L15 · parte 2/3** — `AM1 L15 26-27.pdf` · pag. 3–17 — [[104_Cambio_di_Variabile_nei_Limiti|104 Cambio di Variabile nei Limiti]] · [[105_Continuita_della_Funzione_Composta|105 Continuita della Funzione Composta]] · [[106_Asintotico_e_o_piccolo_per_Funzioni|106 Asintotico e o piccolo per]] · [[107_Proprieta_degli_Asintotici_per_Funzioni|107 Proprieta degli Asintotici per Funzioni]] · [[108_Limiti_Notevoli_di_Funzioni|108 Limiti Notevoli di Funzioni]] · [[109_Gerarchia_degli_Infiniti_per_Funzioni|109 Gerarchia degli Infiniti per Funzioni]]
   - **Esercizi** (1,1 h): esercizi sugli argomenti di oggi: continuità della funzione composta, cambio di variabile, limiti notevoli, confronti asintotici e gerarchia degli infiniti
-- [ ] **Lun 14/12** · 4,6 h · L15 · parte 3/3, L16 · parte 1/2, Dimostrazioni, L16 · parte 2/2 (anticipata), Esercizi a discrezione 📅 2026-12-14
+- [x] **Lun 14/12** · 4,6 h · L15 · parte 3/3, L16 · parte 1/2, Dimostrazioni, L16 · parte 2/2 (anticipata), Esercizi a discrezione 📅 2026-12-14 ✅ 2026-12-14
   - **Teoria** (0,8 h): **L15 · parte 3/3** — `AM1 L15 26-27.pdf` · pag. 18–26 — [[110_Grafici_Locali_e_Grafici_Probabili|110 Grafici Locali e Grafici Probabili]] · [[111_Teorema_degli_Zeri|111 Teorema degli Zeri]]
   - **Teoria** (1,1 h): **L16 · parte 1/2** — `AM1 L16 26-27.pdf` · pag. 2–10 — [[112_Teorema_di_Weierstrass|112 Teorema di Weierstrass]] · [[113_Teorema_dei_Valori_Intermedi|113 Teorema dei Valori Intermedi]] · [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso|114 Immagine di una Funzione Continua]]
   - **Dimostrazioni** (0,2 h, mattina): scrivi a mano senza appunti: D15
@@ -68,13 +68,16 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Esercizi a tua discrezione** (1 h): scegli tu su quali argomenti, già svolti fino a oggi
   - **Teoria** (1,1 h, anticipata dal 15/12): **L16 · parte 2/2** — `AM1 L16 26-27.pdf` · pag. 10–18 — [[115_Teorema_sui_Limiti_di_Funzioni_Monotone|115 Teorema sui Limiti di Funzioni]] · [[116_Continuita_e_Invertibilita|116 Continuita e Invertibilita]] · [[117_Continuita_delle_Funzioni_Elementari|117 Continuita delle Funzioni Elementari]]
 - [ ] **Mar 15/12** · 2,4 h · L17 · parte 1/3, Esercizi (L16 parte 2/2 anticipata al 14/12) 📅 2026-12-15
+  - ⏰ *Orari (calendario del 14/12):* 9:00–10:05 teoria L17 · 10:05–10:30 e 10:45–11:40 esercizi (pausa 10:30–10:45 per la bici) · 16:30–18:00 tutoraggio «Ripasso A1» (extra, non contato)
   - **Teoria** (1,1 h): **L17 · parte 1/3** — `AM1 L17 26-27.pdf` · pag. 4–11 — [[121_Problemi_Motivanti_delle_Derivate|121 Problemi Motivanti delle Derivate]] · [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto|122 Rapporto Incrementale e Derivata in]] · [[123_Esempi_di_Derivata_e_Retta_Tangente|123 Esempi di Derivata e Retta]]
   - **Esercizi** (1,3 h): esercizi sugli argomenti di oggi: teorema degli zeri e dei valori intermedi, immagine di una funzione continua, limiti di funzioni monotone, continuità e invertibilità; derivata con la definizione (rapporto incrementale) e retta tangente
 - [ ] **Mer 16/12** · 3,5 h · L17 · parte 2/3, Dimostrazioni, Esercizi 📅 2026-12-16
+  - ⏰ *Orari (ripetizioni 15–16, 18:00 impegno):* 9:00–10:50 teoria L17 · 10:50–11:25 D18, D19 · 11:25–12:00 e 14:00–14:30 esercizi
   - **Teoria** (1,8 h): **L17 · parte 2/3** — `AM1 L17 26-27.pdf` · pag. 12–25 — [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore|124 Funzione Derivata e Derivate di]] · [[125_Derivata_Infinita_e_Tangente_Verticale|125 Derivata Infinita e Tangente Verticale]] · [[126_Interpretazione_della_Derivata_nelle_Applicazioni|126 Interpretazione della Derivata nelle Applicazioni]] · [[127_Differenziabilita_e_Approssimazione_Lineare|127 Differenziabilita e Approssimazione Lineare]] · [[128_Derivate_delle_Funzioni_Elementari|128 Derivate delle Funzioni Elementari]] · [[129_Derivabilita_e_Continuita|129 Derivabilita e Continuita]]
   - **Dimostrazioni** (0,6 h): scrivi a mano senza appunti: D18, D19
   - **Esercizi** (1,1 h): esercizi sugli argomenti di oggi: derivate delle funzioni elementari, retta tangente, derivata infinita e tangente verticale, derivabilità e continuità (niente regola della catena: è del 17/12)
 - [ ] **Gio 17/12** · 2,5 h · L17 · parte 3/3, L18 · parte 1/3, Esercizi 📅 2026-12-17
+  - ⏰ *Orari (lezioni fino alle 13:30):* 15:00–16:05 L17 parte 3/3 · 16:05–17:10 L18 parte 1/3 · 17:10–17:30 esercizi
   - **Teoria** (1,1 h): **L17 · parte 3/3** — `AM1 L17 26-27.pdf` · pag. 25–33 — [[130_Classificazione_dei_Punti_di_Non_Derivabilita|130 Classificazione dei Punti di Non]] · [[131_Algebra_delle_Derivate|131 Algebra delle Derivate]] · [[132_Regola_della_Catena|132 Regola della Catena]]
   - **Teoria** (1,1 h): **L18 · parte 1/3** — `AM1 L18 26-27.pdf` · pag. 2–8 — [[133_Derivate_con_Valore_Assoluto_e_Segno|133 Derivate con Valore Assoluto e]] · [[134_Teorema_della_Derivata_della_Funzione_Inversa|134 Teorema della Derivata della Funzione]] · [[135_Derivate_di_arctan_log_arcsin|135 Derivate di arctan log arcsin]] · [[136_Massimi_e_Minimi_Locali_e_Globali|136 Massimi e Minimi Locali e]]
   - **Esercizi** (0,3 h): esercizi sugli argomenti di oggi: algebra delle derivate e regola della catena, classificazione dei punti di non derivabilità, derivate con valore assoluto, derivata della funzione inversa
@@ -84,6 +87,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 *18/12 – 03/01 · 18 h pianificate · Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24)*
 
 - [ ] **Ven 18/12** · 2 h · L18 · parte 2/3, Dimostrazioni 📅 2026-12-18
+  - ⏰ *Orari (lezione AM1 16:15–18:15):* 9:00–10:45 L18 parte 2/3 · 10:45–11:05 D20
   - **Teoria** (1,7 h): **L18 · parte 2/3** — `AM1 L18 26-27.pdf` · pag. 8–16 — [[137_Teorema_di_Fermat|137 Teorema di Fermat]] · [[138_Punti_Stazionari_e_Punti_Critici|138 Punti Stazionari e Punti Critici]] · [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso|139 Ricerca di Massimi e Minimi]] · [[140_Test_di_Monotonia|140 Test di Monotonia]] · [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|143 Caratterizzazione delle Funzioni Costanti su]]
   - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D20
 - [ ] **Sab 19/12** · 3 h · L18 · parte 3/3, L19 · parte 1/3, Dimostrazioni 📅 2026-12-19
@@ -91,6 +95,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Teoria** (1,9 h): **L19 · parte 1/3** — `AM1 L19 26-27.pdf` · pag. 2–16 — [[145_Test_di_Monotonia_Controesempi_e_Osservazioni|145 Test di Monotonia Controesempi e]] · [[146_Test_di_Monotonia_e_Estremi_Locali|146 Test di Monotonia e Estremi]] · [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili|147 Monotonia di Successioni tramite Funzioni]] · [[157_Studio_del_Grafico_di_una_Funzione|157 Studio del Grafico di una]] · [[152_Teorema_di_de_l_Hopital|152 Teorema di de l Hopital]] · [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente|153 Controesempio de l Hopital Limite]]
   - **Dimostrazioni** (0,5 h): scrivi a mano senza appunti: D21, D22, D23 (la dimostrazione del test di monotonia è della L19, pag. 5–8, e usa Lagrange)
 - [ ] **Lun 21/12** · 2 h · L19 · parte 2/3, Esercizi 📅 2026-12-21
+  - ⏰ *Orari (lezione AM1 16:30–19:30):* 9:00–10:40 teoria L19 parte 2/3 · 10:40–11:05 esercizi
   - **Teoria** (1,6 h): **L19 · parte 2/3** — `AM1 L19 26-27.pdf` · pag. 17–25 — [[154_Esempi_di_Applicazione_de_l_Hopital|154 Esempi di Applicazione de l]] · [[148_Teorema_di_Prolungamento_della_Derivata_Prima|148 Teorema di Prolungamento della Derivata]] · [[150_Osservazioni_sul_Prolungamento_della_Derivata|150 Osservazioni sul Prolungamento della Derivata]] · [[151_Discontinuita_della_Funzione_Derivata|151 Discontinuita della Funzione Derivata]]
   - **Esercizi** (0,4 h): esercizi sugli argomenti di oggi: monotonia ed estremi, de l'Hôpital, prolungamento della derivata
 - [ ] **Mar 22/12** · 3 h · L19 · parte 3/3, L20 · parte 1/2, Esercizi 📅 2026-12-22

@@ -14,6 +14,9 @@ ore_pianificate: 0
 > [!info] Come aggiornarla
 > Dimmi in chat le variazioni (impegni nuovi, giorni liberi, esami spostati) e rigenero i piani. Puoi anche correggere qui la tabella a mano e dirmelo.
 
+> [!info] Sincronizzato con Google Calendar il 14/12
+> Letti i calendari Work, Lezioni, Esami, Tutoraggio e principale fino a febbraio. Dopo il 21/12 non ci sono lezioni in calendario. In gennaio non ci sono impegni oltre agli esami. Il 17/02 l'appello 2 di FdI è alle **8:00** (non alle 15:00), solo recupero.
+
 > [!warning] Assunzioni da verificare
 > - Giornata di studio dalle **9:00** (confermato; nei giorni con lezioni più tardi) fino alle **21:30**; **12:00–14:00** e **19:00–20:30** sono pranzo e cena. La sera 20:30–21:30 è conteggiata nelle ore libere ma i piani la usano solo come buffer (e il 13, 20/01 per un'ora dopo l'esame).
 > - «18/12 dalle 3 al cena» l'ho letto come **dalle 15:00**.
@@ -43,25 +46,25 @@ ore_pianificate: 0
 | 12/12 | Sab | Occupato 11:00–12:00 | 9:00–11:00, 14:00–19:00, 20:30–21:30 | 8 h |
 | 13/12 | Dom | Sveglia tardi | 10:30–12:00, 14:00–19:00, 20:30–21:30 | 7,5 h |
 | 14/12 | Lun | Occupato 11:20–pranzo e 15:40–16:00 e 18:00–cena (liberato 16:00–18:00) | 9:00–11:20, 14:00–15:40, 16:00–18:00, 20:30–21:30 | 7 h |
-| 15/12 | Mar | Occupato dalle 16:30 a cena; fisioterapia alle 18:30 | 9:00–12:00, 14:00–16:30, 20:30–21:30 | 6,5 h |
-| 16/12 | Mer | Occupato dalle 18:00 | 9:00–12:00, 14:00–18:00 | 7 h |
-| 17/12 | Gio | Occupato 8:30–15:00 | 15:00–19:00, 20:30–21:30 | 5 h |
-| 18/12 | Ven | Occupato dalle 15:00 a cena | 9:00–12:00, 14:00–15:00, 20:30–21:30 | 5 h |
+| 15/12 | Mar | Bici 10:30–10:45; tutoraggio «Ripasso A1» 16:30–18:00; fisioterapia 18:30–19:30; Stella 21:00–22:00 | 9:00–10:30, 10:45–12:00, 14:00–16:15 | 5 h |
+| 16/12 | Mer | Ripetizioni parabola Greta 15:00–16:00; Kilometro rosso Mediolanum 18:00–22:00 | 9:00–12:00, 14:00–14:30, 16:15–17:30 | 4,75 h |
+| 17/12 | Gio | Lezioni GAL 8:30–10:30 e FdI 10:30–13:30 (poi pranzo/rientro, assunto fino alle 15:00) | 15:00–19:00, 20:30–21:30 | 5 h |
+| 18/12 | Ven | Lezione Analisi 1 16:15–18:15 | 9:00–12:00, 14:00–15:15, 20:30–21:30 | 5,25 h |
 | 19/12 | Sab | Libero | 9:00–12:00, 14:00–19:00, 20:30–21:30 | 9 h |
-| 20/12 | Dom | Occupato tutto il giorno | — | — |
-| 21/12 | Lun | Occupato dalle 15:00 a cena | 9:00–12:00, 14:00–15:00, 20:30–21:30 | 5 h |
+| 20/12 | Dom | Babbo Run BG 8:30–12:00; kart 15:00–17:00 | 17:30–19:00 (opzionale, non pianificato) | — |
+| 21/12 | Lun | Lezione Analisi 1 16:30–19:30 | 9:00–12:00, 14:00–15:15, 20:30–21:30 | 5,25 h |
 | 22/12 | Mar | Libero | 9:00–12:00, 14:00–19:00, 20:30–21:30 | 9 h |
 | 23/12 | Mer | Occupato tutto il giorno | — | — |
 | 24/12 | Gio | Pomeriggio occupato | 9:00–12:00, 20:30–21:30 | 4 h |
 | 25/12 | Ven | Occupato tutto il giorno | — | — |
 | 26/12 | Sab | Libero (non indicato come occupato) | 9:00–12:00, 14:00–19:00, 20:30–21:30 | 9 h |
-| 27/12 | Dom | Occupato (27/12–02/01) | — | — |
+| 27/12 | Dom | Stella dalle 13:30 (27–30/12) | 9:00–12:00 (opzionale, non pianificato) | — |
 | 28/12 | Lun | Occupato (27/12–02/01) | — | — |
 | 29/12 | Mar | Occupato (27/12–02/01) | — | — |
 | 30/12 | Mer | Occupato (27/12–02/01) | — | — |
 | 31/12 | Gio | Occupato (27/12–02/01) | — | — |
 | 01/01 | Ven | Occupato (27/12–02/01) | — | — |
-| 02/01 | Sab | Occupato (27/12–02/01) | — | — |
+| 02/01 | Sab | Capodanno con Stella fino alle 12:00 | 14:00–19:00 (opzionale, non pianificato) | — |
 | 03/01 | Dom | Libero | 9:00–12:00, 14:00–19:00, 20:30–21:30 | 9 h |
 | 04/01 | Lun | Libero | 9:00–12:00, 14:00–19:00, 20:30–21:30 | 9 h |
 | 05/01 | Mar | Libero | 9:00–12:00, 14:00–19:00, 20:30–21:30 | 9 h |
