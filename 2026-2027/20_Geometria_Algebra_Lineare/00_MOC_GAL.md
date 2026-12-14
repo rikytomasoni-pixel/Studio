@@ -295,7 +295,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[76_Determinante_Normalizzato_e_Alternante]] — normalizzato, alternante *(L7)* ✅ 2026-12-14
 - [x] [[77_Determinante_Multilineare]] — multilineare *(L7)* ✅ 2026-12-14
 - [x] [[78_Determinante_e_Sostituzione]] — sostituzione *(L7)* ✅ 2026-12-14
-- [ ] [[79_Determinante_con_Righe_Uguali]] — righe uguali *(L7)*
+- [x] [[79_Determinante_con_Righe_Uguali]] — righe uguali *(L7)* ✅ 2026-12-14
 
 ---
 
