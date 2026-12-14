@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/112_Teorema_di_Weierstrass.md",
+                "file": "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/113_Teorema_dei_Valori_Intermedi.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "112_Teorema_di_Weierstrass"
+              "title": "113_Teorema_dei_Valori_Intermedi"
             }
           },
           {
@@ -63,7 +63,8 @@
               "title": "00_MOC_Analisi_1"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -189,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
+                "file": "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/113_Teorema_dei_Valori_Intermedi.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -244,12 +245,13 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "5e998e52bf826e33",
+  "active": "a81d2d7778951ea5",
   "lastOpenFiles": [
-    "99_Tools/Palestra_Teoremi/00_Palestra_Teoremi.md",
-    "00_Piani_Studio/02_Piano_Analisi_1.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/112_Teorema_di_Weierstrass.md",
+    "10_Analisi_1/02_Numeri_Reali/08_Estremo_Superiore_Inferiore.md",
+    "00_Piani_Studio/02_Piano_Analisi_1.md",
+    "99_Tools/Palestra_Teoremi/00_Palestra_Teoremi.md",
     "90_Lezioni_pdf/A1/AM1 L17 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L16 26-27.pdf",
     "00_Piani_Studio/sedQ2Baau",

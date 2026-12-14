@@ -498,7 +498,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[109_Gerarchia_degli_Infiniti_per_Funzioni]] — gerarchia *(L15)*
 - [x] [[110_Grafici_Locali_e_Grafici_Probabili]] — grafici locali *(L15)*
 - [x] [[111_Teorema_degli_Zeri]] — zeri (D15) *(L15)* ✅ 2026-12-14
-- [ ] [[112_Teorema_di_Weierstrass]] — Weierstrass (D17) *(L15, L16)*
+- [x] [[112_Teorema_di_Weierstrass]] — Weierstrass (D17) *(L15, L16)* ✅ 2026-12-14
 
 ---
 
