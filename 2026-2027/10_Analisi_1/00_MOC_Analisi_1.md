@@ -497,7 +497,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[108_Limiti_Notevoli_di_Funzioni]] — limiti notevoli *(L15)* ✅ 2026-12-13
 - [x] [[109_Gerarchia_degli_Infiniti_per_Funzioni]] — gerarchia *(L15)*
 - [x] [[110_Grafici_Locali_e_Grafici_Probabili]] — grafici locali *(L15)*
-- [ ] [[111_Teorema_degli_Zeri]] — zeri (D15) *(L15)*
+- [x] [[111_Teorema_degli_Zeri]] — zeri (D15) *(L15)* ✅ 2026-12-14
 - [ ] [[112_Teorema_di_Weierstrass]] — Weierstrass (D17) *(L15, L16)*
 
 ---
@@ -506,7 +506,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 *Argomenti: 9 · Limiti di funzioni; 11 · Proprietà globali delle funzioni continue; 10 · Continuità*
 
-- [ ] [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione dei limiti notevoli di logaritmo, esponenziale e potenza|Dimostrazione dei limiti notevoli (logaritmo, esponenziale, potenza)]] — log, esp, potenza *(L16)*
+- [x] [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione dei limiti notevoli di logaritmo, esponenziale e potenza|Dimostrazione dei limiti notevoli (logaritmo, esponenziale, potenza)]] — log, esp, potenza *(L16)* ✅ 2026-12-14
 - [ ] [[113_Teorema_dei_Valori_Intermedi]] — valori intermedi (D16) *(L16)*
 - [ ] [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]] — immagine $[\min,\max]$ *(L16)*
 - [ ] [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]] — limiti di monotone *(L16)*

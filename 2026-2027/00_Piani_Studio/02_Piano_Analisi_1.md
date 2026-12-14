@@ -62,8 +62,9 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 - [ ] **Lun 14/12** · 4,6 h · L15 · parte 3/3, L16 · parte 1/2, Dimostrazioni, L16 · parte 2/2 (anticipata), Esercizi a discrezione 📅 2026-12-14
   - **Teoria** (0,8 h): **L15 · parte 3/3** — `AM1 L15 26-27.pdf` · pag. 18–26 — [[110_Grafici_Locali_e_Grafici_Probabili|110 Grafici Locali e Grafici Probabili]] · [[111_Teorema_degli_Zeri|111 Teorema degli Zeri]]
   - **Teoria** (1,1 h): **L16 · parte 1/2** — `AM1 L16 26-27.pdf` · pag. 2–10 — [[112_Teorema_di_Weierstrass|112 Teorema di Weierstrass]] · [[113_Teorema_dei_Valori_Intermedi|113 Teorema dei Valori Intermedi]] · [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso|114 Immagine di una Funzione Continua]]
-  - **Dimostrazioni** (0,6 h): scrivi a mano senza appunti: D15, D16, D17
+  - **Dimostrazioni** (0,2 h, mattina): scrivi a mano senza appunti: D15
   - ⏰ *Finestra libera 16:00–18:00 (liberata):* 16:00–17:00 esercizi a tua discrezione · 17:00–18:00 teoria anticipata (L16 parte 2/2, 1,1 h: gli ultimi ~6 min nel buffer serale)
+  - **Dimostrazioni** (0,4 h, dalle 18:00): scrivi a mano senza appunti: D16, D17
   - **Esercizi a tua discrezione** (1 h): scegli tu su quali argomenti, già svolti fino a oggi
   - **Teoria** (1,1 h, anticipata dal 15/12): **L16 · parte 2/2** — `AM1 L16 26-27.pdf` · pag. 10–18 — [[115_Teorema_sui_Limiti_di_Funzioni_Monotone|115 Teorema sui Limiti di Funzioni]] · [[116_Continuita_e_Invertibilita|116 Continuita e Invertibilita]] · [[117_Continuita_delle_Funzioni_Elementari|117 Continuita delle Funzioni Elementari]]
 - [ ] **Mar 15/12** · 2,4 h · L17 · parte 1/3, Esercizi (L16 parte 2/2 anticipata al 14/12) 📅 2026-12-15
