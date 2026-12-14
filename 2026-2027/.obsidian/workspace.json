@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "10_Analisi_1/10_Continuita/116_Continuita_e_Invertibilita.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_MOC_Analisi_1"
+              "title": "116_Continuita_e_Invertibilita"
             }
           },
           {
@@ -190,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "10_Analisi_1/10_Continuita/116_Continuita_e_Invertibilita.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -247,6 +247,9 @@
   },
   "active": "a81d2d7778951ea5",
   "lastOpenFiles": [
+    "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/115_Teorema_sui_Limiti_di_Funzioni_Monotone.md",
+    "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso.md",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/113_Teorema_dei_Valori_Intermedi.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
@@ -260,7 +263,6 @@
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/72_Esistenza_della_Matrice_Inversa.md",
     "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/71_Codifica_del_MEG_con_il_Prodotto_Matriciale.md",
     "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/70_Reversibilita_del_MEG.md",
-    "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/112_Teorema_di_Weierstrass.md",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/111_Teorema_degli_Zeri.md",
     "99_Tools/Palestra_Teoremi/00_Palestra_Teoremi.md",
@@ -271,8 +273,6 @@
     "00_Piani_Studio/04_Piano_FdI.md",
     "30_Fondamenti_Informatica/01_Introduzione_e_Codifica/Codifica dell'informazione.md",
     "30_Fondamenti_Informatica/01_Introduzione_e_Codifica/Introduzione, flow chart e algebra di Boole.md",
-    "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/69_Pivot_e_Matrice_a_Scala.md",
-    "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/68_Metodo_di_Eliminazione_di_Gauss.md",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20260930 - LEZIONE 3.pdf",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261001 - LEZIONE 4.pdf",
     "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf",
