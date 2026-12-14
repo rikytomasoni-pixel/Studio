@@ -286,8 +286,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 *Reversibilità del MEG; codifica del MEG con il prodotto matriciale; rango con il MEG; teorema di Binet; determinante con il MEG; proprietà del determinante* · Indice: [[08_Indice_Lezione_7]]
 
-- [ ] [[70_Reversibilita_del_MEG]] — reversibilità *(L7)*
-- [ ] [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]] — MEG come prodotto *(L7)*
+- [x] [[70_Reversibilita_del_MEG]] — reversibilità *(L7)* ✅ 2026-12-14
+- [x] [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]] — MEG come prodotto *(L7)* ✅ 2026-12-14
 - [ ] [[72_Esistenza_della_Matrice_Inversa]] — esistenza *(L7)*
 - [ ] [[73_MEG_e_Rango]] — MEG e rango *(L7)*
 - [ ] [[74_Teorema_di_Binet]] — Binet *(L7)*

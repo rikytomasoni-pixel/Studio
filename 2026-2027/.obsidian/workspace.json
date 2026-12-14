@@ -55,16 +55,16 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+                "file": "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/72_Esistenza_della_Matrice_Inversa.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_MOC_GAL"
+              "title": "72_Esistenza_della_Matrice_Inversa"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -190,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/113_Teorema_dei_Valori_Intermedi.md",
+                "file": "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/72_Esistenza_della_Matrice_Inversa.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -245,14 +245,17 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "a81d2d7778951ea5",
+  "active": "fead40086be14b12",
   "lastOpenFiles": [
+    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/71_Codifica_del_MEG_con_il_Prodotto_Matriciale.md",
+    "20_Geometria_Algebra_Lineare/05_Metodo_di_Eliminazione_di_Gauss/70_Reversibilita_del_MEG.md",
+    "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/113_Teorema_dei_Valori_Intermedi.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/112_Teorema_di_Weierstrass.md",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/111_Teorema_degli_Zeri.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
     "99_Tools/Palestra_Teoremi/00_Palestra_Teoremi.md",
-    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
     "00_Piani_Studio/03_Piano_GAL.md",
     "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "00_Claude_Workspace/Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione.md",
@@ -270,11 +273,8 @@
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/62_Non_Commutativita_del_Prodotto_Matriciale.md",
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/61_Unicita_e_Bilateralita_dell_Inversa.md",
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/60_Matrice_Invertibile.md",
-    "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/87_Ricerca_della_Matrice_Inversa.md",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20260930 - LEZIONE 3.pdf",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261001 - LEZIONE 4.pdf",
-    "10_Analisi_1/09_Limiti_di_Funzioni/110_Grafici_Locali_e_Grafici_Probabili.md",
-    "10_Analisi_1/09_Limiti_di_Funzioni/109_Gerarchia_degli_Infiniti_per_Funzioni.md",
     "90_Lezioni_pdf/A1/AM1 L25 26-27.pdf",
     "20_Geometria_Algebra_Lineare/sed2a0MSN",
     "00_Claude_Workspace/Backup_MOC_2026-12-12/00_MOC_Analisi_1.md.bak",
