@@ -288,9 +288,9 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 - [x] [[70_Reversibilita_del_MEG]] — reversibilità *(L7)* ✅ 2026-12-14
 - [x] [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]] — MEG come prodotto *(L7)* ✅ 2026-12-14
-- [ ] [[72_Esistenza_della_Matrice_Inversa]] — esistenza *(L7)*
-- [ ] [[73_MEG_e_Rango]] — MEG e rango *(L7)*
-- [ ] [[74_Teorema_di_Binet]] — Binet *(L7)*
+- [x] [[72_Esistenza_della_Matrice_Inversa]] — esistenza *(L7)* ✅ 2026-12-14
+- [x] [[73_MEG_e_Rango]] — MEG e rango *(L7)* ✅ 2026-12-14
+- [x] [[74_Teorema_di_Binet]] — Binet *(L7)* ✅ 2026-12-14
 - [ ] [[75_Calcolo_del_Determinante_con_il_MEG]] — calcolo con il MEG *(L7)*
 - [ ] [[76_Determinante_Normalizzato_e_Alternante]] — normalizzato, alternante *(L7)*
 - [ ] [[77_Determinante_Multilineare]] — multilineare *(L7)*
