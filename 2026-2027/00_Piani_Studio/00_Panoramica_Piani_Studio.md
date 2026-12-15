@@ -5,10 +5,17 @@ data: 2026-12-10
 materia: Analisi 1, GAL, FdI
 esame: 13/01, 20/01, 29/01
 tipo: panoramica
-ore_pianificate: 227.5
+ore_pianificate: 228.5
 ---
 
 # Piani di studio — sessione gennaio-febbraio 2027
+
+> [!warning] Regole del riequilibrio (15/12)
+>
+> - **Esercizi prima della teoria nuova.** L'ora di esercizi del giorno si fa per prima o in una fascia fissa. Se il tempo manca, si accorcia la teoria (lettura veloce), non gli esercizi. Un esercizio non fatto può slittare al massimo di un giorno.
+> - **Checkpoint a memoria** (20 min, nel buffer serale non contato nelle ore), sabato 19/12, 26/12, 03/01 e 10/01: scrivi a mano senza appunti 2 dimostrazioni già spuntate e 1 esercizio. Se non riesci, la voce torna da rifare.
+> - **FdI anticipato:** note 13–27 entro il 26/12 usando il margine di dicembre; dal 21/01 FdI scende a 6 h al giorno (prima 7).
+
 
 > [!info] Cosa trovi qui
 > Tre piani, uno per esame, tarati sulle tue disponibilità: [[02_Piano_Analisi_1]], [[03_Piano_GAL]], [[04_Piano_FdI]]. Analisi 1 e GAL seguono l'**ordine delle lezioni** (L14, L15… con «parte 1/2», PDF e pagine); FdI segue l'ordine delle note. Le disponibilità sono in [[01_Disponibilita_e_Impegni]]; ogni giorno è una task con data, quindi la vedi nelle query Tasks qui sotto.
@@ -35,16 +42,16 @@ ore_pianificate: 227.5
 | 14/12 | Lun | 7 h | 6,5 h | 4,6 h | 1,9 h | · | GAL: fatta anche L7 parte 2/2 (anticipata); esercizi GAL (0,6 h) spostati al 15/12; libero 16–18: 1 h esercizi a discrezione + L16 parte 2/2 anticipata dal 15/12 |
 | 15/12 | Mar | 5 h | 4 h | 2,1 h | 1,9 h | · | tutoraggio 16:30–18:00, fisioterapia 18:30, Stella 21:00 (sera non utilizzabile); L16 parte 2/2 (AM1) e L7 parte 2/2 (GAL) anticipate al 14/12; +0,6 h esercizi GAL del 14/12; AM1: teoria L17, D16 e parte di L17 parte 2/3 già fatte (MOC); 0,35 h esercizi AM1 spostate al 16/12 |
 | 16/12 | Mer | 4,75 h | 4,6 h | 3,4 h | 1,2 h | · | nuove ripetizioni 15–16 + impegno dalle 18: esercizi GAL su L9 spostati al 17 e 18/12; AM1: solo teoria residua di L17 (127, 129, 131, 132) |
-| 17/12 | Gio | 5 h | 3,5 h | 1,4 h | 2,1 h | · | +0,6 h esercizi GAL (L9) dal 16/12; L17 parte 3/3 anticipata al 16/12 |
+| 17/12 | Gio | 5 h | 4,5 h | 1,4 h | 2,1 h | 1 h | +0,6 h esercizi GAL (L9) dal 16/12; L17 parte 3/3 anticipata al 16/12; FdI anticipato (riequilibrio 15/12) |
 | 18/12 | Ven | 5,25 h | 4,7 h | 2 h | 2,2 h | 0,5 h | lezione AM1 16:15–18:15; +0,7 h esercizi GAL (L9) dal 16/12 |
-| 19/12 | Sab | 9 h | 7 h | 3 h | 2 h | 2 h | FdI: +1 h recupero codifica (virgola mobile, addizioni C2) |
+| 19/12 | Sab | 9 h | 7,5 h | 3 h | 2 h | 2,5 h | FdI: +1 h recupero codifica (virgola mobile, addizioni C2); FdI: +funzioni e visibilità |
 | 20/12 | Dom | — | · | · | · | · | Babbo Run 8:30–12 e kart 15–17; solo 17:30–19:00 (opzionale, non pianificato) |
-| 21/12 | Lun | 5 h | 4 h | 2 h | 1,5 h | 0,5 h | lezione AM1 16:30–19:30 |
-| 22/12 | Mar | 9 h | 6 h | 3 h | 2,5 h | 0,5 h |  |
+| 21/12 | Lun | 5 h | 4,5 h | 2 h | 1,5 h | 1 h | lezione AM1 16:30–19:30 |
+| 22/12 | Mar | 9 h | 7,5 h | 3 h | 2,5 h | 2 h |  |
 | 23/12 | Mer | — | · | · | · | · | occupato |
-| 24/12 | Gio | 4 h | 3 h | 1,5 h | 1 h | 0,5 h |  |
+| 24/12 | Gio | 4 h | 3,5 h | 1,5 h | 1 h | 1 h |  |
 | 25/12 | Ven | — | · | · | · | · | occupato |
-| 26/12 | Sab | 9 h | 6 h | 3 h | 2 h | 1 h |  |
+| 26/12 | Sab | 9 h | 7 h | 3 h | 2 h | 2 h |  |
 | 27/12 | Dom | — | · | · | · | · | occupato |
 | 28/12 | Lun | — | · | · | · | · | occupato |
 | 29/12 | Mar | — | · | · | · | · | occupato |
@@ -70,12 +77,12 @@ ore_pianificate: 227.5
 | 18/01 | Lun | 9 h | 7 h | · | 6 h | 1 h |  |
 | 19/01 | Mar | 9 h | 6 h | · | 6 h | · |  |
 | 20/01 | Mer | 9 h | 3 h | · | 2 h | 1 h | **ESAME GAL** |
-| 21/01 | Gio | 9 h | 7 h | · | · | 7 h |  |
-| 22/01 | Ven | 9 h | 7 h | · | · | 7 h |  |
-| 23/01 | Sab | 9 h | 7 h | · | · | 7 h |  |
-| 24/01 | Dom | 9 h | 7 h | · | · | 7 h |  |
-| 25/01 | Lun | 9 h | 7 h | · | · | 7 h |  |
-| 26/01 | Mar | 9 h | 7 h | · | · | 7 h |  |
+| 21/01 | Gio | 9 h | 6 h | · | · | 6 h |  |
+| 22/01 | Ven | 9 h | 6 h | · | · | 6 h |  |
+| 23/01 | Sab | 9 h | 6 h | · | · | 6 h |  |
+| 24/01 | Dom | 9 h | 6 h | · | · | 6 h |  |
+| 25/01 | Lun | 9 h | 6 h | · | · | 6 h |  |
+| 26/01 | Mar | 9 h | 6 h | · | · | 6 h |  |
 | 27/01 | Mer | 9 h | 7 h | · | · | 7 h |  |
 | 28/01 | Gio | 9 h | 5 h | · | · | 5 h |  |
 | 29/01 | Ven | 9 h | 2 h | · | · | 2 h | **ESAME FdI** |
