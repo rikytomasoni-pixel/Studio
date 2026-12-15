@@ -145,10 +145,10 @@ settings:
   -
     id: encore-translucency-image
     title: Background Image
-    description: Used when "Translucency Background" is set to "Custom Image". Must be formatted as url("YOUR URL HERE")
+    description: Used when "Translucency Background" is set to "Custom Image". Must be formatted as url("YOUR URL HERE"), for example url("https://images.unsplash.com/photo-1707494966495-a2cc8c1dac1f?w=1935")
     type: variable-text
     quotes: false
-    default: url("https://images.unsplash.com/photo-1707494966495-a2cc8c1dac1f?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D")
+    default: none
   -
     id: encore-translucency-blur-amount
     title: Image Blur Amount
@@ -169,6 +169,15 @@ settings:
     type: heading
     level: 1
     collapsed: true
+  - 
+    id: encore-text-normal
+    title: Normal Text
+    description: Works with any colour theme, no need to set "Colors in Text" to Custom. Great for toning down the brightness of Blackout!
+    type: variable-themed-color
+    opacity: false
+    format: hex
+    default-light: '#222222'
+    default-dark: '#f5f5f5'
   - 
     id: encore-custom-italic
     title: Italic Text
@@ -234,6 +243,105 @@ settings:
     format: hex
     default-light: '#000000'
     default-dark: '#ffffff'
+  
+  
+  #########################################################
+  # Heading Sizes
+  
+  - 
+    id: heading-sizes
+    title: 🔠 Heading Sizes
+    type: heading
+    level: 1
+    collapsed: true
+  -
+    id: heading-sizes-description
+    title: About
+    type: info-text
+    description: Sizes are relative to your text size, so they still scale with Ctrl + Scroll zooming.
+  -
+    id: encore-h1-size
+    title: Header One
+    type: variable-number-slider
+    default: 2.25
+    min: 0.5
+    max: 4
+    step: 0.05
+    format: em
+  -
+    id: encore-h2-size
+    title: Header Two
+    type: variable-number-slider
+    default: 1.5
+    min: 0.5
+    max: 4
+    step: 0.05
+    format: em
+  -
+    id: encore-h3-size
+    title: Header Three
+    type: variable-number-slider
+    default: 1.25
+    min: 0.5
+    max: 4
+    step: 0.05
+    format: em
+  -
+    id: encore-h4-size
+    title: Header Four
+    type: variable-number-slider
+    default: 1
+    min: 0.5
+    max: 4
+    step: 0.05
+    format: em
+  -
+    id: encore-h5-size
+    title: Header Five
+    type: variable-number-slider
+    default: 0.95
+    min: 0.5
+    max: 4
+    step: 0.05
+    format: em
+  -
+    id: encore-h6-size
+    title: Header Six
+    type: variable-number-slider
+    default: 0.85
+    min: 0.5
+    max: 4
+    step: 0.05
+    format: em
+  
+  
+  #########################################################
+  # Tables
+  
+  - 
+    id: tables
+    title: 📊 Tables
+    type: heading
+    level: 1
+    collapsed: true
+  - 
+    id: encore-table-border-color
+    title: Table Border Colour
+    description: Handy if your table borders are hard to see with your colour theme
+    type: variable-themed-color
+    opacity: true
+    format: hex
+    default-light: '#e0e0e0'
+    default-dark: '#363636'
+  -
+    id: encore-table-rounded
+    title: Rounded Table Corners
+    type: class-toggle
+  -
+    id: encore-table-no-inner-borders
+    title: Hide Inner Table Borders
+    description: Removes the lines between cells, keeping only the outline of the table
+    type: class-toggle
   
   
   #########################################################
@@ -321,6 +429,11 @@ settings:
     description: Encore adds the Obsidian logo to horizontal ruled lines "---". Turn this on to revert to a simple line
     type: class-toggle
   -
+    id: encore-disable-checklist-icons
+    title: Disable Checklist Icons
+    description: Encore gives alternate checkboxes like "- [>]", "- [!]" and "- [?]" their own icons, and makes checkboxes round. Turn this on to revert to the default checkboxes
+    type: class-toggle
+  -
     id: encore-no-calendar
     title: Disable Calendar Integration
     description: Encore makes some changes to Calendar. Turn this on to keep the default look
@@ -337,68 +450,9 @@ settings:
     type: class-toggle
 */
 
-.view-content,
-.view-header,
-.workspace,
-.workspace-ribbon,
-.workspace-ribbon.mod-left.is-collapsed,
-.workspace-split.mod-root,
-.workspace-tabs,
-.workspace-tab-header.is-active,
-.workspace-tab-header-container,
-.workspace-tabs .workspace-leaf,
-.mod-root .workspace-tabs:not(.mod-top) .workspace-tab-header-container,
-.mod-root .workspace-tabs .workspace-leaf,
-.mod-right-split,
-.mod-left-split,
-.workspace-split.mod-root .view-content,
-.mod-root .workspace-split.mod-horizontal > div:not(:first-of-type),
-.is-focused .workspace-leaf.mod-active .view-header,
-.sidebar-toggle-button {
+@charset "UTF-8";
+body.is-translucent:not(.is-fullscreen) .titlebar {
   background-color: transparent;
-  border: none;
-  box-shadow: none;
-}
-
-.titlebar {
-  background-color: transparent !important;
-}
-
-.workspace-ribbon.mod-left:before {
-  content: none;
-}
-
-.workspace-tab-header-container {
-  border: none;
-}
-
-.is-hidden-frameless:not(.is-fullscreen) .titlebar-button-container.mod-right {
-  background-color: transparent !important;
-}
-
-.workspace-tab-header::before, .workspace-tab-header::after {
-  display: none;
-}
-
-.mod-root .workspace-tab-header-container-inner {
-  padding: 0;
-  margin: 0;
-}
-
-.workspace .mod-root .workspace-tab-header {
-  padding: 0;
-}
-
-.view-header-title-container:not(.mod-at-end):after {
-  display: none;
-}
-
-.workspace-split:not(.mod-root) .graph-controls.is-close {
-  background-color: var(--background-modifier-hover);
-}
-
-body {
-  background-color: black;
 }
 
 body {
@@ -436,17 +490,27 @@ body {
   -webkit-mask-image: var(--lucide-x);
 }
 
-.workspace-leaf-resize-handle {
+.mod-macos.is-hidden-frameless:not(.is-popout-window) .sidebar-toggle-button.mod-right {
   background-color: transparent;
-  border: none !important;
+}
+
+.workspace-leaf-resize-handle {
+  --divider-width: 0px;
+  --divider-color-hover: transparent;
+  background-color: transparent;
+  border: none;
   overflow: visible;
+}
+
+.workspace-leaf-resize-handle.is-active {
+  background-color: transparent;
 }
 
 .workspace-leaf-resize-handle {
   display: flex;
   justify-content: center;
   align-items: center;
-  background-color: transparent !important;
+  background-color: transparent;
   min-width: 8px;
   min-height: 8px;
 }
@@ -461,16 +525,19 @@ body {
 }
 
 .workspace-leaf-resize-handle:hover::after {
-  background-color: var(--interactive-accent) !important;
+  background-color: var(--interactive-accent);
 }
 
-.workspace-split.mod-vertical.mod-root .workspace-leaf-resize-handle {
-  right: -6px;
+.workspace-leaf-resize-handle::after {
+  pointer-events: none;
 }
 
-.workspace-split.mod-vertical > .workspace-leaf-resize-handle,
-.mod-root .workspace-split.mod-horizontal :not(.mod-vertical) .workspace-leaf-resize-handle {
-  bottom: -6px;
+:is(.mod-root, .mod-root .workspace-split).mod-vertical > .workspace-tabs > .workspace-leaf-resize-handle::after {
+  transform: translateX(6px);
+}
+
+:is(.mod-root, .mod-root .workspace-split).mod-horizontal > .workspace-tabs > .workspace-leaf-resize-handle::after {
+  transform: translateY(6px);
 }
 
 .workspace-tabs {
@@ -479,11 +546,21 @@ body {
 
 body {
   background-color: rgba(var(--grey-900-rgb), var(--en-opacity));
+  --titlebar-background: transparent;
+  --titlebar-background-focused: transparent;
+  --ribbon-background: transparent;
+  --ribbon-background-collapsed: transparent;
   --tab-container-background: transparent;
+  --sidebar-tab-container-background: transparent;
+  --tab-background-active: transparent;
+  --tab-outline-width: 0px;
+  --file-header-background: transparent;
+  --file-header-background-focused: transparent;
+  --file-header-border: none;
 }
 body.is-translucent:not(.is-fullscreen) {
   --en-opacity: 0.5;
-  background-color: rgba(var(--grey-900-rgb), var(--en-opacity)) !important;
+  background-color: rgba(var(--grey-900-rgb), var(--en-opacity));
 }
 
 body.theme-light {
@@ -491,7 +568,18 @@ body.theme-light {
 }
 body.theme-light.is-translucent:not(.is-fullscreen) {
   --en-opacity: 0.2;
-  background-color: rgba(var(--grey-900-rgb), var(--en-opacity)) !important;
+  background-color: rgba(var(--grey-900-rgb), var(--en-opacity));
+}
+
+.workspace-split.mod-root,
+.workspace-split.mod-root .view-content,
+.workspace-tabs .workspace-leaf,
+.mod-root .workspace-tabs .workspace-leaf {
+  background-color: transparent;
+}
+
+.workspace-ribbon {
+  border: none;
 }
 
 .mod-root .workspace-tab-container .workspace-leaf-content {
@@ -519,7 +607,7 @@ body.theme-light .mod-root .workspace-tab-container .workspace-leaf-content .can
   background-color: rgba(var(--grey-900-rgb), var(--en-opacity));
 }
 
-body.theme-light .mod-root.encore-fancy-headers .workspace-tab-container .workspace-leaf-content > .view-header {
+body.theme-light.encore-fancy-headers .mod-root .workspace-tab-container .workspace-leaf-content > .view-header {
   background-color: rgba(var(--grey-900-rgb), var(--en-opacity));
 }
 
@@ -541,7 +629,7 @@ body.encore-fancy-headers .workspace-tab-container .workspace-leaf-content > .vi
   padding-top: var(--header-height);
 }
 body.encore-fancy-headers .workspace-tab-container .workspace-leaf-content .markdown-reading-view > .markdown-preview-view {
-  padding-top: var(--header-height);
+  padding-top: calc(var(--header-height) + 32px);
 }
 body.encore-fancy-headers .workspace-tab-container .workspace-leaf-content .graph-controls {
   margin-top: var(--header-height);
@@ -561,8 +649,15 @@ body.encore-fancy-headers .workspace-tab-container .workspace-leaf-content[data-
 body.encore-fancy-headers .workspace-tab-container .workspace-leaf-content[data-type=style-settings] > .view-content {
   padding-top: var(--header-height);
 }
-body.encore-fancy-headers .workspace-tab-container .workspace-leaf-content[data-type=kanban] > .view-header {
-  position: relative !important;
+body.encore-fancy-headers .workspace-tab-container .workspace-leaf-content:not([data-type=markdown],
+[data-type=canvas],
+[data-type=graph],
+[data-type=localgraph],
+[data-type=pdf],
+[data-type=image],
+[data-type=style-settings],
+[data-type=excalidraw]) > .view-header {
+  position: relative;
 }
 
 .is-translucent:not(.is-fullscreen) .mod-root .workspace-leaf {
@@ -584,6 +679,16 @@ body.encore-fancy-headers .workspace-tab-container .workspace-leaf-content[data-
 .mod-root .workspace-tabs .workspace-tab-header-container-inner {
   gap: 4px;
   padding: 4px 0;
+  margin: 0;
+}
+
+.workspace .mod-root .workspace-tab-header {
+  padding: 0;
+}
+
+.workspace-tab-header::before,
+.workspace-tab-header::after {
+  display: none;
 }
 
 .mod-root .workspace-tab-header.is-active .workspace-tab-header-inner {
@@ -629,9 +734,6 @@ body.theme-light .mod-root .workspace-tab-header.is-active .workspace-tab-header
 .mod-right-split .workspace-tabs:not(.mod-top) .workspace-tab-header-container .workspace-tab-header-container-inner {
   padding: 0;
   margin: 0;
-}
-.mod-left-split .workspace-tabs:not(.mod-top) .workspace-tab-header-container .workspace-tab-header-container-inner,
-.mod-right-split .workspace-tabs:not(.mod-top) .workspace-tab-header-container .workspace-tab-header-container-inner {
   flex-grow: 1;
   justify-content: space-evenly;
 }
@@ -652,7 +754,7 @@ body.theme-light .mod-root .workspace-tab-header.is-active .workspace-tab-header
 .is-translucent:not(.is-fullscreen) .mod-left-split .workspace-tabs:not(.mod-top) .workspace-tab-header-container,
 .is-translucent:not(.is-fullscreen) .mod-right-split .workspace-tabs:not(.mod-top) .workspace-tab-header-container {
   --en-opacity: 0.66;
-  background-color: rgba(var(--grey-700-rgb), var(--en-opacity)) !important;
+  background-image: linear-gradient(rgba(var(--grey-700-rgb), var(--en-opacity)), rgba(var(--grey-700-rgb), var(--en-opacity)));
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
 }
 .is-translucent:not(.is-fullscreen) .mod-left-split .workspace-tabs:not(.mod-top) .workspace-tab-header-container .workspace-tab-header.is-active,
@@ -660,7 +762,7 @@ body.theme-light .mod-root .workspace-tab-header.is-active .workspace-tab-header
   background-color: rgba(var(--grey-600-rgb), var(--en-opacity));
 }
 
-.workspace-leaf-content .view-content {
+.workspace-leaf-content .view-content:where(:not(.webviewer-content)) {
   padding: var(--size-4-3);
 }
 
@@ -671,6 +773,10 @@ body.theme-light .mod-root .workspace-tab-header.is-active .workspace-tab-header
 body:not(.is-mobile) .workspace-split.mod-left-split .workspace-sidedock-vault-profile {
   background-color: transparent;
   border: none;
+}
+
+.workspace-split:not(.mod-root) .graph-controls.is-close {
+  background-color: var(--background-modifier-hover);
 }
 
 body {
@@ -694,10 +800,6 @@ body {
   background-color: var(--color-base-10);
 }
 
-.HyperMD-quote-lazy {
-  padding-left: 1.2em !important;
-}
-
 .markdown-rendered blockquote {
   background-color: var(--color-base-10);
 }
@@ -712,42 +814,46 @@ body {
   padding: 0.5rem 1em 0;
 }
 
+.internal-embed.bases-embed {
+  padding-bottom: 1em;
+}
+
 .embed-title {
   color: var(--inline-title-color);
 }
 
 body {
-  --h1-size: 2.25rem;
+  --h1-size: var(--encore-h1-size, 2.25em);
   --h1-line-height: 1.111;
   --h1-weight: 800;
 }
 
 body {
-  --h2-size: 1.5rem;
+  --h2-size: var(--encore-h2-size, 1.5em);
   --h2-line-height: 1.333;
   --h2-weight: 700;
 }
 
 body {
-  --h3-size: 1.25rem;
+  --h3-size: var(--encore-h3-size, 1.25em);
   --h3-line-height: 1.6;
   --h3-weight: 600;
 }
 
 body {
-  --h4-size: 1rem;
+  --h4-size: var(--encore-h4-size, 1em);
   --h4-line-height: 1.5;
   --h4-weight: 600;
 }
 
 body {
-  --h5-size: 0.95rem;
+  --h5-size: var(--encore-h5-size, 0.95em);
   --h5-line-height: 1.6;
   --h5-weight: 600;
 }
 
 body {
-  --h6-size: 0.85rem;
+  --h6-size: var(--encore-h6-size, 0.85em);
   --h6-line-height: 1.7;
   --h6-weight: 600;
 }
@@ -810,6 +916,42 @@ body.encore-disable-logo-on-hr .cm-line.hr hr {
   border-radius: 4px;
 }
 
+.markdown-rendered,
+.markdown-source-view {
+  --text-normal: var(--encore-text-normal, var(--color-base-100));
+  color: var(--text-normal);
+}
+
+body {
+  --table-border-color: var(--encore-table-border-color, var(--background-modifier-border));
+}
+
+body.encore-table-rounded :is(.markdown-rendered, .markdown-source-view) table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: var(--table-border-width) solid var(--table-border-color);
+  border-radius: var(--radius-m);
+  overflow: hidden;
+}
+body.encore-table-rounded :is(.markdown-rendered, .markdown-source-view) table :is(th, td) {
+  border-width: 0 var(--table-border-width) var(--table-border-width) 0;
+}
+body.encore-table-rounded :is(.markdown-rendered, .markdown-source-view) table :is(th, td):last-child {
+  border-right-width: 0;
+}
+body.encore-table-rounded :is(.markdown-rendered, .markdown-source-view) table tr:last-child td {
+  border-bottom-width: 0;
+}
+
+body.encore-table-no-inner-borders :is(.markdown-rendered, .markdown-source-view) table {
+  border-collapse: separate;
+  border-spacing: 0;
+  border: var(--table-border-width) solid var(--table-border-color);
+}
+body.encore-table-no-inner-borders :is(.markdown-rendered, .markdown-source-view) table :is(th, td) {
+  border: none;
+}
+
 body.encore-translucency.encore-bg-image .app-container {
   background-image: var(--encore-translucency-image);
   background-size: cover;
@@ -818,6 +960,7 @@ body.encore-translucency.encore-bg-image .app-container::before {
   position: fixed;
   inset: 0;
   content: "";
+  pointer-events: none;
   background: transparent;
   backdrop-filter: blur(calc(1px * pow(var(--encore-translucency-blur-amount, 10), 2)));
 }
@@ -839,6 +982,7 @@ body.encore-translucency.encore-bg-chromatic::before {
   position: fixed;
   inset: 0;
   content: "";
+  pointer-events: none;
   background-image: radial-gradient(transparent, rgba(0, 0, 0, 0.9411764706));
 }
 body.encore-translucency.encore-bg-prismatic {
@@ -850,6 +994,7 @@ body.encore-translucency.encore-bg-prismatic::before {
   position: fixed;
   inset: 0;
   content: "";
+  pointer-events: none;
   background-image: radial-gradient(transparent, rgba(0, 0, 0, 0.9411764706));
 }
 body.encore-translucency.encore-bg-dawn {
@@ -859,6 +1004,7 @@ body.encore-translucency.encore-bg-dawn::before {
   position: fixed;
   inset: 0;
   content: "";
+  pointer-events: none;
   animation: fade-in 60s linear infinite alternate;
   background-image: radial-gradient(transparent, rgba(1, 2, 36, 0.5764705882)), linear-gradient(to bottom, rgba(222, 244, 255, 0.1568627451), transparent), linear-gradient(to bottom left, #ee8d4d, rgba(0, 18, 182, 0.7058823529));
 }
@@ -869,6 +1015,7 @@ body.encore-translucency.encore-bg-lava::before {
   position: fixed;
   inset: 0;
   content: "";
+  pointer-events: none;
   animation: fade-in 60s linear infinite alternate;
   background-image: radial-gradient(transparent, #360700), linear-gradient(to top, #f5e498, transparent), linear-gradient(to bottom left, #ff0000, #ff0000);
 }
@@ -910,7 +1057,6 @@ body.is-mobile .workspace-drawer {
   background: none;
 }
 body.is-mobile .workspace-drawer-inner {
-  background-color: var(--background-primary);
   margin: 8px;
   border-radius: 8px;
   border: 1px solid var(--color-base-20);
@@ -919,19 +1065,6 @@ body.is-mobile .workspace-drawer-inner {
 body.is-mobile .workspace-drawer-backdrop {
   backdrop-filter: brightness(0.75);
   background: none;
-}
-body.is-mobile .workspace-drawer-active-tab-header {
-  background-color: var(--background-secondary-alt);
-  border-radius: 4px;
-  margin: 0 8px;
-  margin-top: 8px;
-  padding: 0.8rem 1rem;
-}
-body.is-mobile .workspace-drawer-tab-option-item {
-  background-color: var(--background-secondary-alt);
-  border-radius: 4px;
-  margin: 8px;
-  padding: 0.8rem 1rem;
 }
 body.is-mobile .workspace-drawer-header {
   padding: 12px 12px 0;
@@ -942,8 +1075,11 @@ body.is-mobile .workspace-drawer-header {
   --color-base-10: rgb(var(--grey-850-rgb));
   --color-base-20: rgb(var(--grey-800-rgb));
 }
+.is-mobile.theme-dark.encore-mobile-oled-mode {
+  --background-primary: #000;
+}
 .is-mobile.theme-dark.encore-mobile-oled-mode .mod-root .workspace-tab-container .workspace-leaf-content {
-  background-color: black;
+  background-color: #000;
 }
 
 .encore-mobile-translucency.is-mobile {
@@ -953,19 +1089,342 @@ body.is-mobile .workspace-drawer-header {
   --sidebar-filter: blur(8px);
 }
 .encore-mobile-translucency.is-mobile .workspace-drawer-inner {
+  --mobile-sidebar-background: transparent;
   background-color: rgba(var(--grey-900-rgb), 0.6);
   backdrop-filter: var(--sidebar-filter);
 }
-.encore-mobile-translucency.is-mobile .mobile-navbar {
+.encore-mobile-translucency.is-mobile .workspace-drawer-inner .nav-buttons-container,
+.encore-mobile-translucency.is-mobile .workspace-drawer-inner .workspace-leaf-content {
+  --mobile-sidebar-background: rgba(var(--grey-900-rgb), 0.9);
+}
+.encore-mobile-translucency.is-mobile:not(.is-floating-nav) .mobile-navbar {
   border-top: 1px solid var(--color-base-25);
   background-color: rgba(var(--grey-900-rgb), 0.66);
   backdrop-filter: var(--en-acrylic);
+}
+
+/* Checklist icons */
+/**
+ * This file contains code from the Minimal theme (original license below)
+ *
+ * Copyright (c) 2020-2024 Steph Ango (@kepano)
+ *
+ * Permission is hereby granted, free of charge, to any person obtaining a copy
+ * of this software and associated documentation files (the "Software"), to deal
+ * in the Software without restriction, including without limitation the rights
+ * to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+ * copies of the Software, and to permit persons to whom the Software is
+ * furnished to do so, subject to the following conditions:
+ *
+ * The above copyright notice and this permission notice shall be included in 
+ * all copies or substantial portions of the Software.
+ *
+ * THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+ * IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+ * FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+ * AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+ * LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+ * OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+ * SOFTWARE.
+ */
+body:not(.encore-disable-checklist-icons) input[type=checkbox] {
+  border-radius: 50%;
+}
+body:not(.encore-disable-checklist-icons) input[data-task=">"]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task="!"]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task="-"]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task="<"]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task=l]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task="*"]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task=I]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task=p]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task=f]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task=k]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task=u]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task=w]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task=c]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task=d]:checked,
+body:not(.encore-disable-checklist-icons) input[data-task=b]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=">"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="!"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="-"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="<"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=l] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="*"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=I] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=p] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=f] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=k] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=u] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=d] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=w] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=c] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=b] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=">"] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="!"] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="-"] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="<"] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=l] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="*"] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=I] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=p] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=f] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=k] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=u] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=d] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=w] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=c] > p > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=b] > p > input:checked {
+  --checkbox-marker-color: transparent;
+  border: none;
+  border-radius: 0;
+  background-image: none;
+  background-color: currentColor;
+  -webkit-mask-size: var(--checkbox-icon);
+  -webkit-mask-position: 50% 50%;
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [>] Forwarded */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=">"]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=">"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=">"] > p > input:checked {
+  color: var(--text-faint);
+  transform: rotate(90deg);
+  -webkit-mask-position: 50% 100%;
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath d='M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [<] Schedule */
+}
+body:not(.encore-disable-checklist-icons) input[data-task="<"]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="<"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="<"] > p > input:checked {
+  color: var(--text-faint);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M6 2a1 1 0 00-1 1v1H4a2 2 0 00-2 2v10a2 2 0 002 2h12a2 2 0 002-2V6a2 2 0 00-2-2h-1V3a1 1 0 10-2 0v1H7V3a1 1 0 00-1-1zm0 5a1 1 0 000 2h8a1 1 0 100-2H6z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [?] Question */
+}
+body:not(.encore-disable-checklist-icons) input[data-task="?"]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="?"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="?"] > p > input:checked {
+  --checkbox-marker-color: transparent;
+  background-color: var(--color-yellow);
+  border-color: var(--color-yellow);
+  background-position: 50% 50%;
+  background-size: 200% 90%;
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" preserveAspectRatio="xMidYMid meet" viewBox="0 0 16 16"%3E%3Cpath fill="white" fill-rule="evenodd" d="M4.475 5.458c-.284 0-.514-.237-.47-.517C4.28 3.24 5.576 2 7.825 2c2.25 0 3.767 1.36 3.767 3.215c0 1.344-.665 2.288-1.79 2.973c-1.1.659-1.414 1.118-1.414 2.01v.03a.5.5 0 0 1-.5.5h-.77a.5.5 0 0 1-.5-.495l-.003-.2c-.043-1.221.477-2.001 1.645-2.712c1.03-.632 1.397-1.135 1.397-2.028c0-.979-.758-1.698-1.926-1.698c-1.009 0-1.71.529-1.938 1.402c-.066.254-.278.461-.54.461h-.777ZM7.496 14c.622 0 1.095-.474 1.095-1.09c0-.618-.473-1.092-1.095-1.092c-.606 0-1.087.474-1.087 1.091S6.89 14 7.496 14Z"%2F%3E%3C%2Fsvg%3E');
+}
+body.theme-dark:not(.encore-disable-checklist-icons) input[data-task="?"]:checked, body.theme-dark:not(.encore-disable-checklist-icons) li[data-task="?"] > input:checked, body.theme-dark:not(.encore-disable-checklist-icons) li[data-task="?"] > p > input:checked {
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" preserveAspectRatio="xMidYMid meet" viewBox="0 0 16 16"%3E%3Cpath fill="black" fill-opacity="0.8" fill-rule="evenodd" d="M4.475 5.458c-.284 0-.514-.237-.47-.517C4.28 3.24 5.576 2 7.825 2c2.25 0 3.767 1.36 3.767 3.215c0 1.344-.665 2.288-1.79 2.973c-1.1.659-1.414 1.118-1.414 2.01v.03a.5.5 0 0 1-.5.5h-.77a.5.5 0 0 1-.5-.495l-.003-.2c-.043-1.221.477-2.001 1.645-2.712c1.03-.632 1.397-1.135 1.397-2.028c0-.979-.758-1.698-1.926-1.698c-1.009 0-1.71.529-1.938 1.402c-.066.254-.278.461-.54.461h-.777ZM7.496 14c.622 0 1.095-.474 1.095-1.09c0-.618-.473-1.092-1.095-1.092c-.606 0-1.087.474-1.087 1.091S6.89 14 7.496 14Z"%2F%3E%3C%2Fsvg%3E');
+}
+
+body:not(.encore-disable-checklist-icons) {
+  /* [/] Incomplete */
+}
+body:not(.encore-disable-checklist-icons) input[data-task="/"]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="/"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="/"] > p > input:checked {
+  background-image: none;
+  background-color: transparent;
+  position: relative;
+  overflow: hidden;
+}
+body:not(.encore-disable-checklist-icons) input[data-task="/"]:checked:after,
+body:not(.encore-disable-checklist-icons) li[data-task="/"] > input:checked:after,
+body:not(.encore-disable-checklist-icons) li[data-task="/"] > p > input:checked:after {
+  top: 0;
+  left: 0;
+  content: " ";
+  display: block;
+  position: absolute;
+  background-color: var(--color-accent);
+  width: calc(50% - 0.5px);
+  height: 100%;
+  -webkit-mask-image: none;
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [!] Important */
+}
+body:not(.encore-disable-checklist-icons) input[data-task="!"]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="!"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="!"] > p > input:checked {
+  color: var(--color-orange);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M8.257 3.099c.765-1.36 2.722-1.36 3.486 0l5.58 9.92c.75 1.334-.213 2.98-1.742 2.98H4.42c-1.53 0-2.493-1.646-1.743-2.98l5.58-9.92zM11 13a1 1 0 11-2 0 1 1 0 012 0zm-1-8a1 1 0 00-1 1v3a1 1 0 002 0V6a1 1 0 00-1-1z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* ["] Quote */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=“]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=“] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=“] > p > input:checked,
+body:not(.encore-disable-checklist-icons) input[data-task='"']:checked,
+body:not(.encore-disable-checklist-icons) li[data-task='"'] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task='"'] > p > input:checked {
+  --checkbox-marker-color: transparent;
+  background-position: 50% 50%;
+  background-color: var(--color-cyan);
+  border-color: var(--color-cyan);
+  background-size: 75%;
+  background-repeat: no-repeat;
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"%3E%3Cpath fill="white" d="M6.5 10c-.223 0-.437.034-.65.065c.069-.232.14-.468.254-.68c.114-.308.292-.575.469-.844c.148-.291.409-.488.601-.737c.201-.242.475-.403.692-.604c.213-.21.492-.315.714-.463c.232-.133.434-.28.65-.35l.539-.222l.474-.197l-.485-1.938l-.597.144c-.191.048-.424.104-.689.171c-.271.05-.56.187-.882.312c-.318.142-.686.238-1.028.466c-.344.218-.741.4-1.091.692c-.339.301-.748.562-1.05.945c-.33.358-.656.734-.909 1.162c-.293.408-.492.856-.702 1.299c-.19.443-.343.896-.468 1.336c-.237.882-.343 1.72-.384 2.437c-.034.718-.014 1.315.028 1.747c.015.204.043.402.063.539l.025.168l.026-.006A4.5 4.5 0 1 0 6.5 10zm11 0c-.223 0-.437.034-.65.065c.069-.232.14-.468.254-.68c.114-.308.292-.575.469-.844c.148-.291.409-.488.601-.737c.201-.242.475-.403.692-.604c.213-.21.492-.315.714-.463c.232-.133.434-.28.65-.35l.539-.222l.474-.197l-.485-1.938l-.597.144c-.191.048-.424.104-.689.171c-.271.05-.56.187-.882.312c-.317.143-.686.238-1.028.467c-.344.218-.741.4-1.091.692c-.339.301-.748.562-1.05.944c-.33.358-.656.734-.909 1.162c-.293.408-.492.856-.702 1.299c-.19.443-.343.896-.468 1.336c-.237.882-.343 1.72-.384 2.437c-.034.718-.014 1.315.028 1.747c.015.204.043.402.063.539l.025.168l.026-.006A4.5 4.5 0 1 0 17.5 10z"%2F%3E%3C%2Fsvg%3E');
+}
+body.theme-dark:not(.encore-disable-checklist-icons) input[data-task=“]:checked, body.theme-dark:not(.encore-disable-checklist-icons) li[data-task=“] > input:checked, body.theme-dark:not(.encore-disable-checklist-icons) li[data-task=“] > p > input:checked, body.theme-dark:not(.encore-disable-checklist-icons) input[data-task='"']:checked, body.theme-dark:not(.encore-disable-checklist-icons) li[data-task='"'] > input:checked, body.theme-dark:not(.encore-disable-checklist-icons) li[data-task='"'] > p > input:checked {
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"%3E%3Cpath fill="black" fill-opacity="0.7" d="M6.5 10c-.223 0-.437.034-.65.065c.069-.232.14-.468.254-.68c.114-.308.292-.575.469-.844c.148-.291.409-.488.601-.737c.201-.242.475-.403.692-.604c.213-.21.492-.315.714-.463c.232-.133.434-.28.65-.35l.539-.222l.474-.197l-.485-1.938l-.597.144c-.191.048-.424.104-.689.171c-.271.05-.56.187-.882.312c-.318.142-.686.238-1.028.466c-.344.218-.741.4-1.091.692c-.339.301-.748.562-1.05.945c-.33.358-.656.734-.909 1.162c-.293.408-.492.856-.702 1.299c-.19.443-.343.896-.468 1.336c-.237.882-.343 1.72-.384 2.437c-.034.718-.014 1.315.028 1.747c.015.204.043.402.063.539l.025.168l.026-.006A4.5 4.5 0 1 0 6.5 10zm11 0c-.223 0-.437.034-.65.065c.069-.232.14-.468.254-.68c.114-.308.292-.575.469-.844c.148-.291.409-.488.601-.737c.201-.242.475-.403.692-.604c.213-.21.492-.315.714-.463c.232-.133.434-.28.65-.35l.539-.222l.474-.197l-.485-1.938l-.597.144c-.191.048-.424.104-.689.171c-.271.05-.56.187-.882.312c-.317.143-.686.238-1.028.467c-.344.218-.741.4-1.091.692c-.339.301-.748.562-1.05.944c-.33.358-.656.734-.909 1.162c-.293.408-.492.856-.702 1.299c-.19.443-.343.896-.468 1.336c-.237.882-.343 1.72-.384 2.437c-.034.718-.014 1.315.028 1.747c.015.204.043.402.063.539l.025.168l.026-.006A4.5 4.5 0 1 0 17.5 10z"%2F%3E%3C%2Fsvg%3E');
+}
+
+body:not(.encore-disable-checklist-icons) {
+  /* [-] Canceled */
+}
+body:not(.encore-disable-checklist-icons) input[data-task="-"]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="-"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="-"] > p > input:checked {
+  color: var(--text-faint);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M3 10a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons):not(.tasks) .markdown-source-view.mod-cm6 .HyperMD-task-line[data-task]:is([data-task="-"]), body:not(.encore-disable-checklist-icons):not(.tasks) .markdown-preview-view ul li[data-task="-"].task-list-item.is-checked, body:not(.encore-disable-checklist-icons):not(.tasks) li[data-task="-"].task-list-item.is-checked {
+  color: var(--text-faint);
+  text-decoration: line-through;
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [*] Star */
+}
+body:not(.encore-disable-checklist-icons) input[data-task="*"]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="*"] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task="*"] > p > input:checked {
+  color: var(--color-yellow);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath d='M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.07 3.292a1 1 0 00.95.69h3.462c.969 0 1.371 1.24.588 1.81l-2.8 2.034a1 1 0 00-.364 1.118l1.07 3.292c.3.921-.755 1.688-1.54 1.118l-2.8-2.034a1 1 0 00-1.175 0l-2.8 2.034c-.784.57-1.838-.197-1.539-1.118l1.07-3.292a1 1 0 00-.364-1.118L2.98 8.72c-.783-.57-.38-1.81.588-1.81h3.461a1 1 0 00.951-.69l1.07-3.292z' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [l] Location */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=l]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=l] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=l] > p > input:checked {
+  color: var(--color-red);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M5.05 4.05a7 7 0 119.9 9.9L10 18.9l-4.95-4.95a7 7 0 010-9.9zM10 11a2 2 0 100-4 2 2 0 000 4z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [i] Info */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=i]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=i] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=i] > p > input:checked {
+  --checkbox-marker-color: transparent;
+  background-color: var(--color-blue);
+  border-color: var(--color-blue);
+  background-position: 50%;
+  background-size: 100%;
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" preserveAspectRatio="xMidYMid meet" viewBox="0 0 512 512"%3E%3Cpath fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="40" d="M196 220h64v172"%2F%3E%3Cpath fill="none" stroke="white" stroke-linecap="round" stroke-miterlimit="10" stroke-width="40" d="M187 396h138"%2F%3E%3Cpath fill="white" d="M256 160a32 32 0 1 1 32-32a32 32 0 0 1-32 32Z"%2F%3E%3C%2Fsvg%3E');
+}
+body.theme-dark:not(.encore-disable-checklist-icons) input[data-task=i]:checked, body.theme-dark:not(.encore-disable-checklist-icons) li[data-task=i] > input:checked, body.theme-dark:not(.encore-disable-checklist-icons) li[data-task=i] > p > input:checked {
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" preserveAspectRatio="xMidYMid meet" viewBox="0 0 512 512"%3E%3Cpath fill="none" stroke="black" stroke-opacity="0.8" stroke-linecap="round" stroke-linejoin="round" stroke-width="40" d="M196 220h64v172"%2F%3E%3Cpath fill="none" stroke="black" stroke-opacity="0.8" stroke-linecap="round" stroke-miterlimit="10" stroke-width="40" d="M187 396h138"%2F%3E%3Cpath fill="black" fill-opacity="0.8" d="M256 160a32 32 0 1 1 32-32a32 32 0 0 1-32 32Z"%2F%3E%3C%2Fsvg%3E');
+}
+
+body:not(.encore-disable-checklist-icons) {
+  /* [S] Amount/savings/money */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=S]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=S] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=S] > p > input:checked {
+  --checkbox-marker-color: transparent;
+  border-color: var(--color-green);
+  background-color: var(--color-green);
+  background-size: 100%;
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" preserveAspectRatio="xMidYMid meet" viewBox="0 0 48 48"%3E%3Cpath fill="white" fill-rule="evenodd" d="M26 8a2 2 0 1 0-4 0v2a8 8 0 1 0 0 16v8a4.002 4.002 0 0 1-3.773-2.666a2 2 0 0 0-3.771 1.332A8.003 8.003 0 0 0 22 38v2a2 2 0 1 0 4 0v-2a8 8 0 1 0 0-16v-8a4.002 4.002 0 0 1 3.773 2.666a2 2 0 0 0 3.771-1.332A8.003 8.003 0 0 0 26 10V8Zm-4 6a4 4 0 0 0 0 8v-8Zm4 12v8a4 4 0 0 0 0-8Z" clip-rule="evenodd"%2F%3E%3C%2Fsvg%3E');
+}
+body.theme-dark:not(.encore-disable-checklist-icons) input[data-task=S]:checked, body.theme-dark:not(.encore-disable-checklist-icons) li[data-task=S] > input:checked, body.theme-dark:not(.encore-disable-checklist-icons) li[data-task=S] > p > input:checked {
+  background-image: url('data:image/svg+xml,%3Csvg xmlns="http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg" width="20" height="20" preserveAspectRatio="xMidYMid meet" viewBox="0 0 48 48"%3E%3Cpath fill-opacity="0.8" fill="black" fill-rule="evenodd" d="M26 8a2 2 0 1 0-4 0v2a8 8 0 1 0 0 16v8a4.002 4.002 0 0 1-3.773-2.666a2 2 0 0 0-3.771 1.332A8.003 8.003 0 0 0 22 38v2a2 2 0 1 0 4 0v-2a8 8 0 1 0 0-16v-8a4.002 4.002 0 0 1 3.773 2.666a2 2 0 0 0 3.771-1.332A8.003 8.003 0 0 0 26 10V8Zm-4 6a4 4 0 0 0 0 8v-8Zm4 12v8a4 4 0 0 0 0-8Z" clip-rule="evenodd"%2F%3E%3C%2Fsvg%3E');
+}
+
+body:not(.encore-disable-checklist-icons) {
+  /* [I] Idea/lightbulb */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=I]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=I] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=I] > p > input:checked {
+  color: var(--color-yellow);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath d='M11 3a1 1 0 10-2 0v1a1 1 0 102 0V3zM15.657 5.757a1 1 0 00-1.414-1.414l-.707.707a1 1 0 001.414 1.414l.707-.707zM18 10a1 1 0 01-1 1h-1a1 1 0 110-2h1a1 1 0 011 1zM5.05 6.464A1 1 0 106.464 5.05l-.707-.707a1 1 0 00-1.414 1.414l.707.707zM5 10a1 1 0 01-1 1H3a1 1 0 110-2h1a1 1 0 011 1zM8 16v-1h4v1a2 2 0 11-4 0zM12 14c.015-.34.208-.646.477-.859a4 4 0 10-4.954 0c.27.213.462.519.476.859h4.002z' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [f] Fire */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=f]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=f] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=f] > p > input:checked {
+  color: var(--color-red);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M12.395 2.553a1 1 0 00-1.45-.385c-.345.23-.614.558-.822.88-.214.33-.403.713-.57 1.116-.334.804-.614 1.768-.84 2.734a31.365 31.365 0 00-.613 3.58 2.64 2.64 0 01-.945-1.067c-.328-.68-.398-1.534-.398-2.654A1 1 0 005.05 6.05 6.981 6.981 0 003 11a7 7 0 1011.95-4.95c-.592-.591-.98-.985-1.348-1.467-.363-.476-.724-1.063-1.207-2.03zM12.12 15.12A3 3 0 017 13s.879.5 2.5.5c0-1 .5-4 1.25-4.5.5 1 .786 1.293 1.371 1.879A2.99 2.99 0 0113 13a2.99 2.99 0 01-.879 2.121z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [k] Key */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=k]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=k] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=k] > p > input:checked {
+  color: var(--color-yellow);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M18 8a6 6 0 01-7.743 5.743L10 14l-1 1-1 1H6v2H2v-4l4.257-4.257A6 6 0 1118 8zm-6-4a1 1 0 100 2 2 2 0 012 2 1 1 0 102 0 4 4 0 00-4-4z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [u] Up */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=u]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=u] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=u] > p > input:checked {
+  color: var(--color-green);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M12 7a1 1 0 110-2h5a1 1 0 011 1v5a1 1 0 11-2 0V8.414l-4.293 4.293a1 1 0 01-1.414 0L8 10.414l-4.293 4.293a1 1 0 01-1.414-1.414l5-5a1 1 0 011.414 0L11 10.586 14.586 7H12z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [d] Down */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=d]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=d] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=d] > p > input:checked {
+  color: var(--color-red);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M12 13a1 1 0 100 2h5a1 1 0 001-1V9a1 1 0 10-2 0v2.586l-4.293-4.293a1 1 0 00-1.414 0L8 9.586 3.707 5.293a1 1 0 00-1.414 1.414l5 5a1 1 0 001.414 0L11 9.414 14.586 13H12z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [w] Win */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=w]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=w] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=w] > p > input:checked {
+  color: var(--color-purple);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M6 3a1 1 0 011-1h.01a1 1 0 010 2H7a1 1 0 01-1-1zm2 3a1 1 0 00-2 0v1a2 2 0 00-2 2v1a2 2 0 00-2 2v.683a3.7 3.7 0 011.055.485 1.704 1.704 0 001.89 0 3.704 3.704 0 014.11 0 1.704 1.704 0 001.89 0 3.704 3.704 0 014.11 0 1.704 1.704 0 001.89 0A3.7 3.7 0 0118 12.683V12a2 2 0 00-2-2V9a2 2 0 00-2-2V6a1 1 0 10-2 0v1h-1V6a1 1 0 10-2 0v1H8V6zm10 8.868a3.704 3.704 0 01-4.055-.036 1.704 1.704 0 00-1.89 0 3.704 3.704 0 01-4.11 0 1.704 1.704 0 00-1.89 0A3.704 3.704 0 012 14.868V17a1 1 0 001 1h14a1 1 0 001-1v-2.132zM9 3a1 1 0 011-1h.01a1 1 0 110 2H10a1 1 0 01-1-1zm3 0a1 1 0 011-1h.01a1 1 0 110 2H13a1 1 0 01-1-1z' clip-rule='evenodd' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [p] Pros */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=p]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=p] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=p] > p > input:checked {
+  color: var(--color-green);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath d='M2 10.5a1.5 1.5 0 113 0v6a1.5 1.5 0 01-3 0v-6zM6 10.333v5.43a2 2 0 001.106 1.79l.05.025A4 4 0 008.943 18h5.416a2 2 0 001.962-1.608l1.2-6A2 2 0 0015.56 8H12V4a2 2 0 00-2-2 1 1 0 00-1 1v.667a4 4 0 01-.8 2.4L6.8 7.933a4 4 0 00-.8 2.4z' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [c] Cons */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=c]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=c] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=c] > p > input:checked {
+  color: var(--color-orange);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath d='M18 9.5a1.5 1.5 0 11-3 0v-6a1.5 1.5 0 013 0v6zM14 9.667v-5.43a2 2 0 00-1.105-1.79l-.05-.025A4 4 0 0011.055 2H5.64a2 2 0 00-1.962 1.608l-1.2 6A2 2 0 004.44 12H8v4a2 2 0 002 2 1 1 0 001-1v-.667a4 4 0 01.8-2.4l1.4-1.866a4 4 0 00.8-2.4z' /%3E%3C/svg%3E");
+}
+body:not(.encore-disable-checklist-icons) {
+  /* [b] Bookmark */
+}
+body:not(.encore-disable-checklist-icons) input[data-task=b]:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=b] > input:checked,
+body:not(.encore-disable-checklist-icons) li[data-task=b] > p > input:checked {
+  color: var(--color-orange);
+  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' class='h-5 w-5' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath d='M5 4a2 2 0 012-2h6a2 2 0 012 2v14l-5-2.5L5 18V4z' /%3E%3C/svg%3E");
 }
 
 body:not(.encore-disable-grain) .workspace::before {
   content: "";
   position: fixed;
   inset: 0;
+  pointer-events: none;
   background-image: var(--grain);
   -webkit-mask-image: linear-gradient(rgba(0, 0, 0, 0.12), rgba(0, 0, 0, 0.05));
 }
@@ -1014,16 +1473,14 @@ body:not(.encore-no-calendar) #calendar-container tr {
 body:not(.encore-no-calendar) #calendar-container td {
   height: 32px;
   padding: unset;
+  border-right: unset;
+  background-color: var(--background-primary);
 }
 body:not(.encore-no-calendar) #calendar-container td > * {
   border-radius: 0;
 }
 body:not(.encore-no-calendar) #calendar-container td:hover > .day {
-  background-color: var(--background-modifier-active-hover) !important;
-}
-body:not(.encore-no-calendar) #calendar-container td.svelte-egt0yd {
-  border-right: unset;
-  background-color: var(--background-primary);
+  background-color: var(--background-modifier-active-hover);
 }
 body:not(.encore-no-calendar) #calendar-container .day {
   background-color: var(--background-primary);
@@ -1031,12 +1488,12 @@ body:not(.encore-no-calendar) #calendar-container .day {
 body:not(.encore-no-calendar) #calendar-container .day.has-note {
   background-color: var(--background-secondary-alt);
 }
-body:not(.encore-no-calendar) #calendar-container .day.today {
-  color: var(--color-accent) !important;
-}
 body:not(.encore-no-calendar) #calendar-container .day.active {
   background-color: var(--background-modifier-active-hover);
   color: var(--text-normal);
+}
+body:not(.encore-no-calendar) #calendar-container .day.today {
+  color: var(--color-accent);
 }
 
 body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] {
@@ -1047,10 +1504,12 @@ body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .v
 }
 body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .view-header {
   z-index: 10;
-  background-color: rgba(255, 255, 255, 0.5) !important;
 }
-body:not(.encore-no-excalidraw).theme-dark .workspace-leaf-content[data-type=excalidraw] .view-header {
-  background-color: rgba(18, 18, 18, 0.5) !important;
+body:not(.encore-no-excalidraw):is(.theme-light, .theme-dark) .workspace-split .workspace-tab-container .workspace-leaf-content[data-type=excalidraw] > .view-header {
+  background-color: rgba(255, 255, 255, 0.5);
+}
+body:not(.encore-no-excalidraw).theme-dark .workspace-split .workspace-tab-container .workspace-leaf-content[data-type=excalidraw] > .view-header {
+  background-color: rgba(18, 18, 18, 0.5);
 }
 body:not(.encore-no-excalidraw) .excalidraw-wrapper {
   background-color: transparent;
@@ -1069,10 +1528,6 @@ body:not(.encore-no-excalidraw) .excalidraw.theme--dark {
   --border-radius-lg: 8px;
   --input-shadow: none;
   --input-shadow-hover: none;
-}
-body:not(.encore-no-excalidraw) .excalidraw .color-picker-label-swatch,
-body:not(.encore-no-excalidraw) .excalidraw.theme--dark .color-picker-label-swatch {
-  border: 1px solid var(--color-base-100);
 }
 body:not(.encore-no-excalidraw) .excalidraw .color-picker-hash,
 body:not(.encore-no-excalidraw) .excalidraw.theme--dark .color-picker-hash {
@@ -1122,16 +1577,13 @@ body:not(.encore-no-excalidraw) .help-icon:hover {
 body:not(.encore-no-excalidraw) .help-icon > * {
   display: none;
 }
-body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .clickable-icon.view-action[aria-label="Press ESC to exit fullscreen mode"] > svg, body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .clickable-icon.view-action[aria-label="Open selected text as link\a(SHIFT+CLICK to open in a new pane)"] > svg, body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .clickable-icon.view-action[aria-label="Save (will also update transclusions)"] > svg, body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .clickable-icon.view-action[aria-label="Install or update Excalidraw Scripts"] > svg {
+body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .clickable-icon.view-action[aria-label="Open selected text as link\a(SHIFT+CLICK to open in a new pane)"] > svg, body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .clickable-icon.view-action[aria-label="Save (will also update transclusions)"] > svg, body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .clickable-icon.view-action[aria-label="Install or update Excalidraw Scripts"] > svg {
   -webkit-mask-image: unset;
   -webkit-mask-position: center;
   -webkit-mask-repeat: no-repeat;
   -webkit-mask-size: 16px;
   background-color: var(--color-base-70);
   border-radius: 0;
-}
-body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .clickable-icon.view-action[aria-label="Press ESC to exit fullscreen mode"] > svg {
-  -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' data-darkreader-inline-stroke='' style='--darkreader-inline-stroke:currentColor;'%3E%3Cpolyline points='15 3 21 3 21 9'%3E%3C/polyline%3E%3Cpolyline points='9 21 3 21 3 15'%3E%3C/polyline%3E%3Cline x1='21' y1='3' x2='14' y2='10'%3E%3C/line%3E%3Cline x1='3' y1='21' x2='10' y2='14'%3E%3C/line%3E%3C/svg%3E");
 }
 body:not(.encore-no-excalidraw) .workspace-leaf-content[data-type=excalidraw] .clickable-icon.view-action[aria-label="Open selected text as link\a(SHIFT+CLICK to open in a new pane)"] > svg {
   -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none' stroke='currentColor' stroke-width='2' stroke-linecap='round' stroke-linejoin='round' data-darkreader-inline-stroke='' style='--darkreader-inline-stroke:currentColor;'%3E%3Cpath d='M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6'%3E%3C/path%3E%3Cpolyline points='15 3 21 3 21 9'%3E%3C/polyline%3E%3Cline x1='10' y1='14' x2='21' y2='3'%3E%3C/line%3E%3C/svg%3E");
@@ -1149,8 +1601,7 @@ body:not(.encore-no-excalidraw) .workspace-leaf-content .excalidraw-view {
 }
 
 body.encore-fancy-headers .workspace-leaf-content[data-type=excalidraw] .layer-ui__wrapper,
-body.encore-fancy-headers .workspace-leaf-content[data-type=excalidraw] .App-top-bar,
-body.encore-fancy-headers .workspace-leaf-content[data-type=excalidraw] .layer-ui__sidebar {
+body.encore-fancy-headers .workspace-leaf-content[data-type=excalidraw] .App-top-bar {
   margin-top: var(--header-height);
 }
 body.encore-fancy-headers .excalidraw .layer-ui__wrapper .layer-ui__wrapper__footer-left,
@@ -1190,19 +1641,11 @@ body.encore-fancy-headers .excalidraw .layer-ui__wrapper .layer-ui__wrapper__foo
   padding-top: 0;
 }
 .kanban-plugin .kanban-plugin__lane .kanban-plugin__grow-wrap > textarea, .kanban-plugin .kanban-plugin__lane .kanban-plugin__grow-wrap:after {
-  background-color: transparent !important;
+  background-color: transparent;
 }
 .kanban-plugin .kanban-plugin__lane button.kanban-plugin__new-item-button:not(:hover) {
   background-color: var(--background-secondary-alt);
   box-shadow: unset;
-}
-
-.mod-root.encore-fancy-headers .workspace-tab-container .workspace-leaf-content .projects-container {
-  padding-top: var(--header-height);
-}
-.mod-root.encore-fancy-headers .workspace-tab-container .workspace-leaf-content .projects-container .container {
-  background-color: transparent;
-  border-bottom: 1px solid rgba(var(--grey-700-rgb), var(--en-opacity));
 }
 
 body:not(.encore-no-makemd) .mk-note-header {
@@ -1277,10 +1720,10 @@ body:not(.encore-no-makemd) .mk-file-context-file {
   background-color: var(--color-base-10);
 }
 .dataview.table-view-table > tbody > tr:hover {
-  background-color: var(--color-base-10) !important;
+  background-color: var(--color-base-10);
 }
 .dataview.table-view-table > tbody > tr:hover:nth-child(2n), .dataview.table-view-table > tbody > tr:nth-child(2n) {
-  background-color: var(--color-base-05) !important;
+  background-color: var(--color-base-05);
 }
 .dataview.table-view-table > tbody > tr > td {
   cursor: default;
@@ -1318,22 +1761,25 @@ body:not(.encore-no-makemd) .mk-file-context-file {
   transition: none;
   text-decoration: none;
   cursor: pointer;
-}
-.dataview.task-list-item:not(:has(.contains-task-list)),
-.dataview.task-list-basic-item:not(:has(.contains-task-list)) {
   display: flex;
+  flex-wrap: wrap;
 }
-.dataview.task-list-item:not(:has(.contains-task-list)) > input,
-.dataview.task-list-basic-item:not(:has(.contains-task-list)) > input {
+.dataview.task-list-item > input,
+.dataview.task-list-basic-item > input {
   margin-top: 0.4rem;
 }
-.dataview.task-list-item input,
-.dataview.task-list-basic-item input {
-  margin-left: 0 !important;
+.dataview.task-list-item > span,
+.dataview.task-list-basic-item > span {
+  flex: 1 1 0;
 }
 .dataview.task-list-item > .contains-task-list,
 .dataview.task-list-basic-item > .contains-task-list {
-  flex-grow: 1;
+  flex-basis: 100%;
+}
+
+ul > li.dataview.task-list-item input,
+ul > li.dataview.task-list-basic-item input {
+  margin-left: 0;
 }
 
 .dataview.task-list-item:hover,
@@ -1486,25 +1932,14 @@ body.theme-light .mk-note-header:after {
 }
 
 body {
-  --italic-color: var(--text-color);
-  --bold-color: var(--text-color);
+  --italic-color: inherit;
+  --bold-color: inherit;
   --bold-weight: 800;
   --inline-title-color: var(--color-accent-2);
   --h1-color: rgba(var(--grey-100-rgb), 0.9);
   --h2-color: rgba(var(--grey-100-rgb), 0.925);
   --h3-color: rgba(var(--grey-100-rgb), 0.95);
   --h4-color: rgba(var(--grey-100-rgb), 0.975);
-}
-
-body.encore-colors-custom {
-  --italic-color: var(--encore-custom-italic) !important;
-  --bold-color: var(--encore-custom-bold) !important;
-  --h1-color: var(--encore-custom-h1) !important;
-  --h2-color: var(--encore-custom-h2) !important;
-  --h3-color: var(--encore-custom-h3) !important;
-  --h4-color: var(--encore-custom-h4) !important;
-  --h5-color: var(--encore-custom-h5) !important;
-  --h6-color: var(--encore-custom-h6) !important;
 }
 
 body.encore-theme-dark-cobalt.theme-dark {
@@ -1590,6 +2025,7 @@ body.encore-theme-dark-iron.theme-dark {
   --color-yellow: #abe667;
   --color-cyan: #2abbdf;
   --color-blue: #5c87ff;
+  --color-purple: #b07aff;
 }
 body.encore-theme-dark-iron.theme-dark.encore-colors-colorful {
   --highlight-hue: 30;
@@ -1705,6 +2141,7 @@ body.encore-theme-dark-atom.theme-dark {
   --color-yellow: #e5c07b;
   --color-cyan: #56b6c2;
   --color-blue: #61afef;
+  --color-purple: #c678dd;
 }
 body.encore-theme-dark-atom.theme-dark.encore-colors-colorful {
   --bold-color: var(--color-blue);
@@ -1739,6 +2176,7 @@ body.encore-theme-light-atom.theme-light {
   --color-yellow: #d3a95c;
   --color-cyan: #42abb9;
   --color-blue: #469de4;
+  --color-purple: #a626a4;
   --bold-color: var(--color-blue);
   --italic-color: var(--color-green);
   --highlight-hue: 37;
@@ -1764,9 +2202,9 @@ body.encore-theme-dark-obsidian.theme-dark {
   --accent-h: 255;
   --accent-s: 92%;
   --accent-l: 76%;
-  --inline-title-color: var(--text-color);
-  --bold-color: var(--text-color);
-  --italic-color: var(--text-color);
+  --inline-title-color: inherit;
+  --bold-color: inherit;
+  --italic-color: inherit;
   --workspace-background-translucent: rgba(var(--grey-700-rgb), 0.33);
   background-color: rgba(var(--grey-800-rgb), var(--en-opacity));
 }
@@ -1824,7 +2262,7 @@ body.encore-theme-dark-rgb.theme-dark .prompt::before {
   left: 0;
   right: 0;
   height: 30px;
-  background-color: red;
+  background-color: #f00;
   background-image: var(--rainbow-gradient);
   animation: pan-right 5s linear infinite forwards;
   filter: blur(60px);
@@ -1836,7 +2274,7 @@ body.encore-theme-dark-rgb.theme-dark .prompt::after {
   left: 0;
   right: 0;
   height: 10px;
-  background-color: red;
+  background-color: #f00;
   background-image: var(--rainbow-gradient);
   animation: pan-right 5s linear infinite forwards;
   filter: blur(15px);
@@ -1916,10 +2354,11 @@ body.encore-theme-dark-materialocean.theme-dark {
   --accent-l: 63%;
   --color-red: #bf616a;
   --color-green: #a3be8c;
-  --color-orange: #b48ead;
+  --color-orange: #d08770;
   --color-yellow: #ebcb8b;
   --color-cyan: #88c0d0;
   --color-blue: #81a1c1;
+  --color-purple: #b48ead;
 }
 body.encore-theme-dark-materialocean.theme-dark.encore-colors-colorful {
   --highlight-hue: 355;
@@ -1930,7 +2369,7 @@ body.encore-theme-dark-materialocean.theme-dark.encore-colors-colorful {
   --h3-color: var(--color-blue);
   --h4-color: var(--color-cyan);
   --h5-color: var(--color-yellow);
-  --h6-color: var(--color-orange);
+  --h6-color: var(--color-purple);
 }
 
 body.encore-theme-dark-flexoki.theme-dark {
@@ -2055,12 +2494,13 @@ body.encore-theme-light-sterling.theme-light {
   --accent-h: 165;
   --accent-s: 74%;
   --accent-l: 52%;
-  --color-red: #df2a51;
-  --color-green: #2adfb2;
-  --color-orange: #ff9b7c;
-  --color-yellow: #abe667;
-  --color-cyan: #2abbdf;
-  --color-blue: #5c87ff;
+  --color-red: #d9264d;
+  --color-green: #0f9e7a;
+  --color-orange: #d9663d;
+  --color-yellow: #c29600;
+  --color-cyan: #0e8eb0;
+  --color-blue: #3662e8;
+  --color-purple: #7c4dff;
 }
 body.encore-theme-light-sterling.encore-colors-colorful {
   --highlight-hue: 30;
@@ -2074,16 +2514,28 @@ body.encore-theme-light-sterling.encore-colors-colorful {
   --h6-color: #f88773;
 }
 
+body.encore-colors-custom:is(.theme-light, .theme-dark) {
+  --italic-color: var(--encore-custom-italic);
+  --bold-color: var(--encore-custom-bold);
+  --h1-color: var(--encore-custom-h1);
+  --h2-color: var(--encore-custom-h2);
+  --h3-color: var(--encore-custom-h3);
+  --h4-color: var(--encore-custom-h4);
+  --h5-color: var(--encore-custom-h5);
+  --h6-color: var(--encore-custom-h6);
+}
+
 body {
   --checklist-done-decoration: none;
   --checklist-done-color: var(--color-base-50);
   --hr-thickness: 1px;
   --highlight-hue: 37;
+  --highlight-background: hsla(var(--highlight-hue), 100%, 30%, 0.5);
+  --en-highlight-color: hsl(var(--highlight-hue), 90%, 50%);
   --en-acrylic: blur(8px);
   --en-acrylic-opacity: 0.66;
   --en-modal-backdrop: blur(25px);
   --header-height: 44px;
-  --tab-height: 38px;
   --tab-radius: 6px;
   --en-opacity: 1;
   text-underline-offset: 2px;
@@ -2093,11 +2545,12 @@ body.theme-dark {
 }
 body.theme-light {
   --hr-color: #00000090;
+  --highlight-background: hsla(var(--highlight-hue), 100%, 50%, 0.35);
 }
 
 :root {
   --encore-translucency-strength: 0.25;
-  --encore-translucency-image: url("https://images.unsplash.com/photo-1707494966495-a2cc8c1dac1f?q=80&w=1935&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D");
+  --encore-translucency-image: none;
 }
 
 body.encore-bright-accent {
@@ -2128,28 +2581,25 @@ body:not(.is-mobile):not(.encore-disable-clickability-fix) .cm-scroller {
   overflow-x: hidden;
 }
 
-.workspace-leaf-content[data-mode=preview] .view-action:first-child {
+.workspace-leaf-content[data-mode=preview] .view-action > .lucide-edit-3 {
   color: var(--interactive-accent);
 }
 
-body:not(.is-translucent) .modal-bg {
-  opacity: 0;
-}
-body:not(.is-translucent) .modal-container.mod-dim .modal-bg {
+.modal-container.mod-dim:not(.is-being-dragged)::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
   backdrop-filter: var(--en-modal-backdrop);
-  opacity: 1 !important;
   --en-opacity: 0.6;
   background-color: rgba(var(--grey-900-rgb), var(--en-opacity));
 }
-
-body.is-translucent .modal-bg {
-  opacity: 0;
+.modal-container.mod-dim:not(.is-being-dragged) .modal-bg {
+  background-color: transparent;
 }
-body.is-translucent .modal-container.mod-dim .modal-bg {
-  backdrop-filter: var(--en-modal-backdrop);
-  opacity: 1 !important;
+
+body.is-translucent .modal-container.mod-dim:not(.is-being-dragged)::before {
   --en-opacity: 0.8;
-  background-color: rgba(var(--grey-900-rgb), var(--en-opacity));
 }
 
 .empty-state::before {
@@ -2187,7 +2637,7 @@ body > .tooltip {
   border: 1px solid var(--tooltip-edge-colour);
   background-color: var(--background-primary);
   color: var(--text-normal);
-  animation: tooltip-appear 150ms ease-out !important;
+  animation: tooltip-appear 150ms ease-out;
   padding: 6px 8px;
   border-radius: 8px;
 }
@@ -2208,27 +2658,94 @@ body.encore-coloured-tooltip > .tooltip {
   --tooltip-edge-colour: var(--color-accent);
 }
 
+.markdown-rendered mark[data-highlight=red],
+.cm-s-obsidian span.cm-highlight-red,
+.cm-s-obsidian .cm-highlight-color-widget[data-highlight=red] {
+  --en-highlight-color: var(--color-red);
+}
+
+.markdown-rendered mark[data-highlight=orange],
+.cm-s-obsidian span.cm-highlight-orange,
+.cm-s-obsidian .cm-highlight-color-widget[data-highlight=orange] {
+  --en-highlight-color: var(--color-orange);
+}
+
+.markdown-rendered mark[data-highlight=yellow],
+.cm-s-obsidian span.cm-highlight-yellow,
+.cm-s-obsidian .cm-highlight-color-widget[data-highlight=yellow] {
+  --en-highlight-color: var(--color-yellow);
+}
+
+.markdown-rendered mark[data-highlight=green],
+.cm-s-obsidian span.cm-highlight-green,
+.cm-s-obsidian .cm-highlight-color-widget[data-highlight=green] {
+  --en-highlight-color: var(--color-green);
+}
+
+.markdown-rendered mark[data-highlight=blue],
+.cm-s-obsidian span.cm-highlight-blue,
+.cm-s-obsidian .cm-highlight-color-widget[data-highlight=blue] {
+  --en-highlight-color: var(--color-blue);
+}
+
+.markdown-rendered mark[data-highlight=purple],
+.cm-s-obsidian span.cm-highlight-purple,
+.cm-s-obsidian .cm-highlight-color-widget[data-highlight=purple] {
+  --en-highlight-color: var(--color-purple);
+}
+
 .markdown-rendered mark,
 .cm-s-obsidian span.cm-formatting-highlight,
 .cm-s-obsidian span.cm-highlight,
+.cm-s-obsidian .cm-highlight-color-widget,
 .search-result-file-matched-text {
-  background-color: hsla(var(--highlight-hue), 100%, 30%, 0.5);
-  border-top: 1px solid hsla(var(--highlight-hue), 100%, 60%, 0.15);
-  border-bottom: 1px solid hsla(var(--highlight-hue), 100%, 20%, 1);
-  color: hsla(var(--highlight-hue), 100%, 92%, 1);
+  border-top: 1px solid color-mix(in oklch, var(--en-highlight-color) 25%, transparent);
+  border-bottom: 1px solid color-mix(in oklab, var(--en-highlight-color) 65%, var(--color-base-00));
 }
 
+/* stylelint-disable selector-pseudo-class-disallowed-list */
 body.encore-highlight-border .markdown-rendered mark,
 body.encore-highlight-border .cm-s-obsidian span.cm-formatting-highlight,
 body.encore-highlight-border .cm-s-obsidian span.cm-highlight,
+body.encore-highlight-border .cm-s-obsidian .cm-highlight-color-widget,
 body.encore-highlight-border .search-result-file-matched-text {
-  outline: 1px solid hsla(var(--highlight-hue), 90%, 50%, 0.85);
-  box-shadow: 0 0 10px hsla(var(--highlight-hue), 90%, 50%, 0.75);
+  border: 1px solid color-mix(in oklch, var(--en-highlight-color) 85%, transparent);
+  box-shadow: 0 0 10px color-mix(in oklch, var(--en-highlight-color) 75%, transparent);
   padding: 0 0.15em;
   border-radius: 0.2em;
-  border: none;
+}
+body.encore-highlight-border .cm-s-obsidian span.cm-formatting-highlight:not(.cm-formatting-highlight-end),
+body.encore-highlight-border .cm-s-obsidian .cm-highlight-color-widget,
+body.encore-highlight-border .cm-s-obsidian span.cm-highlight:has(+ span.cm-formatting-highlight.cm-formatting-highlight-end,
++ .cm-widgetBuffer + span.cm-formatting-highlight.cm-formatting-highlight-end,
++ span.cm-highlight,
++ .cm-widgetBuffer + span[contenteditable=false] + .cm-widgetBuffer + span.cm-highlight) {
+  border-inline-end: none;
+  padding-inline-end: 0;
+  border-start-end-radius: 0;
+  border-end-end-radius: 0;
+}
+body.encore-highlight-border .cm-s-obsidian .cm-highlight-color-widget,
+body.encore-highlight-border .cm-s-obsidian span.cm-formatting-highlight.cm-formatting-highlight-end,
+body.encore-highlight-border .cm-s-obsidian span.cm-formatting-highlight:not(.cm-formatting-highlight-end) + span.cm-highlight,
+body.encore-highlight-border .cm-s-obsidian span.cm-formatting-highlight:not(.cm-formatting-highlight-end) + .cm-widgetBuffer + span.cm-highlight,
+body.encore-highlight-border .cm-s-obsidian .cm-highlight-color-widget + span.cm-highlight,
+body.encore-highlight-border .cm-s-obsidian .cm-highlight-color-widget + .cm-widgetBuffer + span.cm-highlight,
+body.encore-highlight-border .cm-s-obsidian span.cm-highlight + span.cm-highlight,
+body.encore-highlight-border .cm-s-obsidian span.cm-highlight + .cm-widgetBuffer + span[contenteditable=false] + .cm-widgetBuffer + span.cm-highlight {
+  border-inline-start: none;
+  padding-inline-start: 0;
+  border-start-start-radius: 0;
+  border-end-start-radius: 0;
+}
+body.encore-highlight-border .cm-s-obsidian .cm-highlight-color-widget,
+body.encore-highlight-border .cm-s-obsidian span.cm-highlight:has(+ span.cm-highlight, + .cm-widgetBuffer + span[contenteditable=false] + .cm-widgetBuffer + span.cm-highlight),
+body.encore-highlight-border .cm-s-obsidian span.cm-highlight + span.cm-highlight,
+body.encore-highlight-border .cm-s-obsidian span.cm-highlight + .cm-widgetBuffer + span[contenteditable=false] + .cm-widgetBuffer + span.cm-highlight {
+  box-shadow: 0 -3px 8px -3px color-mix(in oklch, var(--en-highlight-color) 75%, transparent), 0 3px 8px -3px color-mix(in oklch, var(--en-highlight-color) 75%, transparent);
 }
 
+/* stylelint-enable selector-pseudo-class-disallowed-list */
 body:not(.is-mobile) .prompt {
   background-color: transparent;
   border: none;
@@ -2245,14 +2762,13 @@ body:not(.is-mobile) .prompt > * {
   width: var(--prompt-width);
 }
 body:not(.is-mobile) .prompt > .prompt-input-container {
-  background-color: var(--background-secondary-alt);
   background-color: transparent;
   order: 1;
 }
 body:not(.is-mobile) .prompt > .prompt-input-container > .prompt-input {
   background-color: transparent;
   font-size: 3rem;
-  border-bottom: none !important;
+  border-bottom: none;
   height: auto;
 }
 body:not(.is-mobile) .prompt > .prompt-results {
@@ -2294,13 +2810,16 @@ body:not(.is-mobile) .prompt > .prompt-instructions {
 }
 .modal .vertical-tab-header {
   background-color: rgb(var(--grey-700-rgb));
-  border-right: none !important;
 }
 .modal .vertical-tab-header .vertical-tab-header-group-title {
   font-size: 1.33rem;
 }
 .modal .vertical-tab-content {
   background-color: transparent;
+}
+
+.modal.mod-settings .vertical-tab-header {
+  border-inline-end: none;
 }
 
 .setting-item {
@@ -2318,8 +2837,9 @@ body:not(.is-mobile) .prompt > .prompt-instructions {
   color: rgba(var(--grey-400-rgb), var(--en-opacity));
 }
 
-.style-settings-container {
-  padding-left: 20px !important;
+.style-settings-container,
+.style-settings-heading[data-level] + .style-settings-container {
+  padding-left: 20px;
 }
 
 .markdown-source-view.mod-cm6 .cm-embed-block:hover {
