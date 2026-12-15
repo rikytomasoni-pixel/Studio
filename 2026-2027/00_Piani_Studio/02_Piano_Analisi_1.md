@@ -67,7 +67,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Dimostrazioni** (0,4 h, dalle 18:00): scrivi a mano senza appunti: D16, D17
   - **Esercizi a tua discrezione** (1 h): scegli tu su quali argomenti, già svolti fino a oggi
   - **Teoria** (1,1 h, anticipata dal 15/12): **L16 · parte 2/2** — `AM1 L16 26-27.pdf` · pag. 10–18 — [[115_Teorema_sui_Limiti_di_Funzioni_Monotone|115 Teorema sui Limiti di Funzioni]] · [[116_Continuita_e_Invertibilita|116 Continuita e Invertibilita]] · [[117_Continuita_delle_Funzioni_Elementari|117 Continuita delle Funzioni Elementari]]
-- [ ] **Mar 15/12** · 2,1 h · L17 · parte 1/3 (fatta in anticipo), Esercizi (0,35 h spostate al 16/12) 📅 2026-12-15
+- [x] **Mar 15/12** · 2,1 h · L17 · parte 1/3 (fatta in anticipo), Esercizi (0,35 h spostate al 16/12) 📅 2026-12-15 ✅ 2026-12-15
   - ⏰ *Orari (aggiornati alle 11:03):* teoria L17 già fatta in mattinata (10:10–11:00) · pausa commissioni ~20 min · 11:25–12:00 esercizi · 14:00–15:53 GAL · 15:53–16:15 esercizi · 16:30–18:00 tutoraggio «Ripasso A1» (extra, non contato)
   - **Teoria** (1,1 h, fatta il 15/12): **L17 · parte 1/3** — `AM1 L17 26-27.pdf` · pag. 4–11 — [[121_Problemi_Motivanti_delle_Derivate|121 Problemi Motivanti delle Derivate]] · [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto|122 Rapporto Incrementale e Derivata in]] · [[123_Esempi_di_Derivata_e_Retta_Tangente|123 Esempi di Derivata e Retta]]
   - *Già fatto in anticipo il 15/12 (dal MOC): D16, dimostrazioni di sin x/x e (1−cos x)/x² e le note 124, 125, 126, 128, 130 di L17.*
