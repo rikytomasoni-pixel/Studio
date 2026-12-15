@@ -548,8 +548,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[128_Derivate_delle_Funzioni_Elementari]] — derivate elementari *(L17)* ✅ 2026-12-15
 - [ ] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)*
 - [x] [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] — angoli, cuspidi, flessi *(L17)* ✅ 2026-12-15
-- [ ] [[131_Algebra_delle_Derivate]] — algebra *(L17)*
-- [ ] [[132_Regola_della_Catena]] — catena *(L17)*
+- [x] [[131_Algebra_delle_Derivate]] — algebra *(L17)* ✅ 2026-12-15
+- [x] [[132_Regola_della_Catena]] — catena *(L17)* ✅ 2026-12-15
 
 ---
 

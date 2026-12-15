@@ -55,12 +55,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/131_Algebra_delle_Derivate.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "131_Algebra_delle_Derivate"
+              "title": "00_MOC_Analisi_1"
             }
           }
         ],
@@ -190,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/131_Algebra_delle_Derivate.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -247,7 +247,9 @@
   },
   "active": "98bb846441aa4419",
   "lastOpenFiles": [
+    "10_Analisi_1/12_Derivate/132_Regola_della_Catena.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/12_Derivate/131_Algebra_delle_Derivate.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
     "00_Piani_Studio/03_Piano_GAL.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
@@ -271,8 +273,6 @@
     "10_Analisi_1/12_Derivate/121_Problemi_Motivanti_delle_Derivate.md",
     "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/113_Teorema_dei_Valori_Intermedi.md",
-    "10_Analisi_1/11_Proprieta_Globali_Funzioni_Continue/112_Teorema_di_Weierstrass.md",
-    "10_Analisi_1/02_Numeri_Reali/08_Estremo_Superiore_Inferiore.md",
     "90_Lezioni_pdf/A1/AM1 L17 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L16 26-27.pdf",
     "00_Piani_Studio/sedQ2Baau",

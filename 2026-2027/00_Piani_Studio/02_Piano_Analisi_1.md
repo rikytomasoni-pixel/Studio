@@ -67,19 +67,20 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Dimostrazioni** (0,4 h, dalle 18:00): scrivi a mano senza appunti: D16, D17
   - **Esercizi a tua discrezione** (1 h): scegli tu su quali argomenti, già svolti fino a oggi
   - **Teoria** (1,1 h, anticipata dal 15/12): **L16 · parte 2/2** — `AM1 L16 26-27.pdf` · pag. 10–18 — [[115_Teorema_sui_Limiti_di_Funzioni_Monotone|115 Teorema sui Limiti di Funzioni]] · [[116_Continuita_e_Invertibilita|116 Continuita e Invertibilita]] · [[117_Continuita_delle_Funzioni_Elementari|117 Continuita delle Funzioni Elementari]]
-- [x] **Mar 15/12** · 2,1 h · L17 · parte 1/3 (fatta in anticipo), Esercizi (0,35 h spostate al 16/12) 📅 2026-12-15 ✅ 2026-12-15
-  - ⏰ *Orari (aggiornati alle 11:03):* teoria L17 già fatta in mattinata (10:10–11:00) · pausa commissioni ~20 min · 11:25–12:00 esercizi · 14:00–15:53 GAL · 15:53–16:15 esercizi · 16:30–18:00 tutoraggio «Ripasso A1» (extra, non contato)
+- [x] **Mar 15/12** · 2,7 h · L17 · parte 1/3 (fatta in anticipo), Esercizi (con ora bonus sulle derivate) 📅 2026-12-15 ✅ 2026-12-15
+  - ⏰ *Orari (aggiornati alle 15:26):* teoria L17 già fatta in mattinata (10:10–11:00) · 11:25–12:00 esercizi · GAL 14:00–15:25 · 15:26–16:26 **ora bonus**: esercizi sulle derivate · 16:30–18:00 tutoraggio «Ripasso A1» (extra, non contato)
   - **Teoria** (1,1 h, fatta il 15/12): **L17 · parte 1/3** — `AM1 L17 26-27.pdf` · pag. 4–11 — [[121_Problemi_Motivanti_delle_Derivate|121 Problemi Motivanti delle Derivate]] · [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto|122 Rapporto Incrementale e Derivata in]] · [[123_Esempi_di_Derivata_e_Retta_Tangente|123 Esempi di Derivata e Retta]]
-  - *Già fatto in anticipo il 15/12 (dal MOC): D16, dimostrazioni di sin x/x e (1−cos x)/x² e le note 124, 125, 126, 128, 130 di L17.*
-  - **Esercizi** (0,95 h oggi: 0,6 h al mattino + 0,35 h prima del tutoraggio; 0,35 h spostate al 16/12): esercizi sugli argomenti di oggi: teorema degli zeri e dei valori intermedi, immagine di una funzione continua, limiti di funzioni monotone, continuità e invertibilità; derivata con la definizione (rapporto incrementale) e retta tangente
-- [ ] **Mer 16/12** · 3,4 h · L17 · parte 2/3 e 3/3 (residue), Dimostrazioni, Esercizi 📅 2026-12-16
-  - ⏰ *Orari (ripetizioni 15–16, 18:00 impegno):* 9:00–10:20 teoria L17 residua (127, 129, 131, 132) · 10:20–11:00 D18, D19 · 11:00–12:00 e 14:00–14:30 esercizi
-  - **Teoria** (1,35 h): **L17 · parte 2/3 e 3/3 (note residue)** — `AM1 L17 26-27.pdf` · 124–126, 128 e 130 già fatte il 15/12 — [[127_Differenziabilita_e_Approssimazione_Lineare|127 Differenziabilita e Approssimazione Lineare]] · [[129_Derivabilita_e_Continuita|129 Derivabilita e Continuita]] · [[131_Algebra_delle_Derivate|131 Algebra delle Derivate]] · [[132_Regola_della_Catena|132 Regola della Catena]]
+  - *Già fatto in anticipo il 15/12 (dal MOC): D16, dimostrazioni di sin x/x e (1−cos x)/x² e le note 124, 125, 126, 128, 130, 131 e 132 di L17.*
+  - **Esercizi** (0,6 h, mattina): teorema degli zeri e dei valori intermedi, immagine di una funzione continua, limiti di funzioni monotone, continuità e invertibilità
+  - **Esercizi — ora bonus** (1 h, pomeriggio): derivata con la definizione (rapporto incrementale) e retta tangente, derivate elementari, algebra delle derivate e regola della catena, derivata infinita e tangente verticale, punti di non derivabilità (angolo, cuspide, flesso a tangente verticale). Non ancora: derivabilità e continuità e differenziabilità (127 e 129 sono di domani)
+- [ ] **Mer 16/12** · 2,75 h · L17 · parte 2/3 (residue), Dimostrazioni, L18 · parte 1/3 (anticipata), Esercizi 📅 2026-12-16
+  - ⏰ *Orari (ripetizioni 15–16, 18:00 impegno):* 9:00–9:40 teoria 127 e 129 · 9:40–10:20 D18, D19 · 10:20–11:30 L18 parte 1/3 · 11:30–12:00 esercizi (il pomeriggio 16:15–17:30 è per GAL)
+  - **Teoria** (0,6 h): **L17 · parte 2/3 (note residue)** — `AM1 L17 26-27.pdf` · [[127_Differenziabilita_e_Approssimazione_Lineare|127 Differenziabilita e Approssimazione Lineare]] · [[129_Derivabilita_e_Continuita|129 Derivabilita e Continuita]] (124–126, 128, 130, 131 e 132 già fatte il 15/12)
+  - **Teoria** (1,1 h, anticipata dal 17/12): **L18 · parte 1/3** — `AM1 L18 26-27.pdf` · pag. 2–8 — [[133_Derivate_con_Valore_Assoluto_e_Segno|133 Derivate con Valore Assoluto e]] · [[134_Teorema_della_Derivata_della_Funzione_Inversa|134 Teorema della Derivata della Funzione]] · [[135_Derivate_di_arctan_log_arcsin|135 Derivate di arctan log arcsin]] · [[136_Massimi_e_Minimi_Locali_e_Globali|136 Massimi e Minimi Locali e]]
   - **Dimostrazioni** (0,6 h): scrivi a mano senza appunti: D18, D19
-  - **Esercizi** (1,45 h, di cui 0,35 h spostate dal 15/12): derivate delle funzioni elementari, retta tangente, derivata infinita e tangente verticale, derivabilità e continuità, classificazione dei punti di non derivabilità, algebra delle derivate e regola della catena (131 e 132 si studiano oggi, prima degli esercizi)
-- [ ] **Gio 17/12** · 1,4 h · L18 · parte 1/3, Esercizi (L17 parte 3/3 anticipata al 16/12) 📅 2026-12-17
-  - ⏰ *Orari (lezioni fino alle 13:30):* 15:00–16:05 L18 parte 1/3 · 16:05–16:25 esercizi
-  - **Teoria** (1,1 h): **L18 · parte 1/3** — `AM1 L18 26-27.pdf` · pag. 2–8 — [[133_Derivate_con_Valore_Assoluto_e_Segno|133 Derivate con Valore Assoluto e]] · [[134_Teorema_della_Derivata_della_Funzione_Inversa|134 Teorema della Derivata della Funzione]] · [[135_Derivate_di_arctan_log_arcsin|135 Derivate di arctan log arcsin]] · [[136_Massimi_e_Minimi_Locali_e_Globali|136 Massimi e Minimi Locali e]]
+  - **Esercizi** (0,45 h): derivabilità e continuità, differenziabilità e approssimazione lineare (dopo D18 e D19). Gli esercizi su derivate elementari, algebra, catena, tangente, derivata infinita e non derivabilità sono stati anticipati al 15/12 (ora bonus)
+- [ ] **Gio 17/12** · 0,3 h · Esercizi (L18 parte 1/3 anticipata al 16/12) 📅 2026-12-17
+  - ⏰ *Orari (lezioni fino alle 13:30):* 15:00–15:20 esercizi; il resto del pomeriggio resta libero (margine)
   - **Esercizi** (0,3 h): esercizi sugli argomenti di oggi: algebra delle derivate e regola della catena, classificazione dei punti di non derivabilità, derivate con valore assoluto, derivata della funzione inversa
 
 ### Fase 2 — Lezioni L18–L21: teoremi del calcolo differenziale, de l'Hôpital, convessità, Taylor
