@@ -539,10 +539,10 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione del limite notevole di sin x su x|Dimostrazione del limite notevole di sin x su x]] — $\sin x/x$ *(L17)* ✅ 2026-12-15
 - [x] [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione del limite notevole di 1 - cos x su x quadro|Dimostrazione del limite notevole di 1 - cos x su x quadro]] — $(1-\cos x)/x^2$ *(L17)* ✅ 2026-12-15
 - [x] [[121_Problemi_Motivanti_delle_Derivate]] — tangente e velocità *(L17)* ✅ 2026-12-15
-- [ ] [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]] — definizione *(L17)*
-- [ ] [[123_Esempi_di_Derivata_e_Retta_Tangente]] — esempi *(L17)*
-- [ ] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)*
-- [ ] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)*
+- [x] [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]] — definizione *(L17)* ✅ 2026-12-15
+- [x] [[123_Esempi_di_Derivata_e_Retta_Tangente]] — esempi *(L17)* ✅ 2026-12-15
+- [x] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)* ✅ 2026-12-15
+- [x] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)* ✅ 2026-12-15
 - [ ] [[126_Interpretazione_della_Derivata_nelle_Applicazioni]] — interpretazioni *(L17)*
 - [ ] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)*
 - [ ] [[128_Derivate_delle_Funzioni_Elementari]] — derivate elementari *(L17)*
