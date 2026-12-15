@@ -49,8 +49,7 @@
               "title": "00_MOC_Analisi_1"
             }
           }
-        ],
-        "currentTab": 2
+        ]
       }
     ],
     "direction": "vertical"
@@ -176,7 +175,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -231,10 +230,10 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "98bb846441aa4419",
+  "active": "5e998e52bf826e33",
   "lastOpenFiles": [
-    "10_Analisi_1/12_Derivate/130_Classificazione_dei_Punti_di_Non_Derivabilita.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/12_Derivate/130_Classificazione_dei_Punti_di_Non_Derivabilita.md",
     "10_Analisi_1/12_Derivate/128_Derivate_delle_Funzioni_Elementari.md",
     "10_Analisi_1/12_Derivate/126_Interpretazione_della_Derivata_nelle_Applicazioni.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
