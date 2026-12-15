@@ -303,14 +303,14 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 *Esercizi 5.1 (calcolo del determinante con MEG, Laplace e metodo misto) ed EE1 (matrice come somma di matrici di rango 1)*
 
-- [ ] [[103_Esercizio_5_1_Calcolo_del_Determinante]] — *(esercizio)* Es. 5.1
-- [ ] [[104_Determinante_con_il_MEG_Esempio_con_Scambio_di_Righe]] — *(esercizio)*
-- [ ] [[105_Determinante_Laplace_Esempio_3x3_Riga_3]] — *(esercizio)*
-- [ ] [[106_Determinante_Metodo_Misto_MEG_e_Laplace]] — *(esercizio)*
-- [ ] [[107_Confronto_Metodi_Calcolo_Determinante]] — confronto *(esercizi 09-10)*
-- [ ] [[108_Esercizio_EE1_Somma_di_Matrici_di_Rango_1]] — *(esercizio)* EE1
-- [ ] [[109_EE1_Riduzione_a_Scala_di_A]] — *(esercizio)*
-- [ ] [[110_EE1_Fattorizzazione_con_Matrici_Elementari]] — *(esercizio)* $A=PLU$
+- [x] [[103_Esercizio_5_1_Calcolo_del_Determinante]] — *(esercizio)* Es. 5.1 ✅ 2026-12-15
+- [x] [[104_Determinante_con_il_MEG_Esempio_con_Scambio_di_Righe]] — *(esercizio)* ✅ 2026-12-15
+- [x] [[105_Determinante_Laplace_Esempio_3x3_Riga_3]] — *(esercizio)* ✅ 2026-12-15
+- [x] [[106_Determinante_Metodo_Misto_MEG_e_Laplace]] — *(esercizio)* ✅ 2026-12-15
+- [x] [[107_Confronto_Metodi_Calcolo_Determinante]] — confronto *(esercizi 09-10)* ✅ 2026-12-15
+- [x] [[108_Esercizio_EE1_Somma_di_Matrici_di_Rango_1]] — *(esercizio)* EE1 ✅ 2026-12-15
+- [x] [[109_EE1_Riduzione_a_Scala_di_A]] — *(esercizio)* ✅ 2026-12-15
+- [x] [[110_EE1_Fattorizzazione_con_Matrici_Elementari]] — *(esercizio)* $A=PLU$ ✅ 2026-12-15
 - [ ] [[111_EE1_Somma_di_Tre_Matrici_di_Rango_1]] — *(esercizio)*
 
 ---
