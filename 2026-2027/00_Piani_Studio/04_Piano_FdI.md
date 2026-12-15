@@ -63,16 +63,17 @@ ore_recupero: 48 h (09–16/02)
   - ⏰ *Orari:* nella fascia libera del giorno (14:00–15:15 o sera 20:30–21:30)
   - **Teoria** (0,5 h): [[20_Puntatori|20 Puntatori]] — puntatori
   - **Esercizi** (0,5 h): scambio di due variabili con i puntatori e passaggio per riferimento, a mano
-- [ ] **Mar 22/12** · 2 h · Teoria, Esercizi 📅 2026-12-22
+- [ ] **Mar 22/12** · 1,2 h · Teoria, Esercizi 📅 2026-12-22
+  - ⏰ *Orari (tutoraggio 16:30–18:00):* 9:00–12:00 e 14:00–16:15; ricorsione spostata al 26/12
   - **Teoria** (0,6 h): [[22_Puntatori_a_Array|22 Puntatori a Array]] · [[23_Puntatori_a_Strutture|23 Puntatori a Strutture]] — puntatori e array, puntatori a strutture
   - **Esercizi** (0,6 h): scorri un array con i puntatori; accedi a una struct tramite puntatore (`->`)
-  - **Teoria** (0,5 h): [[24_Ricorsione|24 Ricorsione]] — ricorsione
-  - **Esercizi** (0,3 h): una funzione ricorsiva scritta a mano (fattoriale)
 - [ ] **Gio 24/12** · 1 h · Teoria, Esercizi 📅 2026-12-24
   - ⏰ *Orari:* mattina (9:00–12:00)
   - **Teoria** (0,6 h): [[25_Gestione_File|25 Gestione File]] — file di testo e binari
   - **Esercizi** (0,4 h): leggi e scrivi un file di testo: programma completo a mano
-- [ ] **Sab 26/12** · 2 h · Teoria, Esercizi 📅 2026-12-26
+- [ ] **Sab 26/12** · 2,8 h · Teoria, Esercizi 📅 2026-12-26
+  - **Teoria** (0,5 h, spostata dal 22/12): [[24_Ricorsione|24 Ricorsione]] — ricorsione
+  - **Esercizi** (0,3 h, spostati dal 22/12): una funzione ricorsiva scritta a mano (fattoriale)
   - **Teoria** (0,6 h): [[26_Allocazione_Dinamica_della_Memoria|26 Allocazione Dinamica della Memoria]] — `malloc`, `calloc`, `realloc`, `free`
   - **Teoria** (0,5 h): [[27_Argomenti_da_Riga_di_Comando|27 Argomenti da Riga di Comando]] — `argc`, `argv`
   - **Esercizi** (0,5 h): array dinamico e matrice dinamica
@@ -95,6 +96,7 @@ ore_recupero: 48 h (09–16/02)
 - [ ] **Gio 07/01** · 0,5 h · Esercizi 📅 2027-01-07
   - **Esercizi** (0,5 h): codifica: conversioni tra basi 2, 8, 10, 16 e complemento a 2, a mano
 - [ ] **Ven 08/01** · 0,5 h · Esercizi 📅 2027-01-08
+  - ⏰ *Orari (tutoraggio 10:30–12:00):* 20:30–21:00
   - **Esercizi** (0,5 h): codifica: somme e sottrazioni in binario, overflow, numeri frazionari in base 2
 - [ ] **Sab 09/01** · 1 h · Esercizi 📅 2027-01-09
   - **Esercizi** (1 h): programma su più file (programmazione modulare) con una lista, scritto a mano

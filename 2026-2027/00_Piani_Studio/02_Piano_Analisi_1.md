@@ -100,6 +100,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Teoria** (1,6 h): **L19 · parte 2/3** — `AM1 L19 26-27.pdf` · pag. 17–25 — [[154_Esempi_di_Applicazione_de_l_Hopital|154 Esempi di Applicazione de l]] · [[148_Teorema_di_Prolungamento_della_Derivata_Prima|148 Teorema di Prolungamento della Derivata]] · [[150_Osservazioni_sul_Prolungamento_della_Derivata|150 Osservazioni sul Prolungamento della Derivata]] · [[151_Discontinuita_della_Funzione_Derivata|151 Discontinuita della Funzione Derivata]]
   - **Esercizi** (0,4 h): esercizi sugli argomenti di oggi: monotonia ed estremi, de l'Hôpital, prolungamento della derivata
 - [ ] **Mar 22/12** · 3 h · L19 · parte 3/3, L20 · parte 1/2, Esercizi 📅 2026-12-22
+  - ⏰ *Orari (tutoraggio 16:30–18:00):* 9:00–12:00 teoria L19 p.3 e L20 p.1 · 14:00–14:30 esercizi
   - **Teoria** (0,3 h): **L19 · parte 3/3** — `AM1 L19 26-27.pdf` · pag. 26 — [[156_Funzioni_Convesse_e_Concave|156 Funzioni Convesse e Concave]]
   - **Teoria** (2,2 h): **L20 · parte 1/2** — `AM1 L20 26-27.pdf` · pag. 2–15 — [[158_Segmento_e_Retta_per_due_Punti|158 Segmento e Retta per due]] · [[159_Interpretazione_Geometrica_della_Convessita|159 Interpretazione Geometrica della Convessita]] · [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse|160 Teorema di Regolarita delle Funzioni]] · [[161_Convessita_e_Rette_Tangenti|161 Convessita e Rette Tangenti]] · [[162_Test_di_Convessita|162 Test di Convessita]] · [[163_Punti_di_Flesso|163 Punti di Flesso]] · [[164_Punti_di_Cambio_di_Concavita|164 Punti di Cambio di Concavita]] · [[165_Flessi_e_Derivata_Seconda|165 Flessi e Derivata Seconda]]
   - **Esercizi** (0,5 h): esercizi sugli argomenti di oggi: monotonia ed estremi, de l'Hôpital, prolungamento della derivata; convessità e concavità con la derivata seconda, punti di flesso
@@ -137,6 +138,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D28
   - **Esercizi** (1,6 h): esercizi sugli argomenti di oggi: integrali impropri: calcolo, più punti singolari, convergenza con il teorema del confronto e gli integrali di riferimento
 - [ ] **Ven 08/01** · 4 h · L25 · parte 1/2, Esercizi 📅 2027-01-08
+  - ⏰ *Orari (tutoraggio 10:30–12:00):* 14:00–16:15 teoria L25 p.1 · 16:30–18:20 esercizi
   - **Teoria** (2,2 h): **L25 · parte 1/2** — `AM1 L25 26-27.pdf` · pag. 2–15 — [[226_Teorema_del_Confronto_Asintotico_per_Integrali_Impropri|226]] · [[227_Esempio_Confronto_Asintotico_con_Tre_Integrali_Impropri|227]] · [[228_Assoluta_Integrabilita_e_Criterio_di_Convergenza_Assoluta|228]] · [[229_Esempio_Convergenza_Assoluta_sin_x_arctan_su_1_piu_x_quadro|229]] · [[230_Criterio_del_Confronto_Integrale_per_Serie|230]] · [[231_Serie_Armonica_Generalizzata_con_il_Confronto_Integrale|231]]
   - **Esercizi** (1,8 h): esercizi sugli argomenti di oggi: confronto asintotico per impropri, assoluta integrabilità, criterio del confronto integrale per le serie (funzione integrale e TFC II sono del 09/01)
 - [ ] **Sab 09/01** · 4,5 h · L25 · parte 2/2, Dimostrazioni, Esercizi 📅 2027-01-09

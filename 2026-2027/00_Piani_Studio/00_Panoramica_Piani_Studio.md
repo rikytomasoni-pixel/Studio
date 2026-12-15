@@ -47,11 +47,11 @@ ore_pianificate: 228.5
 | 19/12 | Sab | 9 h | 7,5 h | 3 h | 2 h | 2,5 h | FdI: +1 h recupero codifica (virgola mobile, addizioni C2); FdI: +funzioni e visibilità |
 | 20/12 | Dom | — | · | · | · | · | Babbo Run 8:30–12 e kart 15–17; solo 17:30–19:00 (opzionale, non pianificato) |
 | 21/12 | Lun | 5 h | 4,5 h | 2 h | 1,5 h | 1 h | lezione AM1 16:30–19:30 |
-| 22/12 | Mar | 9 h | 7,5 h | 3 h | 2,5 h | 2 h |  |
+| 22/12 | Mar | 7 h | 6,7 h | 3 h | 2,5 h | 1,2 h | tutoraggio 16:30–18:00; ricorsione FdI spostata al 26/12 |
 | 23/12 | Mer | — | · | · | · | · | occupato |
 | 24/12 | Gio | 4 h | 3,5 h | 1,5 h | 1 h | 1 h |  |
 | 25/12 | Ven | — | · | · | · | · | occupato |
-| 26/12 | Sab | 9 h | 7 h | 3 h | 2 h | 2 h |  |
+| 26/12 | Sab | 9 h | 7,8 h | 3 h | 2 h | 2,8 h | +0,8 h ricorsione FdI dal 22/12 |
 | 27/12 | Dom | — | · | · | · | · | occupato |
 | 28/12 | Lun | — | · | · | · | · | occupato |
 | 29/12 | Mar | — | · | · | · | · | occupato |
@@ -64,7 +64,7 @@ ore_pianificate: 228.5
 | 05/01 | Mar | 9 h | 6 h | 3,5 h | 1,5 h | 1 h |  |
 | 06/01 | Mer | 9 h | 6 h | 3,5 h | 1,5 h | 1 h |  |
 | 07/01 | Gio | 9 h | 6 h | 4 h | 1,5 h | 0,5 h |  |
-| 08/01 | Ven | 9 h | 6 h | 4 h | 1,5 h | 0,5 h |  |
+| 08/01 | Ven | 7,5 h | 6 h | 4 h | 1,5 h | 0,5 h | tutoraggio 10:30–12:00 |
 | 09/01 | Sab | 9 h | 7 h | 4,5 h | 1,5 h | 1 h |  |
 | 10/01 | Dom | 9 h | 7,5 h | 5,5 h | 1,5 h | 0,5 h |  |
 | 11/01 | Lun | 9 h | 7 h | 6 h | 1 h | · |  |
