@@ -507,7 +507,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 *Argomenti: 9 · Limiti di funzioni; 11 · Proprietà globali delle funzioni continue; 10 · Continuità*
 
 - [x] [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione dei limiti notevoli di logaritmo, esponenziale e potenza|Dimostrazione dei limiti notevoli (logaritmo, esponenziale, potenza)]] — log, esp, potenza *(L16)* ✅ 2026-12-14
-- [ ] [[113_Teorema_dei_Valori_Intermedi]] — valori intermedi (D16) *(L16)*
+- [x] [[113_Teorema_dei_Valori_Intermedi]] — valori intermedi (D16) *(L16)* ✅ 2026-12-15
 - [x] [[114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso]] — immagine $[\min,\max]$ *(L16)* ✅ 2026-12-14
 - [x] [[115_Teorema_sui_Limiti_di_Funzioni_Monotone]] — limiti di monotone *(L16)* ✅ 2026-12-14
 - [x] [[116_Continuita_e_Invertibilita]] — continuità e inversa *(L16)* ✅ 2026-12-14
@@ -536,9 +536,9 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > [!question]- Checkpoint — 12 · Derivate
 > Sai derivare $e^{\sin(x^2)}$ e dire in quali punti $\sqrt[3]{x}$ o $|x^2-1|$ non sono derivabili, classificandoli?
 
-- [ ] [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione del limite notevole di sin x su x|Dimostrazione del limite notevole di sin x su x]] — $\sin x/x$ *(L17)*
-- [ ] [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione del limite notevole di 1 - cos x su x quadro|Dimostrazione del limite notevole di 1 - cos x su x quadro]] — $(1-\cos x)/x^2$ *(L17)*
-- [ ] [[121_Problemi_Motivanti_delle_Derivate]] — tangente e velocità *(L17)*
+- [x] [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione del limite notevole di sin x su x|Dimostrazione del limite notevole di sin x su x]] — $\sin x/x$ *(L17)* ✅ 2026-12-15
+- [x] [[108_Limiti_Notevoli_di_Funzioni#Dimostrazione del limite notevole di 1 - cos x su x quadro|Dimostrazione del limite notevole di 1 - cos x su x quadro]] — $(1-\cos x)/x^2$ *(L17)* ✅ 2026-12-15
+- [x] [[121_Problemi_Motivanti_delle_Derivate]] — tangente e velocità *(L17)* ✅ 2026-12-15
 - [ ] [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]] — definizione *(L17)*
 - [ ] [[123_Esempi_di_Derivata_e_Retta_Tangente]] — esempi *(L17)*
 - [ ] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)*
