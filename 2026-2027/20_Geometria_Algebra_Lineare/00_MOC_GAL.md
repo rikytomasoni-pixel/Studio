@@ -311,7 +311,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[108_Esercizio_EE1_Somma_di_Matrici_di_Rango_1]] — *(esercizio)* EE1 ✅ 2026-12-15
 - [x] [[109_EE1_Riduzione_a_Scala_di_A]] — *(esercizio)* ✅ 2026-12-15
 - [x] [[110_EE1_Fattorizzazione_con_Matrici_Elementari]] — *(esercizio)* $A=PLU$ ✅ 2026-12-15
-- [ ] [[111_EE1_Somma_di_Tre_Matrici_di_Rango_1]] — *(esercizio)*
+- [x] [[111_EE1_Somma_di_Tre_Matrici_di_Rango_1]] — *(esercizio)* ✅ 2026-12-15
 
 ---
 

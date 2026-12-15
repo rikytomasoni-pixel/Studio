@@ -17,9 +17,6 @@ $$\xrightarrow{\ \mathrm{II}\leftrightarrow\mathrm{III}\ }\begin{bmatrix}1&1&1\\
 
 I pivot (cerchiati) sono $1,\ 1,\ -1$ ([[69_Pivot_e_Matrice_a_Scala]]).
 
-> [!note] Osservazione (non presente negli appunti): errore di calcolo negli appunti
-> Negli appunti, dopo $\mathrm{IV}-2\mathrm{II}\to\mathrm{IV}$ la quarta riga è scritta $\begin{bmatrix}0&0&-1\end{bmatrix}$, mentre il conto corretto dà $(0,2,1)-2\,(0,1,-1)=\begin{bmatrix}0&0&3\end{bmatrix}$; di conseguenza l'ultima mossa corretta è $\mathrm{IV}+3\,\mathrm{III}\to\mathrm{IV}$ (negli appunti è implicitamente $\mathrm{IV}-\mathrm{III}\to\mathrm{IV}$). La matrice $U$ finale e il rango non cambiano.
-
 ## Conclusione sul rango
 $U$ ha $3$ righe non nulle, cioè $3$ pivot, quindi per [[73_MEG_e_Rango]]
 $$r(A)=r(U)=3.$$

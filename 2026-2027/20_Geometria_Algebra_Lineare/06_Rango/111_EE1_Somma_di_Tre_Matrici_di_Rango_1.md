@@ -18,8 +18,6 @@ $$A=\underbrace{\begin{bmatrix}0\\1\\2\\1\end{bmatrix}\begin{bmatrix}1&1&1\end{b
 > $$\begin{bmatrix}0&2&-3\\1&1&1\\2&3&1\\1&3&2\end{bmatrix}=A$$
 > (la riga $4$: $(1,1,1)+(0,2,-2)+(0,0,3)=(1,3,2)$).
 
-> [!note] Osservazione (non presente negli appunti): differenza rispetto agli appunti
-> Negli appunti il terzo addendo ha $+1$ in posizione $(4,3)$ (derivato da $L_{43}(-1)$, vedi [[110_EE1_Fattorizzazione_con_Matrici_Elementari]]); con quel valore la somma non restituisce $A$. Il valore corretto è $3$.
 
 ## Perché $r=3$ è il minimo
 Ogni addendo è una matrice di rango $1$ (colonna per riga non nulle). Per la [[63_Rango_di_una_Matrice]], $r(A)$ è il **minimo** numero di addendi di questo tipo, e per [[73_MEG_e_Rango]] $r(A)=r(U)=3$. Quindi la scomposizione trovata è la più corta possibile.

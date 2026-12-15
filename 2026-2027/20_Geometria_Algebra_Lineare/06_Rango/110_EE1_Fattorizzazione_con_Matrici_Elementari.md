@@ -32,8 +32,6 @@ Il prodotto $PL$ (permuta le righe di $L$) è
 $$PL=\begin{bmatrix}0&2&1&0\\1&0&0&0\\2&1&0&0\\1&2&-3&1\end{bmatrix}$$
 che è la matrice usata nel passo finale ([[111_EE1_Somma_di_Tre_Matrici_di_Rango_1]]).
 
-> [!note] Osservazione (non presente negli appunti): differenza rispetto agli appunti
-> Negli appunti l'ultimo fattore è scritto $L_{43}(-1)$ e la quarta riga di $L$ (e di $PL$) è $\begin{bmatrix}1&2&-1&1\end{bmatrix}$. È una conseguenza dell'errore di calcolo nella riduzione (vedi [[109_EE1_Riduzione_a_Scala_di_A]]): con $L_{43}(-1)$ si otterrebbe come quarta riga di $PLU$ il vettore $(1,3,0)\neq(1,3,2)$. Qui si riportano i valori corretti $L_{43}(-3)$ e $\begin{bmatrix}1&2&-3&1\end{bmatrix}$.
 
 > [!note] Osservazione (non presente negli appunti)
 > $L$ è triangolare inferiore con diagonale $1$ e sotto la diagonale ci sono i moltiplicatori dell'eliminazione cambiati di segno ($2,\,1,\,2,\,2,\,-3$) ([[66_Matrici_Triangolari]]). Verifica: $PLU=A$ riga per riga.
