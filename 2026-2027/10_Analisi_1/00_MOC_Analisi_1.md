@@ -572,8 +572,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > [!info]- Nota — 13 · Teoremi del calcolo differenziale
 > Lezioni 18 (13-11-2026) e 19 (18-11-2026) integrate. La dimostrazione del test di monotonia è stata data a L19; resta senza dimostrazione la derivata della funzione inversa. Ancora da fare: derivabilità di funzioni definite a tratti.
 
-- [ ] [[133_Derivate_con_Valore_Assoluto_e_Segno]] — derivate con modulo e sgn *(L18)*
-- [ ] [[134_Teorema_della_Derivata_della_Funzione_Inversa]] — derivata dell'inversa *(L18)*
+- [x] [[133_Derivate_con_Valore_Assoluto_e_Segno]] — derivate con modulo e sgn *(L18)* ✅ 2026-12-16
+- [x] [[134_Teorema_della_Derivata_della_Funzione_Inversa]] — derivata dell'inversa *(L18)* ✅ 2026-12-16
 - [ ] [[135_Derivate_di_arctan_log_arcsin]] — arctan, log, arcsin *(L18)*
 - [ ] [[136_Massimi_e_Minimi_Locali_e_Globali]] — estremi locali/globali *(L18)*
 - [ ] [[137_Teorema_di_Fermat]] — Fermat (D20) *(L18)*
