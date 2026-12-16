@@ -336,7 +336,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 - [x] [[80_Rappresentazioni_Matriciali_di_un_Sistema_Lineare]] — forma matriciale *(L9)* ✅ 2026-12-16
 - [x] [[81_Risoluzione_di_un_Sistema_con_MEG_Esempio_Parametrico]] — risoluzione con il MEG *(L9)* ✅ 2026-12-16
-- [ ] [[82_Teorema_di_Rouche_Capelli]] — Rouché–Capelli *(L9)* ⏳ *dimostrazione da proseguire il 17/12*
+- [ ] [[82_Teorema_di_Rouche_Capelli]] — Rouché–Capelli *(L9)*
 
 ---
 
