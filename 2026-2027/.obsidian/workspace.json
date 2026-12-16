@@ -35,8 +35,7 @@
               "title": "00_MOC_Analisi_1"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -218,10 +217,10 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "d858b5b6a09e8c45",
+  "active": "1386e61f5ba10385",
   "lastOpenFiles": [
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/136_Massimi_e_Minimi_Locali_e_Globali.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/136_Massimi_e_Minimi_Locali_e_Globali.md",
     "10_Analisi_1/12_Derivate/135_Derivate_di_arctan_log_arcsin.md",
     "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
