@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02_Piano_Analisi_1"
+              "title": "00_MOC_GAL"
             }
           },
           {
@@ -35,7 +35,8 @@
               "title": "00_MOC_Analisi_1"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -217,18 +218,18 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "1386e61f5ba10385",
+  "active": "d858b5b6a09e8c45",
   "lastOpenFiles": [
+    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "00_Piani_Studio/03_Piano_GAL.md",
+    "00_Piani_Studio/02_Piano_Analisi_1.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/136_Massimi_e_Minimi_Locali_e_Globali.md",
     "10_Analisi_1/12_Derivate/135_Derivate_di_arctan_log_arcsin.md",
     "10_Analisi_1/12_Derivate/134_Teorema_della_Derivata_della_Funzione_Inversa.md",
-    "00_Piani_Studio/02_Piano_Analisi_1.md",
     "10_Analisi_1/12_Derivate/133_Derivate_con_Valore_Assoluto_e_Segno.md",
     "10_Analisi_1/12_Derivate/129_Derivabilita_e_Continuita.md",
     "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
-    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
-    "00_Piani_Studio/03_Piano_GAL.md",
     "90_Lezioni_pdf/A1/AM1 L1 26-27.pdf",
     "10_Analisi_1/12_Derivate/132_Regola_della_Catena.md",
     "10_Analisi_1/12_Derivate/131_Algebra_delle_Derivate.md",
