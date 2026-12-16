@@ -82,10 +82,7 @@ flowchart TD
     classDef fatto fill:#c8e6c9,stroke:#2e7d32,color:#000
     classDef corso fill:#fff3cd,stroke:#b8860b,color:#000
     classDef futuro stroke-dasharray: 5 5
-    class B15 corso
-    class B1,B2,B3,B4,B5,B6,B7,B8 fatto
-    %% class B1,B2 fatto
-    %% class B3 corso
+    class B1,B2,B3,B4,B5,B6,B7,B8,B9,B10 fatto
 ```
 
 ## Mappa degli argomenti
