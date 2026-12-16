@@ -18,6 +18,10 @@ fonte: "GAL_2026-2027_-_20261012_-_LEZIONE_9.pdf (slide 78-81)"
 
 ## Dimostrazione
 
+> [!todo] Da proseguire il 17/12
+>
+> La dimostrazione non è stata completata il 16/12: riprendi da dove ti sei fermato e segna qui il punto.
+
 **Struttura.** $A\underline{x}=\underline{b}$ risolubile $\iff r(A)=r(A\mid\underline{b})$ equivale a dimostrare due implicazioni:
 - $A\underline{x}=\underline{b}$ risolubile $\Rightarrow r(A)=r(A\mid\underline{b})$ (equivalentemente: $r(A)\neq r(A\mid\underline{b})\Rightarrow$ non risolubile);
 - $r(A)=r(A\mid\underline{b})\Rightarrow A\underline{x}=\underline{b}$ risolubile.
