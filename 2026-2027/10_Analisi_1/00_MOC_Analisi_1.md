@@ -544,9 +544,9 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]] — $f'$, $f''$, … *(L17)* ✅ 2026-12-15
 - [x] [[125_Derivata_Infinita_e_Tangente_Verticale]] — tangente verticale *(L17)* ✅ 2026-12-15
 - [x] [[126_Interpretazione_della_Derivata_nelle_Applicazioni]] — interpretazioni *(L17)* ✅ 2026-12-15
-- [ ] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)*
+- [x] [[127_Differenziabilita_e_Approssimazione_Lineare]] — differenziabilità (D19) *(L17)* ✅ 2026-12-16
 - [x] [[128_Derivate_delle_Funzioni_Elementari]] — derivate elementari *(L17)* ✅ 2026-12-15
-- [ ] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)*
+- [x] [[129_Derivabilita_e_Continuita]] — derivabile ⇒ continua (D18) *(L17)* ✅ 2026-12-16
 - [x] [[130_Classificazione_dei_Punti_di_Non_Derivabilita]] — angoli, cuspidi, flessi *(L17)* ✅ 2026-12-15
 - [x] [[131_Algebra_delle_Derivate]] — algebra *(L17)* ✅ 2026-12-15
 - [x] [[132_Regola_della_Catena]] — catena *(L17)* ✅ 2026-12-15

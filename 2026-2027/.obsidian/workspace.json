@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "127_Differenziabilita_e_Approssimazione_Lineare"
+              "title": "00_MOC_Analisi_1"
             }
           }
         ],
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -220,6 +220,7 @@
   },
   "active": "d858b5b6a09e8c45",
   "lastOpenFiles": [
+    "10_Analisi_1/12_Derivate/129_Derivabilita_e_Continuita.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/12_Derivate/127_Differenziabilita_e_Approssimazione_Lineare.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
@@ -246,7 +247,6 @@
     "10_Analisi_1/12_Derivate/125_Derivata_Infinita_e_Tangente_Verticale.md",
     "10_Analisi_1/12_Derivate/123_Esempi_di_Derivata_e_Retta_Tangente.md",
     "10_Analisi_1/12_Derivate/121_Problemi_Motivanti_delle_Derivate.md",
-    "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "90_Lezioni_pdf/A1/AM1 L17 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L16 26-27.pdf",
     "00_Piani_Studio/sedQ2Baau",
