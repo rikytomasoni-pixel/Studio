@@ -149,6 +149,10 @@ function save(){ try{ localStorage.setItem(KEY,JSON.stringify(store)); }catch(e)
 function pr(id){ return store.prog[id]||(store.prog[id]={st:0,best:null,n:0}); }
 function setSt(id,st){ var p=pr(id); if(st>p.st||st===0) p.st=st; save(); }
 
+/* teoremi gia' spuntati nei MOC: segnati padroneggiati una sola volta (poi "Azzera" funziona) */
+store.seed=store.seed||{};
+T.forEach(function(t){ if(t.fatto && !store.seed[t.id]){ store.seed[t.id]=1; var p=pr(t.id); if(p.st<2) p.st=2; } });
+save();
 var ui={ view:"list", filter:store.ui.filter||"all", cur:store.ui.cur||T[0].id, level:store.ui.level||"full", mode:"study", cover:false, rb:null, hash:false };
 if(!byId[ui.cur]) ui.cur=T[0].id;
 function saveUi(){ store.ui={filter:ui.filter,cur:ui.cur,level:ui.level}; save(); }
@@ -187,7 +191,7 @@ function renderList(){
     if(ui.filter!=="all" && ui.filter!==t.mat) return;
     if(t.data!==last){ last=t.data; h+='<div class="group">'+fdata(t.data)+'</div>'; }
     h+='<button class="item" data-id="'+t.id+'" aria-current="'+(t.id===ui.cur)+'">'+
-       '<span class="code '+t.mat+'">'+esc(t.code)+'</span><span class="t">'+esc(t.titolo)+'<span class="lz">'+esc(t.mat)+' · '+esc(t.lez)+'</span></span>'+
+       '<span class="code '+t.mat+'">'+esc(t.code)+'</span><span class="t">'+esc(t.titolo)+'<span class="lz">'+esc(t.mat)+' · '+esc(t.lez)+(t.noProof?' · solo enunciato':'')+'</span></span>'+
        '<span class="dot s'+pr(t.id).st+'" title="'+STATES[pr(t.id).st]+'"></span></button>';
   });
   $("list").innerHTML=h;
@@ -214,7 +218,7 @@ function renderMain(){
 
   h+='<section class="card '+t.mat+'" id="work">';
   if(t.noProof || !t.passi.length){
-    h+='<div class="nop">Questa dimostrazione non è stata svolta a lezione, quindi qui c\'è solo l\'enunciato. Quando sai enunciarlo con tutte le ipotesi, segnalo come studiato.</div>';
+    h+='<div class="nop">'+(t.soloEnun?'All\'esame è richiesto solo l\'enunciato. Quando sai enunciarlo con tutte le ipotesi, segnalo come studiato.':'Questa dimostrazione non è stata svolta a lezione, quindi qui c\'è solo l\'enunciato. Quando sai enunciarlo con tutte le ipotesi, segnalo come studiato.')+'</div>';
     h+='<div class="controls" style="margin-top:14px"><button class="btn primary" id="btn-known">Segna come studiato</button><button class="btn" id="btn-reset">Azzera</button></div>';
   } else {
     h+='<div class="controls">'+

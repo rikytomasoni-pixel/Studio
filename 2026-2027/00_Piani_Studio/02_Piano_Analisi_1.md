@@ -79,7 +79,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
   - **Teoria** (1,1 h, anticipata dal 17/12): **L18 · parte 1/3** — `AM1 L18 26-27.pdf` · pag. 2–8 — [[133_Derivate_con_Valore_Assoluto_e_Segno|133 Derivate con Valore Assoluto e]] · [[134_Teorema_della_Derivata_della_Funzione_Inversa|134 Teorema della Derivata della Funzione]] · [[135_Derivate_di_arctan_log_arcsin|135 Derivate di arctan log arcsin]] · [[136_Massimi_e_Minimi_Locali_e_Globali|136 Massimi e Minimi Locali e]]
   - **Dimostrazioni** (0,6 h): scrivi a mano senza appunti: D18, D19
   - **Esercizi** (0,45 h): derivabilità e continuità, differenziabilità e approssimazione lineare (dopo D18 e D19). Gli esercizi su derivate elementari, algebra, catena, tangente, derivata infinita e non derivabilità sono stati anticipati al 15/12 (ora bonus)
-- [ ] **Gio 17/12** · 0,3 h · Esercizi (L18 parte 1/3 anticipata al 16/12) 📅 2026-12-17
+- [x] **Gio 17/12** · 0,3 h · Esercizi (L18 parte 1/3 anticipata al 16/12) 📅 2026-12-17 ✅ 2026-12-17
   - ⏰ *Orari (lezioni fino alle 13:30):* 15:00–15:20 esercizi; il resto del pomeriggio resta libero (margine)
   - **Esercizi** (0,3 h): esercizi sugli argomenti di oggi: algebra delle derivate e regola della catena, classificazione dei punti di non derivabilità, derivate con valore assoluto, derivata della funzione inversa
 
