@@ -44,6 +44,6 @@ $$L(\underline{v})=\lambda_1\underline{w}_1+\lambda_2\underline{w}_2+\dots+\lamb
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
 - [[100_Base_di_uno_Spazio_Vettoriale]]
 - [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/definizione-su-base

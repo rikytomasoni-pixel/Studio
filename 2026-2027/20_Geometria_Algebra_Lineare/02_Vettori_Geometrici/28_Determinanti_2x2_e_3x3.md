@@ -16,6 +16,6 @@ fonte: "GAL_2026-2027_-_20260918_-_LEZIONE_2.pdf (p. 6)"
 - [[32_Definizione_di_Matrice]]
 - [[26_Prodotto_Interno_in_Coordinate]]
 - [[65_Determinante_Sviluppo_di_Laplace]]
-- Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 2 · 18-09-2026|Lezione 2]] · [[00_MOC_GAL]]
 
 #GAL/vettori-geometrici/determinanti-2x2-e-3x3

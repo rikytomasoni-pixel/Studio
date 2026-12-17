@@ -33,6 +33,6 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 27-28)"
 - [[19_Prodotto_Cartesiano_di_Piu_Insiemi]]
 - [[18_Iniettivita_Suriettivita_Biettivita]]
 - [[34_Confronto_e_Uguaglianza_tra_Matrici]]
-- Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 3 · 30-09-2026|Lezione 3]] · [[00_MOC_GAL]]
 
 #GAL/matrici/matrici-casi-speciali

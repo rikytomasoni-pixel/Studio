@@ -41,6 +41,6 @@ Conseguenza (matrici inverse): [[72_Esistenza_della_Matrice_Inversa]].
 - [[67_Operazioni_Elementari_sulle_Righe]]
 - [[74_Teorema_di_Binet]]
 - [[110_EE1_Fattorizzazione_con_Matrici_Elementari]] (esercizio EE1)
-- Indice: [[08_Indice_Lezione_7]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 7 · 08-10-2026|Lezione 7]] · [[00_MOC_GAL]]
 
 #GAL/metodo-di-eliminazione-di-gauss/codifica-del-meg-con-il-prodotto-matriciale

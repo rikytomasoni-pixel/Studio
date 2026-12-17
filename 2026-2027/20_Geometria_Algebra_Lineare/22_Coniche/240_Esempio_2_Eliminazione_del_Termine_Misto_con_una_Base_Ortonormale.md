@@ -57,6 +57,6 @@ $$2Y^2-\frac{16}{\sqrt2}X+0=0\qquad\Longrightarrow\qquad X=\frac{\sqrt2}{16}\,2Y
 - [[206_Teorema_29_6_Teorema_Spettrale]]
 - [[168_Matrice_del_Cambio_di_Base_Definizione_23_1]]
 - [[241_Classificazione_delle_Coniche_Reali]]
-- [[35_Indice_Lezione_34]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 34 · 17-12-2026|Lezione 34]] · [[00_MOC_GAL]]
 
 #GAL/coniche/esempio

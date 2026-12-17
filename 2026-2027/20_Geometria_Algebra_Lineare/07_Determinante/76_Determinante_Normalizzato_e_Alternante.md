@@ -27,6 +27,6 @@ Una conseguenza dell'alternanza è in [[79_Determinante_con_Righe_Uguali]].
 - [[78_Determinante_e_Sostituzione]]
 - [[79_Determinante_con_Righe_Uguali]]
 - [[65_Determinante_Sviluppo_di_Laplace]]
-- Indice: [[08_Indice_Lezione_7]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 7 · 08-10-2026|Lezione 7]] · [[00_MOC_GAL]]
 
 #GAL/determinante/determinante-normalizzato-e-alternante

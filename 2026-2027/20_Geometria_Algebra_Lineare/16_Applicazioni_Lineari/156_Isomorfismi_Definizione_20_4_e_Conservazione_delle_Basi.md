@@ -28,6 +28,6 @@ Applicazione: [[157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Ge
 - [[18_Iniettivita_Suriettivita_Biettivita]]
 - [[141_Composizione_e_Inversione_di_Applicazioni_Lineari]]
 - [[100_Base_di_uno_Spazio_Vettoriale]]
-- Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 20 · 12-11-2026|Lezione 20]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/isomorfismi

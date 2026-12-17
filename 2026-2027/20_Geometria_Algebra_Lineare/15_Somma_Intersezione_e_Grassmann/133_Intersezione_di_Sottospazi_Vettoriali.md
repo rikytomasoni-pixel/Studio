@@ -30,6 +30,6 @@ $$\underline{v}\in H\cap K,\ \lambda\in\mathbb{K}\iff\begin{cases}\underline{v}\
 - [[134_Unione_di_Sottospazi_e_Sottospazio_Somma]]
 - [[135_Formula_di_Grassmann_Teorema_16_3]]
 - [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]]
-- Indice: [[17_Indice_Lezione_16]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 16 · 04-11-2026|Lezione 16]] · [[00_MOC_GAL]]
 
 #GAL/sottospazi/intersezione

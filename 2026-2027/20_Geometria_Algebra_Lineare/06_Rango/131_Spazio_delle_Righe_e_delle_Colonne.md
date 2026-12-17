@@ -58,6 +58,6 @@ $$=\begin{bmatrix}1\\0\\0\end{bmatrix}\big([1\,0\,0\,0]-5[0\,0\,0\,1]\big)+\begi
 - [[85_Teorema_di_Struttura_delle_Soluzioni]]
 - [[96_Insieme_di_Generatori]]
 - [[111_EE1_Somma_di_Tre_Matrici_di_Rango_1]]
-- Indice: [[17_Indice_Lezione_16]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 16 · 04-11-2026|Lezione 16]] · [[00_MOC_GAL]]
 
 #GAL/rango/spazio-righe-colonne

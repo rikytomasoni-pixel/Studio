@@ -35,6 +35,6 @@ Se i vettori $OB_1$, $OB_2$ e $OB_3$ sono ortogonali e i segmenti $OB_1$, $OB_2$
 - [[24_Proprieta_delle_Operazioni_tra_Vettori]]
 - [[19_Prodotto_Cartesiano_di_Piu_Insiemi]]
 - [[26_Prodotto_Interno_in_Coordinate]]
-- Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 2 · 18-09-2026|Lezione 2]] · [[00_MOC_GAL]]
 
 #GAL/vettori-geometrici/sistemi-di-riferimento-e-coordinate

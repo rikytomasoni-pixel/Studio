@@ -48,12 +48,13 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--am);outline-offset:
 .filters button{flex:1;border:1px solid var(--line);background:transparent;border-radius:8px;padding:5px 8px;font-size:13px;color:var(--muted)}
 .filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
 .group{margin:12px 0 4px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.item{display:grid;grid-template-columns:62px 1fr 14px;align-items:center;gap:8px;width:100%;text-align:left;border:1px solid transparent;background:transparent;border-radius:8px;padding:7px 8px}
+.item{display:grid;grid-template-columns:74px 1fr 14px;align-items:center;gap:8px;width:100%;text-align:left;border:1px solid transparent;background:transparent;border-radius:8px;padding:7px 8px}
 .item:hover{background:var(--bg)}
 .item[aria-current="true"]{background:var(--bg);border-color:var(--line)}
 .code{font-family:var(--font-mono);font-size:12px;border-radius:5px;padding:2px 6px;text-align:center;white-space:nowrap}
 .code.AM1{background:var(--am-soft);color:var(--am)} .code.GAL{background:var(--gal-soft);color:var(--gal)}
 .item .t{font-size:14px;line-height:1.3}
+.item .lz{display:block;font-size:12px;color:var(--muted)}
 .dot{width:12px;height:12px;border-radius:50%;border:2px solid var(--line)}
 .dot.s1{background:var(--hint);border-color:var(--hint)} .dot.s2{background:var(--ok);border-color:var(--ok)}
 .main{min-width:0}
@@ -134,7 +135,9 @@ svg text{font-family:var(--font-body);fill:var(--ink)}
 <script>
 (function(){
 "use strict";
-var T = window.TEOREMI || [];
+var T = (window.TEOREMI || []).slice().sort(function(a,b){return a.ord-b.ord;});
+var MESI=["gen","feb","mar","apr","mag","giu","lug","ago","set","ott","nov","dic"];
+function fdata(d){ var p=d.split("-"); return (+p[2])+" "+MESI[+p[1]-1]+" "+p[0]; }
 var byId = {}; T.forEach(function(t){ byId[t.id]=t; });
 var rev = {}; T.forEach(function(t){ t.deps.forEach(function(d){ (rev[d]=rev[d]||[]).push(t.id); }); });
 
@@ -179,14 +182,13 @@ function renderList(){
     h+='<button data-f="'+f[0]+'" aria-pressed="'+(ui.filter===f[0])+'">'+f[1]+'</button>';
   });
   h+='</div>';
-  ["AM1","GAL"].forEach(function(mat){
-    if(ui.filter!=="all" && ui.filter!==mat) return;
-    h+='<div class="group">'+(mat==="AM1"?"Analisi 1":"Geometria e Algebra Lineare")+'</div>';
-    T.filter(function(t){return t.mat===mat;}).forEach(function(t){
-      h+='<button class="item" data-id="'+t.id+'" aria-current="'+(t.id===ui.cur)+'">'+
-         '<span class="code '+t.mat+'">'+esc(t.code)+'</span><span class="t">'+esc(t.titolo)+'</span>'+
-         '<span class="dot s'+pr(t.id).st+'" title="'+STATES[pr(t.id).st]+'"></span></button>';
-    });
+  var last="";
+  T.forEach(function(t){
+    if(ui.filter!=="all" && ui.filter!==t.mat) return;
+    if(t.data!==last){ last=t.data; h+='<div class="group">'+fdata(t.data)+'</div>'; }
+    h+='<button class="item" data-id="'+t.id+'" aria-current="'+(t.id===ui.cur)+'">'+
+       '<span class="code '+t.mat+'">'+esc(t.code)+'</span><span class="t">'+esc(t.titolo)+'<span class="lz">'+esc(t.mat)+' · '+esc(t.lez)+'</span></span>'+
+       '<span class="dot s'+pr(t.id).st+'" title="'+STATES[pr(t.id).st]+'"></span></button>';
   });
   $("list").innerHTML=h;
 }
@@ -199,7 +201,7 @@ function renderMain(){
   var t=byId[ui.cur], p=pr(t.id);
   var h='<section class="card '+t.mat+'">';
   h+='<div class="head"><span class="code '+t.mat+'">'+esc(t.code)+'</span><h2>'+esc(t.titolo)+'</h2></div>';
-  h+='<div class="meta">'+STATES[p.st]+' · '+esc(t.lez)+' · nota <code>'+esc(t.nota)+'</code>'+(p.best?' · miglior prova: '+p.best.e+' errori, '+p.best.h+' suggerimenti':'')+'</div>';
+  h+='<div class="meta">'+STATES[p.st]+' · '+fdata(t.data)+' · '+esc(t.mat)+' '+esc(t.lez)+' · nota <code>'+esc(t.nota)+'</code>'+(p.best?' · miglior prova: '+p.best.e+' errori, '+p.best.h+' suggerimenti':'')+'</div>';
   h+='<div class="enun '+t.mat+'"><div class="lab">Enunciato</div>'+mj(t.enun)+'</div>';
   if(t.trap) h+='<div class="trap"><b>Attenzione.</b> '+mj(t.trap)+'</div>';
   if(t.deps.length||rev[t.id]){

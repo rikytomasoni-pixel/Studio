@@ -19,6 +19,6 @@ Postilla da ieri: esistenza dell'opposto rispetto alla somma ([[35_Somma_tra_Mat
 - [[35_Somma_tra_Matrici]]
 - [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
-- Indice: [[05_Indice_Lezione_4]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 4 · 01-10-2026|Lezione 4]] · [[00_MOC_GAL]]
 
 #GAL/matrici/opposto-di-una-matrice

@@ -38,6 +38,6 @@ e analogamente $L_A(\underline{e}_2)=A\underline{e}_2=C_2(A)$, $\dots$, $L_A(\un
 - [[137_Esempi_di_Applicazioni_Lineari_Matrici_Trasposizione_Traccia]]
 - [[63_Rango_di_una_Matrice]]
 - [[80_Rappresentazioni_Matriciali_di_un_Sistema_Lineare]]
-- Indice: [[20_Indice_Lezione_19]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 19 · 11-11-2026|Lezione 19]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/suriettivita-L_A

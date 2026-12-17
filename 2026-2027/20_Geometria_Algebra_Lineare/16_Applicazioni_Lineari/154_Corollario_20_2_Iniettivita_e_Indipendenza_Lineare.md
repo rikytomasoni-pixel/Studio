@@ -27,6 +27,6 @@ $$\overset{L\ \text{iniettivo}}{\Rightarrow}\ \lambda_1\underline{v}_1+\dots+\la
 - [[148_Proposizione_19_1_Immagine_dei_Generatori]]
 - [[98_Vettori_Linearmente_Indipendenti]]
 - [[156_Isomorfismi_Definizione_20_4_e_Conservazione_delle_Basi]]
-- Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 20 · 12-11-2026|Lezione 20]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/iniettivita-indipendenza

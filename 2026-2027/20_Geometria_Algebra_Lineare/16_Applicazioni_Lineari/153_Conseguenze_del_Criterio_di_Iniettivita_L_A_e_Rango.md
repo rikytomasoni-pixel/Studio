@@ -36,6 +36,6 @@ A\ \text{NON invertibile}&\Leftarrow n>m
 - [[63_Rango_di_una_Matrice]]
 - [[149_Conseguenze_della_Suriettivita_Generatori_e_Dimensione]]
 - [[88_Teorema_sull_Invertibilita_della_Matrice]]
-- Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 20 · 12-11-2026|Lezione 20]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/iniettivita-L_A

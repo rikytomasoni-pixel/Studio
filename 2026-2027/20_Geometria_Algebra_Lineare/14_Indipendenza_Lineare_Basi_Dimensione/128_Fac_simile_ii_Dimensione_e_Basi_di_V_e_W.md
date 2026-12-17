@@ -40,6 +40,6 @@ $$\boxed{\dim W=2\qquad\text{base di }W:\ \left\{\begin{bmatrix}1&0\\3&0\end{bma
 - [[121_Basi_Canoniche]]
 - [[68_Metodo_di_Eliminazione_di_Gauss]]
 - Successiva: [[129_Fac_simile_iii_Identita_come_Somma_di_un_Elemento_di_V_e_di_W]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/esercizi/fac-simile-28-10

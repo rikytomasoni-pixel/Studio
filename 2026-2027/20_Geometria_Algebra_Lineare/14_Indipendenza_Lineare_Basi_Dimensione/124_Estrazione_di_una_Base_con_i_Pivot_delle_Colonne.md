@@ -47,6 +47,6 @@ $$\left\{\begin{bmatrix}0\\2\\1\end{bmatrix},\begin{bmatrix}4\\1\\2\end{bmatrix}
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - [[69_Pivot_e_Matrice_a_Scala]]
 - Successiva: [[125_Completamento_ad_una_Base]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/base/estrazione

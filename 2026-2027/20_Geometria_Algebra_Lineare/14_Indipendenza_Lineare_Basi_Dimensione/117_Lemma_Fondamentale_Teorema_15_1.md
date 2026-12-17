@@ -51,6 +51,6 @@ $\Rightarrow$ i vettori $\{\underline{w}_1,\dots,\underline{w}_n\}$ sono **linea
 - [[82_Teorema_di_Rouche_Capelli]]
 - [[63_Rango_di_una_Matrice]]
 - Successiva: [[118_Teorema_della_Dimensione_Teorema_15_2]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/dimensione/lemma-fondamentale

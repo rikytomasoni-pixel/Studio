@@ -30,6 +30,6 @@ $$L(\underline{0}_V)=L\big(\underline{v}+(-1)\underline{v}\big)\overset{\text{AD
 - [[140_Esempi_e_Controesempi_di_Applicazioni_Lineari]]
 - [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]]
 - [[95_Combinazioni_Lineari_e_Span]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/proprieta

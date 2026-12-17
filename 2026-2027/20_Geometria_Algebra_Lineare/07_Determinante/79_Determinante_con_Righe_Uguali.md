@@ -23,6 +23,6 @@ Uso nella proprietà di sostituzione: [[78_Determinante_e_Sostituzione]].
 - [[78_Determinante_e_Sostituzione]]
 - [[77_Determinante_Multilineare]]
 - [[65_Determinante_Sviluppo_di_Laplace]]
-- Indice: [[08_Indice_Lezione_7]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 7 · 08-10-2026|Lezione 7]] · [[00_MOC_GAL]]
 
 #GAL/determinante/determinante-con-righe-uguali

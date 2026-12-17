@@ -25,6 +25,6 @@ fonte: "GAL_2026-2027_-_20261008_-_LEZIONE_7.pdf (slide 69)"
 - [[103_Esercizio_5_1_Calcolo_del_Determinante]]
 - [[104_Determinante_con_il_MEG_Esempio_con_Scambio_di_Righe]]
 - [[107_Confronto_Metodi_Calcolo_Determinante]]
-- Indice: [[08_Indice_Lezione_7]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 7 · 08-10-2026|Lezione 7]] · [[00_MOC_GAL]]
 
 #GAL/determinante/calcolo-del-determinante-con-il-meg

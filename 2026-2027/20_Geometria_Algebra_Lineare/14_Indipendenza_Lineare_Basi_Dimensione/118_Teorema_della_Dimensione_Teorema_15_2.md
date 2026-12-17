@@ -40,6 +40,6 @@ Quindi $m=n$. $\blacksquare$
 - [[100_Base_di_uno_Spazio_Vettoriale]]
 - [[102_Dimensione_di_uno_Spazio_Vettoriale]]
 - Successiva: [[119_Significato_della_Dimensione_Massimo_Indipendenti_e_Minimo_Generatori]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/dimensione/teorema-della-dimensione

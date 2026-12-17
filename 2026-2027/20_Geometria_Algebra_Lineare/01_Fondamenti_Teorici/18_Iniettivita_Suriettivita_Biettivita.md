@@ -37,6 +37,6 @@ Siano $F \subseteq A \times B$ funzioni ([[16_Funzioni]]).
 - [[19_Prodotto_Cartesiano_di_Piu_Insiemi]]
 - [[17_Excursus_Logico_Negazione_Implicazione]]
 - [[42_Prodotto_e_Composizione_di_Funzioni]]
-- Indice: [[02_Indice_Lezione_1]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 1 · 17-09-2026|Lezione 1]] · [[00_MOC_GAL]]
 
 #GAL/fondamenti-teorici/iniettivita-suriettivita-biettivita

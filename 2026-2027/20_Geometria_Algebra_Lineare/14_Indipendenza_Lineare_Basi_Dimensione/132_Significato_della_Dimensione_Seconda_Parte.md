@@ -35,6 +35,6 @@ $$\dim V=\#\text{ elementi di una base di }V=\text{gradi di libertà per muovers
 - [[102_Dimensione_di_uno_Spazio_Vettoriale]]
 - [[118_Teorema_della_Dimensione_Teorema_15_2]]
 - [[133_Intersezione_di_Sottospazi_Vettoriali]]
-- Indice: [[17_Indice_Lezione_16]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 16 · 04-11-2026|Lezione 16]] · [[00_MOC_GAL]]
 
 #GAL/dimensione/misura

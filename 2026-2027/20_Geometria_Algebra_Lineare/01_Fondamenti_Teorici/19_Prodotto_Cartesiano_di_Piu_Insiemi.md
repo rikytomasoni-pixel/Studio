@@ -40,6 +40,6 @@ fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_1.pdf (slide 19-20)"
 - [[18_Iniettivita_Suriettivita_Biettivita]]
 - [[23_Sistemi_di_Riferimento_e_Coordinate]]
 - [[33_Matrici_Casi_Speciali]]
-- Indice: [[02_Indice_Lezione_1]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 1 · 17-09-2026|Lezione 1]] · [[00_MOC_GAL]]
 
 #GAL/fondamenti-teorici/prodotto-cartesiano-di-piu-insiemi

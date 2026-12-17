@@ -35,6 +35,6 @@ Fac-simile di prova scritta (Scuola di Ingegneria Industriale e dell'Informazion
 - [[121_Basi_Canoniche]]
 - [[102_Dimensione_di_uno_Spazio_Vettoriale]]
 - [[125_Completamento_ad_una_Base]] (lezione precedente nel PDF)
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/esercizi/fac-simile-28-10

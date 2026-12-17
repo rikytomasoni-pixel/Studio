@@ -28,6 +28,6 @@ $$\{\underline{v}_1,\underline{v}_2,\underline{e}_1\}.$$
 - [[121_Basi_Canoniche]]
 - [[88_Teorema_sull_Invertibilita_della_Matrice]]
 - Successiva: [[126_Fac_simile_28_10_Esercizio_su_Sottospazi_Dimensione_e_Basi]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/base/completamento

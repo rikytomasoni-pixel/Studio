@@ -105,6 +105,6 @@ la matrice **inversa a destra**.
 - [[63_Rango_di_una_Matrice]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
 - [[28_Determinanti_2x2_e_3x3]]
-- Indice: [[11_Indice_Lezione_10]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 10 · 14-10-2026|Lezione 10]] · [[00_MOC_GAL]]
 
 #GAL/matrice-inversa/ricerca-della-matrice-inversa

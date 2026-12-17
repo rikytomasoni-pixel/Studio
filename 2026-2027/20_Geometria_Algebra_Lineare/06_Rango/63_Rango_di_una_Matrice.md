@@ -38,6 +38,6 @@ Esempio con la matrice di probabilità congiunta: [[64_Rango_e_Matrice_di_Probab
 - [[33_Matrici_Casi_Speciali]]
 - [[60_Matrice_Invertibile]] (rango e invertibilità destra/sinistra)
 - [[88_Teorema_sull_Invertibilita_della_Matrice]]
-- Indice: [[07_Indice_Lezione_6]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 6 · 07-10-2026|Lezione 6]] · [[00_MOC_GAL]]
 
 #GAL/rango/rango-di-una-matrice

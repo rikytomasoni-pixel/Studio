@@ -20,15 +20,23 @@ ore_recupero: 35 h (03–07/02)
 > [!warning] Da verificare
 > - Dal 03/01 i blocchi 15–17 sono in **prima lettura veloce** (circa 10 min a nota): serve per arrivare al 14/01 con tutto visto almeno una volta. Il vero studio è dal 14 al 18/01.
 > - Aggiornato con la L32 (forme quadratiche, blocco 18) il 10/12 e con la L34 (coniche, blocco 19) il 17/12: prima lettura l'11/01, studio con esercizi il 18/01. Se le lezioni proseguono, le note nuove vanno aggiunte: dimmelo e le inserisco.
-> - Non so il formato dello scritto: ho assunto metà teoria con dimostrazioni e metà esercizi. L'esame è alle 15:00: la mattina del 20/01 è di ripasso leggero.
+> - Il formato dello scritto non lo so ancora: ho assunto metà teoria e metà esercizi. La teoria ora segue il [[Programma_Esame_GAL_Teoria|programma di teoria]] ufficiale. L'esame è alle 15:00: la mattina del 20/01 è di ripasso leggero.
 
 > [!info] Ordine delle lezioni (aggiornato 11/12)
 > I giorni seguono l'ordine cronologico delle lezioni. Ogni voce di teoria indica **lezione, parte, PDF e pagine/slide** da consultare con le note da studiare. «Parte 2/3» significa seconda delle tre sessioni su quella lezione. Dove la lezione ha esercizi o dimostrazioni, trovi le voci dedicate.
 
+> [!important] Programma di teoria d'esame (aggiornato 17/12)
+> La teoria da portare all'esame è nel [[Programma_Esame_GAL_Teoria|programma di teoria]]: **40 definizioni**, **13 teoremi con dimostrazione** e **6 teoremi solo enunciato**.
+>
+> - Nella prima lettura (fino all'11/01) studi tutte le note, ma le voci del programma sono quelle da fissare bene.
+> - Dal 14 al 18/01 la voce **Teoria** di ogni giorno elenca le voci del programma del blocco, divise in *Definizioni*, *Dimostrazioni* e *Solo enunciato*. Spunta le caselle nella nota del programma quando le sai ripetere.
+> - I 13 teoremi con dimostrazione si allenano anche nella [[00_Palestra_Teoremi|Palestra dei Teoremi]].
+> - Le note che non sono nel programma (ad esempio 170 e 207) restano utili per gli esercizi, ma non vanno imparate come teoria.
+
 ## Metodo
 - **Dicembre:** una prima lettura veloce dei blocchi 1–13 con esercizi piccoli sul tema (tutto il MOC è segnato non fatto).
 - **3–13 gennaio:** blocchi 14–19 in prima lettura, 1–1,5 h al giorno.
-- **14–18 gennaio:** un blocco al giorno, 2–2,5 h di enunciati e dimostrazioni e 3,5–4,5 h di esercizi senza guardare le soluzioni.
+- **14–18 gennaio:** un blocco al giorno, 2–2,5 h sulle voci del [[Programma_Esame_GAL_Teoria|programma di teoria]] (definizioni, enunciati e dimostrazioni) e 3,5–4,5 h di esercizi senza guardare le soluzioni.
 - **19/01:** simulazione completa, correzione, stop alle 18:00.
 
 ## Fasi
@@ -147,27 +155,41 @@ ore_recupero: 35 h (03–07/02)
 - [ ] **Mer 13/01** · 1 h · Teoria 📅 2027-01-13
   - **Teoria** (1 h): Sera 20:30–21:30, dopo l'esame di Analisi 1: [[227_Definizione_32_2_Forme_Quadratiche_Semidefinite_e_Indefinite|227 Semidefinite e indefinite]] · [[228_Forma_Quadratica_in_Base_di_Autovettori|228 Base di autovettori]] · [[229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi|229 Stima con autovalori estremi]] · [[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori|230 Classificazione]] · [[231_Definizione_32_3_Segnatura|231 Segnatura]] · [[232_Tabella_di_Classificazione_delle_Forme_Quadratiche|232 Tabella]] — prima lettura, poi stop.
 - [ ] **Gio 14/01** · 6 h · Teoria, Esercizi 📅 2027-01-14
-  - **Teoria** (2 h): Blocchi 1–9 (seconda lettura attenta): matrici, inversa, MEG, rango, determinante, sistemi, spazi affini — vedi [[00_MOC_GAL]]
+  - **Teoria** (2 h): Blocchi 1–9 (seconda lettura attenta): matrici, inversa, MEG, rango, determinante, sistemi, spazi affini. Voci del [[Programma_Esame_GAL_Teoria|programma di teoria]]:
+    - *Definizioni:* [[11_Prodotto_Cartesiano|0.1 prodotto cartesiano]] · [[12_Relazione_Binaria|0.2 relazione binaria]] · [[16_Funzioni|1.1 funzione]] · [[18_Iniettivita_Suriettivita_Biettivita|1.2 iniettiva/suriettiva/biettiva]] · [[32_Definizione_di_Matrice|3.1 matrice]] · [[60_Matrice_Invertibile|6.1 matrice invertibile]] · [[63_Rango_di_una_Matrice|6.3 rango]] · [[65_Determinante_Sviluppo_di_Laplace|6.4 determinante]] · [[66_Matrici_Triangolari|6.5 matrice triangolare]] · [[69_Pivot_e_Matrice_a_Scala|6.6 pivot e matrice a scala]] · [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini|11.1 spazio affine]]
+    - *Dimostrazioni:* [[82_Teorema_di_Rouche_Capelli|9.1 Rouché–Capelli]] · [[88_Teorema_sull_Invertibilita_della_Matrice|10.3 invertibilità della matrice]]
+    - *Solo enunciato:* [[85_Teorema_di_Struttura_delle_Soluzioni|10.1 struttura delle soluzioni]] · [[86_Teorema_di_Cramer|10.2 Cramer]]
   - **Esercizi** (4 h): sistemi con parametro, determinante, matrice inversa, rango
 - [ ] **Ven 15/01** · 6 h · Teoria, Esercizi 📅 2027-01-15
-  - **Teoria** (2,5 h): Spazi vettoriali, basi, dimensione, Grassmann: solo enunciati e dimostrazioni chiave ([[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base|101 Teorema di Unicita della Rappresentazione]] · [[117_Lemma_Fondamentale_Teorema_15_1|117 Lemma Fondamentale Teorema 15 1]] · [[118_Teorema_della_Dimensione_Teorema_15_2|118 Teorema della Dimensione Teorema 15]] · [[135_Formula_di_Grassmann_Teorema_16_3|135 Formula di Grassmann Teorema 16]])
+  - **Teoria** (2,5 h): Spazi vettoriali, basi, dimensione, Grassmann. Voci del [[Programma_Esame_GAL_Teoria|programma di teoria]]:
+    - *Definizioni:* [[91_Spazio_Vettoriale_Definizione|11.2 spazio vettoriale]] · [[94_Sottospazi_Vettoriali|11.3 sottospazio]] · [[95_Combinazioni_Lineari_e_Span|13.1 combinazione lineare e span]] · [[96_Insieme_di_Generatori|13.2 generatori]] · [[98_Vettori_Linearmente_Indipendenti|13.3 linearmente indipendenti]] · [[100_Base_di_uno_Spazio_Vettoriale|13.4 base]] · [[102_Dimensione_di_uno_Spazio_Vettoriale|13.6 dimensione]] · [[131_Spazio_delle_Righe_e_delle_Colonne|16.1 spazio delle righe/colonne]] · [[134_Unione_di_Sottospazi_e_Sottospazio_Somma|16.2 somma di sottospazi]]
+    - *Dimostrazioni:* [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base|13.5 unicità della rappresentazione]] · [[117_Lemma_Fondamentale_Teorema_15_1|15.1 lemma fondamentale]] · [[118_Teorema_della_Dimensione_Teorema_15_2|15.2 teorema della dimensione]] · [[135_Formula_di_Grassmann_Teorema_16_3|16.3 Grassmann]]
   - **Esercizi** (3,5 h): sottospazi, basi, dimensione, Grassmann (fac-simile 126–129 senza guardare le note)
 - [ ] **Sab 16/01** · 6 h · Teoria, Esercizi 📅 2027-01-16
-  - **Teoria** (2,5 h): Applicazioni lineari: criterio di iniettività, fibra, isomorfismi, nullità più rango ([[152_Teorema_20_1_Criterio_di_Iniettivita|152 Teorema 20 1 Criterio di]] · [[155_Teorema_20_3_Teorema_della_Fibra|155 Teorema 20 3 Teorema della]] · [[157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Generati|157 Teorema 20 5 Teorema di]] · [[164_Teorema_22_2_Teorema_di_Nullita_piu_Rango|164 Teorema 22 2 Teorema di]])
+  - **Teoria** (2,5 h): Applicazioni lineari: criterio di iniettività, fibra, isomorfismi, nullità più rango. Voci del [[Programma_Esame_GAL_Teoria|programma di teoria]]:
+    - *Definizioni:* [[136_Applicazioni_Lineari_Definizione_17_1|17.1 applicazione lineare]] · [[156_Isomorfismi_Definizione_20_4_e_Conservazione_delle_Basi|20.4 spazi isomorfi]] · [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6|20.6 mappa di parametrizzazione e delle coordinate]]
+    - *Dimostrazioni:* [[152_Teorema_20_1_Criterio_di_Iniettivita|20.1 criterio di iniettività]] · [[155_Teorema_20_3_Teorema_della_Fibra|20.3 teorema della fibra]] · [[157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Generati|20.5 isomorfismo tra spazi finitamente generati]]
+    - *Solo enunciato:* [[164_Teorema_22_2_Teorema_di_Nullita_piu_Rango|22.2 nullità più rango]]
   - **Esercizi** (3,5 h): nucleo, immagine, rango; applicazioni definite su una base; isomorfismi
 - [ ] **Dom 17/01** · 6 h · Teoria, Esercizi 📅 2027-01-17
-  - **Teoria** (2 h): Matrice rappresentativa, cambio di base, similitudine ([[162_Matrice_Rappresentativa_Definizione_22_1|162 Matrice Rappresentativa Definizione 22 1]] · [[168_Matrice_del_Cambio_di_Base_Definizione_23_1|168 Matrice del Cambio di Base]] · [[170_Determinante_e_Matrici_Rappresentative_della_Stessa_Applicazione_Lineare|170 Determinante e Matrici Rappresentative della]] · [[172_Matrici_Simili_Definizione_23_2|172 Matrici Simili Definizione 23 2]])
+  - **Teoria** (2 h): Matrice rappresentativa, cambio di base, similitudine e, anticipati dal 18/01 per alleggerirlo, autovalori e criteri di diagonalizzabilità. Voci del [[Programma_Esame_GAL_Teoria|programma di teoria]]:
+    - *Definizioni:* [[162_Matrice_Rappresentativa_Definizione_22_1|22.1 matrice rappresentativa]] · [[168_Matrice_del_Cambio_di_Base_Definizione_23_1|23.1 cambio di base]] · [[172_Matrici_Simili_Definizione_23_2|23.2 matrici simili]] · [[174_Matrici_Diagonalizzabili_Definizione_23_3|23.3 diagonalizzabile]] · [[177_Definizione_25_1_Autovettore_e_Autovalore|25.1 autovalore e autovettore]] · [[185_Definizione_26_1_Polinomio_Caratteristico|26.1 polinomio caratteristico]] · [[186_Definizione_26_2_Molteplicita_Algebrica_Autospazio_Molteplicita_Geometrica|26.2 molteplicità e autospazio]]
+    - *Solo enunciato:* [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita|25.2 primo criterio]] · [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita|26.3 secondo criterio]]
+    - *Di supporto agli esercizi (non nel programma):* [[170_Determinante_e_Matrici_Rappresentative_della_Stessa_Applicazione_Lineare|170 determinante e matrici rappresentative]]
   - **Esercizi** (4 h): matrice rappresentativa rispetto a basi assegnate, cambio di base, $A=PBP^{-1}$
 - [ ] **Lun 18/01** · 6 h · Teoria, Esercizi 📅 2027-01-18
-  - **Teoria** (2,5 h): Autovalori e diagonalizzabilità, teorema spettrale, proiezioni, coniche (L34: [[235_Equazione_Canonica_dell_Ellisse|235 calcolo dell'ellisse]] · [[241_Classificazione_delle_Coniche_Reali|241 classificazione]]): enunciati e dimostrazioni ([[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita|178 Teorema 25 2 Primo Criterio]] · [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita#Dimostrazione|178 · dimostrazione]] · [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita|188 Teorema 26 3 Secondo Criterio]] · [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz|195 Teorema 28 3 Disuguaglianza di]] · [[206_Teorema_29_6_Teorema_Spettrale|206 Teorema 29 6 Teorema Spettrale]] · [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali|207 Autovettori di Autovalori Distinti di]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH1 (esistenza e unicita)|212 · dimostrazione di TH1 (esistenza e unicita)]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale#Dimostrazione di TH2 (minima distanza)|212 · dimostrazione di TH2 (minima distanza)]])
+  - **Teoria** (2,5 h): Spazi euclidei, teorema spettrale, proiezioni, forme quadratiche; coniche per gli esercizi ([[235_Equazione_Canonica_dell_Ellisse|235 calcolo dell'ellisse]] · [[241_Classificazione_delle_Coniche_Reali|241 classificazione]]). Voci del [[Programma_Esame_GAL_Teoria|programma di teoria]]:
+    - *Definizioni:* [[191_Definizione_28_1_Spazio_Euclideo|28.1 spazio euclideo]] · [[194_Definizione_28_2_Norma|28.2 norma]] · [[197_Definizione_28_4_Angolo_tra_Vettori|28.4 angolo]] · [[198_Definizione_28_5_Vettori_Ortogonali|28.5 vettori ortogonali]] · [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale|29.2 base ortogonale/ortonormale]] · [[204_Definizione_29_5_Matrice_Ortogonalmente_Diagonalizzabile|29.5 ortogonalmente diagonalizzabile]] · [[209_Definizione_31_1_Complemento_Ortogonale|31.1 complemento ortogonale]] · [[225_Definizione_32_1_Forma_Quadratica|32.1 forma quadratica]] · [[226_Definizione_32_2_Forme_Quadratiche_Definite_Positive_e_Negative|32.2 definite]] · [[227_Definizione_32_2_Forme_Quadratiche_Semidefinite_e_Indefinite|32.2 semidefinite/indefinite]] · [[231_Definizione_32_3_Segnatura|32.3 segnatura]]
+    - *Dimostrazioni:* [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz|28.3 Cauchy–Schwarz]] · [[199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato|29.1 Pitagora generalizzato]] · [[202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale|29.3 decomposizione rispetto a una base ortogonale]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale|31.2 proiezione ortogonale]]
+    - *Solo enunciato:* [[206_Teorema_29_6_Teorema_Spettrale|33.2 teorema spettrale (29.6 negli appunti)]]
   - **Esercizi** (3,5 h): diagonalizzazione completa (autovalori, autospazi, $P$ e $D$), Gram–Schmidt, proiezione ortogonale, teorema spettrale, classificazione delle forme quadratiche ([[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori|230]]), riconoscimento delle coniche con traslazione e rotazione ([[239_Esempio_1_Riconoscimento_di_una_Conica_senza_Termine_Misto|239]], [[240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale|240]])
 - [ ] **Mar 19/01** · 6 h · Simulazione, Correzione, Ripasso, Esercizi 📅 2027-01-19
   - **Simulazione** (2,5 h): Scritto completo cronometrato, in stile compito
   - **Correzione** (1 h): correggi la simulazione e annota gli errori ricorrenti
-  - **Ripasso** (1,5 h): definizioni, enunciati e dimostrazioni principali
+  - **Ripasso** (1,5 h): tutte le voci del [[Programma_Esame_GAL_Teoria|programma di teoria]]: le 40 definizioni e i 6 enunciati a voce, i 13 teoremi con dimostrazione nella [[00_Palestra_Teoremi|Palestra]]; segna quelle che non sai ancora ripetere
   - **Esercizi** (1 h): recupero degli errori della simulazione. Stop entro le 18:00.
 - [ ] **Mer 20/01** · 2 h · Ripasso 📅 2027-01-20
-  - **Ripasso** (2 h): Mattina leggera 9:00–11:00: definizioni ed enunciati, niente materiale nuovo. Esame alle 15:00.
+  - **Ripasso** (2 h): Mattina leggera 9:00–11:00: definizioni ed enunciati del [[Programma_Esame_GAL_Teoria|programma di teoria]] (riguarda soprattutto le voci non spuntate), niente materiale nuovo. Esame alle 15:00.
 
 ## Piano di recupero — secondo appello del 08/02
 
@@ -176,7 +198,7 @@ ore_recupero: 35 h (03–07/02)
 
 | Data | Ore | Contenuto |
 |---|---|---|
-| 03/02 | 7 | Analisi degli errori del 20/01, teoria delle lacune |
+| 03/02 | 7 | Analisi degli errori del 20/01, teoria delle lacune (voci non spuntate del [[Programma_Esame_GAL_Teoria\|programma di teoria]]) |
 | 04/02 | 7 | Esercizi: sistemi, basi, applicazioni lineari |
 | 05/02 | 7 | Esercizi: matrice rappresentativa, diagonalizzazione |
 | 06/02 | 7 | Esercizi: spazi euclidei, spettrale, Gram–Schmidt, proiezioni |
@@ -189,6 +211,6 @@ ore_recupero: 35 h (03–07/02)
 
 ## Note collegate
 - [[00_Panoramica_Piani_Studio]] · [[01_Disponibilita_e_Impegni]]
-- [[00_MOC_GAL]] · [[02_Piano_Analisi_1]] · [[04_Piano_FdI]]
+- [[00_MOC_GAL]] · [[Programma_Esame_GAL_Teoria]] · [[02_Piano_Analisi_1]] · [[04_Piano_FdI]]
 
 #GAL/piano-studio

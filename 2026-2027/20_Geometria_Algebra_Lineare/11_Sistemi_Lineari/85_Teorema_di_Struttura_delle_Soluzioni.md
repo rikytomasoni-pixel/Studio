@@ -24,6 +24,6 @@ fonte: "GAL_2026-2027_-_20261014_-_LEZIONE_10.pdf (slide 86)"
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - [[82_Teorema_di_Rouche_Capelli]]
 - [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini]]
-- Indice: [[11_Indice_Lezione_10]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 10 · 14-10-2026|Lezione 10]] · [[00_MOC_GAL]]
 
 #GAL/sistemi-lineari/teorema-di-struttura

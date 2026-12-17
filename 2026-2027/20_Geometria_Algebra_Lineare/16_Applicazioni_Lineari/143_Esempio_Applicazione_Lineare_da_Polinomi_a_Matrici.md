@@ -37,6 +37,6 @@ $$=\begin{bmatrix}a_0-\cancel{a_1}+\cancel{a_1}-a_2&a_0-a_1-(a_1-a_2)+a_2\\a_0-a
 - [[144_Applicazioni_Lineari_da_Kn_a_Km_e_Matrice_Associata]]
 - [[81_Risoluzione_di_un_Sistema_con_MEG_Esempio_Parametrico]]
 - [[92_Esempi_di_Spazi_Vettoriali]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/esempio-polinomi

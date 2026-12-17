@@ -30,6 +30,6 @@ fonte: "GAL 2026-2027 - 20261126 - LEZIONE 26.pdf (slide 209)"
 - [[190_Proprieta_Preservate_dalla_Similitudine]]
 - [[65_Determinante_Sviluppo_di_Laplace]]
 - [[63_Rango_di_una_Matrice]]
-- Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 26 · 26-11-2026|Lezione 26]] · [[00_MOC_GAL]]
 
 #GAL/autovalori/polinomio-caratteristico

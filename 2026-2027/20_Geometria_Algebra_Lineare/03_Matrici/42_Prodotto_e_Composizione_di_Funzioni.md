@@ -32,6 +32,6 @@ fonte: "GAL_2026-2027_-_20261001_-_LEZIONE_4.pdf (slide 38-39)"
 - [[16_Funzioni]]
 - [[30_Matrici_come_Rappresentazione_di_Funzioni]]
 - [[43_PageRank_e_Matrice_di_Google]]
-- Indice: [[05_Indice_Lezione_4]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 4 · 01-10-2026|Lezione 4]] · [[00_MOC_GAL]]
 
 #GAL/matrici/prodotto-e-composizione-di-funzioni

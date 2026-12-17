@@ -21,6 +21,6 @@ La similitudine è una relazione di equivalenza: [[173_La_Similitudine_tra_Matri
 - [[171_Endomorfismi_e_Matrici_Rappresentative]]
 - [[170_Determinante_e_Matrici_Rappresentative_della_Stessa_Applicazione_Lineare]]
 - [[60_Matrice_Invertibile]]
-- Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 23 · 19-11-2026|Lezione 23]] · [[00_MOC_GAL]]
 
 #GAL/matrici/matrici-simili

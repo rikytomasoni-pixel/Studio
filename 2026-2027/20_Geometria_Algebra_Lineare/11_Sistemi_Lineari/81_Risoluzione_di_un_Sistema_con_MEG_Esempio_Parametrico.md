@@ -51,6 +51,6 @@ Questa classificazione è generalizzata dal [[82_Teorema_di_Rouche_Capelli]].
 - [[82_Teorema_di_Rouche_Capelli]]
 - [[67_Operazioni_Elementari_sulle_Righe]]
 - [[69_Pivot_e_Matrice_a_Scala]]
-- Indice: [[10_Indice_Lezione_9]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 9 · 12-10-2026|Lezione 9]] · [[00_MOC_GAL]]
 
 #GAL/sistemi-lineari/risoluzione-con-meg

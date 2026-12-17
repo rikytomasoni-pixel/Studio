@@ -48,6 +48,6 @@ fonte: "GAL_2026-2027_-_20260916_-_LEZIONE_0.pdf (slide 6-8)"
 - [[16_Funzioni]]
 - [[19_Prodotto_Cartesiano_di_Piu_Insiemi]]
 - [[30_Matrici_come_Rappresentazione_di_Funzioni]]
-- Indice: [[01_Indice_Lezione_0]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 0 · 16-09-2026|Lezione 0]] · [[00_MOC_GAL]]
 
 #GAL/fondamenti-teorici/prodotto-cartesiano

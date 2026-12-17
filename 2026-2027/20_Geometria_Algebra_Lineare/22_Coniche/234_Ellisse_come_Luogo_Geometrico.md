@@ -33,6 +33,6 @@ Per scriverne l'equazione si fissa un sistema di riferimento adatto: [[235_Equaz
 - [[235_Equazione_Canonica_dell_Ellisse]]
 - [[236_Iperbole_come_Luogo_Geometrico]]
 - [[194_Definizione_28_2_Norma]]
-- [[35_Indice_Lezione_34]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 34 · 17-12-2026|Lezione 34]] · [[00_MOC_GAL]]
 
 #GAL/coniche/ellisse

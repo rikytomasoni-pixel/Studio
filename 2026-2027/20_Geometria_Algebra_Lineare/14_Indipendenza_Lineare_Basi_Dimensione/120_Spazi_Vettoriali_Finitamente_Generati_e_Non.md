@@ -35,6 +35,6 @@ $\Rightarrow$ $\mathbb{K}[t]$ **non è finitamente generato**.
 - [[92_Esempi_di_Spazi_Vettoriali]]
 - [[96_Insieme_di_Generatori]]
 - Successiva: [[121_Basi_Canoniche]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/spazi-vettoriali/finitamente-generati

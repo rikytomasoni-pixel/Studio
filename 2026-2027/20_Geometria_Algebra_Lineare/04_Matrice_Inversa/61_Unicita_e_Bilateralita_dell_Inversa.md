@@ -28,6 +28,6 @@ $$B \overset{\text{EL. NEUTRO}}{=} \mathrm{Id}_n B \overset{(2)}{=} (CA)B \overs
 - [[72_Esistenza_della_Matrice_Inversa]]
 - [[44_Proprieta_del_Prodotto_Matriciale]]
 - [[45_Matrice_Identita_e_Matrici_Diagonali]]
-- Indice: [[07_Indice_Lezione_6]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 6 · 07-10-2026|Lezione 6]] · [[00_MOC_GAL]]
 
 #GAL/matrice-inversa/unicita-e-bilateralita-dell-inversa

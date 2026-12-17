@@ -39,6 +39,6 @@ Il risultato generale sulla struttura delle soluzioni è nel [[85_Teorema_di_Str
 - [[83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli]]
 - [[85_Teorema_di_Struttura_delle_Soluzioni]]
 - [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]]
-- Indice: [[11_Indice_Lezione_10]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 10 · 14-10-2026|Lezione 10]] · [[00_MOC_GAL]]
 
 #GAL/sistemi-lineari/nucleo-e-sistema-omogeneo

@@ -41,6 +41,6 @@ Passo successivo: cercare gli autovettori ([[181_Autovettori_come_Soluzioni_Non_
 - [[181_Autovettori_come_Soluzioni_Non_Nulle_del_Sistema_Omogeneo_A_meno_lambda_Id]]
 - [[182_Esempio_1_Autovettori_di_Autovalore_0_e_Non_Diagonalizzabilita]]
 - [[162_Matrice_Rappresentativa_Definizione_22_1]]
-- Indice: [[26_Indice_Lezione_25]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 25 · 25-11-2026|Lezione 25]] · [[00_MOC_GAL]]
 
 #GAL/autovalori/ricerca-autovettori

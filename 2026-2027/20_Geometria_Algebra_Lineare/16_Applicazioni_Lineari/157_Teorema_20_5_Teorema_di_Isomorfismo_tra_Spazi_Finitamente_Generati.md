@@ -39,6 +39,6 @@ Nel disegno (spazi vettoriali fin. gen.): $\{\underline{0}\}$ = sp. vett. di dim
 - [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]]
 - [[102_Dimensione_di_uno_Spazio_Vettoriale]]
 - [[142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2]]
-- Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 20 · 12-11-2026|Lezione 20]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/teorema-isomorfismo

@@ -40,6 +40,6 @@ flowchart TD
 - [[231_Definizione_32_3_Segnatura]]
 - [[242_Classificazione_Casi_di_Rango_2_Ellissi_e_Iperboli]]
 - [[243_Classificazione_Casi_di_Rango_1_Parabole_e_Rette]]
-- [[35_Indice_Lezione_34]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 34 · 17-12-2026|Lezione 34]] · [[00_MOC_GAL]]
 
 #GAL/coniche/classificazione

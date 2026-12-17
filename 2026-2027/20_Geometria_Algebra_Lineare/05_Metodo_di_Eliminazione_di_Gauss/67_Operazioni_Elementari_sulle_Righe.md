@@ -29,6 +29,6 @@ La reversibilità di queste operazioni è in [[70_Reversibilita_del_MEG]]; la lo
 - [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]]
 - [[70_Reversibilita_del_MEG]]
 - [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
-- Indice: [[07_Indice_Lezione_6]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 6 · 07-10-2026|Lezione 6]] · [[00_MOC_GAL]]
 
 #GAL/metodo-di-eliminazione-di-gauss/operazioni-elementari-sulle-righe

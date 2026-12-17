@@ -33,6 +33,6 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 31-32)"
 - [[37_Efficienza_Computazionale]]
 - [[24_Proprieta_delle_Operazioni_tra_Vettori]]
 - [[44_Proprieta_del_Prodotto_Matriciale]]
-- Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 3 · 30-09-2026|Lezione 3]] · [[00_MOC_GAL]]
 
 #GAL/matrici/prodotto-di-una-matrice-per-uno-scalare

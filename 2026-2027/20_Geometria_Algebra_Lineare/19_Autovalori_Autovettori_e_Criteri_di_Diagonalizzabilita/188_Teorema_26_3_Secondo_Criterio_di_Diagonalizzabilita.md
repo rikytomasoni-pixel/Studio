@@ -42,7 +42,7 @@ Quindi (II) $\iff g_{\lambda_1}+\dots+g_{\lambda_s}=n\iff$ (I). $\square$
 - [[186_Definizione_26_2_Molteplicita_Algebrica_Autospazio_Molteplicita_Geometrica]]
 - [[187_Autospazi_di_Autovalori_Distinti_e_Somma_Diretta]]
 - [[189_Autovalori_Semplici_e_Regolari]]
-- Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 26 · 26-11-2026|Lezione 26]] · [[00_MOC_GAL]]
 - [[206_Teorema_29_6_Teorema_Spettrale]]
 
 #GAL/diagonalizzabilita/secondo-criterio

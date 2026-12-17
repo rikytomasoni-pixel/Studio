@@ -30,6 +30,6 @@ Le proprietà di queste relazioni sono in [[13_Proprieta_Riflessiva_Simmetrica_T
 - [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]]
 - [[14_Relazione_di_Equivalenza]]
 - [[16_Funzioni]]
-- Indice: [[01_Indice_Lezione_0]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 0 · 16-09-2026|Lezione 0]] · [[00_MOC_GAL]]
 
 #GAL/fondamenti-teorici/relazione-binaria

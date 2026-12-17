@@ -37,7 +37,7 @@ $$\lambda_1-\mu_1=0,\ \dots,\ \lambda_n-\mu_n=0\iff\lambda_1=\mu_1,\ \dots,\ \la
 - [[96_Insieme_di_Generatori]]
 - [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]]
 - Successiva: [[102_Dimensione_di_uno_Spazio_Vettoriale]]
-- Indice: [[14_Indice_Lezione_13]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 13 · 19-10-2026|Lezione 13]] · [[00_MOC_GAL]]
 - [[202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale]]
 
 #GAL/base/unicita-rappresentazione

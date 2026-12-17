@@ -30,7 +30,7 @@ $$
 - [[25_Prodotto_Interno_e_Ortogonalita]]
 - [[23_Sistemi_di_Riferimento_e_Coordinate]]
 - [[27_Prodotto_Esterno]]
-- Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 2 · 18-09-2026|Lezione 2]] · [[00_MOC_GAL]]
 - [[192_Esempi_di_Spazi_Euclidei_R_n_e_Funzioni_Continue]]
 
 #GAL/vettori-geometrici/prodotto-interno-in-coordinate

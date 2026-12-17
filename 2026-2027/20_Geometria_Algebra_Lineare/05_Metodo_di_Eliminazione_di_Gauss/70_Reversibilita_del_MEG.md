@@ -28,6 +28,6 @@ Il secondo commento è in [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]].
 - [[68_Metodo_di_Eliminazione_di_Gauss]]
 - [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]]
 - [[72_Esistenza_della_Matrice_Inversa]]
-- Indice: [[08_Indice_Lezione_7]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 7 · 08-10-2026|Lezione 7]] · [[00_MOC_GAL]]
 
 #GAL/metodo-di-eliminazione-di-gauss/reversibilita-del-meg

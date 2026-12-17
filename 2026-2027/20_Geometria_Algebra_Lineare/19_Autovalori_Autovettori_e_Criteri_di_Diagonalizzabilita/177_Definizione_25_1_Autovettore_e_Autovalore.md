@@ -27,6 +27,6 @@ fonte: "GAL 2026-2027 - 20261125 - LEZIONE 25.pdf (slide 198-199)"
 - [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita]]
 - [[151_Nucleo_di_una_Applicazione_Lineare]]
 - [[171_Endomorfismi_e_Matrici_Rappresentative]]
-- Indice: [[26_Indice_Lezione_25]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 25 · 25-11-2026|Lezione 25]] · [[00_MOC_GAL]]
 
 #GAL/autovalori/autovettore

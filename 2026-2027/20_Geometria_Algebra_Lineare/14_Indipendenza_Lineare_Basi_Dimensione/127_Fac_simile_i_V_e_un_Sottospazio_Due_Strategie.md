@@ -35,6 +35,6 @@ Gli elementi di $V$ sono soluzioni di un **sistema omogeneo** (chiuse rispetto a
 - [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]]
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - Successiva: [[128_Fac_simile_ii_Dimensione_e_Basi_di_V_e_W]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/esercizi/fac-simile-28-10

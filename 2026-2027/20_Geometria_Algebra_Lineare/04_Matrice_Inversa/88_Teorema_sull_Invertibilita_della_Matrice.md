@@ -71,6 +71,6 @@ $$\begin{cases}AB=\mathrm{Id}_n\\BA=\mathrm{Id}_n\end{cases}\Rightarrow B=A^{-1}
 - [[60_Matrice_Invertibile]]
 - [[63_Rango_di_una_Matrice]]
 - [[65_Determinante_Sviluppo_di_Laplace]]
-- Indice: [[11_Indice_Lezione_10]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 10 · 14-10-2026|Lezione 10]] · [[00_MOC_GAL]]
 
 #GAL/matrice-inversa/teorema-invertibilita

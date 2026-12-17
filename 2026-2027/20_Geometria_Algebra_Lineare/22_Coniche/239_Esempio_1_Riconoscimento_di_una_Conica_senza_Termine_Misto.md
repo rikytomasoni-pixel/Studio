@@ -39,6 +39,6 @@ $$\begin{cases}x-2=0\\y+1=0\end{cases}\qquad\Longrightarrow\qquad x=2,\quad y=-1
 - [[235_Equazione_Canonica_dell_Ellisse]]
 - [[240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale]]
 - [[242_Classificazione_Casi_di_Rango_2_Ellissi_e_Iperboli]]
-- [[35_Indice_Lezione_34]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 34 · 17-12-2026|Lezione 34]] · [[00_MOC_GAL]]
 
 #GAL/coniche/esempio

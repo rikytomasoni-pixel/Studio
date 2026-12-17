@@ -52,6 +52,6 @@ Sulle matrici: abbiamo visto che c'è un elemento neutro per il prodotto matrici
 - [[88_Teorema_sull_Invertibilita_della_Matrice]] (caso quadrato: $\det\neq0$)
 - [[63_Rango_di_una_Matrice]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
-- Indice: [[07_Indice_Lezione_6]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 6 · 07-10-2026|Lezione 6]] · [[00_MOC_GAL]]
 
 #GAL/matrice-inversa/matrice-invertibile

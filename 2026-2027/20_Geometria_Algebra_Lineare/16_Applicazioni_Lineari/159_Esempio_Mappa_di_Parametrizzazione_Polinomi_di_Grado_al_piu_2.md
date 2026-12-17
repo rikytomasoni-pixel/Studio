@@ -19,6 +19,6 @@ $$\begin{bmatrix}x\\y\\z\end{bmatrix}=x\,\underline{e}_1+y\,\underline{e}_2+z\,\
 ## Note collegate
 - [[160_Paradigma_Rappresentare_una_Applicazione_Lineare_con_una_Matrice]]
 - [[143_Esempio_Applicazione_Lineare_da_Polinomi_a_Matrici]]
-- Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 20 · 12-11-2026|Lezione 20]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/mappa-parametrizzazione

@@ -45,7 +45,7 @@ $$M_{\mathcal{B}}^{\mathcal{B}}(L_A)=\begin{bmatrix}\lambda_1&&0\\&\ddots&\\0&&\
 $L_A$ ha una **rappresentazione diagonale**. $\square$
 
 ## Note collegate
-- Indice: [[26_Indice_Lezione_25]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 25 · 25-11-2026|Lezione 25]] · [[00_MOC_GAL]]
 - [[177_Definizione_25_1_Autovettore_e_Autovalore]]
 - [[174_Matrici_Diagonalizzabili_Definizione_23_3]]
 - [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita]]

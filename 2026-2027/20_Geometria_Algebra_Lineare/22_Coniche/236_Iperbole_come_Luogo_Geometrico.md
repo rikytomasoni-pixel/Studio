@@ -28,6 +28,6 @@ $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=1\qquad\text{oppure}\qquad\frac{x^2}{a^2}-\fra
 - [[235_Equazione_Canonica_dell_Ellisse]]
 - [[237_Parabola_come_Luogo_Geometrico]]
 - [[242_Classificazione_Casi_di_Rango_2_Ellissi_e_Iperboli]]
-- [[35_Indice_Lezione_34]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 34 · 17-12-2026|Lezione 34]] · [[00_MOC_GAL]]
 
 #GAL/coniche/iperbole

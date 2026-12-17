@@ -62,6 +62,6 @@ $\{\underline{v}_1,\dots,\underline{v}_n,\underline{w}_1,\dots,\underline{w}_p\}
 - [[100_Base_di_uno_Spazio_Vettoriale]]
 - [[98_Vettori_Linearmente_Indipendenti]]
 - [[211_Complemento_Ortogonale_e_Somma_Diretta]]
-- Indice: [[17_Indice_Lezione_16]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 16 · 04-11-2026|Lezione 16]] · [[00_MOC_GAL]]
 
 #GAL/sottospazi/grassmann

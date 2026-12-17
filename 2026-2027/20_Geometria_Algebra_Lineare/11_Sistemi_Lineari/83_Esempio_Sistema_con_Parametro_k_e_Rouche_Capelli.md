@@ -46,6 +46,6 @@ $$\begin{cases} x=\tfrac13-t_1\\ y=-\tfrac13+2t_1\\ z=t_1\end{cases}\qquad
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - [[81_Risoluzione_di_un_Sistema_con_MEG_Esempio_Parametrico]]
 - [[69_Pivot_e_Matrice_a_Scala]]
-- Indice: [[11_Indice_Lezione_10]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 10 · 14-10-2026|Lezione 10]] · [[00_MOC_GAL]]
 
 #GAL/sistemi-lineari/esempio-rouche-capelli-parametro

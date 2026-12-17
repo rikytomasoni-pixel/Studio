@@ -45,6 +45,6 @@ $$\begin{bmatrix}0&2&1\\4&1&2\\4&-3&0\end{bmatrix}\xrightarrow{\ \mathrm{I}\left
 - [[73_MEG_e_Rango]]
 - [[69_Pivot_e_Matrice_a_Scala]]
 - Successiva: [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/base/costruzione-libera

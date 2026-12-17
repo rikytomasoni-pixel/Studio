@@ -33,6 +33,6 @@ Lo svolgimento è in [[123_Base_per_Costruzione_Libera_con_il_MEG_sulle_Righe]].
 - [[100_Base_di_uno_Spazio_Vettoriale]]
 - [[96_Insieme_di_Generatori]]
 - [[121_Basi_Canoniche]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/base/estrazione-completamento

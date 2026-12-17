@@ -54,6 +54,6 @@ $\alpha=\{\underline{x}\in\mathbb{R}^n\mid A\underline{x}=\underline{b}\}$, con 
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - [[23_Sistemi_di_Riferimento_e_Coordinate]]
 - [[22_Operazioni_tra_Vettori]]
-- Indice: [[12_Indice_Lezione_11]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 11 · 15-10-2026|Lezione 11]] · [[00_MOC_GAL]]
 
 #GAL/spazi-affini/interpretazione-geometrica-sistemi

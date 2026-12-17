@@ -47,6 +47,6 @@ L'**unico** valore di $\lambda$ per cui avrò infinite soluzioni è $\lambda=0$:
 - [[88_Teorema_sull_Invertibilita_della_Matrice]]
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - [[65_Determinante_Sviluppo_di_Laplace]]
-- Indice: [[26_Indice_Lezione_25]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 25 · 25-11-2026|Lezione 25]] · [[00_MOC_GAL]]
 
 #GAL/autovalori/sistema-omogeneo

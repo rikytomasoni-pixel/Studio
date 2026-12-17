@@ -49,6 +49,6 @@ $$L_A\left(\begin{bmatrix}-i\\1\end{bmatrix}\right)=A\begin{bmatrix}-i\\1\end{bm
 - [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita]]
 - [[168_Matrice_del_Cambio_di_Base_Definizione_23_1]]
 - [[13_Numeri_Complessi]] (in `AM1`, unità immaginaria)
-- Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 26 · 26-11-2026|Lezione 26]] · [[00_MOC_GAL]]
 
 #GAL/autovalori/rotazione-su-C

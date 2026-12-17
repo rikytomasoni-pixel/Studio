@@ -39,6 +39,6 @@ $$\dim V=\dim\ker(L)+\dim\operatorname{im}(L)\qquad\blacksquare$$
 - [[150_Suriettivita_di_L_A_e_Spazio_delle_Colonne]]
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - [[162_Matrice_Rappresentativa_Definizione_22_1]]
-- Indice: [[23_Indice_Lezione_22]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 22 · 18-11-2026|Lezione 22]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/nullita-piu-rango

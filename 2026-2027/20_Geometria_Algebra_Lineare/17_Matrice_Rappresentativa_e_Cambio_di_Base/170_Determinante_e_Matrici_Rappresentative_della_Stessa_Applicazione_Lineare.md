@@ -24,6 +24,6 @@ $$\begin{aligned}\det(A)&=\det(PBP^{-1})\overset{\text{TEO Binet}}{=}\det(P)\det
 - [[169_Esempio_Cambio_di_Base_per_la_Simmetria_Assiale]]
 - [[168_Matrice_del_Cambio_di_Base_Definizione_23_1]]
 - [[172_Matrici_Simili_Definizione_23_2]]
-- Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 23 · 19-11-2026|Lezione 23]] · [[00_MOC_GAL]]
 
 #GAL/matrice-rappresentativa/determinante

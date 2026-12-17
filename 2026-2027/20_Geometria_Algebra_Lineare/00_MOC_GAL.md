@@ -114,7 +114,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 0 · 16-09-2026
 
-*Introduzione al corso; prodotto cartesiano; relazione binaria; relazione di equivalenza* · Indice: [[01_Indice_Lezione_0]]
+*Introduzione al corso; prodotto cartesiano; relazione binaria; relazione di equivalenza*
 
 > [!abstract]- Stai per affrontare — 1 · Fondamenti teorici
 > Il linguaggio di base: prodotto cartesiano, relazioni (in particolare di equivalenza e d'ordine) e funzioni. Servono per capire cosa sono i vettori geometrici (classi di equivalenza) e cosa significa "invertibile".
@@ -138,7 +138,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 1 · 17-09-2026
 
-*Relazioni d'ordine; funzioni; iniettività e suriettività; prodotto cartesiano di più insiemi* · Indice: [[02_Indice_Lezione_1]]
+*Relazioni d'ordine; funzioni; iniettività e suriettività; prodotto cartesiano di più insiemi*
 
 - [x] [[15_Relazione_di_Ordine]] — ordine *(L1)* ✅ 2026-12-12
 - [x] [[16_Funzioni]] — funzioni *(L1)* ✅ 2026-12-12
@@ -150,7 +150,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 2 · 18-09-2026
 
-*Vettori geometrici (appunti OneNote «Vettori»): equipollenza, operazioni, coordinate, prodotto interno ed esterno, determinanti* · Indice: [[03_Indice_Lezione_2]]
+*Vettori geometrici (appunti OneNote «Vettori»): equipollenza, operazioni, coordinate, prodotto interno ed esterno, determinanti*
 
 > [!abstract]- Stai per affrontare — 2 · Vettori geometrici
 > Il modello geometrico intuitivo da cui nasce l'idea di spazio vettoriale: frecce nel piano/spazio, somma e moltiplicazione per scalare, prodotto interno ed esterno.
@@ -179,7 +179,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 3 · 30-09-2026
 
-*Matrici: definizione ed esempi; campo F2; somma tra matrici; prodotto tra uno scalare e una matrice* · Indice: [[04_Indice_Lezione_3]]
+*Matrici: definizione ed esempi; campo F2; somma tra matrici; prodotto tra uno scalare e una matrice*
 
 > [!abstract]- Stai per affrontare — 3 · Matrici e prodotto matriciale
 > Le matrici come oggetti algebrici e come modo di **codificare funzioni**. Il punto chiave: il prodotto righe per colonne è costruito perché corrisponda alla **composizione**.
@@ -208,7 +208,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 4 · 01-10-2026
 
-*Prodotto matriciale righe per colonne; il prodotto codifica la composizione di funzioni; PageRank (parte 1); identità e diagonali* · Indice: [[05_Indice_Lezione_4]]
+*Prodotto matriciale righe per colonne; il prodotto codifica la composizione di funzioni; PageRank (parte 1); identità e diagonali*
 
 - [x] [[40_Opposto_di_una_Matrice]] — opposta *(L4)* ✅ 2026-12-12
 - [x] [[41_Prodotto_Matriciale_Righe_per_Colonne]] — prodotto righe per colonne *(L4)* ✅ 2026-12-12
@@ -221,7 +221,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 6 · 07-10-2026
 
-*Matrice invertibile; rango; determinante (sviluppo di Laplace); matrici triangolari; metodo di eliminazione di Gauss; pivot e matrice a scala* · Indice: [[07_Indice_Lezione_6]]
+*Matrice invertibile; rango; determinante (sviluppo di Laplace); matrici triangolari; metodo di eliminazione di Gauss; pivot e matrice a scala*
 
 > [!abstract]- Stai per affrontare — 4 · Matrice inversa
 > L'analogo matriciale del reciproco: quando una matrice ha un'inversa e quali proprietà ha.
@@ -286,7 +286,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 7 · 08-10-2026
 
-*Reversibilità del MEG; codifica del MEG con il prodotto matriciale; rango con il MEG; teorema di Binet; determinante con il MEG; proprietà del determinante* · Indice: [[08_Indice_Lezione_7]]
+*Reversibilità del MEG; codifica del MEG con il prodotto matriciale; rango con il MEG; teorema di Binet; determinante con il MEG; proprietà del determinante*
 
 - [x] [[70_Reversibilita_del_MEG]] — reversibilità *(L7)* ✅ 2026-12-14
 - [x] [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]] — MEG come prodotto *(L7)* ✅ 2026-12-14
@@ -319,7 +319,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 9 · 12-10-2026
 
-*Rappresentazioni matriciali di un sistema lineare; risoluzione via MEG; teorema di Rouché-Capelli* · Indice: [[10_Indice_Lezione_9]]
+*Rappresentazioni matriciali di un sistema lineare; risoluzione via MEG; teorema di Rouché-Capelli*
 
 > [!abstract]- Stai per affrontare — 8 · Sistemi lineari
 > Il problema pratico che motiva tutta la teoria: risolvere $A\underline{x}=\underline{b}$. Qui convergono MEG, rango, determinante e matrice inversa.
@@ -344,9 +344,9 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 10 · 14-10-2026
 
-*Commenti a Rouché-Capelli; nucleo; teorema di struttura; teorema di Cramer; ricerca della matrice inversa; teorema sull'invertibilità* · Indice: [[11_Indice_Lezione_10]]
+*Commenti a Rouché-Capelli; nucleo; teorema di struttura; teorema di Cramer; ricerca della matrice inversa; teorema sull'invertibilità*
 
-- [ ] [[83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli]] — esempio con $k$ *(L10)*
+- [x] [[83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli]] — esempio con $k$ *(L10)* ✅ 2026-12-17
 - [ ] [[84_Nucleo_e_Sistema_Omogeneo_Associato]] — nucleo, omogeneo *(L10)*
 - [ ] [[85_Teorema_di_Struttura_delle_Soluzioni]] — struttura *(L10)*
 - [ ] [[86_Teorema_di_Cramer]] — Cramer *(L10)*
@@ -357,7 +357,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 11 · 15-10-2026
 
-*Spazi affini (cartesiane e parametriche); spazio vettoriale: definizione ed esempi; sottospazi vettoriali* · Indice: [[12_Indice_Lezione_11]]
+*Spazi affini (cartesiane e parametriche); spazio vettoriale: definizione ed esempi; sottospazi vettoriali*
 
 > [!abstract]- Stai per affrontare — 9 · Spazi affini
 > L'interpretazione geometrica delle soluzioni: l'insieme delle soluzioni di un sistema è un "sottospazio traslato". È il ponte verso gli spazi vettoriali astratti.
@@ -389,7 +389,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 13 · 19-10-2026
 
-*Combinazioni lineari e span; generatori; vettori linearmente indipendenti; base; teorema di unicità della rappresentazione; dimensione* · Indice: [[14_Indice_Lezione_13]]
+*Combinazioni lineari e span; generatori; vettori linearmente indipendenti; base; teorema di unicità della rappresentazione; dimensione*
 
 > [!abstract]- Stai per affrontare — 11 · Indipendenza lineare, basi e dimensione
 > Il cuore della teoria: quanti vettori servono davvero per descrivere uno spazio? Risposta: la **dimensione**, ben definita grazie al lemma fondamentale.
@@ -430,7 +430,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 15 · 28-10-2026
 
-*Lemma fondamentale; teorema della dimensione; significato della dimensione; spazi finitamente generati; basi canoniche; estrazione e completamento di una base; fac-simile d'esame* · Indice: [[16_Indice_Lezione_15]]
+*Lemma fondamentale; teorema della dimensione; significato della dimensione; spazi finitamente generati; basi canoniche; estrazione e completamento di una base; fac-simile d'esame*
 
 - [ ] [[117_Lemma_Fondamentale_Teorema_15_1]] — lemma fondamentale *(L15)*
 - [ ] [[118_Teorema_della_Dimensione_Teorema_15_2]] — teorema della dimensione *(L15)*
@@ -450,7 +450,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 16 · 04-11-2026
 
-*Riepilogo sul rango; spazio delle righe e delle colonne; la dimensione come misura; intersezione e somma di sottospazi; formula di Grassmann* · Indice: [[17_Indice_Lezione_16]]
+*Riepilogo sul rango; spazio delle righe e delle colonne; la dimensione come misura; intersezione e somma di sottospazi; formula di Grassmann*
 
 > [!abstract]- Stai per affrontare — 12 · Somma, intersezione e formula di Grassmann
 > Come si combinano due sottospazi: l'intersezione resta un sottospazio, l'unione no, e si introduce il sottospazio somma. La formula di Grassmann lega le dimensioni.
@@ -474,7 +474,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 17 · 05-11-2026
 
-*Applicazioni lineari (definizione, esempi, proprietà); composizione e inversione; come definire un'applicazione lineare su una base* · Indice: [[18_Indice_Lezione_17]]
+*Applicazioni lineari (definizione, esempi, proprietà); composizione e inversione; come definire un'applicazione lineare su una base*
 
 > [!abstract]- Stai per affrontare — 13 · Applicazioni lineari
 > Le funzioni "compatibili" con la struttura vettoriale. Sono il vero oggetto del corso e le matrici ne saranno la rappresentazione.
@@ -500,7 +500,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 19 · 11-11-2026
 
-*Immagine e controimmagine di sottospazi; immagine di un'applicazione lineare; suriettività* · Indice: [[20_Indice_Lezione_19]]
+*Immagine e controimmagine di sottospazi; immagine di un'applicazione lineare; suriettività*
 
 > [!important]- Da imparare — 13.2 · Immagine e suriettività
 > - Immagine e controimmagine di sottospazi (sono sottospazi).
@@ -518,7 +518,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 20 · 12-11-2026
 
-*Nucleo e criterio di iniettività; teorema della fibra; isomorfismi; teorema di isomorfismo; mappa delle coordinate e di parametrizzazione* · Indice: [[21_Indice_Lezione_20]]
+*Nucleo e criterio di iniettività; teorema della fibra; isomorfismi; teorema di isomorfismo; mappa delle coordinate e di parametrizzazione*
 
 > [!important]- Da imparare — 13.3 · Nucleo e iniettività
 > - **Nucleo** $\ker L$.
@@ -551,7 +551,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 22 · 18-11-2026
 
-*Matrice rappresentativa; teorema di nullità più rango; dipendenza della matrice rappresentativa dalle basi; simmetria assiale* · Indice: [[23_Indice_Lezione_22]]
+*Matrice rappresentativa; teorema di nullità più rango; dipendenza della matrice rappresentativa dalle basi; simmetria assiale*
 
 > [!important]- Da imparare — 13.5 · Teorema di nullità più rango
 > - **Teorema 22.2**: $\dim V=\dim\ker L+\dim\operatorname{im}L$.
@@ -581,7 +581,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 23 · 19-11-2026
 
-*Simmetria assiale in base adattata; matrice del cambio di base; $\det A=\det B$; endomorfismi; matrici simili; matrici diagonalizzabili* · Indice: [[24_Indice_Lezione_23]]
+*Simmetria assiale in base adattata; matrice del cambio di base; $\det A=\det B$; endomorfismi; matrici simili; matrici diagonalizzabili*
 
 > [!abstract]- Stai per affrontare — 15 · Endomorfismi, matrici simili e diagonalizzabilità
 > Il caso $L:V\to V$: le matrici rappresentative sono quadrate e rappresentare lo stesso endomorfismo equivale a essere **simili**. La similitudine è una relazione di equivalenza; si cerca nello "strato" di $A$ la matrice migliore, cioè diagonale.
@@ -608,7 +608,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 25 · 25-11-2026
 
-*Dipendenza dal campo; autovettore e autovalore; primo criterio di diagonalizzabilità; ricerca degli autovettori* · Indice: [[26_Indice_Lezione_25]]
+*Dipendenza dal campo; autovettore e autovalore; primo criterio di diagonalizzabilità; ricerca degli autovettori*
 
 > [!abstract]- Stai per affrontare — 16 · Autovalori, autovettori e criteri di diagonalizzabilità
 > Come si **trova** una rappresentazione diagonale: gli **autovettori** sono i vettori su cui $L$ agisce come un prodotto per uno scalare; $A$ è diagonalizzabile se esiste una base di autovettori. Si ricavano gli autovalori dal **polinomio caratteristico**, si introducono le **molteplicità** algebrica e geometrica e si dimostrano due criteri di diagonalizzabilità. Si vede anche che la diagonalizzabilità **dipende dal campo** ($\mathbb{Q},\mathbb{R},\mathbb{C}$).
@@ -639,7 +639,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 26 · 26-11-2026
 
-*Rotazione su $\mathbb{Q},\mathbb{R},\mathbb{C}$; polinomio caratteristico; molteplicità algebrica/geometrica, autospazi; secondo criterio; autovalori semplici/regolari; proprietà della similitudine* · Indice: [[27_Indice_Lezione_26]]
+*Rotazione su $\mathbb{Q},\mathbb{R},\mathbb{C}$; polinomio caratteristico; molteplicità algebrica/geometrica, autospazi; secondo criterio; autovalori semplici/regolari; proprietà della similitudine*
 
 - [ ] [[183_Esempio_2_Rotazione_senza_Autovalori_su_Q_e_R]] — *(esempio)* rotazione di $\pi/2$ su $\mathbb{Q},\mathbb{R}$ *(L26)*
 - [ ] [[184_Esempio_2_Diagonalizzazione_della_Rotazione_su_C]] — *(esempio)* diagonalizzazione su $\mathbb{C}$ *(L26)*
@@ -654,7 +654,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 28 · 02-12-2026
 
-*Spazio euclideo; norma; Cauchy-Schwarz e disuguaglianza triangolare; angolo; vettori ortogonali* · Indice: [[29_Indice_Lezione_28]]
+*Spazio euclideo; norma; Cauchy-Schwarz e disuguaglianza triangolare; angolo; vettori ortogonali*
 
 > [!abstract]- Stai per affrontare — 17 · Spazi euclidei e teorema spettrale
 > Si arricchisce lo spazio vettoriale reale con un **prodotto scalare**: nascono norma, angoli e ortogonalità. Le basi **ortogonali/ortonormali** semplificano il calcolo delle coordinate e il cambio di base ($P^{-1}=P^T$); si arriva al **teorema spettrale**: le matrici simmetriche reali sono ortogonalmente diagonalizzabili.
@@ -684,7 +684,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 29 · 03-12-2026
 
-*Pitagora generalizzato; basi ortogonali/ortonormali; decomposizione; ortogonale diagonalizzazione; teorema spettrale* · Indice: [[30_Indice_Lezione_29]]
+*Pitagora generalizzato; basi ortogonali/ortonormali; decomposizione; ortogonale diagonalizzazione; teorema spettrale*
 
 - [ ] [[199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato]] — Teo. 29.1 *(L29)*
 - [ ] [[200_Esempio_sin_e_cos_Linearmente_Indipendenti_in_C0]] — *(esempio)* *(L29)*
@@ -701,7 +701,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 31 · 09-12-2026
 
-*Complemento ortogonale; teorema della proiezione ortogonale; Gram-Schmidt; proprietà dell'endomorfismo di proiezione ortogonale* · Indice: [[32_Indice_Lezione_31]]
+*Complemento ortogonale; teorema della proiezione ortogonale; Gram-Schmidt; proprietà dell'endomorfismo di proiezione ortogonale*
 
 - [ ] [[209_Definizione_31_1_Complemento_Ortogonale]] — Def. 31.1, $S^\perp$ sottospazio *(L31)*
 - [ ] [[210_Complemento_Ortogonale_di_uno_Span_ed_Esempio]] — $H^\perp$ dai generatori, esempio in $\mathbb{R}^3$ *(L31)*
@@ -721,7 +721,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 32 · 10-12-2026
 
-*Matrice della proiezione ortogonale (esempio); prodotto scalare non standard; forme quadratiche; segnatura; classificazione* · Indice: [[33_Indice_Lezione_32]]
+*Matrice della proiezione ortogonale (esempio); prodotto scalare non standard; forme quadratiche; segnatura; classificazione*
 
 > [!abstract]- Stai per affrontare — 18 · Forme quadratiche
 > Si cerca quali matrici $A$ definiscono un prodotto scalare non standard $\langle\underline v,\underline w\rangle_A=\underline v^TA\underline w$: servono $A$ simmetrica e positività. Si introducono le **forme quadratiche** $q_A(\underline x)=\underline x^TA\underline x$ e si classificano (definite, semidefinite, indefinite) con gli **autovalori** di $A$ grazie al teorema spettrale.
@@ -751,7 +751,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 ## Lezione 34 · 17-12-2026
 
-*Coniche come sezioni del cono e come luoghi geometrici; equazione in forma matriciale; traslazione dell'origine e cambio degli assi; classificazione delle coniche reali* · Indice: [[35_Indice_Lezione_34]]
+*Coniche come sezioni del cono e come luoghi geometrici; equazione in forma matriciale; traslazione dell'origine e cambio degli assi; classificazione delle coniche reali*
 
 > [!abstract]- Stai per affrontare — 19 · Coniche
 > Le **coniche** (ellisse, parabola, iperbole) nascono come sezioni di un cono e si descrivono come **luoghi geometrici** (fuochi, direttrice). Un'equazione di secondo grado in $x,y$ si scrive come $\underline x^TA\underline x+\underline b^T\underline x+c=0$: la parte quadratica è una forma quadratica, e con il **teorema spettrale** (base ortonormale di autovettori) più una **traslazione** si porta in forma canonica. Rango e segnatura di $A$ classificano le coniche.
@@ -798,7 +798,6 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 | 11 · Indipendenza, basi, dimensione | `20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione` | 19 | include il fac-simile 28-10 |
 | 12 · Somma, intersezione, Grassmann | `20_Geometria_Algebra_Lineare/15_Somma_Intersezione_e_Grassmann` | 3 |  |
 | 13 · Applicazioni lineari | `20_Geometria_Algebra_Lineare/16_Applicazioni_Lineari` | 25 | include nullità + rango (164) |
-| Indici delle lezioni | `20_Geometria_Algebra_Lineare/90_Indici_Lezioni` | 25 |  |
 | Organizzazione del corso | `20_Geometria_Algebra_Lineare/99_Organizzazione` | 1 |  |
 | 14 · Matrice rappresentativa e cambio di base | `20_Geometria_Algebra_Lineare/17_Matrice_Rappresentativa_e_Cambio_di_Base` | 9 | 164 è in `16_Applicazioni_Lineari` |
 | 15 · Endomorfismi, simili, diagonalizzabilità | `20_Geometria_Algebra_Lineare/18_Endomorfismi_Similitudine_e_Diagonalizzazione` | 4 |  |

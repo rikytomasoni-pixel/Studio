@@ -32,6 +32,6 @@ $\blacksquare$ *(dimostrazione non riportata)*
 - [[14_Relazione_di_Equivalenza]]
 - [[21_Vettori_come_Classi_di_Equivalenza]]
 - [[22_Operazioni_tra_Vettori]]
-- Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 2 · 18-09-2026|Lezione 2]] · [[00_MOC_GAL]]
 
 #GAL/vettori-geometrici/segmenti-orientati-ed-equipollenza

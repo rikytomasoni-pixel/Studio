@@ -15,7 +15,7 @@
       }
     },
     {
-      "query": "(path:\"90_Indici_Lezioni\" OR path:\"99_Organizzazione\" OR path:\"00_Claude_Workspace\")",
+      "query": "(path:\"99_Organizzazione\" OR path:\"00_Claude_Workspace\")",
       "color": {
         "a": 1,
         "rgb": 8818326

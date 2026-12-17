@@ -25,6 +25,6 @@ fonte: "GAL 2026-2027 - 20261118 - LEZIONE 22.pdf (slide 178)"
 - [[163_Esempio_Matrice_Rappresentativa_del_Prodotto_a_Sinistra_per_una_Matrice]]
 - [[165_Dipendenza_della_Matrice_Rappresentativa_dalle_Basi]]
 - [[144_Applicazioni_Lineari_da_Kn_a_Km_e_Matrice_Associata]]
-- Indice: [[23_Indice_Lezione_22]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 22 · 18-11-2026|Lezione 22]] · [[00_MOC_GAL]]
 
 #GAL/matrice-rappresentativa/definizione-22-1

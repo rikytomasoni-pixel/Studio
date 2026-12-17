@@ -54,6 +54,6 @@ $$\mathcal{B}=\{\vec{i},\vec{j}\}:\ A=M_{\mathcal{B}}^{\mathcal{B}}(L)=\begin{bm
 - [[174_Matrici_Diagonalizzabili_Definizione_23_3]]
 - [[45_Matrice_Identita_e_Matrici_Diagonali]]
 - [[37_Efficienza_Computazionale]]
-- Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 23 · 19-11-2026|Lezione 23]] · [[00_MOC_GAL]]
 
 #GAL/matrice-rappresentativa/base-adattata

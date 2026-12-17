@@ -76,6 +76,6 @@ Le matrici triangolari (esempio II) sono in [[66_Matrici_Triangolari]].
 - [[105_Determinante_Laplace_Esempio_3x3_Riga_3]]
 - [[106_Determinante_Metodo_Misto_MEG_e_Laplace]]
 - [[107_Confronto_Metodi_Calcolo_Determinante]]
-- Indice: [[07_Indice_Lezione_6]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 6 · 07-10-2026|Lezione 6]] · [[00_MOC_GAL]]
 
 #GAL/determinante/determinante-sviluppo-di-laplace

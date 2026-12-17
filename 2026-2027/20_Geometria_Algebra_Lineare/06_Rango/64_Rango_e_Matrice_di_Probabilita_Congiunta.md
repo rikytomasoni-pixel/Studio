@@ -45,6 +45,6 @@ Definizione di rango: [[63_Rango_di_una_Matrice]].
 - [[30_Matrici_come_Rappresentazione_di_Funzioni]]
 - [[73_MEG_e_Rango]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
-- Indice: [[07_Indice_Lezione_6]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 6 · 07-10-2026|Lezione 6]] · [[00_MOC_GAL]]
 
 #GAL/rango/rango-e-matrice-di-probabilita-congiunta

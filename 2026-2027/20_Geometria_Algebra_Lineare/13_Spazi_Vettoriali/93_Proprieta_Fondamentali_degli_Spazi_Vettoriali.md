@@ -37,6 +37,6 @@ $$\underline{x}=-\frac{\mu}{\lambda}\,\underline{v}$$
 - [[91_Spazio_Vettoriale_Definizione]]
 - [[92_Esempi_di_Spazi_Vettoriali]]
 - [[94_Sottospazi_Vettoriali]]
-- Indice: [[12_Indice_Lezione_11]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 11 · 15-10-2026|Lezione 11]] · [[00_MOC_GAL]]
 
 #GAL/spazi-vettoriali/proprieta-fondamentali

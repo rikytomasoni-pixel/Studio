@@ -53,6 +53,6 @@ flowchart LR
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
 - [[94_Sottospazi_Vettoriali]]
 - [[139_Proprieta_delle_Applicazioni_Lineari]]
-- Indice: [[20_Indice_Lezione_19]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 19 · 11-11-2026|Lezione 19]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/immagine-controimmagine

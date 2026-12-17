@@ -37,6 +37,6 @@ Se sono interessato alla diagonalizzabilità su $\mathbb{Q}$ o su $\mathbb{R}$, 
 - [[175_La_Diagonalizzabilita_Dipende_dal_Campo]]
 - [[184_Esempio_2_Diagonalizzazione_della_Rotazione_su_C]]
 - [[185_Definizione_26_1_Polinomio_Caratteristico]]
-- Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 26 · 26-11-2026|Lezione 26]] · [[00_MOC_GAL]]
 
 #GAL/autovalori/rotazione-senza-autovalori

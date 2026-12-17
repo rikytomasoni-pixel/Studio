@@ -23,6 +23,6 @@ $$\text{semplice}\ \Longrightarrow\ \text{regolare}$$
 ## Note collegate
 - [[186_Definizione_26_2_Molteplicita_Algebrica_Autospazio_Molteplicita_Geometrica]]
 - [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita]]
-- Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 26 · 26-11-2026|Lezione 26]] · [[00_MOC_GAL]]
 
 #GAL/autovalori/semplici-regolari

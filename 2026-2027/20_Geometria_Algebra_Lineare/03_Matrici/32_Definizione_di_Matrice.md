@@ -28,6 +28,6 @@ $$[m] \times [n] = \{(1,1),(1,2),\dots,(1,n),\ (2,1),(2,2),\dots,(2,n),\ \dots,\
 - [[31_Il_Campo_F2]]
 - [[33_Matrici_Casi_Speciali]]
 - [[34_Confronto_e_Uguaglianza_tra_Matrici]]
-- Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 3 · 30-09-2026|Lezione 3]] · [[00_MOC_GAL]]
 
 #GAL/matrici/definizione-di-matrice

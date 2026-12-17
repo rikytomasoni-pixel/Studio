@@ -37,6 +37,6 @@ $$\boxed{A=P\,B\,P^{-1}}$$
 - [[167_Simmetria_Assiale_Base_Adattata_e_Matrice_Diagonale]]
 - [[166_Esempio_Simmetria_Assiale_Matrice_nella_Base_Canonica]]
 - [[172_Matrici_Simili_Definizione_23_2]]
-- Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 23 · 19-11-2026|Lezione 23]] · [[00_MOC_GAL]]
 
 #GAL/matrice-rappresentativa/esempio-cambio-di-base

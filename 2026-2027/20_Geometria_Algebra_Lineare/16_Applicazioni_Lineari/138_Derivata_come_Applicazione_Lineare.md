@@ -36,6 +36,6 @@ $$D(x^2+x-1)=2x+1\qquad D(\sin(x))=\cos(x)\qquad D(e^x)=e^x$$
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
 - [[92_Esempi_di_Spazi_Vettoriali]]
 - [[120_Spazi_Vettoriali_Finitamente_Generati_e_Non]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/derivata

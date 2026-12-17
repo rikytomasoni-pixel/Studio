@@ -41,6 +41,6 @@ $f(x) = \dfrac{1}{x^2 - 1}$, $\quad g(x) = e^x$, $\quad (f+g)(1)\ ??$
 - [[40_Opposto_di_una_Matrice]]
 - [[24_Proprieta_delle_Operazioni_tra_Vettori]]
 - [[37_Efficienza_Computazionale]]
-- Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 3 · 30-09-2026|Lezione 3]] · [[00_MOC_GAL]]
 
 #GAL/matrici/somma-tra-matrici

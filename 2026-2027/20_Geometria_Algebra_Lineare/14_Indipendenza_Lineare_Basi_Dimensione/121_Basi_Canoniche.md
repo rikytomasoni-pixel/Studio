@@ -35,7 +35,7 @@ $$\dim\mathbb{K}[t]_{\le d}=d+1.$$
 - [[92_Esempi_di_Spazi_Vettoriali]]
 - [[32_Definizione_di_Matrice]]
 - Successiva: [[122_Estrazione_e_Completamento_Due_Problemi_Classici]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 - [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale]]
 
 #GAL/base/basi-canoniche

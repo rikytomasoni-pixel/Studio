@@ -35,6 +35,6 @@ $\Rightarrow$ $f$ **NON** è un'applicazione lineare.
 ## Note collegate
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
 - [[139_Proprieta_delle_Applicazioni_Lineari]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/controesempi

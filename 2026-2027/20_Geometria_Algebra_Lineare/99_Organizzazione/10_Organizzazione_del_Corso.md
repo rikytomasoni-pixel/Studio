@@ -66,6 +66,6 @@ Pagina WeBeep del corso: https://webeep.polimi.it/course/view.php?id=22687
 - [[11_Prodotto_Cartesiano]]
 - [[30_Matrici_come_Rappresentazione_di_Funzioni]]
 - [[12_Relazione_Binaria]]
-- Indice: [[01_Indice_Lezione_0]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 0 · 16-09-2026|Lezione 0]] · [[00_MOC_GAL]]
 
 #GAL/organizzazione/organizzazione-del-corso

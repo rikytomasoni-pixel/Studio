@@ -35,6 +35,6 @@ $$Z = T^{-1}, \qquad T = Z^{-1}$$
 - [[70_Reversibilita_del_MEG]]
 - [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]]
 - [[74_Teorema_di_Binet]]
-- Indice: [[08_Indice_Lezione_7]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 7 · 08-10-2026|Lezione 7]] · [[00_MOC_GAL]]
 
 #GAL/matrice-inversa/esistenza-della-matrice-inversa

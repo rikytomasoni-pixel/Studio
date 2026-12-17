@@ -28,6 +28,6 @@ fonte: "GAL_2026-2027_-_20261014_-_LEZIONE_10.pdf (slide 86)"
 - [[63_Rango_di_una_Matrice]]
 - [[116_Strategia_Determinante_per_Sistemi_con_Parametro]] — uso con parametri *(osservazione mia)*
 - [[112_Esercizio_5_4_Sistemi_con_Parametro]] — esercizio applicativo
-- Indice: [[11_Indice_Lezione_10]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 10 · 14-10-2026|Lezione 10]] · [[00_MOC_GAL]]
 
 #GAL/sistemi-lineari/teorema-di-cramer

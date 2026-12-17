@@ -41,6 +41,6 @@ $$x^2+1=0$$
 - [[173_La_Similitudine_tra_Matrici_e_una_Relazione_di_Equivalenza]]
 - [[185_Definizione_26_1_Polinomio_Caratteristico]]
 - [[137_Esempi_di_Applicazioni_Lineari_Matrici_Trasposizione_Traccia]] (traccia)
-- Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 26 · 26-11-2026|Lezione 26]] · [[00_MOC_GAL]]
 
 #GAL/matrici/proprieta-similitudine

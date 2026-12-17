@@ -48,6 +48,6 @@ $\underline{v}$ è un generatore della retta ma **non** è un generatore di $\ma
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - [[82_Teorema_di_Rouche_Capelli]]
 - Successiva: [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple]]
-- Indice: [[14_Indice_Lezione_13]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 13 · 19-10-2026|Lezione 13]] · [[00_MOC_GAL]]
 
 #GAL/spazi-vettoriali/generatori

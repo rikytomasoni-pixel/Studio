@@ -39,7 +39,7 @@ $\blacksquare$ *(dimostrazione non riportata)*
 - [[26_Prodotto_Interno_in_Coordinate]]
 - [[27_Prodotto_Esterno]]
 - [[23_Sistemi_di_Riferimento_e_Coordinate]]
-- Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 2 · 18-09-2026|Lezione 2]] · [[00_MOC_GAL]]
 - [[191_Definizione_28_1_Spazio_Euclideo]]
 - [[197_Definizione_28_4_Angolo_tra_Vettori]]
 - [[198_Definizione_28_5_Vettori_Ortogonali]]

@@ -43,6 +43,6 @@ $$M_{\mathcal{B}_1}^{\mathcal{C}_2}(L)=M_{\mathcal{C}_2}^{\mathcal{C}_1}(\mathrm
 - [[171_Endomorfismi_e_Matrici_Rappresentative]]
 - [[60_Matrice_Invertibile]]
 - [[141_Composizione_e_Inversione_di_Applicazioni_Lineari]]
-- Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 23 · 19-11-2026|Lezione 23]] · [[00_MOC_GAL]]
 
 #GAL/matrice-rappresentativa/cambio-di-base

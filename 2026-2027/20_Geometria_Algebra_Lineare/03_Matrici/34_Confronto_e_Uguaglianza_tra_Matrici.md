@@ -29,6 +29,6 @@ $f : \mathbb{R} \to \mathbb{R}$?
 - [[35_Somma_tra_Matrici]]
 - [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
 - [[42_Prodotto_e_Composizione_di_Funzioni]]
-- Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 3 · 30-09-2026|Lezione 3]] · [[00_MOC_GAL]]
 
 #GAL/matrici/confronto-e-uguaglianza-tra-matrici

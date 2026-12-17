@@ -69,6 +69,6 @@ $\blacksquare$
 - [[69_Pivot_e_Matrice_a_Scala]]
 - [[63_Rango_di_una_Matrice]]
 - [[73_MEG_e_Rango]]
-- Indice: [[10_Indice_Lezione_9]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 9 · 12-10-2026|Lezione 9]] · [[00_MOC_GAL]]
 
 #GAL/sistemi-lineari/teorema-di-rouche-capelli

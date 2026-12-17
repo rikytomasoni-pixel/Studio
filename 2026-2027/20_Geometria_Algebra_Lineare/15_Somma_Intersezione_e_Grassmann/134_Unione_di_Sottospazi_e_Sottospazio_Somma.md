@@ -45,6 +45,6 @@ $$\dim(H_1+H_2)=\dim(H_1)+\dim(H_2)-\dim(H_1\cap H_2)$$
 - [[95_Combinazioni_Lineari_e_Span]]
 - [[94_Sottospazi_Vettoriali]]
 - [[135_Formula_di_Grassmann_Teorema_16_3]]
-- Indice: [[17_Indice_Lezione_16]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 16 · 04-11-2026|Lezione 16]] · [[00_MOC_GAL]]
 
 #GAL/sottospazi/somma

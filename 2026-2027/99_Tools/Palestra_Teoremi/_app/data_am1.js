@@ -1,7 +1,7 @@
 // Teoremi AM1 (D15-D27) — contenuti ricavati dalle note del vault
 window.TEOREMI = (window.TEOREMI || []).concat([
 {
- id:"am-zeri", mat:"AM1", code:"D15", titolo:"Teorema degli zeri", nota:"111_Teorema_degli_Zeri", lez:"L15",
+ id:"am-zeri", mat:"AM1", code:"D15", titolo:"Teorema degli zeri", nota:"111_Teorema_degli_Zeri", lez:"L15", data:"2026-11-04", ord:16,
  deps:[],
  enun:String.raw`Sia $f:[a,b]\to\mathbb{R}$ continua con $f(a)\cdot f(b)<0$. Allora $\exists x_0\in(a,b)$ tale che $f(x_0)=0$. Se inoltre $f$ è strettamente monotona, $x_0$ è unico.`,
  trap:String.raw`Servono: continuità <b>e</b> intervallo chiuso e limitato <b>e</b> segni discordi. Senza continuità (es. funzione a salto) lo zero può non esistere.`,
@@ -22,7 +22,7 @@ $$0\ge\lim f(b_n)f(a_n)=\big(f(x_0)\big)^2\ge0\ \Rightarrow\ f(x_0)=0.$$`},
  ]
 },
 {
- id:"am-valint", mat:"AM1", code:"D16", titolo:"Teorema dei valori intermedi", nota:"113_Teorema_dei_Valori_Intermedi", lez:"L16",
+ id:"am-valint", mat:"AM1", code:"D16", titolo:"Teorema dei valori intermedi", nota:"113_Teorema_dei_Valori_Intermedi", lez:"L16", data:"2026-11-06", ord:20,
  deps:["am-zeri"],
  enun:String.raw`Sia $f:I\to\mathbb{R}$ continua, $I$ intervallo. Se $y_1,y_2\in\operatorname{Im}f$, per ogni $\lambda$ compreso tra $y_1$ e $y_2$ esiste $x_0\in I$ con $f(x_0)=\lambda$. In particolare $\operatorname{Im}f$ è un intervallo.`,
  trap:String.raw`Serve che il dominio sia un <b>intervallo</b> (altrimenti l'immagine può avere buchi).`,
@@ -40,7 +40,7 @@ $$0\ge\lim f(b_n)f(a_n)=\big(f(x_0)\big)^2\ge0\ \Rightarrow\ f(x_0)=0.$$`},
  ]
 },
 {
- id:"am-weier", mat:"AM1", code:"D17", titolo:"Teorema di Weierstrass", nota:"112_Teorema_di_Weierstrass", lez:"L15-L16",
+ id:"am-weier", mat:"AM1", code:"D17", titolo:"Teorema di Weierstrass", nota:"112_Teorema_di_Weierstrass", lez:"L15-L16", data:"2026-11-04", ord:17,
  deps:[],
  enun:String.raw`Sia $f:[a,b]\to\mathbb{R}$ continua. Allora $f$ ammette massimo e minimo assoluti: $\exists x_m,x_M\in[a,b]$ con $f(x_m)\le f(x)\le f(x_M)$ per ogni $x\in[a,b]$.`,
  trap:String.raw`Cade se manca una ipotesi: $f$ non continua, intervallo non limitato o non chiuso (es. $f(x)=x$ su $(0,1)$ non ha massimo).`,
@@ -60,7 +60,7 @@ $$0\ge\lim f(b_n)f(a_n)=\big(f(x_0)\big)^2\ge0\ \Rightarrow\ f(x_0)=0.$$`},
  ]
 },
 {
- id:"am-derivcont", mat:"AM1", code:"D18", titolo:"Derivabile ⇒ continua", nota:"129_Derivabilita_e_Continuita", lez:"L17",
+ id:"am-derivcont", mat:"AM1", code:"D18", titolo:"Derivabile ⇒ continua", nota:"129_Derivabilita_e_Continuita", lez:"L17", data:"2026-11-11", ord:26,
  deps:[],
  enun:String.raw`Se $f$ è derivabile in $x_0$, allora $f$ è continua in $x_0$.`,
  trap:String.raw`Il viceversa è falso: $f(x)=|x|$ è continua in $0$ ma $f'_+(0)=1\ne-1=f'_-(0)$.`,
@@ -76,7 +76,7 @@ $$0\ge\lim f(b_n)f(a_n)=\big(f(x_0)\big)^2\ge0\ \Rightarrow\ f(x_0)=0.$$`},
  ]
 },
 {
- id:"am-diffbl", mat:"AM1", code:"D19", titolo:"Derivabile ⇔ differenziabile", nota:"127_Differenziabilita_e_Approssimazione_Lineare", lez:"L17",
+ id:"am-diffbl", mat:"AM1", code:"D19", titolo:"Derivabile ⇔ differenziabile", nota:"127_Differenziabilita_e_Approssimazione_Lineare", lez:"L17", data:"2026-11-11", ord:23,
  deps:[],
  enun:String.raw`$f$ è derivabile in $x_0$ se e solo se è differenziabile in $x_0$, cioè $\exists m$: $f(x)=f(x_0)+m(x-x_0)+o(x-x_0)$ per $x\to x_0$. In tal caso $m=f'(x_0)$.`,
  trap:String.raw`Per funzioni di <b>più</b> variabili le due nozioni non sono equivalenti.`,
@@ -93,7 +93,7 @@ $$f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0).$$ Quindi $f$ è differenziabile con $m=f'
  ]
 },
 {
- id:"am-fermat", mat:"AM1", code:"D20", titolo:"Teorema di Fermat", nota:"137_Teorema_di_Fermat", lez:"L18",
+ id:"am-fermat", mat:"AM1", code:"D20", titolo:"Teorema di Fermat", nota:"137_Teorema_di_Fermat", lez:"L18", data:"2026-11-13", ord:32,
  deps:[],
  enun:String.raw`Sia $f:(a,b)\to\mathbb{R}$, $x_0\in(a,b)$. Se $x_0$ è un punto di estremo (locale) per $f$ e $f$ è derivabile in $x_0$, allora $f'(x_0)=0$.`,
  trap:String.raw`Il punto deve essere <b>interno</b>, e serve la derivabilità. Il viceversa è falso: $x^3$ ha $f'(0)=0$ ma non è un estremo.`,
@@ -109,7 +109,7 @@ $$f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0).$$ Quindi $f$ è differenziabile con $m=f'
  ]
 },
 {
- id:"am-rolle", mat:"AM1", code:"D21", titolo:"Teorema di Rolle", nota:"141_Teorema_di_Rolle", lez:"L18",
+ id:"am-rolle", mat:"AM1", code:"D21", titolo:"Teorema di Rolle", nota:"141_Teorema_di_Rolle", lez:"L18", data:"2026-11-13", ord:33,
  deps:["am-weier","am-fermat"],
  enun:String.raw`Sia $f:[a,b]\to\mathbb{R}$ continua in $[a,b]$, derivabile in $(a,b)$ e con $f(a)=f(b)$. Allora $\exists c\in(a,b)$ con $f'(c)=0$.`,
  trap:String.raw`Tutte e tre le ipotesi servono: $f(x)=|x|$ su $[-1,1]$ non è derivabile in $0$ e non c'è nessun punto a tangente orizzontale.`,
@@ -125,7 +125,7 @@ $$f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0).$$ Quindi $f$ è differenziabile con $m=f'
  ]
 },
 {
- id:"am-lagrange", mat:"AM1", code:"D22", titolo:"Teorema del valor medio di Lagrange", nota:"142_Teorema_di_Lagrange", lez:"L18",
+ id:"am-lagrange", mat:"AM1", code:"D22", titolo:"Teorema del valor medio di Lagrange", nota:"142_Teorema_di_Lagrange", lez:"L18", data:"2026-11-13", ord:34,
  deps:["am-rolle"],
  enun:String.raw`Sia $f:[a,b]\to\mathbb{R}$ continua in $[a,b]$ e derivabile in $(a,b)$. Allora $\exists c\in(a,b)$ tale che $f'(c)=\dfrac{f(b)-f(a)}{b-a}$.`,
  trap:String.raw`Geometricamente: esiste un punto in cui la tangente è parallela alla corda per $(a,f(a))$ e $(b,f(b))$. Con $f(a)=f(b)$ si ritrova Rolle.`,
@@ -141,7 +141,7 @@ $$f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0).$$ Quindi $f$ è differenziabile con $m=f'
  ]
 },
 {
- id:"am-costanti", mat:"AM1", code:"D23", titolo:"Caratterizzazione delle funzioni costanti", nota:"143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo", lez:"L18",
+ id:"am-costanti", mat:"AM1", code:"D23", titolo:"Caratterizzazione delle funzioni costanti", nota:"143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo", lez:"L18", data:"2026-11-13", ord:35,
  deps:["am-lagrange"],
  enun:String.raw`Sia $f:I\to\mathbb{R}$, $I$ intervallo. Allora $f$ è costante in $I$ se e solo se $f$ è derivabile in $I$ con $f'(x)=0$ per ogni $x\in I$.`,
  trap:String.raw`L'ipotesi "intervallo" è necessaria: $f=1$ su $(0,\infty)$ e $f=-1$ su $(-\infty,0)$ ha $f'\equiv0$ ma non è costante.`,
@@ -157,7 +157,7 @@ $$f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0).$$ Quindi $f$ è differenziabile con $m=f'
  ]
 },
 {
- id:"am-monot", mat:"AM1", code:"D23", titolo:"Test di monotonia", nota:"140_Test_di_Monotonia", lez:"L18-L19",
+ id:"am-monot", mat:"AM1", code:"D23", titolo:"Test di monotonia", nota:"140_Test_di_Monotonia", lez:"L18-L19", data:"2026-11-13", ord:36,
  deps:["am-lagrange","am-derivcont"],
  enun:String.raw`Sia $f:(a,b)\to\mathbb{R}$ derivabile. Allora $f$ è crescente $\iff f'(x)\ge0$ per ogni $x$. Inoltre $f'(x)>0$ per ogni $x\Rightarrow f$ strettamente crescente.`,
  trap:String.raw`L'ultima implicazione non si inverte: $x^3$ è strettamente crescente ma $f'(0)=0$.`,
@@ -173,7 +173,7 @@ $$f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0).$$ Quindi $f$ è differenziabile con $m=f'
  ]
 },
 {
- id:"am-peano", mat:"AM1", code:"D24", titolo:"Taylor con resto di Peano", nota:"168_Teorema_di_Taylor_con_Resto_di_Peano", lez:"L20-L21",
+ id:"am-peano", mat:"AM1", code:"D24", titolo:"Taylor con resto di Peano", nota:"168_Teorema_di_Taylor_con_Resto_di_Peano", lez:"L20-L21", data:"2026-11-20", ord:40,
  deps:["am-diffbl"],
  enun:String.raw`Sia $f$ derivabile $n$ volte in $x_0$, $n\ge1$. Allora per $x\to x_0$
 $$f(x)=\sum_{k=0}^n\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k+o\big((x-x_0)^n\big).$$`,
@@ -192,7 +192,7 @@ $$f(x)=\sum_{k=0}^n\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k+o\big((x-x_0)^n\big).$$`,
  ]
 },
 {
- id:"am-primitive", mat:"AM1", code:"D25", titolo:"Struttura dell'integrale indefinito", nota:"184_Caratterizzazione_delle_Primitive_su_un_Intervallo", lez:"L22",
+ id:"am-primitive", mat:"AM1", code:"D25", titolo:"Struttura dell'integrale indefinito", nota:"184_Caratterizzazione_delle_Primitive_su_un_Intervallo", lez:"L22", data:"2026-11-27", ord:45,
  deps:["am-costanti"],
  enun:String.raw`Sia $f:I\to\mathbb{R}$, $I$ intervallo. (1) Se $F$ è una primitiva di $f$ allora $F+c$ lo è, per ogni $c\in\mathbb{R}$. (2) Se $F_1,F_2$ sono primitive di $f$ in $I$, esiste $c\in\mathbb{R}$ con $F_1=F_2+c$ su $I$.`,
  trap:String.raw`Su un dominio che <b>non</b> è un intervallo (es. $1/x$ su $\mathbb{R}\setminus\{0\}$) le costanti possono essere diverse sulle due semirette.`,
@@ -208,7 +208,7 @@ $$f(x)=\sum_{k=0}^n\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k+o\big((x-x_0)^n\big).$$`,
  ]
 },
 {
- id:"am-media", mat:"AM1", code:"D26", titolo:"Teorema della media integrale", nota:"206_Teorema_della_Media_Integrale", lez:"L23",
+ id:"am-media", mat:"AM1", code:"D26", titolo:"Teorema della media integrale", nota:"206_Teorema_della_Media_Integrale", lez:"L23", data:"2026-12-02", ord:48,
  deps:["am-weier","am-valint"],
  enun:String.raw`Sia $f:[a,b]\to\mathbb{R}$ continua. Allora $\exists x_0\in[a,b]$ tale che $f(x_0)=\dfrac1{b-a}\displaystyle\int_a^bf(x)\,dx$.`,
  trap:String.raw`Il numero $\frac1{b-a}\int_a^bf$ è il <i>valor medio</i> di $f$ su $[a,b]$: il teorema dice che una funzione continua lo assume davvero.`,
@@ -225,7 +225,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-tfc1", mat:"AM1", code:"D27·I", titolo:"Teorema fondamentale del calcolo integrale I", nota:"207_Teorema_Fondamentale_del_Calcolo_Integrale_I", lez:"L23",
+ id:"am-tfc1", mat:"AM1", code:"D27·I", titolo:"Teorema fondamentale del calcolo integrale I", nota:"207_Teorema_Fondamentale_del_Calcolo_Integrale_I", lez:"L23", data:"2026-12-02", ord:49,
  deps:["am-primitive"],
  noProof:true,
  enun:String.raw`Sia $f:[a,b]\to\mathbb{R}$ Riemann integrabile e dotata di una primitiva $F:[a,b]\to\mathbb{R}$. Allora $\displaystyle\int_a^bf(x)\,dx=F(b)-F(a)$.`,
@@ -233,7 +233,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  passi:[]
 },
 {
- id:"am-tfccont", mat:"AM1", code:"D27", titolo:"Teorema fondamentale del calcolo integrale (funzioni continue)", nota:"233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue", lez:"L25",
+ id:"am-tfccont", mat:"AM1", code:"D27", titolo:"Teorema fondamentale del calcolo integrale (funzioni continue)", nota:"233_Teorema_Fondamentale_del_Calcolo_Integrale_per_Funzioni_Continue", lez:"L25", data:"2026-12-09", ord:58,
  deps:["am-media"],
  enun:String.raw`Se $f:[a,b]\to\mathbb{R}$ è continua e $x_0\in[a,b]$, allora $F(x)=\int_{x_0}^xf(t)\,dt$ è derivabile in ogni $x\in[a,b]$ e $F'(x)=f(x)$: $F$ è primitiva di $f$.`,
  trap:String.raw`Il cuore è la media integrale applicata su $[x,x+h]$: il punto $x_h$ dipende da $h$ e tende a $x$ per i carabinieri.`,
@@ -249,7 +249,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-tfcprim", mat:"AM1", code:"Cor", titolo:"Primitive delle funzioni continue e G(b)−G(a)", nota:"234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale", lez:"L25",
+ id:"am-tfcprim", mat:"AM1", code:"Cor", titolo:"Primitive delle funzioni continue e G(b)−G(a)", nota:"234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale", lez:"L25", data:"2026-12-09", ord:59,
  deps:["am-tfccont","am-primitive"],
  enun:String.raw`Se $f:[a,b]\to\mathbb{R}$ è continua, ammette primitive, tutte e sole della forma $F(x)=\int_a^xf(t)\,dt+c$, e per ogni primitiva $G$ vale $\int_a^bf(t)\,dt=G(b)-G(a)$.`,
  trap:String.raw`È il TFC I per le funzioni continue: unisce TFC (esistenza di una primitiva) e la struttura dell'insieme delle primitive (D25).`,
@@ -261,7 +261,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-estremivar", mat:"AM1", code:"Cor", titolo:"Derivata di ∫ da α(x) a β(x)", nota:"236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili", lez:"L25",
+ id:"am-estremivar", mat:"AM1", code:"Cor", titolo:"Derivata di ∫ da α(x) a β(x)", nota:"236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili", lez:"L25", data:"2026-12-09", ord:60,
  deps:["am-tfccont"],
  enun:String.raw`Se $f:\mathbb{R}\to\mathbb{R}$ è continua e $\alpha,\beta$ derivabili, $G(x)=\int_{\alpha(x)}^{\beta(x)}f(t)\,dt$ è derivabile e $G'(x)=\beta'(x)f(\beta(x))-\alpha'(x)f(\alpha(x))$.`,
  trap:String.raw`Si spezza l'integrale in un punto fisso $x_0$ e si usa la regola della catena.`,
@@ -275,7 +275,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-confrimpr", mat:"AM1", code:"D28", titolo:"Teorema del confronto per integrali impropri", nota:"223_Teorema_del_Confronto_per_Integrali_Impropri", lez:"L24",
+ id:"am-confrimpr", mat:"AM1", code:"D28", titolo:"Teorema del confronto per integrali impropri", nota:"223_Teorema_del_Confronto_per_Integrali_Impropri", lez:"L24", data:"2026-12-04", ord:57,
  deps:[],
  enun:String.raw`Siano $f,g:[a,b)\to\mathbb{R}$ ($b\in\mathbb{R}\cup\{+\infty\}$) integrabili in $[a,k]$ per ogni $k\in(a,b)$, con $0\le f(x)\le g(x)$ per $x\in[x_0,b)$. Allora $\int_a^bf$ e $\int_a^bg$ esistono in $\overline{\mathbb{R}}$ e: 1) se $\int_a^bg$ converge, converge $\int_a^bf$; 2) se $\int_a^bf$ diverge, diverge $\int_a^bg$. Se $a=x_0$: $0\le\int_a^bf\le\int_a^bg$.`,
  trap:String.raw`Serve il segno: $0\le f\le g$. Senza positività le funzioni integrali non sono monotone e il limite potrebbe non esistere.`,
@@ -295,7 +295,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-unicita", mat:"AM1", code:"Teo", titolo:"Unicità del limite (funzioni)", nota:"85_Teorema_di_Unicita_del_Limite", lez:"L13",
+ id:"am-unicita", mat:"AM1", code:"Teo", titolo:"Unicità del limite (funzioni)", nota:"85_Teorema_di_Unicita_del_Limite", lez:"L13", data:"2026-10-23", ord:9,
  deps:[],
  enun:String.raw`Data $f:I\subseteq\mathbb{R}\to\mathbb{R}$ e $x_0\in\overline{\mathbb{R}}$ punto di accumulazione per $I$, se esiste $\lim_{x\to x_0}f(x)=\ell\in\overline{\mathbb{R}}$ allora tale limite è unico.`,
  trap:String.raw`Si passa dalla definizione successionale: tutto si riduce all'unicità del limite per successioni.`,
@@ -309,7 +309,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-algcont", mat:"AM1", code:"Teo", titolo:"Algebra delle funzioni continue", nota:"103_Algebra_delle_Funzioni_Continue", lez:"L15",
+ id:"am-algcont", mat:"AM1", code:"Teo", titolo:"Algebra delle funzioni continue", nota:"103_Algebra_delle_Funzioni_Continue", lez:"L15", data:"2026-11-04", ord:12,
  deps:[],
  enun:String.raw`Se $f,g$ sono continue in $x_0$, allora sono continue in $x_0$ anche $f\pm g$, $f\cdot g$, $f/g$ (se $g(x_0)\ne0$) e $f^\alpha$ (se ben definita in un intorno di $x_0$).`,
  trap:String.raw`Non c'è nulla di nuovo da dimostrare: i limiti esistono e sono finiti, quindi si applica l'algebra dei limiti.`,
@@ -321,7 +321,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-compcont", mat:"AM1", code:"Cor", titolo:"Continuità della funzione composta", nota:"105_Continuita_della_Funzione_Composta", lez:"L15",
+ id:"am-compcont", mat:"AM1", code:"Cor", titolo:"Continuità della funzione composta", nota:"105_Continuita_della_Funzione_Composta", lez:"L15", data:"2026-11-04", ord:13,
  deps:[],
  enun:String.raw`Se $g$ è continua in $x_0$ e $f$ è continua in $t_0=g(x_0)$, allora $f\circ g$ è definita in un intorno di $x_0$ ed è continua in $x_0$: $\lim_{x\to x_0}f(g(x))=f(g(x_0))$.`,
  trap:String.raw`Serve la continuità di $f$ in $t_0$: è quella che permette di "portare il limite dentro" $f$.`,
@@ -333,7 +333,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-asint", mat:"AM1", code:"Prop", titolo:"Proprietà dell'asintotico (funzioni)", nota:"107_Proprieta_degli_Asintotici_per_Funzioni", lez:"L15",
+ id:"am-asint", mat:"AM1", code:"Prop", titolo:"Proprietà dell'asintotico (funzioni)", nota:"107_Proprieta_degli_Asintotici_per_Funzioni", lez:"L15", data:"2026-11-04", ord:14,
  deps:[],
  enun:String.raw`1) Se $f_1\sim f_2$ e $g_1\sim g_2$ per $x\to x_0$, allora $f_1g_1\sim f_2g_2$, $\frac{f_1}{g_1}\sim\frac{f_2}{g_2}$, $f_1^\alpha\sim f_2^\alpha$. 2) Se $f\sim g$, allora $\lim f$ esiste in $\overline{\mathbb{R}}$ se e solo se esiste $\lim g$, e in tal caso sono uguali.`,
  trap:String.raw`L'asintotico NON passa a somme, differenze, logaritmi ed esponenziali.`,
@@ -349,7 +349,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-sinx", mat:"AM1", code:"Lim", titolo:"Limite notevole sin x / x", nota:"108_Limiti_Notevoli_di_Funzioni", lez:"L17",
+ id:"am-sinx", mat:"AM1", code:"Lim", titolo:"Limite notevole sin x / x", nota:"108_Limiti_Notevoli_di_Funzioni", lez:"L17", data:"2026-11-11", ord:24,
  deps:[],
  enun:String.raw`$\displaystyle\lim_{x\to0}\frac{\sin x}{x}=1$.`,
  trap:String.raw`La disuguaglianza $\sin x\le x\le\tan x$ vale per $x\in[0,\pi/2)$: per $x<0$ si usa che $\frac{\sin x}{x}$ è pari.`,
@@ -365,7 +365,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-cosx", mat:"AM1", code:"Lim", titolo:"Limite notevole (1 − cos x) / x²", nota:"108_Limiti_Notevoli_di_Funzioni", lez:"L17",
+ id:"am-cosx", mat:"AM1", code:"Lim", titolo:"Limite notevole (1 − cos x) / x²", nota:"108_Limiti_Notevoli_di_Funzioni", lez:"L17", data:"2026-11-11", ord:25,
  deps:["am-sinx"],
  enun:String.raw`$\displaystyle\lim_{x\to0}\frac{1-\cos x}{x^2}=\frac12$.`,
  trap:String.raw`Si riconduce a $\frac{\sin t}{t}\to1$ con il cambio di variabile $t=\frac x2$ (oppure moltiplicando per il coniugato).`,
@@ -377,7 +377,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-limlog", mat:"AM1", code:"Lim", titolo:"Limiti notevoli di log, esponenziale e potenza", nota:"108_Limiti_Notevoli_di_Funzioni", lez:"L16",
+ id:"am-limlog", mat:"AM1", code:"Lim", titolo:"Limiti notevoli di log, esponenziale e potenza", nota:"108_Limiti_Notevoli_di_Funzioni", lez:"L16", data:"2026-11-06", ord:22,
  deps:[],
  enun:String.raw`$\displaystyle\lim_{x\to0}\frac{\log(1+x)}{x}=1,\quad\lim_{x\to0}\frac{e^x-1}{x}=1,\quad\lim_{x\to0}\frac{(1+x)^\alpha-1}{x}=\alpha\ \ (\alpha\in\mathbb{R})$.`,
  trap:String.raw`Tutto discende dal limite di Nepero $\lim_{x\to\pm\infty}(1+\frac1x)^x=e$, enunciato ma non dimostrato, più cambi di variabile.`,
@@ -393,7 +393,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-gerarchia", mat:"AM1", code:"Teo", titolo:"Gerarchia degli infiniti (funzioni)", nota:"109_Gerarchia_degli_Infiniti_per_Funzioni", lez:"L15-L19",
+ id:"am-gerarchia", mat:"AM1", code:"Teo", titolo:"Gerarchia degli infiniti (funzioni)", nota:"109_Gerarchia_degli_Infiniti_per_Funzioni", lez:"L15-L19", data:"2026-11-04", ord:15,
  deps:[],
  enun:String.raw`Siano $a>1$, $\alpha,\beta>0$. Allora per $x\to+\infty$: $(\log_ax)^\alpha=o(x^\beta)$ e $x^\beta=o(a^x)$.`,
  trap:String.raw`De l'Hôpital si usa solo sui casi base $x/e^{\beta x}$ e $\log_ax/x^\beta$; le potenze si gestiscono con la continuità di $t\mapsto t^\alpha$.`,
@@ -409,7 +409,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-immagine", mat:"AM1", code:"Cor", titolo:"Immagine di una funzione continua su [a,b]", nota:"114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso", lez:"L16",
+ id:"am-immagine", mat:"AM1", code:"Cor", titolo:"Immagine di una funzione continua su [a,b]", nota:"114_Immagine_di_una_Funzione_Continua_su_un_Intervallo_Chiuso", lez:"L16", data:"2026-11-06", ord:21,
  deps:["am-weier","am-valint"],
  enun:String.raw`Se $f:[a,b]\to\mathbb{R}$ è continua, allora $\operatorname{Im}f=[m,M]$ con $m=\min_{[a,b]}f$ e $M=\max_{[a,b]}f$.`,
  trap:String.raw`Weierstrass dà gli estremi (assunti), i valori intermedi danno tutto ciò che sta in mezzo.`,
@@ -421,7 +421,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-prolung", mat:"AM1", code:"Teo", titolo:"Prolungamento della derivata prima", nota:"148_Teorema_di_Prolungamento_della_Derivata_Prima", lez:"L19",
+ id:"am-prolung", mat:"AM1", code:"Teo", titolo:"Prolungamento della derivata prima", nota:"148_Teorema_di_Prolungamento_della_Derivata_Prima", lez:"L19", data:"2026-11-18", ord:37,
  deps:["am-lagrange"],
  enun:String.raw`Sia $f:[a,b)\to\mathbb{R}$ continua in $[a,b)$ e derivabile in $(a,b)$, e supponiamo esista $m=\lim_{x\to a^+}f'(x)\in\overline{\mathbb{R}}$. Allora esiste $f'_+(a)=\lim_{h\to0^+}\frac{f(a+h)-f(a)}h=m$.`,
  trap:String.raw`Serve la continuità di $f$ in $a$ (per applicare Lagrange su $[a,a+h]$); il punto $c_h$ dipende da $h$.`,
@@ -437,7 +437,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-discder", mat:"AM1", code:"Cor", titolo:"Discontinuità della funzione derivata", nota:"151_Discontinuita_della_Funzione_Derivata", lez:"L19",
+ id:"am-discder", mat:"AM1", code:"Cor", titolo:"Discontinuità della funzione derivata", nota:"151_Discontinuita_della_Funzione_Derivata", lez:"L19", data:"2026-11-18", ord:38,
  deps:["am-prolung"],
  enun:String.raw`Sia $I$ intervallo e $f$ derivabile in ogni punto di $I$. Allora $f':I\to\mathbb{R}$ può avere solo discontinuità di II specie (niente discontinuità eliminabili né a salto).`,
  trap:String.raw`Esempio di discontinuità di II specie: $x^2\sin\frac1x$, dove $f'$ contiene $\cos\frac1x$ che non ha limite.`,
@@ -451,7 +451,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-eulero", mat:"AM1", code:"Teo", titolo:"Formula di Eulero", nota:"180_Esponenziale_Complesso_e_Formula_di_Eulero", lez:"L21",
+ id:"am-eulero", mat:"AM1", code:"Teo", titolo:"Formula di Eulero", nota:"180_Esponenziale_Complesso_e_Formula_di_Eulero", lez:"L21", data:"2026-11-25", ord:41,
  deps:[],
  enun:String.raw`Con $e^z=\sum_{k=0}^\infty\frac{z^k}{k!}$ (serie assolutamente convergente in $\mathbb{C}$): $e^{i\theta}=\cos\theta+i\sin\theta$ per ogni $\theta\in\mathbb{R}$.`,
  trap:String.raw`Separare termini pari e dispari è lecito solo perché la serie converge assolutamente.`,
@@ -465,7 +465,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-parti", mat:"AM1", code:"Prop", titolo:"Integrazione per parti", nota:"189_Integrazione_per_Parti", lez:"L22",
+ id:"am-parti", mat:"AM1", code:"Prop", titolo:"Integrazione per parti", nota:"189_Integrazione_per_Parti", lez:"L22", data:"2026-11-27", ord:46,
  deps:["am-primitive"],
  enun:String.raw`Siano $f,g$ derivabili nell'intervallo $I$. Allora $\int f'g\,dx=fg-\int fg'\,dx$: se $H$ è primitiva di $fg'$ in $I$, allora $fg-H$ è primitiva di $f'g$.`,
  trap:String.raw`È solo la regola del prodotto letta al contrario.`,
@@ -477,7 +477,7 @@ $$m(b-a)=\int_a^bm\,dx\le\int_a^bf(x)\,dx\le\int_a^bM\,dx=M(b-a).$$`},
  ]
 },
 {
- id:"am-sostit", mat:"AM1", code:"Prop", titolo:"Integrazione per sostituzione", nota:"190_Integrazione_per_Sostituzione", lez:"L22",
+ id:"am-sostit", mat:"AM1", code:"Prop", titolo:"Integrazione per sostituzione", nota:"190_Integrazione_per_Sostituzione", lez:"L22", data:"2026-11-27", ord:47,
  deps:["am-primitive"],
  enun:String.raw`Sia $f:I\to\mathbb{R}$ e $\psi:J\to I$ derivabile ($I,J$ intervalli). Se $F$ è primitiva di $f$ in $I$, allora $F\circ\psi$ è primitiva di $(f\circ\psi)\psi'$ in $J$: $\int f(\psi(t))\psi'(t)\,dt=\int f(x)\,dx$ con $x=\psi(t)$.`,
  trap:String.raw`Per tornare indietro (sostituzione "inversa") serve $\psi$ invertibile con $\psi'\ne0$.`,

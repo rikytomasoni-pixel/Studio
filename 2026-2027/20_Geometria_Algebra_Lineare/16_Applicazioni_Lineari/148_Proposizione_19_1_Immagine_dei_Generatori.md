@@ -27,6 +27,6 @@ Conseguenze: [[149_Conseguenze_della_Suriettivita_Generatori_e_Dimensione]].
 - [[96_Insieme_di_Generatori]]
 - [[95_Combinazioni_Lineari_e_Span]]
 - [[139_Proprieta_delle_Applicazioni_Lineari]]
-- Indice: [[20_Indice_Lezione_19]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 19 · 11-11-2026|Lezione 19]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/immagine-generatori

@@ -31,6 +31,6 @@ Dalla lezione di ieri: «non tutte le relazioni sono di equivalenza» (vedi [[14
 - [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]]
 - [[14_Relazione_di_Equivalenza]]
 - [[16_Funzioni]]
-- Indice: [[02_Indice_Lezione_1]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 1 · 17-09-2026|Lezione 1]] · [[00_MOC_GAL]]
 
 #GAL/fondamenti-teorici/relazione-di-ordine

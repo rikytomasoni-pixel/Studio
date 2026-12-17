@@ -38,6 +38,6 @@ Sia $R \subseteq A \times A$ (vedi [[12_Relazione_Binaria]]).
 - [[12_Relazione_Binaria]]
 - [[14_Relazione_di_Equivalenza]]
 - [[15_Relazione_di_Ordine]]
-- Indice: [[01_Indice_Lezione_0]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 0 · 16-09-2026|Lezione 0]] · [[00_MOC_GAL]]
 
 #GAL/fondamenti-teorici/proprieta-riflessiva-simmetrica-transitiva

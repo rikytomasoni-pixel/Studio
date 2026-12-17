@@ -51,6 +51,6 @@ $$\{x^2=0\}=\lim_{t\to0}\left\{\frac{x^2}{a^2}-t\,\frac{y^2}{b^2}=0\right\}=\lim
 - [[237_Parabola_come_Luogo_Geometrico]]
 - [[240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale]]
 - [[242_Classificazione_Casi_di_Rango_2_Ellissi_e_Iperboli]]
-- [[35_Indice_Lezione_34]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 34 · 17-12-2026|Lezione 34]] · [[00_MOC_GAL]]
 
 #GAL/coniche/classificazione
