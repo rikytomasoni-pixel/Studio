@@ -21,7 +21,7 @@ window.TEOREMI = (window.TEOREMI || []).concat([
  ]
 },
 {
- id:"gal-lemma", mat:"GAL", code:"Teo 15.1", titolo:"Lemma fondamentale", nota:"117_Lemma_Fondamentale_Teorema_15_1", lez:"L15", data:"2026-10-28", ord:10,
+ id:"gal-lemma", mat:"GAL", code:"Teo 15.1", titolo:"Lemma fondamentale", nota:"117_Lemma_Fondamentale_Teorema_15_1", lez:"L15", data:"2026-10-28", ord:11,
  deps:["gal-rc"],
  enun:String.raw`Sia $T=\{\underline v_1,\dots,\underline v_m\}$ un insieme di generatori di $V$ e $S=\{\underline w_1,\dots,\underline w_n\}\subseteq V$ con $n>m$. Allora $S$ è linearmente dipendente.`,
  trap:String.raw`In parole: se $V$ è generato da $m$ vettori, ogni insieme con più di $m$ vettori è dipendente.`,
@@ -39,7 +39,7 @@ window.TEOREMI = (window.TEOREMI || []).concat([
  ]
 },
 {
- id:"gal-dim", mat:"GAL", code:"Teo 15.2", titolo:"Teorema della dimensione", nota:"118_Teorema_della_Dimensione_Teorema_15_2", lez:"L15", data:"2026-10-28", ord:11,
+ id:"gal-dim", mat:"GAL", code:"Teo 15.2", titolo:"Teorema della dimensione", nota:"118_Teorema_della_Dimensione_Teorema_15_2", lez:"L15", data:"2026-10-28", ord:12,
  deps:["gal-lemma"],
  enun:String.raw`Se $T=\{\underline v_1,\dots,\underline v_m\}$ e $S=\{\underline w_1,\dots,\underline w_n\}$ sono basi di $V$, allora $m=n$.`,
  trap:String.raw`È ciò che rende ben definita la dimensione di $V$ (numero di elementi di una base).`,
@@ -55,7 +55,7 @@ window.TEOREMI = (window.TEOREMI || []).concat([
  ]
 },
 {
- id:"gal-grass", mat:"GAL", code:"Teo 16.3", titolo:"Formula di Grassmann", nota:"135_Formula_di_Grassmann_Teorema_16_3", lez:"L16", data:"2026-11-04", ord:18,
+ id:"gal-grass", mat:"GAL", code:"Teo 16.3", titolo:"Formula di Grassmann", nota:"135_Formula_di_Grassmann_Teorema_16_3", lez:"L16", data:"2026-11-04", ord:19,
  deps:["gal-dim"],
  enun:String.raw`Siano $H_1,H_2$ sottospazi finitamente generati di $V$. Allora
 $$\dim(H_1+H_2)=\dim H_1+\dim H_2-\dim(H_1\cap H_2).$$`,
@@ -76,7 +76,7 @@ $$\dim(H_1+H_2)=\dim H_1+\dim H_2-\dim(H_1\cap H_2).$$`,
  ]
 },
 {
- id:"gal-inj", mat:"GAL", code:"Teo 20.1", titolo:"Criterio di iniettività", nota:"152_Teorema_20_1_Criterio_di_Iniettivita", lez:"L20", data:"2026-11-12", ord:28,
+ id:"gal-inj", mat:"GAL", code:"Teo 20.1", titolo:"Criterio di iniettività", nota:"152_Teorema_20_1_Criterio_di_Iniettivita", lez:"L20", data:"2026-11-12", ord:29,
  deps:[],
  enun:String.raw`Data $L:V\to W$ lineare: $L$ è iniettiva $\iff\ker(L)=\{\underline 0_V\}$.`,
  trap:String.raw`Si usa la linearità: $L(\underline v_1)-L(\underline v_2)=L(\underline v_1-\underline v_2)$.`,
@@ -92,7 +92,7 @@ $$\dim(H_1+H_2)=\dim H_1+\dim H_2-\dim(H_1\cap H_2).$$`,
  ]
 },
 {
- id:"gal-fibra", mat:"GAL", code:"Teo 20.3", titolo:"Teorema della fibra", nota:"155_Teorema_20_3_Teorema_della_Fibra", lez:"L20", data:"2026-11-12", ord:30,
+ id:"gal-fibra", mat:"GAL", code:"Teo 20.3", titolo:"Teorema della fibra", nota:"155_Teorema_20_3_Teorema_della_Fibra", lez:"L20", data:"2026-11-12", ord:31,
  deps:["gal-inj"],
  enun:String.raw`Sia $L:V\to W$ lineare, $\underline w\in\operatorname{im}(L)$ e $\underline v_0$ con $L(\underline v_0)=\underline w$. Allora $L^{-1}(\underline w)=\underline v_0+\ker(L)=\{\underline v_0+\underline v_H\mid\underline v_H\in\ker(L)\}$.`,
  trap:String.raw`Con $L=L_A$ è il teorema di struttura delle soluzioni di $A\underline x=\underline b$: soluzione particolare + soluzioni dell'omogeneo.`,
@@ -108,7 +108,7 @@ $$\dim(H_1+H_2)=\dim H_1+\dim H_2-\dim(H_1\cap H_2).$$`,
  ]
 },
 {
- id:"gal-nullrango", mat:"GAL", code:"Teo 22.2", titolo:"Teorema di nullità più rango", nota:"164_Teorema_22_2_Teorema_di_Nullita_piu_Rango", lez:"L22", data:"2026-11-18", ord:39,
+ id:"gal-nullrango", mat:"GAL", code:"Teo 22.2", titolo:"Teorema di nullità più rango", nota:"164_Teorema_22_2_Teorema_di_Nullita_piu_Rango", lez:"L22", data:"2026-11-18", ord:40,
  deps:["gal-rc","gal-fibra"],
  enun:String.raw`Sia $L:V\to W$ lineare con $V,W$ finitamente generati. Allora $\dim V=\dim\ker(L)+\dim\operatorname{im}(L)$.`,
  trap:String.raw`Si passa dalle coordinate: le mappe delle coordinate sono isomorfismi e conservano le dimensioni.`,
@@ -124,7 +124,7 @@ $$\dim(H_1+H_2)=\dim H_1+\dim H_2-\dim(H_1\cap H_2).$$`,
  ]
 },
 {
- id:"gal-primo", mat:"GAL", code:"Teo 25.2", titolo:"Primo criterio di diagonalizzabilità", nota:"178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita", lez:"L25", data:"2026-11-25", ord:42,
+ id:"gal-primo", mat:"GAL", code:"Teo 25.2", titolo:"Primo criterio di diagonalizzabilità", nota:"178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita", lez:"L25", data:"2026-11-25", ord:44,
  deps:[],
  enun:String.raw`Sia $A\in M_{\mathbb{K}}(n,n)$. Sono equivalenti: (I) $A$ è diagonalizzabile su $\mathbb{K}$; (II) esiste una base di $\mathbb{K}^n$ formata da autovettori di $A$.`,
  trap:String.raw`Il campo conta: una matrice può essere diagonalizzabile su $\mathbb{C}$ e non su $\mathbb{R}$ (es. rotazione).`,
@@ -141,7 +141,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-autospazi", mat:"GAL", code:"Prop", titolo:"Autospazi di autovalori distinti", nota:"187_Autospazi_di_Autovalori_Distinti_e_Somma_Diretta", lez:"L26", data:"2026-11-26", ord:43,
+ id:"gal-autospazi", mat:"GAL", code:"Prop", titolo:"Autospazi di autovalori distinti", nota:"187_Autospazi_di_Autovalori_Distinti_e_Somma_Diretta", lez:"L26", data:"2026-11-26", ord:45,
  deps:["gal-grass"],
  enun:String.raw`Se $\lambda\ne\mu$ sono autovalori di $A$, allora $V_\lambda\cap V_\mu=\{\underline 0\}$ e quindi la somma $V_\lambda+V_\mu$ è diretta.`,
  trap:String.raw`È ciò che garantisce che basi di autospazi diversi, messe insieme, restino linearmente indipendenti.`,
@@ -157,7 +157,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-secondo", mat:"GAL", code:"Teo 26.3", titolo:"Secondo criterio di diagonalizzabilità", nota:"188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita", lez:"L26", data:"2026-11-26", ord:44,
+ id:"gal-secondo", mat:"GAL", code:"Teo 26.3", titolo:"Secondo criterio di diagonalizzabilità", nota:"188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita", lez:"L26", data:"2026-11-26", ord:46,
  deps:["gal-primo","gal-autospazi"],
  enun:String.raw`$A\in M_{\mathbb{K}}(n,n)$ è diagonalizzabile su $\mathbb{K}$ $\iff$ (i) $a_{\lambda_1}+\dots+a_{\lambda_s}=n$ ($\chi_A$ ha $n$ radici in $\mathbb{K}$ contate con molteplicità) e (ii) $g_{\lambda_i}=a_{\lambda_i}$ per ogni autovalore.`,
  trap:String.raw`In pratica: (1) $\chi_A$ si spezza in fattori lineari su $\mathbb{K}$? (2) per ogni autovalore confronta $g_\lambda$ e $a_\lambda$.`,
@@ -173,7 +173,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-cs", mat:"GAL", code:"Teo 28.3", titolo:"Disuguaglianza di Cauchy-Schwarz", nota:"195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz", lez:"L28", data:"2026-12-02", ord:50,
+ id:"gal-cs", mat:"GAL", code:"Teo 28.3", titolo:"Disuguaglianza di Cauchy-Schwarz", nota:"195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz", lez:"L28", data:"2026-12-02", ord:53,
  deps:[],
  enun:String.raw`In uno spazio euclideo $(V,\langle\cdot,\cdot\rangle)$, per ogni $\underline v,\underline w$: $|\langle\underline v,\underline w\rangle|\le\|\underline v\|\cdot\|\underline w\|$.`,
  trap:String.raw`L'idea è studiare la norma al quadrato di $\underline v+x\underline w$ come polinomio di secondo grado in $x$.`,
@@ -191,7 +191,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-pitagora", mat:"GAL", code:"Teo 29.1", titolo:"Pitagora generalizzato", nota:"199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato", lez:"L29", data:"2026-12-03", ord:52,
+ id:"gal-pitagora", mat:"GAL", code:"Teo 29.1", titolo:"Pitagora generalizzato", nota:"199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato", lez:"L29", data:"2026-12-03", ord:55,
  deps:[],
  enun:String.raw`Siano $\underline v_1,\dots,\underline v_k\ne\underline 0$ a due a due ortogonali. (TH1) $\|\sum\alpha_i\underline v_i\|^2=\sum\alpha_i^2\|\underline v_i\|^2$. (TH2) $\{\underline v_1,\dots,\underline v_k\}$ è linearmente indipendente.`,
  trap:String.raw`Un insieme di vettori non nulli e ortogonali a due a due è sempre indipendente.`,
@@ -209,7 +209,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-simm", mat:"GAL", code:"Prop", titolo:"Ortogonalmente diagonalizzabile ⇒ simmetrica", nota:"205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche", lez:"L29", data:"2026-12-03", ord:54,
+ id:"gal-simm", mat:"GAL", code:"Prop", titolo:"Ortogonalmente diagonalizzabile ⇒ simmetrica", nota:"205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche", lez:"L29", data:"2026-12-03", ord:57,
  deps:[],
  enun:String.raw`Se $A\in M_{\mathbb{R}}(n,n)$ è ortogonalmente diagonalizzabile, $A=PDP^T$ con $P$ ortogonale e $D$ diagonale, allora $A=A^T$.`,
  trap:String.raw`Il viceversa è il teorema spettrale (enunciato a lezione senza dimostrazione).`,
@@ -223,7 +223,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-ortog", mat:"GAL", code:"Prop", titolo:"Autovettori di simmetriche sono ortogonali", nota:"207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali", lez:"L29", data:"2026-12-03", ord:55,
+ id:"gal-ortog", mat:"GAL", code:"Prop", titolo:"Autovettori di simmetriche sono ortogonali", nota:"207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali", lez:"L29", data:"2026-12-03", ord:58,
  deps:[],
  enun:String.raw`Sia $A=A^T\in M_{\mathbb{R}}(n,n)$ e $\underline v,\underline w$ autovettori di autovalori distinti $\lambda\ne\mu$. Allora $\langle\underline v,\underline w\rangle=0$.`,
  trap:String.raw`Garantisce l'ortogonalità solo tra autospazi diversi; dentro un singolo autospazio serve Gram-Schmidt.`,
@@ -239,7 +239,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-spettrale", mat:"GAL", code:"Teo 29.6", titolo:"Teorema spettrale", nota:"206_Teorema_29_6_Teorema_Spettrale", lez:"L29", data:"2026-12-03", ord:56,
+ id:"gal-spettrale", mat:"GAL", code:"Teo 29.6", titolo:"Teorema spettrale", nota:"206_Teorema_29_6_Teorema_Spettrale", lez:"L29", data:"2026-12-03", ord:59,
  deps:["gal-simm","gal-ortog","gal-secondo"],
  noProof:true,
  enun:String.raw`Per $A\in M_{\mathbb{R}}(n,n)$ sono equivalenti: (I) $A$ è ortogonalmente diagonalizzabile; (II) $A=A^T$.`,
@@ -247,7 +247,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  passi:[]
 },
 {
- id:"gal-proiez", mat:"GAL", code:"Teo 31.2", titolo:"Teorema della proiezione ortogonale", nota:"212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale", lez:"L31", data:"2026-12-09", ord:61,
+ id:"gal-proiez", mat:"GAL", code:"Teo 31.2", titolo:"Teorema della proiezione ortogonale", nota:"212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale", lez:"L31", data:"2026-12-09", ord:64,
  deps:["gal-pitagora"],
  enun:String.raw`Sia $(V,\langle\cdot,\cdot\rangle)$ spazio euclideo finitamente generato e $H\subseteq V$ sottospazio. (TH1) Per ogni $\underline v\in V$ esiste un unico $\underline v_H\in H$ con $\underline v-\underline v_H\in H^\perp$. (TH2) $\|\underline v-\underline v_H\|\le\|\underline v-\underline w\|$ per ogni $\underline w\in H$.`,
  trap:String.raw`Serve $V$ finitamente generato: si usa una base ortonormale (o ortogonale) di $H$. L'unicità passa da $H\cap H^\perp=\{\underline 0\}$.`,
@@ -367,7 +367,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-defL", mat:"GAL", code:"Prop 17.2", titolo:"Come definire un'applicazione lineare", nota:"142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2", lez:"L17", data:"2026-11-05", ord:19,
+ id:"gal-defL", mat:"GAL", code:"Prop 17.2", titolo:"Come definire un'applicazione lineare", nota:"142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2", lez:"L17", data:"2026-11-05", ord:20,
  deps:["gal-unicrap"],
  enun:String.raw`Siano $V,W$ finitamente generati, $\{\underline v_1,\dots,\underline v_n\}$ base di $V$ e $\underline w_1,\dots,\underline w_n\in W$. Esiste un'unica applicazione lineare $L:V\to W$ con $L(\underline v_i)=\underline w_i$ per ogni $i$.`,
  trap:String.raw`L'ordine conta. Basta controllare un numero finito di vettori: l'immagine di ogni $\underline v$ è forzata dalla linearità.`,
@@ -381,7 +381,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-imgen", mat:"GAL", code:"Prop 19.1", titolo:"Immagine di un insieme di generatori", nota:"148_Proposizione_19_1_Immagine_dei_Generatori", lez:"L19", data:"2026-11-11", ord:27,
+ id:"gal-imgen", mat:"GAL", code:"Prop 19.1", titolo:"Immagine di un insieme di generatori", nota:"148_Proposizione_19_1_Immagine_dei_Generatori", lez:"L19", data:"2026-11-11", ord:28,
  deps:[],
  enun:String.raw`Se $L:V\to W$ è lineare e $\{\underline v_1,\dots,\underline v_n\}$ genera $V$, allora $\{L(\underline v_1),\dots,L(\underline v_n)\}$ genera $\mathrm{im}(L)$.`,
  trap:String.raw`Si dimostrano le due inclusioni $\mathrm{im}(L)\supseteq\mathrm{Span}$ e $\mathrm{im}(L)\subseteq\mathrm{Span}$.`,
@@ -393,7 +393,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-injind", mat:"GAL", code:"Cor 20.2", titolo:"Iniettività e indipendenza lineare", nota:"154_Corollario_20_2_Iniettivita_e_Indipendenza_Lineare", lez:"L20", data:"2026-11-12", ord:29,
+ id:"gal-injind", mat:"GAL", code:"Cor 20.2", titolo:"Iniettività e indipendenza lineare", nota:"154_Corollario_20_2_Iniettivita_e_Indipendenza_Lineare", lez:"L20", data:"2026-11-12", ord:30,
  deps:["gal-inj"],
  enun:String.raw`Se $L:V\to W$ è lineare e iniettiva e $\underline v_1,\dots,\underline v_n$ sono linearmente indipendenti, allora $L(\underline v_1),\dots,L(\underline v_n)$ sono linearmente indipendenti.`,
  trap:String.raw`Si usa il criterio di iniettività: $\ker(L)=\{\underline 0\}$.`,
@@ -405,7 +405,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-isomorf", mat:"GAL", code:"Teo 20.5", titolo:"Teorema di isomorfismo (spazi fin. generati)", nota:"157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Generati", lez:"L20", data:"2026-11-12", ord:31,
+ id:"gal-isomorf", mat:"GAL", code:"Teo 20.5", titolo:"Teorema di isomorfismo (spazi fin. generati)", nota:"157_Teorema_20_5_Teorema_di_Isomorfismo_tra_Spazi_Finitamente_Generati", lez:"L20", data:"2026-11-12", ord:32,
  deps:["gal-defL"],
  enun:String.raw`Per $V,W$ finitamente generati sono equivalenti: (I) $V$ e $W$ sono isomorfi; (II) $\dim V=\dim W$.`,
  trap:String.raw`Ogni spazio di dimensione $n$ è isomorfo a $\mathbb K^n$.`,
@@ -419,7 +419,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-triang", mat:"GAL", code:"Cor", titolo:"Disuguaglianza triangolare", nota:"196_Corollario_Disuguaglianza_Triangolare", lez:"L28", data:"2026-12-02", ord:51,
+ id:"gal-triang", mat:"GAL", code:"Cor", titolo:"Disuguaglianza triangolare", nota:"196_Corollario_Disuguaglianza_Triangolare", lez:"L28", data:"2026-12-02", ord:54,
  deps:["gal-cs"],
  enun:String.raw`In uno spazio euclideo, per ogni $\underline v,\underline w$: $\|\underline v+\underline w\|\le\|\underline v\|+\|\underline w\|$.`,
  trap:String.raw`Si lavora con i quadrati e alla fine si passa alla radice (entrambi i membri sono $\ge0$).`,
@@ -433,7 +433,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-fourier", mat:"GAL", code:"Teo 29.3", titolo:"Decomposizione rispetto a una base ortogonale", nota:"202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale", lez:"L29", data:"2026-12-03", ord:53,
+ id:"gal-fourier", mat:"GAL", code:"Teo 29.3", titolo:"Decomposizione rispetto a una base ortogonale", nota:"202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale", lez:"L29", data:"2026-12-03", ord:56,
  deps:["gal-unicrap"],
  enun:String.raw`Se $\{\underline b_1,\dots,\underline b_h\}$ è una base ortogonale di $H$, per ogni $\underline v\in H$: $\underline v=\sum_{i=1}^h\dfrac{\langle\underline v,\underline b_i\rangle}{\|\underline b_i\|^2}\underline b_i$ (coefficienti di Fourier).`,
  trap:String.raw`Niente sistema lineare: l'ortogonalità fa sparire tutti i termini tranne uno.`,
@@ -447,7 +447,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-hperp", mat:"GAL", code:"Prop", titolo:"H ∩ H⊥ = {0}: la somma è diretta", nota:"211_Complemento_Ortogonale_e_Somma_Diretta", lez:"L31", data:"2026-12-09", ord:62,
+ id:"gal-hperp", mat:"GAL", code:"Prop", titolo:"H ∩ H⊥ = {0}: la somma è diretta", nota:"211_Complemento_Ortogonale_e_Somma_Diretta", lez:"L31", data:"2026-12-09", ord:65,
  deps:[],
  enun:String.raw`Per ogni sottospazio $H$ di uno spazio euclideo $V$: $H\cap H^\perp=\{\underline 0\}$, quindi $H+H^\perp=H\oplus H^\perp$ e $\dim(H+H^\perp)=\dim H+\dim H^\perp$.`,
  trap:String.raw`Che $H\oplus H^\perp$ sia tutto $V$ lo dice solo il teorema della proiezione ortogonale.`,
@@ -461,7 +461,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-gs", mat:"GAL", code:"Alg", titolo:"Algoritmo di Gram-Schmidt", nota:"216_Algoritmo_di_Gram_Schmidt", lez:"L31", data:"2026-12-09", ord:63,
+ id:"gal-gs", mat:"GAL", code:"Alg", titolo:"Algoritmo di Gram-Schmidt", nota:"216_Algoritmo_di_Gram_Schmidt", lez:"L31", data:"2026-12-09", ord:67,
  deps:["gal-proiez"],
  enun:String.raw`Da una base $\{\underline v_1,\dots,\underline v_k\}$ si ottiene una base ortogonale dello stesso spazio: $\underline b_1=\underline v_1$, $\underline b_2=\underline v_2-\frac{\langle\underline v_2,\underline b_1\rangle}{\|\underline b_1\|^2}\underline b_1$, $\underline b_3=\underline v_3-\frac{\langle\underline v_3,\underline b_1\rangle}{\|\underline b_1\|^2}\underline b_1-\frac{\langle\underline v_3,\underline b_2\rangle}{\|\underline b_2\|^2}\underline b_2$, $\dots$ Ogni termine sottratto è la proiezione ortogonale di $\underline v_j$ su $\mathrm{Span}(\underline b_1,\dots,\underline b_{j-1})$.`,
  trap:String.raw`Gli $\underline b_i$ non sono normalizzati: per una base ortonormale si divide ciascuno per la sua norma. A lezione l'algoritmo non è stato dimostrato.`,
@@ -469,7 +469,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  passi:[]
 },
 {
- id:"gal-stimaq", mat:"GAL", code:"Prop", titolo:"λ_min‖x‖² ≤ q_A(x) ≤ λ_max‖x‖²", nota:"229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi", lez:"L32", data:"2026-12-10", ord:64,
+ id:"gal-stimaq", mat:"GAL", code:"Prop", titolo:"λ_min‖x‖² ≤ q_A(x) ≤ λ_max‖x‖²", nota:"229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi", lez:"L32", data:"2026-12-10", ord:68,
  deps:["gal-spettrale"],
  enun:String.raw`Sia $A$ simmetrica con autovalori $\lambda_{\min}\le\dots\le\lambda_{\max}$. Allora $\lambda_{\min}\|\underline x\|^2\le q_A(\underline x)\le\lambda_{\max}\|\underline x\|^2$; per $\underline x\ne\underline 0$, $\frac{q_A(\underline x)}{\|\underline x\|^2}\in[\lambda_{\min},\lambda_{\max}]$.`,
  trap:String.raw`Il passaggio chiave è che $Q$ ortogonale conserva le norme ($Q$ è un'isometria): $\|\underline y\|=\|\underline x\|$.`,
@@ -485,7 +485,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-classq", mat:"GAL", code:"Prop", titolo:"Classificazione delle forme quadratiche con gli autovalori", nota:"230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori", lez:"L32", data:"2026-12-10", ord:65,
+ id:"gal-classq", mat:"GAL", code:"Prop", titolo:"Classificazione delle forme quadratiche con gli autovalori", nota:"230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori", lez:"L32", data:"2026-12-10", ord:69,
  deps:["gal-stimaq"],
  enun:String.raw`$q_A$ è definita positiva $\iff$ tutti gli autovalori sono $>0$; definita negativa $\iff$ tutti $<0$; semidefinita positiva $\iff$ tutti $\ge0$ (almeno uno $=0$); semidefinita negativa $\iff$ tutti $\le0$ (almeno uno $=0$); indefinita $\iff\lambda_{\min}<0<\lambda_{\max}$.`,
  trap:String.raw`Il segno di $q_A(\underline x)$ è il segno del quoziente $q_A(\underline x)/\|\underline x\|^2$, che varia in $[\lambda_{\min},\lambda_{\max}]$ e assume gli estremi sugli autovettori.`,
@@ -501,7 +501,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-ellisse", mat:"GAL", code:"Calcolo", titolo:"Equazione canonica dell'ellisse", nota:"235_Equazione_Canonica_dell_Ellisse", lez:"L34", data:"2026-12-17", ord:66,
+ id:"gal-ellisse", mat:"GAL", code:"Calcolo", titolo:"Equazione canonica dell'ellisse", nota:"235_Equazione_Canonica_dell_Ellisse", lez:"L34", data:"2026-12-17", ord:70,
  deps:[],
  enun:String.raw`Sia $\mathcal{E}=\{P\in\mathbb{R}^2\mid\|\overrightarrow{F_1P}\|+\|\overrightarrow{F_2P}\|=2a\}$ con $d(F_1,F_2)<2a$. Scegliendo l'origine nel punto medio dei fuochi e l'asse $x$ sulla retta dei fuochi ($F_1=(-p,0)$, $F_2=(p,0)$) e ponendo $b^2=a^2-p^2$, si ha $\mathcal{E}=\left\{\frac{x^2}{a^2}+\frac{y^2}{b^2}=1\right\}$.`,
  trap:String.raw`Si eleva al quadrato due volte: prima si isola una radice, poi si semplifica e si divide per $4$. $b^2=a^2-p^2>0$ perché $p<a$.`,
@@ -519,7 +519,7 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
  ]
 },
 {
- id:"gal-termmisto", mat:"GAL", code:"Metodo", titolo:"Eliminazione del termine misto di una conica", nota:"240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale", lez:"L34", data:"2026-12-17", ord:67,
+ id:"gal-termmisto", mat:"GAL", code:"Metodo", titolo:"Eliminazione del termine misto di una conica", nota:"240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale", lez:"L34", data:"2026-12-17", ord:71,
  deps:["gal-spettrale"],
  enun:String.raw`Data la conica $\begin{bmatrix}x&y\end{bmatrix}A\begin{bmatrix}x\\y\end{bmatrix}+\underline b^T\begin{bmatrix}x\\y\end{bmatrix}+c=0$ con $A=A^T$, se $P$ è la matrice di una base ortonormale di autovettori di $A$ e $\begin{bmatrix}x\\y\end{bmatrix}=P\begin{bmatrix}X\\Y\end{bmatrix}$, l'equazione diventa $\lambda_1X^2+\lambda_2Y^2+(\underline b^TP)\begin{bmatrix}X\\Y\end{bmatrix}+c=0$: senza termine misto.`,
  trap:String.raw`Serve una base **ortonormale** ($P^{-1}=P^T$): così $P^TAP=P^{-1}AP$ è diagonale. La parte lineare non resta uguale: diventa $\underline b^TP$. L'ordine degli autovalori segue le colonne di $P$.`,
@@ -532,6 +532,38 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
    f:String.raw`$(P\underline X)^T=\underline X^TP^T$, quindi $\begin{bmatrix}X&Y\end{bmatrix}(P^TAP)\begin{bmatrix}X\\Y\end{bmatrix}+(\underline b^TP)\begin{bmatrix}X\\Y\end{bmatrix}+c=0$.`},
   {s:"PᵀAP diagonale ⇒ λ₁X² + λ₂Y² + parte lineare: niente XY",
    f:String.raw`Esempio: $x^2-2xy+y^2-8x-8y=0$, $\lambda_1=0,\lambda_2=2$, $\underline b^TP=\begin{bmatrix}-\frac{16}{\sqrt2}&0\end{bmatrix}$: $2Y^2-\frac{16}{\sqrt2}X=0$, cioè $X=\frac{\sqrt2}{8}Y^2$ (parabola). $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-simil", mat:"GAL", code:"Prop", titolo:"La similitudine è una relazione di equivalenza", nota:"173_La_Similitudine_tra_Matrici_e_una_Relazione_di_Equivalenza", lez:"L23", data:"2026-11-19", ord:41,
+ deps:[],
+ enun:String.raw`La relazione "$A$ è simile a $B$" (esiste $P$ invertibile con $A=PBP^{-1}$) è una relazione di equivalenza su $M_{\mathbb{K}}(n,n)$.`,
+ trap:String.raw`Per la transitività la matrice di passaggio è il prodotto $PS$, e $(PS)^{-1}=S^{-1}P^{-1}$.`,
+ passi:[
+  {s:"Riflessività: P = Id",
+   f:String.raw`Con $P=\mathrm{Id}$: $A=\mathrm{Id}\,A\,\mathrm{Id}^{-1}$, quindi ogni matrice è simile a se stessa.`},
+  {s:"Simmetria: da A=PBP⁻¹ ricavo B=QAQ⁻¹ con Q=P⁻¹",
+   f:String.raw`Se $A=PBP^{-1}$ allora $B=P^{-1}AP$. Ponendo $Q=P^{-1}$ si ha $B=QAQ^{-1}$: $B$ è simile ad $A$.`},
+  {s:"Transitività: A=PBP⁻¹ e B=SCS⁻¹",
+   f:String.raw`Siano $A=PBP^{-1}$ e $B=SCS^{-1}$.`},
+  {s:"Sostituisco: A=(PS)C(PS)⁻¹ ⇒ A e C simili",
+   f:String.raw`$A=P(SCS^{-1})P^{-1}=(PS)\,C\,(S^{-1}P^{-1})=(PS)\,C\,(PS)^{-1}$: $A$ e $C$ sono simili. $\square$`}
+ ]
+},
+{
+ id:"gal-hperpV", mat:"GAL", code:"Cor", titolo:"H ⊕ H⊥ = V e dim H⊥", nota:"215_Conseguenze_del_Teorema_della_Proiezione_Ortogonale", lez:"L31", data:"2026-12-09", ord:66,
+ deps:["gal-proiez","gal-hperp"],
+ enun:String.raw`Sia $(V,\langle\cdot,\cdot\rangle)$ euclideo finitamente generato e $H\subseteq V$ sottospazio. Allora $H\oplus H^\perp=V$ e $\dim H^\perp=\dim V-\dim H$.`,
+ trap:String.raw`Segue dal teorema della proiezione ortogonale insieme al fatto che $H\cap H^\perp=\{\underline 0\}$.`,
+ passi:[
+  {s:"La somma H+H⊥ è diretta (H∩H⊥={0})",
+   f:String.raw`Era già noto che $H\cap H^\perp=\{\underline 0\}$, quindi la somma $H\oplus H^\perp$ è diretta.`},
+  {s:"Proiezione ortogonale: v = v_H + (v − v_H)",
+   f:String.raw`Per il teorema della proiezione ortogonale ogni $\underline v\in V$ si scrive come $\underline v=\underline v_H+(\underline v-\underline v_H)$ con $\underline v_H\in H$ e $\underline v-\underline v_H\in H^\perp$.`},
+  {s:"Quindi H ⊕ H⊥ = V",
+   f:String.raw`Ogni vettore di $V$ sta in $H\oplus H^\perp$: $H\oplus H^\perp=V$.`},
+  {s:"Dimensioni: dim V = dim H + dim H⊥",
+   f:String.raw`Essendo la somma diretta, $\dim V=\dim(H\oplus H^\perp)=\dim H+\dim H^\perp$, da cui $\dim H^\perp=\dim V-\dim H$. $\square$`}
  ]
 }
 ]);

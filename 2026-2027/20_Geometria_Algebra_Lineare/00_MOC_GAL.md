@@ -348,8 +348,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 - [x] [[83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli]] — esempio con $k$ *(L10)* ✅ 2026-12-17
 - [x] [[84_Nucleo_e_Sistema_Omogeneo_Associato]] — nucleo, omogeneo *(L10)* ✅ 2026-12-17
-- [ ] [[85_Teorema_di_Struttura_delle_Soluzioni]] — struttura *(L10)*
-- [ ] [[86_Teorema_di_Cramer]] — Cramer *(L10)*
+- [x] [[85_Teorema_di_Struttura_delle_Soluzioni]] — struttura *(L10)* ✅ 2026-12-17
+- [x] [[86_Teorema_di_Cramer]] — Cramer *(L10)* ✅ 2026-12-17
 - [ ] [[87_Ricerca_della_Matrice_Inversa]] — ricerca dell'inversa *(L10)*
 - [ ] [[88_Teorema_sull_Invertibilita_della_Matrice]] — invertibilità *(L10)*
 
