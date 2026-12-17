@@ -347,7 +347,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 *Commenti a Rouché-Capelli; nucleo; teorema di struttura; teorema di Cramer; ricerca della matrice inversa; teorema sull'invertibilità*
 
 - [x] [[83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli]] — esempio con $k$ *(L10)* ✅ 2026-12-17
-- [ ] [[84_Nucleo_e_Sistema_Omogeneo_Associato]] — nucleo, omogeneo *(L10)*
+- [x] [[84_Nucleo_e_Sistema_Omogeneo_Associato]] — nucleo, omogeneo *(L10)* ✅ 2026-12-17
 - [ ] [[85_Teorema_di_Struttura_delle_Soluzioni]] — struttura *(L10)*
 - [ ] [[86_Teorema_di_Cramer]] — Cramer *(L10)*
 - [ ] [[87_Ricerca_della_Matrice_Inversa]] — ricerca dell'inversa *(L10)*

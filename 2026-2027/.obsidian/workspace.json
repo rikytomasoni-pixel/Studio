@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/84_Nucleo_e_Sistema_Omogeneo_Associato.md",
+                "file": "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/85_Teorema_di_Struttura_delle_Soluzioni.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "84_Nucleo_e_Sistema_Omogeneo_Associato"
+              "title": "85_Teorema_di_Struttura_delle_Soluzioni"
             }
           },
           {
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/84_Nucleo_e_Sistema_Omogeneo_Associato.md",
+                "file": "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/85_Teorema_di_Struttura_delle_Soluzioni.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -220,6 +220,7 @@
   "active": "82367e96b86641c3",
   "lastOpenFiles": [
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/85_Teorema_di_Struttura_delle_Soluzioni.md",
     "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/84_Nucleo_e_Sistema_Omogeneo_Associato.md",
     "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli.md",
     "00_Claude_Workspace/sedZkpc0e",
@@ -248,7 +249,6 @@
     "00_Piani_Studio/00_Panoramica_Piani_Studio.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/136_Massimi_e_Minimi_Locali_e_Globali.md",
     "90_Lezioni_pdf/A1/AM1 L1 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L17 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L16 26-27.pdf",
