@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/88_Teorema_sull_Invertibilita_della_Matrice.md",
+                "file": "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/91_Spazio_Vettoriale_Definizione.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "88_Teorema_sull_Invertibilita_della_Matrice"
+              "title": "91_Spazio_Vettoriale_Definizione"
             }
           }
         ],
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/88_Teorema_sull_Invertibilita_della_Matrice.md",
+                "file": "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/91_Spazio_Vettoriale_Definizione.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -219,9 +219,11 @@
   },
   "active": "76c875ccee80c92b",
   "lastOpenFiles": [
-    "00_Piani_Studio/03_Piano_GAL.md",
-    "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/88_Teorema_sull_Invertibilita_della_Matrice.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/12_Spazi_Affini/90_Sistemi_Omogenei_e_Chiusura_della_Somma.md",
+    "20_Geometria_Algebra_Lineare/12_Spazi_Affini/89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini.md",
+    "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/88_Teorema_sull_Invertibilita_della_Matrice.md",
+    "00_Piani_Studio/03_Piano_GAL.md",
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/87_Ricerca_della_Matrice_Inversa.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
     "99_Tools/Palestra_Teoremi/sedAuymih",
@@ -246,10 +248,8 @@
     "20_Geometria_Algebra_Lineare/22_Coniche/236_Iperbole_come_Luogo_Geometrico.md",
     "20_Geometria_Algebra_Lineare/22_Coniche/235_Equazione_Canonica_dell_Ellisse.md",
     "20_Geometria_Algebra_Lineare/22_Coniche/234_Ellisse_come_Luogo_Geometrico.md",
-    "20_Geometria_Algebra_Lineare/22_Coniche/233_Definizione_di_Conica_come_Sezione_di_un_Cono.md",
     "20_Geometria_Algebra_Lineare/22_Coniche",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261217 - LEZIONE 34.pdf",
-    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/81_Risoluzione_di_un_Sistema_con_MEG_Esempio_Parametrico.md",
     "90_Lezioni_pdf/A1/AM1 L1 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L17 26-27.pdf",
     "90_Lezioni_pdf/A1/AM1 L16 26-27.pdf",

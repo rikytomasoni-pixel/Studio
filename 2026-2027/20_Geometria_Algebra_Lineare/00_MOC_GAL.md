@@ -338,7 +338,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 - [x] [[80_Rappresentazioni_Matriciali_di_un_Sistema_Lineare]] — forma matriciale *(L9)* ✅ 2026-12-16
 - [x] [[81_Risoluzione_di_un_Sistema_con_MEG_Esempio_Parametrico]] — risoluzione con il MEG *(L9)* ✅ 2026-12-16
-- [ ] [[82_Teorema_di_Rouche_Capelli]] — Rouché–Capelli *(L9)*
+- [x] [[82_Teorema_di_Rouche_Capelli]] — Rouché–Capelli *(L9)* ✅ 2026-12-17
 
 ---
 
@@ -378,8 +378,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > [!question]- Checkpoint — 10 · Spazi vettoriali
 > Sai mostrare in tre righe che un insieme dato è (o non è) un sottospazio?
 
-- [ ] [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini]] — interpretazione geometrica *(L11)*
-- [ ] [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]] — chiusura *(L11)*
+- [x] [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini]] — interpretazione geometrica *(L11)* ✅ 2026-12-17
+- [x] [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]] — chiusura *(L11)* ✅ 2026-12-17
 - [ ] [[91_Spazio_Vettoriale_Definizione]] — definizione *(L11)*
 - [ ] [[92_Esempi_di_Spazi_Vettoriali]] — esempi *(L11)*
 - [ ] [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)*
