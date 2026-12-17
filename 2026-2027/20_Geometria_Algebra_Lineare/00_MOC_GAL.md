@@ -380,7 +380,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 - [x] [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini]] — interpretazione geometrica *(L11)* ✅ 2026-12-17
 - [x] [[90_Sistemi_Omogenei_e_Chiusura_della_Somma]] — chiusura *(L11)* ✅ 2026-12-17
-- [ ] [[91_Spazio_Vettoriale_Definizione]] — definizione *(L11)*
+- [x] [[91_Spazio_Vettoriale_Definizione]] — definizione *(L11)* ✅ 2026-12-17
 - [ ] [[92_Esempi_di_Spazi_Vettoriali]] — esempi *(L11)*
 - [ ] [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)*
 - [ ] [[94_Sottospazi_Vettoriali]] — sottospazi *(L11)*
