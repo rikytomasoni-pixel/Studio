@@ -88,7 +88,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 *18/12 – 03/01 · 18 h pianificate · Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24)*
 
 - [ ] **Ven 18/12** · 2 h · L18 · parte 2/3, Dimostrazioni 📅 2026-12-18
-  - ⏰ *Orari (lezione AM1 16:15–18:15):* 9:00–10:45 L18 parte 2/3 · 10:45–11:05 D20
+  - ⏰ *Orari (lezione AM1 annullata; pranzo 13:00–14:30):* 11:00–12:42 teoria L18 parte 2/3 · 12:42–13:00 D20
   - **Teoria** (1,7 h): **L18 · parte 2/3** — `AM1 L18 26-27.pdf` · pag. 8–16 — [[137_Teorema_di_Fermat|137 Teorema di Fermat]] · [[138_Punti_Stazionari_e_Punti_Critici|138 Punti Stazionari e Punti Critici]] · [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso|139 Ricerca di Massimi e Minimi]] · [[140_Test_di_Monotonia|140 Test di Monotonia]] · [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|143 Caratterizzazione delle Funzioni Costanti su]]
   - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D20
 - [ ] **Sab 19/12** · 3 h · L18 · parte 3/3, L19 · parte 1/3, Dimostrazioni 📅 2026-12-19

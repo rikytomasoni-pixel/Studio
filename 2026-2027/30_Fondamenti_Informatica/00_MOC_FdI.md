@@ -202,8 +202,8 @@ flowchart LR
 > [!question] Checkpoint
 > Sai definire un tipo `Studente` (nome, matricola, voti) e gestirne un array?
 
-- [ ] [[13_Typedef]] — typedef
-- [ ] [[14_Struct]] — struct
+- [x] [[13_Typedef]] — typedef
+- [x] [[14_Struct]] — struct
 
 ---
 
@@ -221,10 +221,10 @@ flowchart LR
 > [!question] Checkpoint
 > Sai riscrivere lo stesso algoritmo con `for` e con `while` e individuare un ciclo infinito?
 
-- [ ] [[15_Condizione_if_else]] — condizione if-else
-- [ ] [[16_Cicli_Iterativi]] — cicli iterativi
+- [x] [[15_Condizione_if_else]] — condizione if-else
+- [x] [[16_Cicli_Iterativi]] — cicli iterativi
 - [ ] [[17_Numeri_di_Kaprekar]] — esempio: numeri di Kaprekar
-- [ ] [[18_Switch]] — switch
+- [x] [[18_Switch]] — switch
 
 ---
 

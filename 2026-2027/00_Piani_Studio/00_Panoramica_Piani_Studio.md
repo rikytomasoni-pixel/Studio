@@ -43,15 +43,15 @@ ore_pianificate: 228.5
 | 15/12 | Mar | 5 h | 4,6 h | 2,7 h | 1,9 h | · | tutoraggio 16:30–18:00, fisioterapia 18:30, Stella 21:00 (sera non utilizzabile); L16 parte 2/2 (AM1) e L7 parte 2/2 (GAL) anticipate al 14/12; +0,6 h esercizi GAL del 14/12; AM1: teoria L17, D16 e parte di L17 parte 2/3 già fatte (MOC); 0,35 h esercizi AM1 spostate al 16/12; AM1: ora bonus di esercizi sulle derivate; GAL fatto |
 | 16/12 | Mer | 4,75 h | 3,95 h | 2,75 h | 1,2 h | · | nuove ripetizioni 15–16 + impegno dalle 18: esercizi GAL su L9 spostati al 17 e 18/12; AM1: solo teoria residua di L17 (127, 129, 131, 132); AM1: esercizi sulle derivate già fatti il 15/12; L18 parte 1/3 anticipata dal 17/12 |
 | 17/12 | Gio | 5 h | 3,7 h | 0,3 h | 2,4 h | 1 h | +0,6 h esercizi GAL (L9) dal 16/12; L17 parte 3/3 anticipata al 16/12; FdI anticipato (riequilibrio 15/12); L18 parte 1/3 anticipata al 16/12: pomeriggio con margine; +0,3 h: dimostrazione Rouché–Capelli (nota 82) da proseguire |
-| 18/12 | Ven | 5,25 h | 4,7 h | 2 h | 2,2 h | 0,5 h | lezione AM1 16:15–18:15; +0,7 h esercizi GAL (L9) dal 16/12 |
-| 19/12 | Sab | 9 h | 7,5 h | 3 h | 2 h | 2,5 h | FdI: +1 h recupero codifica (virgola mobile, addizioni C2); FdI: +funzioni e visibilità |
+| 18/12 | Ven | 9,5 h | 6,8 h | 2 h | 3,6 h | 0,7 h | lezione AM1 annullata (pomeriggio libero assunto fino alle 19:00); esercizi GAL ampliati a 2 h (L9, L10, L11 p1) + nuova nota GAL (stima 0,5 h); +0,7 h esercizi GAL (L9) dal 16/12; pranzo 13:00–14:30; +0,5 h per sistemare le immagini degli appunti; FdI 15, 16 e 18 già fatti: 17, 19 e 21 oggi; GAL 91 e 92 già fatte |
+| 19/12 | Sab | 9 h | 7,7 h | 3 h | 2 h | 2,7 h | FdI: +1 h recupero codifica (virgola mobile, addizioni C2); FdI: +funzioni e visibilità; FdI: puntatori anticipati dal 21/12 |
 | 20/12 | Dom | — | · | · | · | · | Babbo Run 8:30–12 e kart 15–17; solo 17:30–19:00 (opzionale, non pianificato) |
-| 21/12 | Lun | 5 h | 4,5 h | 2 h | 1,5 h | 1 h | lezione AM1 16:30–19:30 |
-| 22/12 | Mar | 7 h | 6,7 h | 3 h | 2,5 h | 1,2 h | tutoraggio 16:30–18:00; ricorsione FdI spostata al 26/12 |
+| 21/12 | Lun | 5 h | 4,7 h | 2 h | 1,5 h | 1,2 h | lezione AM1 16:30–19:30; FdI: puntatori a array e strutture anticipati dal 22/12 |
+| 22/12 | Mar | 7 h | 6,3 h | 3 h | 2,5 h | 0,8 h | tutoraggio 16:30–18:00; FdI: ricorsione anticipata dal 26/12 |
 | 23/12 | Mer | — | · | · | · | · | occupato |
 | 24/12 | Gio | 4 h | 3,5 h | 1,5 h | 1 h | 1 h |  |
 | 25/12 | Ven | — | · | · | · | · | occupato |
-| 26/12 | Sab | 9 h | 7,8 h | 3 h | 2 h | 2,8 h | +0,8 h ricorsione FdI dal 22/12 |
+| 26/12 | Sab | 9 h | 7 h | 3 h | 2 h | 2 h | ricorsione FdI anticipata al 22/12 |
 | 27/12 | Dom | — | · | · | · | · | occupato |
 | 28/12 | Lun | — | · | · | · | · | occupato |
 | 29/12 | Mar | — | · | · | · | · | occupato |
@@ -88,6 +88,11 @@ ore_pianificate: 228.5
 | 29/01 | Ven | 9 h | 2 h | · | · | 2 h | **ESAME FdI** |
 
 Le ore libere (comprese le sere 20:30–21:30) sono la stima sulle finestre di [[01_Disponibilita_e_Impegni]]; quelle pianificate sono volutamente un po' sotto, per tenere un buffer ogni giorno (soprattutto nei giorni con 8 h libere dove ne pianifico 6).
+
+### Altre attività (non di studio)
+
+- [ ] **Ven 18/12** · 0,5 h · Sistemare le immagini degli appunti 📅 2026-12-18
+  - ⏰ *Orari:* 16:48–17:18 (dopo la nuova nota di GAL)
 
 ## Dopo il 29/01 (solo se serve)
 

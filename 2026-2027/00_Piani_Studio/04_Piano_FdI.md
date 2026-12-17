@@ -45,35 +45,35 @@ ore_recupero: 48 h (09–16/02)
 - [x] **Dom 13/12** · 1 h · Esercizi 📅 2026-12-13 ✅ 2026-12-13
   - ⏰ *Orari (sveglia tardi):* 20:30–21:30; se sei troppo stanco spostala a sabato 19/12
   - **Esercizi** (1 h): codifica: conversioni tra basi 2, 8, 10, 16 e complemento a 2, su carta (teoria già fatta)
-- [ ] **Gio 17/12** · 1 h · Teoria, Esercizi 📅 2026-12-17
+- [x] **Gio 17/12** · 1 h · Teoria, Esercizi 📅 2026-12-17 ✅ 2026-12-17
   - ⏰ *Orari:* 20:30–21:30 (dopo la lezione FdI del mattino)
   - **Teoria** (0,5 h): [[13_Typedef|13 Typedef]] · [[14_Struct|14 Struct]] — `typedef` e `struct`
   - **Esercizi** (0,5 h): definisci una struct e scrivi a mano una funzione che la usa (es. studente con nome, matricola e voti)
-- [ ] **Ven 18/12** · 0,5 h · Teoria 📅 2026-12-18
-  - ⏰ *Orari:* 14:45–15:15
-  - **Teoria** (0,5 h): [[15_Condizione_if_else|15 Condizione if else]] · [[16_Cicli_Iterativi|16 Cicli Iterativi]] — if-else e cicli
-- [ ] **Sab 19/12** · 2,5 h · Teoria, Esercizi 📅 2026-12-19
-  - **Teoria** (0,3 h): [[17_Numeri_di_Kaprekar|17 Numeri di Kaprekar]] · [[18_Switch|18 Switch]] — Kaprekar e switch
+- [ ] **Ven 18/12** · 0,7 h · Teoria 📅 2026-12-18
+  - ⏰ *Orari (pranzo 13:00–14:30):* 15:36–16:18
+  - *Già fatte in anticipo (dal MOC): 15 e 16 (previste il 18/12) e 18 Switch (previsto il 19/12).*
+  - **Teoria** (0,2 h): [[17_Numeri_di_Kaprekar|17 Numeri di Kaprekar]] — numeri di Kaprekar
   - **Teoria** (0,5 h): [[19_Sottoprogrammi_Funzioni|19 Sottoprogrammi Funzioni]] · [[21_Regole_di_Visibilità|21 Regole di Visibilità]] — funzioni e regole di visibilità
+- [ ] **Sab 19/12** · 2,7 h · Teoria, Esercizi 📅 2026-12-19
+  - **Teoria** (0,5 h, anticipata dal 21/12): [[20_Puntatori|20 Puntatori]] — puntatori
+  - **Esercizi** (0,5 h, anticipati dal 21/12): scambio di due variabili con i puntatori e passaggio per riferimento, a mano
   - **Esercizi** (0,3 h): scrivi a mano un programma con cicli annidati (es. cifre di un numero, numeri primi)
   - **Esercizi** (0,4 h): una funzione con parametri e valore di ritorno, e un esempio sulle regole di visibilità (variabili locali e globali)
   - **Teoria** (0,5 h, recupero codifica): numeri con la virgola in binario: conversione della parte frazionaria (base 10 ↔ base 2) e virgola mobile, float/double, standard IEEE 754 — sezione «Virgola mobile» di `Codifica dell'informazione`
   - **Esercizi** (0,5 h, recupero codifica): le parti **C** (addizioni in C2, carry e overflow) e **D** (teoria) di [[Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione]]; poi 2–3 conversioni di numeri frazionari in base 2
-- [ ] **Lun 21/12** · 1 h · Teoria, Esercizi 📅 2026-12-21
+- [ ] **Lun 21/12** · 1,2 h · Teoria, Esercizi 📅 2026-12-21
   - ⏰ *Orari:* nella fascia libera del giorno (14:00–15:15 o sera 20:30–21:30)
-  - **Teoria** (0,5 h): [[20_Puntatori|20 Puntatori]] — puntatori
-  - **Esercizi** (0,5 h): scambio di due variabili con i puntatori e passaggio per riferimento, a mano
-- [ ] **Mar 22/12** · 1,2 h · Teoria, Esercizi 📅 2026-12-22
-  - ⏰ *Orari (tutoraggio 16:30–18:00):* 9:00–12:00 e 14:00–16:15; ricorsione spostata al 26/12
-  - **Teoria** (0,6 h): [[22_Puntatori_a_Array|22 Puntatori a Array]] · [[23_Puntatori_a_Strutture|23 Puntatori a Strutture]] — puntatori e array, puntatori a strutture
-  - **Esercizi** (0,6 h): scorri un array con i puntatori; accedi a una struct tramite puntatore (`->`)
+  - **Teoria** (0,6 h, anticipata dal 22/12): [[22_Puntatori_a_Array|22 Puntatori a Array]] · [[23_Puntatori_a_Strutture|23 Puntatori a Strutture]] — puntatori e array, puntatori a strutture
+  - **Esercizi** (0,6 h, anticipati dal 22/12): scorri un array con i puntatori; accedi a una struct tramite puntatore (`->`)
+- [ ] **Mar 22/12** · 0,8 h · Teoria, Esercizi 📅 2026-12-22
+  - ⏰ *Orari (tutoraggio 16:30–18:00):* 9:00–12:00 e 14:00–16:15
+  - **Teoria** (0,5 h, anticipata dal 26/12): [[24_Ricorsione|24 Ricorsione]] — ricorsione
+  - **Esercizi** (0,3 h, anticipati dal 26/12): una funzione ricorsiva scritta a mano (fattoriale)
 - [ ] **Gio 24/12** · 1 h · Teoria, Esercizi 📅 2026-12-24
   - ⏰ *Orari:* mattina (9:00–12:00)
   - **Teoria** (0,6 h): [[25_Gestione_File|25 Gestione File]] — file di testo e binari
   - **Esercizi** (0,4 h): leggi e scrivi un file di testo: programma completo a mano
-- [ ] **Sab 26/12** · 2,8 h · Teoria, Esercizi 📅 2026-12-26
-  - **Teoria** (0,5 h, spostata dal 22/12): [[24_Ricorsione|24 Ricorsione]] — ricorsione
-  - **Esercizi** (0,3 h, spostati dal 22/12): una funzione ricorsiva scritta a mano (fattoriale)
+- [ ] **Sab 26/12** · 2 h · Teoria, Esercizi 📅 2026-12-26
   - **Teoria** (0,6 h): [[26_Allocazione_Dinamica_della_Memoria|26 Allocazione Dinamica della Memoria]] — `malloc`, `calloc`, `realloc`, `free`
   - **Teoria** (0,5 h): [[27_Argomenti_da_Riga_di_Comando|27 Argomenti da Riga di Comando]] — `argc`, `argv`
   - **Esercizi** (0,5 h): array dinamico e matrice dinamica

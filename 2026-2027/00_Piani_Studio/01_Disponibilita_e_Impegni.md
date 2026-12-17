@@ -49,7 +49,7 @@ ore_pianificate: 0
 | 15/12 | Mar | Bici 10:30–10:45; tutoraggio «Ripasso A1» 16:30–18:00; fisioterapia 18:30–19:30; Stella 21:00–22:00 | 9:00–10:30, 10:45–12:00, 14:00–16:15 | 5 h |
 | 16/12 | Mer | Ripetizioni parabola Greta 15:00–16:00; Kilometro rosso Mediolanum 18:00–22:00 | 9:00–12:00, 14:00–14:30, 16:15–17:30 | 4,75 h |
 | 17/12 | Gio | Lezioni GAL 8:30–10:30 e FdI 10:30–13:30 (poi pranzo/rientro, assunto fino alle 15:00) | 15:00–19:00, 20:30–21:30 | 5 h |
-| 18/12 | Ven | Lezione Analisi 1 16:15–18:15 | 9:00–12:00, 14:00–15:15, 20:30–21:30 | 5,25 h |
+| 18/12 | Ven | Lezione Analisi 1 annullata; pranzo 13:00–14:30 | 9:00–13:00, 14:30–19:00 (assunto), 20:30–21:30 | 9,5 h |
 | 19/12 | Sab | Libero | 9:00–12:00, 14:00–19:00, 20:30–21:30 | 9 h |
 | 20/12 | Dom | Babbo Run BG 8:30–12:00; kart 15:00–17:00 | 17:30–19:00 (opzionale, non pianificato) | — |
 | 21/12 | Lun | Lezione Analisi 1 16:30–19:30 | 9:00–12:00, 14:00–15:15, 20:30–21:30 | 5,25 h |

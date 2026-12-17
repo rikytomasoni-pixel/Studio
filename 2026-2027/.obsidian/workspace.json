@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Piani_Studio/03_Piano_GAL.md",
+                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "03_Piano_GAL"
+              "title": "02_Piano_Analisi_1"
             }
           },
           {
@@ -27,16 +27,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/92_Esempi_di_Spazi_Vettoriali.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "92_Esempi_di_Spazi_Vettoriali"
+              "title": "00_MOC_GAL"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -162,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/92_Esempi_di_Spazi_Vettoriali.md",
+                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -217,14 +216,23 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "76c875ccee80c92b",
+  "active": "5cf6adb065d77306",
   "lastOpenFiles": [
+    "00_Piani_Studio/04_Piano_FdI.md",
+    "00_Piani_Studio/03_Piano_GAL.md",
+    "30_Fondamenti_Informatica/00_MOC_FdI.md",
+    "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/18_Switch.md",
+    "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/17_Numeri_di_Kaprekar.md",
+    "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/16_Cicli_Iterativi.md",
+    "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/15_Condizione_if_else.md",
+    "30_Fondamenti_Informatica/02_Linguaggio_C/03_Array_Stringhe_e_Strutture/14_Struct.md",
+    "30_Fondamenti_Informatica/02_Linguaggio_C/03_Array_Stringhe_e_Strutture/13_Typedef.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/92_Esempi_di_Spazi_Vettoriali.md",
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/91_Spazio_Vettoriale_Definizione.md",
     "20_Geometria_Algebra_Lineare/12_Spazi_Affini/90_Sistemi_Omogenei_e_Chiusura_della_Somma.md",
     "20_Geometria_Algebra_Lineare/12_Spazi_Affini/89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini.md",
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/88_Teorema_sull_Invertibilita_della_Matrice.md",
-    "00_Piani_Studio/03_Piano_GAL.md",
     "20_Geometria_Algebra_Lineare/04_Matrice_Inversa/87_Ricerca_della_Matrice_Inversa.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
     "99_Tools/Palestra_Teoremi/sedAuymih",
@@ -239,15 +247,6 @@
     "00_Claude_Workspace/Recap_2026-12-17_GAL_L34.md",
     "00_Claude_Workspace/NotebookLM/GAL/GAL_L34_2026-12-17.md",
     "20_Geometria_Algebra_Lineare/90_Indici_Lezioni/35_Indice_Lezione_34.md",
-    "20_Geometria_Algebra_Lineare/22_Coniche/243_Classificazione_Casi_di_Rango_1_Parabole_e_Rette.md",
-    "20_Geometria_Algebra_Lineare/22_Coniche/242_Classificazione_Casi_di_Rango_2_Ellissi_e_Iperboli.md",
-    "20_Geometria_Algebra_Lineare/22_Coniche/241_Classificazione_delle_Coniche_Reali.md",
-    "20_Geometria_Algebra_Lineare/22_Coniche/240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale.md",
-    "20_Geometria_Algebra_Lineare/22_Coniche/239_Esempio_1_Riconoscimento_di_una_Conica_senza_Termine_Misto.md",
-    "20_Geometria_Algebra_Lineare/22_Coniche/238_Equazione_Generale_di_Secondo_Grado_e_Forma_Matriciale.md",
-    "20_Geometria_Algebra_Lineare/22_Coniche/237_Parabola_come_Luogo_Geometrico.md",
-    "20_Geometria_Algebra_Lineare/22_Coniche/236_Iperbole_come_Luogo_Geometrico.md",
-    "20_Geometria_Algebra_Lineare/22_Coniche/235_Equazione_Canonica_dell_Ellisse.md",
     "20_Geometria_Algebra_Lineare/22_Coniche",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261217 - LEZIONE 34.pdf",
     "90_Lezioni_pdf/A1/AM1 L1 26-27.pdf",
