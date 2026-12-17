@@ -30,7 +30,7 @@ $f$ **non è continua** in $x_0=0$ (discontinuità a salto, [[97_Discontinuita_d
 $$\lim_{h\to0^\pm}\frac{f(h)-f(0)}{h}=\lim_{h\to0^\pm}\frac{\operatorname{sgn}h}{h}=\lim_{h\to0^\pm}\frac1{|h|}=+\infty$$
 Non esiste retta tangente al grafico di $f$ in $(0,0)$.
 
-![[sgnx.png]]
+![[FunzioneSegno.png]]
 
 ## Note collegate
 - [[122_Rapporto_Incrementale_e_Derivata_in_un_Punto]]

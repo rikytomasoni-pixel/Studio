@@ -17,7 +17,8 @@ fonte: "AM1 L18 26-27.pdf (pag. 3)"
 
 (La dimostrazione non è presente negli appunti di L18.)
 
-**Uso pratico.** Per derivare $f^{-1}$ in un punto $y$ si deriva $f$ nel punto corrispondente $x=f^{-1}(y)$ e si prende il reciproco: gli esempi sono in [[135_Derivate_di_arctan_log_arcsin]].
+> [!note] Osservazione (non presente negli appunti)
+> **Uso pratico.** Per derivare $f^{-1}$ in un punto $y$ si deriva $f$ nel punto corrispondente $x=f^{-1}(y)$ e si prende il reciproco: gli esempi sono in [[135_Derivate_di_arctan_log_arcsin]].
 
 ## Note collegate
 - [[135_Derivate_di_arctan_log_arcsin]]

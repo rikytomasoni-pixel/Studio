@@ -19,7 +19,8 @@ Poiché $2x\pm\sin x\sim2x$ per $x\to+\infty$ ([[106_Asintotico_e_o_piccolo_per_
 $$\lim_{x\to+\infty}\frac{2x+\sin x}{2x-\sin x}=\lim_{x\to+\infty}\frac{2x}{2x}=1$$
 Tuttavia
 $$\lim_{x\to+\infty}\frac{f'(x)}{g'(x)}=\lim_{x\to+\infty}\frac{2+\cos x}{2-\cos x}\ \ \nexists$$
-Quindi il limite $\frac fg$ esiste (vale $1$) pur non esistendo il limite $\frac{f'}{g'}$: l'ipotesi 2 di de l'Hôpital non può essere tolta né "rovesciata".
+> [!note] Osservazione (non presente negli appunti)
+> Quindi il limite $\frac fg$ esiste (vale $1$) pur non esistendo il limite $\frac{f'}{g'}$: l'ipotesi 2 di de l'Hôpital non può essere tolta né "rovesciata".
 
 ## Note collegate
 - [[152_Teorema_di_de_l_Hopital]]

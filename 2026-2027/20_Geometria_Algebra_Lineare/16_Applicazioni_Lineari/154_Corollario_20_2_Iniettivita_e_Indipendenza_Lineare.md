@@ -19,13 +19,14 @@ fonte: "GAL 2026-2027 - 20261112 - LEZIONE 20.pdf (slide 168)"
 $$\lambda_1L(\underline{v}_1)+\dots+\lambda_nL(\underline{v}_n)=\underline{0}_W\ \overset{L\ \text{lineare}}{\iff}\ L(\lambda_1\underline{v}_1+\dots+\lambda_n\underline{v}_n)=\underline{0}_W\iff\lambda_1\underline{v}_1+\dots+\lambda_n\underline{v}_n\in\ker(L)$$
 $$\overset{L\ \text{iniettivo}}{\Rightarrow}\ \lambda_1\underline{v}_1+\dots+\lambda_n\underline{v}_n=\underline{0}_V\ \overset{\text{IND. LIN.}}{\Rightarrow}\ \lambda_1=\dots=\lambda_n=0\qquad\blacksquare$$
 
-(Analogo, per l'iniettività, di [[149_Conseguenze_della_Suriettivita_Generatori_e_Dimensione]], dove la suriettività conserva i generatori.)
+> [!note] Osservazione (non presente negli appunti)
+> Analogo, per l'iniettività, di [[149_Conseguenze_della_Suriettivita_Generatori_e_Dimensione]], dove la suriettività conserva i generatori.
 
 ## Note collegate
 - [[152_Teorema_20_1_Criterio_di_Iniettivita]]
 - [[148_Proposizione_19_1_Immagine_dei_Generatori]]
 - [[98_Vettori_Linearmente_Indipendenti]]
 - [[156_Isomorfismi_Definizione_20_4_e_Conservazione_delle_Basi]]
-- Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 20 · 12-11-2026|Lezione 20]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/iniettivita-indipendenza

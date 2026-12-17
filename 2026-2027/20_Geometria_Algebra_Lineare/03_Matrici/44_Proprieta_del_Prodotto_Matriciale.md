@@ -13,10 +13,9 @@ fonte: "GAL_2026-2027_-_20261001_-_LEZIONE_4.pdf (slide 42-43)"
 > - **Proprietà distributiva a destra** $\forall A \in M_{\mathbb{K}}(m,n)$, $\forall B, C \in M_{\mathbb{K}}(n,p)$:
 > $$A(B+C) = AB + AC$$
 > ($B+C \in M_{\mathbb{K}}(n,p)$; $AB, AC \in M_{\mathbb{K}}(m,p)$)
-
-**Attenzione all'efficienza computazionale:** ([[37_Efficienza_Computazionale]])
-
-> [!abstract] Teorema (Proprietà)
+> 
+>**Attenzione all'efficienza computazionale:** ([[37_Efficienza_Computazionale]])
+>
 > - **Proprietà distributiva a sinistra** $\forall A, B \in M_{\mathbb{K}}(m,n)$, $\forall C \in M_{\mathbb{K}}(n,p)$:
 > $$(A+B)C = AC + BC$$
 > - **Proprietà associativa** $\forall A \in M_{\mathbb{K}}(m,n)$, $\forall B \in M_{\mathbb{K}}(n,p)$, $\forall C \in M_{\mathbb{K}}(p,q)$:
@@ -37,6 +36,6 @@ fonte: "GAL_2026-2027_-_20261001_-_LEZIONE_4.pdf (slide 42-43)"
 - [[37_Efficienza_Computazionale]]
 - [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
 - [[62_Non_Commutativita_del_Prodotto_Matriciale]]
-- Indice: [[05_Indice_Lezione_4]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 4 · 01-10-2026|Lezione 4]] · [[00_MOC_GAL]]
 
 #GAL/matrici/proprieta-del-prodotto-matriciale

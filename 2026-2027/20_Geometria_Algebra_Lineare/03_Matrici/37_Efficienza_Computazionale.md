@@ -8,7 +8,7 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 33-34)"
 # Efficienza computazionale e proprietà delle operazioni
 
 > [!note] Osservazione (Domanda)
-> D. perché mi impegno di elencare le proprietà delle operazioni?
+> D. perché vi impongo di elencare le proprietà delle operazioni?
 > R. sono estremamente significative per l'efficienza computazionale!
 
 > [!example] Esempio — distributiva a destra
@@ -32,6 +32,6 @@ Lo stesso confronto per il prodotto matriciale è in [[44_Proprieta_del_Prodotto
 - [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
 - [[35_Somma_tra_Matrici]]
 - [[44_Proprieta_del_Prodotto_Matriciale]]
-- Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 3 · 30-09-2026|Lezione 3]] · [[00_MOC_GAL]]
 
 #GAL/matrici/efficienza-computazionale

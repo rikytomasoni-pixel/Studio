@@ -30,7 +30,8 @@ $$\Rightarrow\lim_{N\to\infty}a_N=0\qquad\square$$
 > Se $\lim_{n\to\infty}a_n=0$, **non necessariamente** $\sum_{n=0}^\infty a_n$ converge.
 > Esempio: la **serie armonica** $\sum_{n=1}^\infty\frac1n$ ha $\lim_{n\to\infty}\frac1n=0$ ma $\sum_{n=1}^\infty\frac1n=+\infty$ (controesempio, vedi [[55_Serie_Armonica]]).
 
-Applicazione al corollario: la serie $\sum(-1)^n$ ([[49_Esempi_Elementari_di_Serie]]) non converge perché $(-1)^n$ non ha limite.
+> [!note] Osservazione (non presente negli appunti)
+> Applicazione al corollario: la serie $\sum(-1)^n$ ([[49_Esempi_Elementari_di_Serie]]) non converge perché $(-1)^n$ non ha limite.
 
 ## Note collegate
 - [[55_Serie_Armonica]]

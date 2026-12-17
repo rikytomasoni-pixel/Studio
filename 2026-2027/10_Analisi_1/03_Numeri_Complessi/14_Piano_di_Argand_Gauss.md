@@ -19,7 +19,9 @@ A $z=x+iy\in\mathbb{C}$, $x,y\in\mathbb{R}$, corrisponde il punto nel piano cart
 $$x = \operatorname{Re} z \ \text{(ascissa)}, \qquad y = \operatorname{Im} z \ \text{(ordinata)}$$
 
 ![[PianoArgandGauss.png]]
-In questa identificazione, $\mathbb{R}$ corrisponde all'asse delle ascisse (**asse reale**); il piano nel suo complesso si chiama **piano di Argand-Gauss** (o piano complesso).
+$$\mathbb{C} \ni z = x+iy \equiv (x,y) \in \mathbb{R}^2$$
+
+In questa identificazione, $\mathbb{R}$ corrisponde all'asse delle ascisse (**asse reale**).
 
 ## Numero complesso come vettore
 

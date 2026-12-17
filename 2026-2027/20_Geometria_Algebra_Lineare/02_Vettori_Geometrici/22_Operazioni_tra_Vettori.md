@@ -1,8 +1,8 @@
 ---
 tags: [GAL, vettori, geometria, operazioni, lezione-2]
-data: 2026-09-17
+data: 2026-09-18
 lezione: 2
-fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf (p. 2-3)"
+fonte: "GAL_2026-2027_-_20260918_-_LEZIONE_2.pdf (p. 2-3)"
 ---
 
 # Operazioni tra vettori
@@ -39,6 +39,6 @@ Le proprietà delle operazioni sono in [[24_Proprieta_delle_Operazioni_tra_Vetto
 - [[21_Vettori_come_Classi_di_Equivalenza]]
 - [[23_Sistemi_di_Riferimento_e_Coordinate]]
 - [[24_Proprieta_delle_Operazioni_tra_Vettori]]
-- Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 2 · 18-09-2026|Lezione 2]] · [[00_MOC_GAL]]
 
 #GAL/vettori-geometrici/operazioni-tra-vettori

@@ -16,7 +16,7 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 22-25)"
 
 **Obiettivo:** trovare una rappresentazione alternativa di $V$ (che sia più efficace / comunicativa).
 
-![[GrigliaVoti.png]]
+![[GrigliaVotiEsercizioTeoria.png]]
 
 > [!example] Esempio 2
 > $M = \{\text{esiti lancio di una moneta}\}$, $D = \{\text{esiti lancio di un dado}\}$
@@ -61,6 +61,6 @@ Ora definiamo le matrici in generale → [[32_Definizione_di_Matrice]].
 - [[32_Definizione_di_Matrice]]
 - [[64_Rango_e_Matrice_di_Probabilita_Congiunta]]
 - [[10_Organizzazione_del_Corso]]
-- Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 3 · 30-09-2026|Lezione 3]] · [[00_MOC_GAL]]
 
 #GAL/matrici/matrici-come-rappresentazione-di-funzioni

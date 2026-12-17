@@ -22,6 +22,6 @@ Non commutatività del prodotto matriciale ([[41_Prodotto_Matriciale_Righe_per_C
 - [[44_Proprieta_del_Prodotto_Matriciale]]
 - [[63_Rango_di_una_Matrice]]
 - [[74_Teorema_di_Binet]]
-- Indice: [[07_Indice_Lezione_6]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 6 · 07-10-2026|Lezione 6]] · [[00_MOC_GAL]]
 
 #GAL/matrice-inversa/non-commutativita-del-prodotto-matriciale

@@ -23,7 +23,7 @@ fonte: "AM1 L15 26-27.pdf (pag. 26-28); AM1 L16 26-27.pdf (pag. 2-6)"
 > - $x_m$ si dice **punto di minimo assoluto** per $f$ e $f(x_m)$ si dice **minimo assoluto** per $f$; $x_M$ si dice **punto di massimo assoluto** per $f$ e $f(x_M)$ **massimo assoluto** per $f$; $x_m,x_M\in[a,b]$.
 > - Se $f:[a,b]\to\mathbb{R}$ continua in $[a,b]$ allora per Weierstrass essa è **limitata** in $[a,b]$ perché
 > $$\sup_{[a,b]}f=f(x_M)=\max_{[a,b]}f\in\mathbb{R}\qquad\inf_{[a,b]}f=f(x_m)=\min_{[a,b]}f\in\mathbb{R}$$
-> - Se $f:J\subseteq\mathbb{R}\to\mathbb{R}$ con $J$ intervallo e $f$ non è continua, oppure $J$ non è limitato, oppure $J$ non è chiuso, allora la tesi può non valere.
+> - Se $f:I\subseteq\mathbb{R}\to\mathbb{R}$ con $I$ intervallo e $f$ non è continua, oppure $I$ non è limitato, oppure $I$ non è chiuso, allora la tesi può non valere.
 
 ## Dimostrazione (L16, metodo di bisezione)
 Cominciamo osservando che se $f:I\to\mathbb{R}$ con $I=I_1\cup I_2$, allora
@@ -69,5 +69,8 @@ Similmente si dimostra che esiste $x_m\in[a,b]$ tale che $f(x_m)=\displaystyle\m
 - [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]]
 - [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso]]
 - [[00_MOC_Analisi_1]]
+- [[196_Problema_dell_Area_Sottesa_al_Grafico]]
+- [[202_Classi_di_Funzioni_Integrabili]]
+- [[206_Teorema_della_Media_Integrale]]
 
 #AM1/proprieta-globali/weierstrass

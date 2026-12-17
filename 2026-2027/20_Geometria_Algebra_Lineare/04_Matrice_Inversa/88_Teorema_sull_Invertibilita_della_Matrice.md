@@ -50,7 +50,7 @@ $$\begin{cases}AB=\mathrm{Id}_n\\BC=\mathrm{Id}_n\end{cases}\Rightarrow\ B\text{
 (vedi [[61_Unicita_e_Bilateralita_dell_Inversa]]). Dunque
 $$\begin{cases}AB=\mathrm{Id}_n\\BA=\mathrm{Id}_n\end{cases}\Rightarrow B=A^{-1}\qquad\blacksquare$$
 
-> [!note] Risposta alla domanda aperta di [[87_Ricerca_della_Matrice_Inversa]]
+> [!note] Osservazione (non presente negli appunti): risposta alla domanda aperta di [[87_Ricerca_della_Matrice_Inversa]]
 > Il determinante non è comparso per caso nell'inversione $2\times2$: $\det(A)\neq0$ è equivalente all'invertibilità.
 
 > [!note] Osservazione (non presente negli appunti): $\det(A)\neq0$ e invertibilità destra/sinistra
@@ -71,6 +71,6 @@ $$\begin{cases}AB=\mathrm{Id}_n\\BA=\mathrm{Id}_n\end{cases}\Rightarrow B=A^{-1}
 - [[60_Matrice_Invertibile]]
 - [[63_Rango_di_una_Matrice]]
 - [[65_Determinante_Sviluppo_di_Laplace]]
-- Indice: [[11_Indice_Lezione_10]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 10 · 14-10-2026|Lezione 10]] · [[00_MOC_GAL]]
 
 #GAL/matrice-inversa/teorema-invertibilita

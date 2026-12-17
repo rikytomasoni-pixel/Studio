@@ -30,6 +30,6 @@ $$\underbrace{\left(-\tfrac37\begin{bmatrix}-2&0\\1&0\end{bmatrix}+\tfrac17\begi
 - [[128_Fac_simile_ii_Dimensione_e_Basi_di_V_e_W]]
 - [[121_Basi_Canoniche]]
 - [[68_Metodo_di_Eliminazione_di_Gauss]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/esercizi/fac-simile-28-10

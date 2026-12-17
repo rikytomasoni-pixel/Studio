@@ -38,6 +38,6 @@ Applicazione al calcolo con il MEG: [[75_Calcolo_del_Determinante_con_il_MEG]].
 - [[71_Codifica_del_MEG_con_il_Prodotto_Matriciale]]
 - [[75_Calcolo_del_Determinante_con_il_MEG]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
-- Indice: [[08_Indice_Lezione_7]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 7 · 08-10-2026|Lezione 7]] · [[00_MOC_GAL]]
 
 #GAL/determinante/teorema-di-binet

@@ -17,7 +17,8 @@ fonte: "AM1 L19 26-27.pdf (pag. 4)"
 > [!abstract] Criterio
 > Se $f$ cresce (decresce) in $(x_0-\delta,x_0]$ e $f$ decresce (cresce) in $[x_0,x_0+\delta)$ per qualche $\delta>0$, allora $x_0$ è punto di **massimo (minimo) locale** per $f$.
 
-In pratica: si studia il segno di $f'$ (che dà la monotonia, [[144_Dimostrazione_del_Test_di_Monotonia]]) e si guarda dove la derivata **cambia segno**. Un punto stazionario in cui $f'$ non cambia segno non è un estremo (esempio $x^3$, [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]]).
+> [!note] Osservazione (non presente negli appunti)
+> In pratica: si studia il segno di $f'$ (che dà la monotonia, [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]]) e si guarda dove la derivata **cambia segno**. Un punto stazionario in cui $f'$ non cambia segno non è un estremo (esempio $x^3$, [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]]).
 
 ## Note collegate
 - [[136_Massimi_e_Minimi_Locali_e_Globali]]

@@ -22,6 +22,6 @@ Prossimo passo: [[148_Proposizione_19_1_Immagine_dei_Generatori]].
 - [[146_Immagine_e_Controimmagine_di_Sottospazi_Vettoriali]]
 - [[18_Iniettivita_Suriettivita_Biettivita]]
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
-- Indice: [[20_Indice_Lezione_19]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 19 · 11-11-2026|Lezione 19]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/immagine

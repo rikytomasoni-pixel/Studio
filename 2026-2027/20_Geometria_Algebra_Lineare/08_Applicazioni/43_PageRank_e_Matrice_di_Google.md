@@ -20,7 +20,7 @@ fonte: "GAL_2026-2027_-_20261001_-_LEZIONE_4.pdf (slide 39-42)"
 - **TAP:** mi muovo solo con i link ipertestuali.
 - **KEYBOARD:** mi muovo solo scrivendo l'indirizzo esplicito della pagina.
 
-![[TRS_KRS.png]]
+![[PageRankGrafiTapKeyboard.png]]
 
 
 
@@ -41,11 +41,19 @@ $$T = \begin{bmatrix} 0 & 1 & 0 \\ \tfrac12 & 0 & 1 \\ \tfrac12 & 0 & 0 \end{bma
 
 (Le potenze sono prodotti righe per colonne: [[41_Prodotto_Matriciale_Righe_per_Colonne]].)
 
+> [!example] Esempio (Python)
+> Simulazione dell'evoluzione del PageRank su un grafo di 5 pagine (nodi 0-4): iterazione 0, iterazione 3, iterazione 10.
+
+
+**Domande**
+- È sempre vero che questo processo si stabilizza?
+- È importante come allochiamo le misure iniziali?
+
 ## Note collegate
 - [[42_Prodotto_e_Composizione_di_Funzioni]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
 - [[30_Matrici_come_Rappresentazione_di_Funzioni]]
 - [[44_Proprieta_del_Prodotto_Matriciale]]
-- Indice: [[05_Indice_Lezione_4]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 4 · 01-10-2026|Lezione 4]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni/pagerank-e-matrice-di-google

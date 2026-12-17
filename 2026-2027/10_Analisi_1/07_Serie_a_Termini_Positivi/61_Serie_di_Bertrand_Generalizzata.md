@@ -14,7 +14,7 @@ $$\sum_{n=2}^\infty\frac1{n^\alpha(\log n)^\beta}=\begin{cases}\text{converge}&\
 
 La serie **di Bertrand** vera e propria è il caso $\alpha=1$, $\beta\in\mathbb{R}$.
 
-> [!tip] Collegamenti
+> [!note] Osservazione (non presente negli appunti)
 > Con $\beta=0$ si ritrova la [[60_Serie_Armonica_Generalizzata]].
 
 ## Note collegate

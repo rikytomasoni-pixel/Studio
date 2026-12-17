@@ -31,6 +31,6 @@ fonte: "GAL 2026-2027 - 20261126 - LEZIONE 26.pdf (slide 210)"
 - [[189_Autovalori_Semplici_e_Regolari]]
 - [[151_Nucleo_di_una_Applicazione_Lineare]]
 - [[164_Teorema_22_2_Teorema_di_Nullita_piu_Rango]]
-- Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 26 · 26-11-2026|Lezione 26]] · [[00_MOC_GAL]]
 
 #GAL/autovalori/molteplicita-autospazio

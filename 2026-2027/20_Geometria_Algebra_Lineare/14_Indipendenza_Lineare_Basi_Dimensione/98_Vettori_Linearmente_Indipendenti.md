@@ -28,6 +28,7 @@ Per un esempio concreto vedi [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]].
 - [[94_Sottospazi_Vettoriali]]
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - Successiva: [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]]
-- Indice: [[14_Indice_Lezione_13]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 13 · 19-10-2026|Lezione 13]] · [[00_MOC_GAL]]
+- [[199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato]]
 
 #GAL/indipendenza-lineare/definizione

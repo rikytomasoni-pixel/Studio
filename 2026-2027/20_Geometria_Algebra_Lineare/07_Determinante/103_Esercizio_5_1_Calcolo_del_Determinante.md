@@ -2,7 +2,7 @@
 tags: [GAL, determinante, esercizio, MEG, laplace]
 data: 2026-10-09
 lezione: esercizi
-fonte: "esempideterminante.pdf (pag. 1) — Esercizio 5.1, appunti del 9 ottobre 2026"
+fonte: "GAL_2026-2027_-_20261009_-_ESERCIZIO_5.1_DETERMINANTE.pdf (pag. 1) — Esercizio 5.1, appunti del 9 ottobre 2026"
 ---
 
 # Esercizio 5.1: calcolo del determinante
@@ -22,7 +22,7 @@ Negli appunti è svolta **solo la matrice $A$** (punto 1), e viene calcolata in 
 
 Confronto e osservazioni: [[107_Confronto_Metodi_Calcolo_Determinante]].
 
-> [!note] Osservazione
+> [!note] Osservazione (non presente negli appunti)
 > Poiché $\det(A)=-25\neq0$, per il [[88_Teorema_sull_Invertibilita_della_Matrice]] la matrice $A$ è invertibile e ha rango $3$.
 
 ## Note collegate

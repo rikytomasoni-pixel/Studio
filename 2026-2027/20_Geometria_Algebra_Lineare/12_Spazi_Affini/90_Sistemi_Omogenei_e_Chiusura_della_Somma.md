@@ -34,9 +34,10 @@ $\underline{v}+\underline{w}$ **non** è soluzione del sistema.
 
 ## "Pronti per il primo vero salto concettuale"
 
-![[Mordor.png]]
+![[MappaMondoMatematica.png]]
 
-I tre esempi (matrici, vettori geometrici, soluzioni di un sistema omogeneo) hanno in comune l'esistenza di una somma e di un prodotto per scalari ben comportati: da qui nasce lo spazio vettoriale.
+> [!note] Osservazione (non presente negli appunti)
+> Nel disegno, nel "mondo della matematica", compaiono tre esempi (matrici, vettori geometrici, soluzioni di un sistema omogeneo); essi hanno in comune l'esistenza di una somma e di un prodotto per scalari ben comportati: da qui nasce lo spazio vettoriale.
 
 ## Note collegate
 - [[89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini]]
@@ -45,6 +46,6 @@ I tre esempi (matrici, vettori geometrici, soluzioni di un sistema omogeneo) han
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - [[22_Operazioni_tra_Vettori]]
 - [[35_Somma_tra_Matrici]]
-- Indice: [[12_Indice_Lezione_11]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 11 · 15-10-2026|Lezione 11]] · [[00_MOC_GAL]]
 
 #GAL/spazi-affini/sistemi-omogenei-e-chiusura

@@ -2,7 +2,7 @@
 tags: [GAL, determinante, esercizio, MEG, triangolari, scambio-di-righe]
 data: 2026-10-09
 lezione: esercizi
-fonte: "esempideterminante.pdf (pag. 1) — Esercizio 5.1, matrice A"
+fonte: "GAL_2026-2027_-_20261009_-_ESERCIZIO_5.1_DETERMINANTE.pdf (pag. 1) — Esercizio 5.1, matrice A"
 ---
 
 # Determinante con il MEG: esempio con scambio di righe

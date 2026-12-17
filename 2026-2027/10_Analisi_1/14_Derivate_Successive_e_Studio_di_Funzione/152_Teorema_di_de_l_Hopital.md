@@ -30,15 +30,15 @@ fonte: "AM1 L19 26-27.pdf (pag. 15-16)"
 - Copre **solo** le forme di indeterminazione $\dfrac00$ e $\dfrac\infty\infty$.
 
 > [!warning] Il teorema non si inverte
-> Se **non esiste** $\displaystyle\lim_{x\to a^+}\frac{f'(x)}{g'(x)}$ in $\overline{\mathbb{R}}$, **non si può concludere nulla** sul $\displaystyle\lim_{x\to a^+}\frac{f(x)}{g(x)}$ (che può esistere o no). Controesempio: [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]].
+> Se **non esiste** $\displaystyle\lim_{x\to a^+}\frac{f'(x)}{g'(x)}$ in $\overline{\mathbb{R}}$, **non si può concludere nulla** sul $\displaystyle\lim_{x\to a^+}\frac{f(x)}{g(x)}$. Controesempio: [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]].
 
-Esempi di uso: [[154_Esempi_di_Applicazione_de_l_Hopital]]; applicazione importante: [[155_Dimostrazione_della_Gerarchia_degli_Infiniti_con_de_l_Hopital]].
+Esempi di uso: [[154_Esempi_di_Applicazione_de_l_Hopital]]; applicazione importante: [[109_Gerarchia_degli_Infiniti_per_Funzioni#Dimostrazione (con de l Hopital)|Dimostrazione della gerarchia degli infiniti per funzioni (con de l'Hôpital)]].
 
 ## Note collegate
-- [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]]
+- [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione|Dimostrazione del teorema di Taylor con resto di Peano (D24)]]
 - [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]]
 - [[154_Esempi_di_Applicazione_de_l_Hopital]]
-- [[155_Dimostrazione_della_Gerarchia_degli_Infiniti_con_de_l_Hopital]]
+- [[109_Gerarchia_degli_Infiniti_per_Funzioni#Dimostrazione (con de l Hopital)|Dimostrazione della gerarchia degli infiniti per funzioni (con de l'Hôpital)]]
 - [[102_Algebra_dei_Limiti_di_Funzioni]]
 - [[142_Teorema_di_Lagrange]]
 - [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]]

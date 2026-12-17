@@ -1,8 +1,8 @@
 ---
 tags: [GAL, vettori, geometria, equipollenza, lezione-2]
-data: 2026-09-17
+data: 2026-09-18
 lezione: 2
-fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf (p. 1)"
+fonte: "GAL_2026-2027_-_20260918_-_LEZIONE_2.pdf (p. 1)"
 ---
 
 # Segmenti orientati ed equipollenza
@@ -32,6 +32,6 @@ $\blacksquare$ *(dimostrazione non riportata)*
 - [[14_Relazione_di_Equivalenza]]
 - [[21_Vettori_come_Classi_di_Equivalenza]]
 - [[22_Operazioni_tra_Vettori]]
-- Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 2 · 18-09-2026|Lezione 2]] · [[00_MOC_GAL]]
 
 #GAL/vettori-geometrici/segmenti-orientati-ed-equipollenza

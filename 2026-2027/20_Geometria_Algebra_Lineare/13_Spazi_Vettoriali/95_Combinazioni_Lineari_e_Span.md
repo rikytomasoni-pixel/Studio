@@ -44,6 +44,6 @@ dove $C_j(A)$ è la $j$-esima colonna di $A$.
 - [[80_Rappresentazioni_Matriciali_di_un_Sistema_Lineare]]
 - [[82_Teorema_di_Rouche_Capelli]]
 - Successiva: [[96_Insieme_di_Generatori]]
-- Indice: [[14_Indice_Lezione_13]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 13 · 19-10-2026|Lezione 13]] · [[00_MOC_GAL]]
 
 #GAL/spazi-vettoriali/span

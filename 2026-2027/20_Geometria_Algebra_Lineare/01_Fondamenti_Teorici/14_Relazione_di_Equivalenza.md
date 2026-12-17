@@ -24,6 +24,6 @@ fonte: "GAL_2026-2027_-_20260916_-_LEZIONE_0.pdf (slide 10)"
 - [[15_Relazione_di_Ordine]]
 - [[20_Segmenti_Orientati_ed_Equipollenza]]
 - [[21_Vettori_come_Classi_di_Equivalenza]]
-- Indice: [[01_Indice_Lezione_0]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 0 · 16-09-2026|Lezione 0]] · [[00_MOC_GAL]]
 
 #GAL/fondamenti-teorici/relazione-di-equivalenza

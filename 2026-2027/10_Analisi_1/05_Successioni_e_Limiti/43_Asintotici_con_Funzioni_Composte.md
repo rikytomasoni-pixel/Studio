@@ -33,7 +33,7 @@ $$a_n=\sin\left(\log\left(\cos\frac1n\right)\right)\longrightarrow0$$
 Va pensata come $a_n=\sin\varepsilon_n$ con $\varepsilon_n=\log\left(\cos\frac1n\right)\to0$:
 $$\Rightarrow a_n=\sin\varepsilon_n\sim\varepsilon_n=\log\left(\cos\frac1n\right)=a_n'$$
 e $a_n'=\log\left(\cos\frac1n\right)$ va pensata come $a_n'=\log(1+\varepsilon_n')$ con $\varepsilon_n'=\cos\frac1n-1\to0$:
-$$\Rightarrow a_n'\sim\log(1+\varepsilon_n')\sim\varepsilon_n'=\cos\frac1n-1=a_n''$$
+$$\Rightarrow a_n\sim\log\left(\cos\frac1n\right)=\log(1+\varepsilon_n')\sim\varepsilon_n'=\cos\frac1n-1=a_n''$$
 e $a_n''=\cos\frac1n-1$ va pensata come $a_n''=\cos(\varepsilon_n'')-1\sim-\frac{(\varepsilon_n'')^2}{2}$ con $\varepsilon_n''=\frac1n\to0$:
 $$\Rightarrow a_n\sim\log\left(\cos\frac1n\right)\sim\cos\frac1n-1\sim-\frac1{2n^2}\ \Rightarrow\ \boxed{a_n\sim-\frac1{2n^2}}$$
 

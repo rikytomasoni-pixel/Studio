@@ -44,6 +44,6 @@ $$\boxed{A=\begin{bmatrix}\cos(2\theta)&\sin(2\theta)\\\sin(2\theta)&-\cos(2\the
 - [[167_Simmetria_Assiale_Base_Adattata_e_Matrice_Diagonale]]
 - [[169_Esempio_Cambio_di_Base_per_la_Simmetria_Assiale]]
 - [[23_Sistemi_di_Riferimento_e_Coordinate]]
-- Indice: [[23_Indice_Lezione_22]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 22 · 18-11-2026|Lezione 22]] · [[00_MOC_GAL]]
 
 #GAL/matrice-rappresentativa/simmetria-assiale

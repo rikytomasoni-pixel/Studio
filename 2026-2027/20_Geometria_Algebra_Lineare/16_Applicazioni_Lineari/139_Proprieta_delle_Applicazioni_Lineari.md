@@ -22,13 +22,14 @@ $$L(\underline{0}_V)=L\big(\underline{v}+(-1)\underline{v}\big)\overset{\text{AD
 >
 > Per contrapposizione: $L:V\to W$ **NON** è un'applicazione lineare $\Leftarrow$ $L(\underline{0}_V)\neq\underline{0}_W$.
 
-La condizione $L(\underline{0}_V)=\underline{0}_W$ è quindi **necessaria ma non sufficiente** (vedi i controesempi in [[140_Esempi_e_Controesempi_di_Applicazioni_Lineari]]).
+> [!note] Osservazione (non presente negli appunti)
+> La condizione $L(\underline{0}_V)=\underline{0}_W$ è quindi **necessaria ma non sufficiente** (vedi i controesempi in [[140_Esempi_e_Controesempi_di_Applicazioni_Lineari]]).
 
 ## Note collegate
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
 - [[140_Esempi_e_Controesempi_di_Applicazioni_Lineari]]
 - [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]]
 - [[95_Combinazioni_Lineari_e_Span]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/proprieta

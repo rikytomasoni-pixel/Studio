@@ -22,7 +22,9 @@ $$(f+g)'=f'+g'\qquad(\lambda f)'=\lambda f'$$
 ## Esempio
 $$\mathcal{C}^0(\mathbb{R})=\{x^2+x-1,\ \cos(x),\ \sin(x),\ e^x,\ |x|,\dots\}$$
 $$\mathcal{C}^1(\mathbb{R})=\{x^2+x-1,\ \cos(x),\ \sin(x),\ e^x,\ \cancel{|x|},\dots\}$$
-($|x|$ è continua ma non derivabile in $0$, quindi è barrata in $\mathcal{C}^1(\mathbb{R})$.)
+
+> [!note] Osservazione (non presente negli appunti)
+> $|x|$ è continua ma non derivabile in $0$, quindi è barrata in $\mathcal{C}^1(\mathbb{R})$.
 
 
 $$\mathcal{C}^\infty(\mathbb{R})\subseteq\dots\subseteq\mathcal{C}^2(\mathbb{R})\subseteq\mathcal{C}^1(\mathbb{R})\subseteq\mathcal{C}^0(\mathbb{R})$$
@@ -34,6 +36,6 @@ $$D(x^2+x-1)=2x+1\qquad D(\sin(x))=\cos(x)\qquad D(e^x)=e^x$$
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
 - [[92_Esempi_di_Spazi_Vettoriali]]
 - [[120_Spazi_Vettoriali_Finitamente_Generati_e_Non]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/derivata

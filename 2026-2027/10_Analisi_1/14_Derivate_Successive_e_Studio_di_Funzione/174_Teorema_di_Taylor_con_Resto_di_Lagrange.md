@@ -24,8 +24,10 @@ fonte: "AM1 L21 26-27.pdf (pag. 11-13)"
 - Per $n=0$ diventa
   $$f(x)=f(x_0)+f'(c)(x-x_0)\iff\frac{f(x)-f(x_0)}{x-x_0}=f'(c)$$
   cioè è sostanzialmente il [[142_Teorema_di_Lagrange|teorema del valor medio di Lagrange]].
-- Rispetto al [[168_Teorema_di_Taylor_con_Resto_di_Peano|resto di Peano]] (informazione **locale**, $o((x-x_0)^n)$) il resto di Lagrange dà un'espressione **esatta** su tutto l'intervallo, utile per **stimare l'errore** ([[175_Esempio_Stima_del_Resto_di_e_alla_x]]).
 - Si può dimostrare che $e\notin\mathbb{Q}$ tramite il teorema di Taylor-Lagrange.
+
+> [!note] Osservazione (non presente negli appunti)
+> Rispetto al [[168_Teorema_di_Taylor_con_Resto_di_Peano|resto di Peano]] (informazione **locale**, $o((x-x_0)^n)$) il resto di Lagrange dà un'espressione **esatta** su tutto l'intervallo, utile per **stimare l'errore** ([[175_Esempio_Stima_del_Resto_di_e_alla_x]]).
 
 ## Note collegate
 - [[167_Polinomio_di_Taylor]]

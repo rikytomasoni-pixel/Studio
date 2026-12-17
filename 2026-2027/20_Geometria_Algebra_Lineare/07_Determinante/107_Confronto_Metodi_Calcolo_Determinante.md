@@ -2,7 +2,7 @@
 tags: [GAL, determinante, sintesi, MEG, laplace]
 data: 2026-10-09
 lezione: esercizi
-fonte: "esempideterminante.pdf (pag. 1) — sintesi delle osservazioni sull'Esercizio 5.1"
+fonte: "GAL_2026-2027_-_20261009_-_ESERCIZIO_5.1_DETERMINANTE.pdf (pag. 1) — sintesi delle osservazioni sull'Esercizio 5.1"
 ---
 
 # Confronto tra i metodi di calcolo del determinante

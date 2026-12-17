@@ -9,9 +9,10 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 29)"
 
 > [!note] Osservazione (Domanda)
 > D. a cosa servono le matrici? cosa ce ne facciamo?
-> R. per esprimere l'utilità dobbiamo ripercorrere un po' la storia!
+> R. per esprimere l'utilità dobbiamo arricchire un po' la storia!
 
-Torniamo all'interpretazione delle matrici come funzioni. Cosa siete soliti fare con funzioni di tipo $f : \mathbb{R} \to \mathbb{R}$?
+Torniamo all'interpretazione delle matrici come funzioni. Cosa siete soliti fare con funzioni di tipo
+$f : \mathbb{R} \to \mathbb{R}$?
 - confrontare / distinguere le funzioni → questa nota
 - somma di funzioni → [[35_Somma_tra_Matrici]]
 - prodotto di funzioni (moltiplicazione di una funzione e di un numero) → [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
@@ -28,6 +29,6 @@ Torniamo all'interpretazione delle matrici come funzioni. Cosa siete soliti fare
 - [[35_Somma_tra_Matrici]]
 - [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
 - [[42_Prodotto_e_Composizione_di_Funzioni]]
-- Indice: [[04_Indice_Lezione_3]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 3 · 30-09-2026|Lezione 3]] · [[00_MOC_GAL]]
 
 #GAL/matrici/confronto-e-uguaglianza-tra-matrici

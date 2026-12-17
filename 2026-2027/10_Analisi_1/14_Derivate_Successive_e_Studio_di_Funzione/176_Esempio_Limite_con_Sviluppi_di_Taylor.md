@@ -37,8 +37,8 @@ $$N=1+4x-\frac83x^3-1-4x-8x^2-\frac{32}{3}x^3+8x^2+o(x^3)=-\frac{40}{3}x^3+o(x^3
 
 $$\frac{N(x)}{D(x)}=\frac{-\frac{40}{3}x^3+o(x^3)}{\frac\pi2x^3+o(x^3)}\sim\frac{-\frac{40}{3}x^3}{\frac\pi2x^3}\ \longrightarrow\ -\frac{80}{3\pi}$$
 
-> [!tip] Metodo
-> Si sviluppa **tutto allo stesso ordine** (qui $x^3$) finché i termini di grado più basso non si cancellano; poi si usa $f\sim g$ ([[107_Proprieta_degli_Asintotici_per_Funzioni]]).
+> [!note] Osservazione (non presente negli appunti)
+> Metodo: si sviluppa **tutto allo stesso ordine** (qui $x^3$) finché i termini di grado più basso non si cancellano; poi si usa $f\sim g$ ([[107_Proprieta_degli_Asintotici_per_Funzioni]]).
 
 ## Note collegate
 - [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos]]

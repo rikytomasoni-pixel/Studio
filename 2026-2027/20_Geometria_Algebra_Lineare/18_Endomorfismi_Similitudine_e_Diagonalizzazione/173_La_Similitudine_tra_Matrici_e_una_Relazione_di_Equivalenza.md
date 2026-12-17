@@ -34,6 +34,6 @@ $$[A]=\{B\in M_{\mathbb{K}}(n,n)\mid A,B\text{ sono simili}\}.$$
 - [[14_Relazione_di_Equivalenza]]
 - [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]]
 - [[174_Matrici_Diagonalizzabili_Definizione_23_3]]
-- Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 23 · 19-11-2026|Lezione 23]] · [[00_MOC_GAL]]
 
 #GAL/matrici/similitudine-equivalenza

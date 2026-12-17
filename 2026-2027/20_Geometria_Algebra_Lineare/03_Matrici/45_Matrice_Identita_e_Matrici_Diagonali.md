@@ -28,6 +28,6 @@ fonte: "GAL_2026-2027_-_20261001_-_LEZIONE_4.pdf (slide 43-44)"
 - [[33_Matrici_Casi_Speciali]]
 - [[32_Definizione_di_Matrice]]
 - [[60_Matrice_Invertibile]]
-- Indice: [[05_Indice_Lezione_4]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 4 · 01-10-2026|Lezione 4]] · [[00_MOC_GAL]]
 
 #GAL/matrici/matrice-identita-e-matrici-diagonali

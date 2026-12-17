@@ -1,8 +1,8 @@
 ---
 tags: [GAL, vettori, geometria, prodotto-interno, dimostrazione, lezione-2]
-data: 2026-09-17
+data: 2026-09-18
 lezione: 2
-fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf (p. 5-6)"
+fonte: "GAL_2026-2027_-_20260918_-_LEZIONE_2.pdf (p. 5-6)"
 ---
 
 # Prodotto interno in coordinate
@@ -30,6 +30,7 @@ $$
 - [[25_Prodotto_Interno_e_Ortogonalita]]
 - [[23_Sistemi_di_Riferimento_e_Coordinate]]
 - [[27_Prodotto_Esterno]]
-- Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 2 · 18-09-2026|Lezione 2]] · [[00_MOC_GAL]]
+- [[192_Esempi_di_Spazi_Euclidei_R_n_e_Funzioni_Continue]]
 
 #GAL/vettori-geometrici/prodotto-interno-in-coordinate

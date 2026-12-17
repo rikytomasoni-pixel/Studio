@@ -1,8 +1,8 @@
 ---
 tags: [GAL, vettori, geometria, coordinate, riferimento, lezione-2]
-data: 2026-09-17
+data: 2026-09-18
 lezione: 2
-fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf (p. 3-4)"
+fonte: "GAL_2026-2027_-_20260918_-_LEZIONE_2.pdf (p. 3-4)"
 ---
 
 # Sistemi di riferimento e coordinate
@@ -35,6 +35,6 @@ Se i vettori $OB_1$, $OB_2$ e $OB_3$ sono ortogonali e i segmenti $OB_1$, $OB_2$
 - [[24_Proprieta_delle_Operazioni_tra_Vettori]]
 - [[19_Prodotto_Cartesiano_di_Piu_Insiemi]]
 - [[26_Prodotto_Interno_in_Coordinate]]
-- Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 2 · 18-09-2026|Lezione 2]] · [[00_MOC_GAL]]
 
 #GAL/vettori-geometrici/sistemi-di-riferimento-e-coordinate

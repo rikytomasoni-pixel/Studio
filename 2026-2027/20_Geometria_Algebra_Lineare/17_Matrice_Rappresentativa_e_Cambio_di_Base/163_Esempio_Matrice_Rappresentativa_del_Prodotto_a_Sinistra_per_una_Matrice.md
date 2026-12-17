@@ -32,6 +32,6 @@ $$\boxed{A=\begin{bmatrix}1&0&2&0\\0&1&0&2\\3&0&6&0\\0&3&0&6\end{bmatrix}}$$
 - [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma]]
 - [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]]
 - [[92_Esempi_di_Spazi_Vettoriali]]
-- Indice: [[23_Indice_Lezione_22]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 22 · 18-11-2026|Lezione 22]] · [[00_MOC_GAL]]
 
 #GAL/matrice-rappresentativa/esempio-matrici-2x2

@@ -21,7 +21,9 @@ fonte: "AM1 L11 26-27.pdf (pag. 2-3)"
 > [!note] Osservazione
 > Se la serie converge a $S\in\mathbb{R}$, allora per ogni $N\in\mathbb{N}$, $N\geq1$,
 > $$R_N=\sum_{n=N+1}^\infty a_n=\sum_{n=1}^\infty a_n-\sum_{n=1}^N a_n=S-S_N$$
-> (da cui $R_N\to0$, perché $S_N\to S$).
+
+> [!note] Osservazione (non presente negli appunti)
+> Da cui $R_N\to0$, perché $S_N\to S$.
 
 > [!info] Definizione — Resto N-esimo
 > $R_N=\displaystyle\sum_{n=N+1}^\infty a_n$ si chiama **resto N-esimo** della serie (convergente) $\displaystyle\sum_{n=1}^\infty a_n$.

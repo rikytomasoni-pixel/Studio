@@ -12,7 +12,7 @@ $$A=\begin{bmatrix}0&-1\\1&0\end{bmatrix}\in M_{\mathbb{Q}}(2,2)\subseteq M_{\ma
 > [!question] Cosa fa la matrice $A$?
 > In $\mathbb{R}^2$, con $\underline e_1,\underline e_2$ la base canonica: $A\underline e_1=\begin{bmatrix}0\\1\end{bmatrix}=\underline e_2$, $A\underline e_2=\begin{bmatrix}-1\\0\end{bmatrix}=-\underline e_1$.
 
-![[DisegnoNota183.png]]
+![[RotazioneBaseCanonicaImmagini.png]]
 
 Su $\mathbb{R}$, la matrice $A$ descrive una **rotazione di $\frac\pi2$ in senso antiorario**.
 
@@ -37,6 +37,6 @@ Se sono interessato alla diagonalizzabilità su $\mathbb{Q}$ o su $\mathbb{R}$, 
 - [[175_La_Diagonalizzabilita_Dipende_dal_Campo]]
 - [[184_Esempio_2_Diagonalizzazione_della_Rotazione_su_C]]
 - [[185_Definizione_26_1_Polinomio_Caratteristico]]
-- Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 26 · 26-11-2026|Lezione 26]] · [[00_MOC_GAL]]
 
 #GAL/autovalori/rotazione-senza-autovalori

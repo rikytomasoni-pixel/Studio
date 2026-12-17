@@ -25,7 +25,7 @@ fonte: Lezione 5
 
 **Esempio.** $f(x)=\dfrac{1}{x}$, $x\in(-\infty,0)\cup(0,\infty)$
 
-![[grafico 1suX.png]]
+![[GraficoUnoSuX.png]]
 
 $f$ **non** è monotona in $(-\infty,0)\cup(0,\infty)$; $f$ è **strettamente decrescente** in $(-\infty,0)$ e in $(0,\infty)$.
 
@@ -39,7 +39,7 @@ Questo rapporto è il coefficiente angolare della retta secante per $(x_1,f(x_1)
 $$m = \dfrac{f(x_2)-f(x_1)}{x_2-x_1} \geq 0$$
 
 $$f \text{ decrescente} \quad\Longleftrightarrow\quad \dfrac{f(x_2)-f(x_1)}{x_2-x_1}\leq 0 \qquad \forall\, x_1,x_2\in\mathcal{D}(f),\ x_2\neq x_1$$
-![[99_Tools/Screenshots/Analisi1/Funzioni/RapportoIncrementale.png]]
+![[RapportoIncrementaleMonotonia.png]]
 *(simile a quanto visto sopra; strettamente toglie l'uguale...)*
 
 ### Note collegate
@@ -51,7 +51,7 @@ $$f \text{ decrescente} \quad\Longleftrightarrow\quad \dfrac{f(x_2)-f(x_1)}{x_2-
 - [[19_Funzioni_Generalità]]
 - [[11_Radici_e_Potenze]] — $t\mapsto t^n$ strettamente crescente
 - [[12_Logaritmi]] — $a^x$ strettamente monotona
-- [[144_Dimostrazione_del_Test_di_Monotonia]]
+- [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]]
 - [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]]
 
 #AM1/funzioni/monotonia

@@ -18,15 +18,15 @@ $$\mathcal{B}=\{\vec{i},\vec{j}\}:\ A=\begin{bmatrix}\cos2\theta&\sin2\theta\\\s
 $$M_{\mathcal{C}}^{\mathcal{B}}(\mathrm{id})=\Big[\,\mathrm{id}(\vec{v})\,\Big|\,\mathrm{id}(\vec{w})\,\Big]\in M_{\mathbb{R}}(2,2)\qquad(\text{righe: }\vec{i},\vec{j}).$$
 
 - $\vec{v}$ forma un angolo $\theta$ con l'asse $x$: $\vec{v}=(\cos\theta)\vec{i}+(\sin\theta)\vec{j}$, $\ \mathcal{X}_{\mathcal{B}}(\vec{v})=\begin{bmatrix}\cos\theta\\\sin\theta\end{bmatrix}$.
-![[Disegno1nota169.png]]
+![[CambioBaseSimmetriaVettoreV.png]]
 - $\vec{w}$ è ruotato di $\pi/2$ rispetto a $\vec{v}$: $\vec{w}=\cos(\theta+\tfrac{\pi}{2})\vec{i}+\sin(\theta+\tfrac{\pi}{2})\vec{j}$, $\ \mathcal{X}_{\mathcal{B}}(\vec{w})=\begin{bmatrix}\cos(\theta+\frac{\pi}{2})\\\sin(\theta+\frac{\pi}{2})\end{bmatrix}$.
-![[Disegno2nota169.png]]
+![[CambioBaseRotazionePiMezzi.png]]
 
 $$P=M_{\mathcal{C}}^{\mathcal{B}}(\mathrm{id})=\begin{bmatrix}\cos\theta&\cos(\theta+\frac{\pi}{2})\\\sin\theta&\sin(\theta+\frac{\pi}{2})\end{bmatrix}=\begin{bmatrix}\cos\theta&-\sin\theta\\\sin\theta&\cos\theta\end{bmatrix}$$
 
 ## Diagramma di cambio di base
 
-![[disegno3nota169.png]]
+![[CambioBaseDiagrammaRnPB.png]]
 
 Dal diagramma (si va da coordinate $\mathcal{B}$ a coordinate $\mathcal{C}$ con $P^{-1}$, si applica $B$, si torna con $P$):
 $$\boxed{A=P\,B\,P^{-1}}$$
@@ -37,6 +37,6 @@ $$\boxed{A=P\,B\,P^{-1}}$$
 - [[167_Simmetria_Assiale_Base_Adattata_e_Matrice_Diagonale]]
 - [[166_Esempio_Simmetria_Assiale_Matrice_nella_Base_Canonica]]
 - [[172_Matrici_Simili_Definizione_23_2]]
-- Indice: [[24_Indice_Lezione_23]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 23 · 19-11-2026|Lezione 23]] · [[00_MOC_GAL]]
 
 #GAL/matrice-rappresentativa/esempio-cambio-di-base

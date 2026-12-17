@@ -29,8 +29,8 @@ Inoltre:
 - $o(x)+o(x^2)=o(x)$ per $x\to0$
 - $o(x)+o(x^2)=o(x^2)$ per $x\to\infty$
 
-> [!tip] Regola
-> Per $x\to0$ "vince" l'$o$-piccolo di grado **più basso**; per $x\to\infty$ quello di grado **più alto**.
+> [!note] Osservazione (non presente negli appunti)
+> Regola: per $x\to0$ "vince" l'$o$-piccolo di grado **più basso**; per $x\to\infty$ quello di grado **più alto**.
 
 ## Note collegate
 - [[106_Asintotico_e_o_piccolo_per_Funzioni]]

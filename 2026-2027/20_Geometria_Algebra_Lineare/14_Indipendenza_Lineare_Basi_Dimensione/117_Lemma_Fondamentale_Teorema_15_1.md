@@ -15,7 +15,8 @@ fonte: "GAL_2026-2027_-_20261028_-_LEZIONE_15.pdf (slide 120-121)"
 >
 > **Tesi:** $S$ è un insieme di vettori [[98_Vettori_Linearmente_Indipendenti|linearmente dipendenti]].
 
-In parole: se $V$ è generato da $m$ vettori, **ogni** insieme con più di $m$ vettori è linearmente dipendente.
+> [!note] Osservazione (non presente negli appunti)
+> In parole: se $V$ è generato da $m$ vettori, **ogni** insieme con più di $m$ vettori è linearmente dipendente.
 
 ## Dimostrazione
 Sono interessato a studiare le combinazioni lineari
@@ -50,6 +51,6 @@ $\Rightarrow$ i vettori $\{\underline{w}_1,\dots,\underline{w}_n\}$ sono **linea
 - [[82_Teorema_di_Rouche_Capelli]]
 - [[63_Rango_di_una_Matrice]]
 - Successiva: [[118_Teorema_della_Dimensione_Teorema_15_2]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/dimensione/lemma-fondamentale

@@ -26,11 +26,13 @@ $$P_n(x)=\sum_{k=0}^n\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k=f(x_0)+f'(x_0)(x-x_0)+\fra
 
 $f'(x)=\cos x$, $f''(x)=-\sin x$, $f'''(x)=-\cos x$, quindi
 $$P_3(x)=0+1\cdot x+0+\frac{(-1)}{6}x^3=x-\frac{x^3}{6}$$
-che coincide con lo sviluppo ottenuto con de l'Hôpital in [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]].
+
+> [!note] Osservazione (non presente negli appunti)
+> Coincide con lo sviluppo ottenuto con de l'Hôpital in [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]].
 
 ## Note collegate
 - [[169_Derivata_del_Polinomio_di_Taylor]]
-- [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]]
+- [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione|Dimostrazione del teorema di Taylor con resto di Peano (D24)]]
 - [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos]]
 - [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]]
 - [[179_Serie_di_Taylor]]

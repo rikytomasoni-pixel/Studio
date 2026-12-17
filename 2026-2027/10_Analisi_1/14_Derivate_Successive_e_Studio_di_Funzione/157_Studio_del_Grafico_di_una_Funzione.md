@@ -24,8 +24,8 @@ Schema da seguire per $f:\mathcal{D}\subseteq\mathbb{R}\to\mathbb{R}$.
 9. Studiare **concavità/convessità** di $f$ tramite lo studio del segno di $f''$, se possibile → [[156_Funzioni_Convesse_e_Concave]].
 10. Trovare i **flessi** di $f$.
 
-> [!todo] Punti 9-10
-> Convessità tramite $f''$ e flessi non sono ancora stati trattati nel dettaglio a lezione (L19 ha dato solo la [[156_Funzioni_Convesse_e_Concave|definizione]]).
+> [!note] Osservazione (non presente negli appunti)
+> A L19 per i punti 9-10 era stata data solo la [[156_Funzioni_Convesse_e_Concave|definizione]] di convessità; test con $f''$ e flessi sono stati trattati a L20: [[162_Test_di_Convessita]], [[163_Punti_di_Flesso]], [[165_Flessi_e_Derivata_Seconda]].
 
 ## Note collegate
 - [[110_Grafici_Locali_e_Grafici_Probabili]]

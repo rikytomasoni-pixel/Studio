@@ -34,6 +34,6 @@ $$r(A)=\dim\operatorname{Span}\big(R_1(A),\dots,R_m(A)\big)$$
 - [[69_Pivot_e_Matrice_a_Scala]]
 - [[108_Esercizio_EE1_Somma_di_Matrici_di_Rango_1]]
 - [[131_Spazio_delle_Righe_e_delle_Colonne]]
-- Indice: [[17_Indice_Lezione_16]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 16 · 04-11-2026|Lezione 16]] · [[00_MOC_GAL]]
 
 #GAL/rango/riepilogo

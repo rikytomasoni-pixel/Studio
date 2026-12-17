@@ -27,6 +27,6 @@ fonte: "GAL 2026-2027 - 20261105 - LEZIONE 17.pdf (slide 146)"
 - [[91_Spazio_Vettoriale_Definizione]]
 - [[137_Esempi_di_Applicazioni_Lineari_Matrici_Trasposizione_Traccia]]
 - [[139_Proprieta_delle_Applicazioni_Lineari]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/definizione

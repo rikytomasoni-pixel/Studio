@@ -28,6 +28,6 @@ $\{\vec{i},\vec{j}\}$ è la **base canonica** di $\mathbb{R}^2$. Poiché una bas
 - [[23_Sistemi_di_Riferimento_e_Coordinate]]
 - [[118_Teorema_della_Dimensione_Teorema_15_2]]
 - [[121_Basi_Canoniche]]
-- Indice: [[14_Indice_Lezione_13]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 13 · 19-10-2026|Lezione 13]] · [[00_MOC_GAL]]
 
 #GAL/dimensione/definizione

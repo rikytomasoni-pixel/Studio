@@ -27,7 +27,7 @@ perché $\dim(V_\lambda\cap V_\mu)=0$: **la somma tra $V_\lambda$ e $V_\mu$ è d
 Se $V_\lambda=\mathrm{Span}(\underline v_1,\dots,\underline v_{g_\lambda})$ e $V_\mu=\mathrm{Span}(\underline w_1,\dots,\underline w_{g_\mu})$ (basi dei due autospazi), allora
 $$\{\underline v_1,\dots,\underline v_{g_\lambda},\underline w_1,\dots,\underline w_{g_\mu}\}\ \text{è un insieme di vettori linearmente indipendenti!}$$
 
-> [!tip] Perché serve
+> [!note] Osservazione (non presente negli appunti)
 > È ciò che garantisce che, mettendo insieme basi di autospazi diversi, si trovano $g_{\lambda_1}+\dots+g_{\lambda_s}$ autovettori indipendenti: base della dimostrazione del [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita|secondo criterio]].
 
 ## Note collegate
@@ -35,6 +35,8 @@ $$\{\underline v_1,\dots,\underline v_{g_\lambda},\underline w_1,\dots,\underlin
 - [[135_Formula_di_Grassmann_Teorema_16_3]]
 - [[133_Intersezione_di_Sottospazi_Vettoriali]]
 - [[134_Unione_di_Sottospazi_e_Sottospazio_Somma]]
-- Indice: [[27_Indice_Lezione_26]] · [[00_MOC_GAL]]
+- [[219_Autovalori_e_Autovettori_della_Proiezione_Ortogonale]]
+- Lezione: [[00_MOC_GAL#Lezione 26 · 26-11-2026|Lezione 26]] · [[00_MOC_GAL]]
+- [[207_Autovettori_di_Autovalori_Distinti_di_Matrici_Simmetriche_sono_Ortogonali]]
 
 #GAL/autovalori/autospazi-distinti

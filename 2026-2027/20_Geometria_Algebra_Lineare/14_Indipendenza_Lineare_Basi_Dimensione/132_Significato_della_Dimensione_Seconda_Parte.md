@@ -27,13 +27,14 @@ $$\dim V=\#\text{ elementi di una base di }V=\text{gradi di libertà per muovers
 - In generale (con sovrapposizione): $\mathcal{A}(A\cup B)=\mathcal{A}(A)+\mathcal{A}(B)-\mathcal{A}(A\cap B)$.
 ![[SpaziIntersecati.png]]
 
-Questa formula è l'analogo che si cerca per i sottospazi: [[135_Formula_di_Grassmann_Teorema_16_3]].
+> [!note] Osservazione (non presente negli appunti)
+> Questa formula è l'analogo che si cerca per i sottospazi: [[135_Formula_di_Grassmann_Teorema_16_3]].
 
 ## Note collegate
 - [[119_Significato_della_Dimensione_Massimo_Indipendenti_e_Minimo_Generatori]] (prima parte)
 - [[102_Dimensione_di_uno_Spazio_Vettoriale]]
 - [[118_Teorema_della_Dimensione_Teorema_15_2]]
 - [[133_Intersezione_di_Sottospazi_Vettoriali]]
-- Indice: [[17_Indice_Lezione_16]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 16 · 04-11-2026|Lezione 16]] · [[00_MOC_GAL]]
 
 #GAL/dimensione/misura

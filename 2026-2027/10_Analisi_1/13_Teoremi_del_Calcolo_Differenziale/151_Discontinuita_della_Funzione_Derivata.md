@@ -24,7 +24,8 @@ In particolare non sono ammesse
 - **discontinuità eliminabili** ([[96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita]]): i limiti da destra e da sinistra esistono finiti e uguali, ma diversi da $f'(x_0)$;
 - **discontinuità a salto** ([[97_Discontinuita_di_Prima_Specie_a_Salto]]): i limiti da destra e da sinistra esistono finiti ma diversi tra loro. $\square$
 
-Rimangono possibili solo discontinuità di seconda specie ([[98_Discontinuita_di_Seconda_Specie]]), come nell'esempio $x^2\sin\frac1x$ di [[150_Osservazioni_sul_Prolungamento_della_Derivata]], dove $f'$ è discontinua in $0$ perché $\cos\frac1x$ non ha limite.
+> [!note] Osservazione (non presente negli appunti)
+> Rimangono possibili solo discontinuità di seconda specie ([[98_Discontinuita_di_Seconda_Specie]]), come nell'esempio $x^2\sin\frac1x$ di [[150_Osservazioni_sul_Prolungamento_della_Derivata]], dove $f'$ è discontinua in $0$ perché $\cos\frac1x$ non ha limite.
 
 ## Note collegate
 - [[182_Funzione_a_Salto_senza_Primitive]]

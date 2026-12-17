@@ -33,6 +33,6 @@ Esempio di mappa di parametrizzazione: [[159_Esempio_Mappa_di_Parametrizzazione_
 - [[100_Base_di_uno_Spazio_Vettoriale]]
 - [[121_Basi_Canoniche]]
 - [[142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2]]
-- Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 20 · 12-11-2026|Lezione 20]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/mappa-coordinate

@@ -19,7 +19,8 @@ fonte: "AM1 L21 26-27.pdf (pag. 19-20)"
 > Questa serie converge **assolutamente** (e quindi semplicemente) in $\mathbb{C}$ e
 > $$e^{z+w}=e^z\cdot e^w\qquad\forall z,w\in\mathbb{C}$$
 
-È la stessa serie di [[179_Serie_di_Taylor|Taylor di $e^x$]], estesa a $z$ complesso.
+> [!note] Osservazione (non presente negli appunti)
+> È la stessa serie di [[179_Serie_di_Taylor|Taylor di $e^x$]], estesa a $z$ complesso.
 
 > [!abstract] Formula di Eulero
 > $$e^{i\theta}=\cos\theta+i\sin\theta\qquad\forall\theta\in\mathbb{R}$$

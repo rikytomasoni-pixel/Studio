@@ -26,6 +26,6 @@ Contesto: serve a dimostrare che una relazione non è una funzione ([[16_Funzion
 - [[16_Funzioni]]
 - [[18_Iniettivita_Suriettivita_Biettivita]]
 - [[13_Proprieta_Riflessiva_Simmetrica_Transitiva]]
-- Indice: [[02_Indice_Lezione_1]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 1 · 17-09-2026|Lezione 1]] · [[00_MOC_GAL]]
 
 #GAL/fondamenti-teorici/excursus-logico-negazione-implicazione

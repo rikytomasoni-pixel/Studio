@@ -2,7 +2,7 @@
 tags: [GAL, esercizio, rango, MEG, matrici-elementari, decomposizione]
 data: 2026-10-09
 lezione: esercizi
-fonte: "esempio.pdf (pag. 1) — EE1, appunti del 9 ottobre 2026"
+fonte: "GAL_2026-2027_-_20261009_-_EE1_MATRICE_SOMMA_DI_RANGO_1.pdf (pag. 1) — EE1, appunti del 9 ottobre 2026"
 ---
 
 # Esercizio EE1: scrivere una matrice come somma di matrici di rango 1

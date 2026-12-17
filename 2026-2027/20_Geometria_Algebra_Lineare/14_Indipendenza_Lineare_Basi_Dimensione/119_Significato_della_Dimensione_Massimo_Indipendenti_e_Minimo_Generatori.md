@@ -40,6 +40,6 @@ Sia $\dim(V)=n$ e consideriamo $n$ vettori $\{\underline{v}_1,\dots,\underline{v
 - [[98_Vettori_Linearmente_Indipendenti]]
 - [[96_Insieme_di_Generatori]]
 - Successiva: [[120_Spazi_Vettoriali_Finitamente_Generati_e_Non]]
-- Indice: [[16_Indice_Lezione_15]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 15 · 28-10-2026|Lezione 15]] · [[00_MOC_GAL]]
 
 #GAL/dimensione/significato

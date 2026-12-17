@@ -29,6 +29,6 @@ $L_A:\mathbb{K}^n\to\mathbb{K}^m$, $A\in M_{\mathbb{K}}(m,n)$: vedi [[153_Conseg
 - [[154_Corollario_20_2_Iniettivita_e_Indipendenza_Lineare]]
 - [[155_Teorema_20_3_Teorema_della_Fibra]]
 - [[139_Proprieta_delle_Applicazioni_Lineari]]
-- Indice: [[21_Indice_Lezione_20]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 20 · 12-11-2026|Lezione 20]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/criterio-iniettivita

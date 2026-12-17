@@ -22,7 +22,7 @@ Gli autovettori di $L$ sono (con $\mathcal{P}_{\mathcal{B}}$ la mappa di paramet
 $$\mathcal{P}_{\mathcal{B}}\left(\begin{bmatrix}1\\0\\0\\0\end{bmatrix}\right)=1\ (\underline e_1),\qquad\mathcal{P}_{\mathcal{B}}\left(\begin{bmatrix}0\\0\\1\\0\end{bmatrix}\right)=t^2\ (\underline e_3)$$
 
 > [!info] Osservazione
-> Non ci sono altri autovettori di $L$ con $\lambda=0$ linearmente indipendenti da questi.
+> Non ci sono altri autovettori di $L$ con $\lambda=0$ linearmente indipendenti da questi (non ridondanti).
 
 ## Conclusione
 
@@ -38,6 +38,6 @@ Ho trovato **tutti** gli autovettori possibili. Per il [[178_Teorema_25_2_Primo_
 - [[181_Autovettori_come_Soluzioni_Non_Nulle_del_Sistema_Omogeneo_A_meno_lambda_Id]]
 - [[151_Nucleo_di_una_Applicazione_Lineare]]
 - [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]]
-- Indice: [[26_Indice_Lezione_25]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 25 · 25-11-2026|Lezione 25]] · [[00_MOC_GAL]]
 
 #GAL/autovalori/esempio-non-diagonalizzabile

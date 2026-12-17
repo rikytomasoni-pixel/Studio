@@ -28,7 +28,7 @@ Terzo caso delle [[87_Definizioni_Metriche_di_Limite_all_Infinito|definizioni me
 > cioè
 > $$x_0-\delta<x<x_0+\delta,\ x\neq x_0\ \Rightarrow\ f(x)<-M\qquad\text{ovvero}\qquad 0<|x-x_0|<\delta\ \Rightarrow\ f(x)<-M$$
 
-![[Limite-InfinitoFinito.png]]
+![[LimiteMenoInfinitoFinito.png]]
 
 > [!example] Esempio
 > $$\lim_{x\to0}\frac{1}{x^2}=+\infty$$

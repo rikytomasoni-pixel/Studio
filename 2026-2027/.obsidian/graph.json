@@ -15,7 +15,7 @@
       }
     },
     {
-      "query": "(path:\"90_Indici_Lezioni\" OR path:\"99_Organizzazione\" OR path:\"00_Claude_Workspace\")",
+      "query": "(path:\"99_Organizzazione\" OR path:\"00_Claude_Workspace\")",
       "color": {
         "a": 1,
         "rgb": 8818326
@@ -133,10 +133,10 @@
   "nodeSizeMultiplier": 1.49726051765543,
   "lineSizeMultiplier": 1.49726051765543,
   "collapse-forces": false,
-  "centerStrength": 0.599657372400756,
+  "centerStrength": 0.295127099201615,
   "repelStrength": 20,
-  "linkStrength": 0.293419187145558,
-  "linkDistance": 242,
-  "scale": 0.08510470046363337,
+  "linkStrength": 0,
+  "linkDistance": 500,
+  "scale": 0.03314737640983392,
   "close": false
 }

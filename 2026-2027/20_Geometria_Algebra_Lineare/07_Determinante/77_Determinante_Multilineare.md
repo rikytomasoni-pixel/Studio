@@ -33,6 +33,6 @@ fonte: "GAL_2026-2027_-_20261008_-_LEZIONE_7.pdf (slide 70-71)"
 - [[78_Determinante_e_Sostituzione]]
 - [[36_Prodotto_di_una_Matrice_per_uno_Scalare]]
 - [[74_Teorema_di_Binet]]
-- Indice: [[08_Indice_Lezione_7]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 7 · 08-10-2026|Lezione 7]] · [[00_MOC_GAL]]
 
 #GAL/determinante/determinante-multilineare

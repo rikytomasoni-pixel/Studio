@@ -36,7 +36,7 @@ Perché $a_n$ crescente, $a_n$ è automaticamente limitata dal basso: $a_0\leq a
 
 Sia $l=\displaystyle\sup_{n\in\mathbb{N}} a_n \in \mathbb{R}\cup\{+\infty\}$. Esso esiste grazie all'assioma dell'estremo superiore [[08_Estremo_Superiore_Inferiore#Proprietà dell'estremo superiore (assioma di continuità)]], che $\mathbb{R}$ soddisfa.
 
-Perché per ipotesi $a_n$ è limitata dall'alto, deve essere $l=\sup a_n\in\mathbb{R}$ ($l$ è un maggiorante di $\{a_n\}$).
+Perché per ipotesi $a_n$ è limitata dall'alto, deve essere $l=\sup a_n\in\mathbb{R}$ (esistono maggioranti di $\{a_n\}$).
 
 Per definizione di estremo superiore:
 
@@ -62,8 +62,15 @@ $$\Rightarrow \quad \text{per definizione} \quad \lim_{n\to\infty} a_n = l^-, \q
 > [!abstract] Teorema
 > Sia $a_n$ una successione monotona. Allora $a_n$ ammette limite, cioè $\exists\, \lim_{n\to\infty} a_n = l\in\overline{\mathbb{R}}$.
 >
-> - se $a_n$ cresce, allora $\lim_{n\to\infty} a_n = l$, con $l=\sup_{n\in\mathbb{N}} a_n \in\mathbb{R}\cup\{+\infty\}$
-> - se $a_n$ decresce, allora $\lim_{n\to\infty} a_n = l$, con $l=\inf_{n\in\mathbb{N}} a_n \in\mathbb{R}\cup\{-\infty\}$
+> - se $a_n$ cresce, allora $\lim_{n\to\infty} a_n = l^-$, con $l=\sup_{n\in\mathbb{N}} a_n \in\mathbb{R}\cup\{+\infty\}$
+> - se $a_n$ decresce, allora $\lim_{n\to\infty} a_n = l^+$, con $l=\inf_{n\in\mathbb{N}} a_n \in\mathbb{R}\cup\{-\infty\}$
+
+> [!quote] Come è scritto a L7 (pag. 2)
+> **Teorema (sul limite delle successioni monotone).** Sia $a_n$ successione monotona. Allora $a_n$ ammette limite, cioè $\exists\lim_{n\to\infty}a_n=l\in\overline{\mathbb{R}}$.
+> - Se $a_n$ cresce allora $\lim_{n\to\infty}a_n=l$ con $l=\sup_n a_n\in\mathbb{R}\cup\{+\infty\}$
+> - Se $a_n$ decresce allora $\lim_{n\to\infty}a_n=l$ con $l=\inf_n a_n\in\mathbb{R}\cup\{-\infty\}$
+>
+> A L6 (pag. 25) lo stesso enunciato è scritto con $l^-$ / $l^+$, come sopra: le due forme dicono la stessa cosa (se $l=\pm\infty$ l'indicazione "per difetto/eccesso" non serve).
 
 **Osservazione.** $a_n$ monotona $\Rightarrow$ $a_n$ regolare.
 

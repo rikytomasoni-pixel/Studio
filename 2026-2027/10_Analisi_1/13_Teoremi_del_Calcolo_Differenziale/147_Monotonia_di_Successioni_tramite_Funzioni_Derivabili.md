@@ -30,7 +30,7 @@ Per dimostrare che $f$ sia crescente/decrescente è sufficiente che $f$ sia deri
 > [!warning] Condizione solo sufficiente
 > Questa è una condizione **sufficiente**: può accadere che $a_n$ sia monotona e che una funzione $f$ che ne interpola i valori non lo sia.
 
-![[esempioPag10L19.png]]
+![[FunzioneInterpolanteSuccessione.png]]
 
 ## Esempio: $a_n=\dfrac{\log n}{n}$, $n\ge1$
 

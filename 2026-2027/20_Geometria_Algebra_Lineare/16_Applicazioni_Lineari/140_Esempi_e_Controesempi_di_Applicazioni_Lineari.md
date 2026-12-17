@@ -24,7 +24,7 @@ $$f\left(\lambda\begin{bmatrix}x\\y\end{bmatrix}\right)=f\left(\begin{bmatrix}\l
 $$f\left(\lambda\begin{bmatrix}x\\y\end{bmatrix}\right)=\lambda^2f\left(\begin{bmatrix}x\\y\end{bmatrix}\right)\neq\lambda f\left(\begin{bmatrix}x\\y\end{bmatrix}\right)$$
 $\Rightarrow$ $f$ **NON** è un'applicazione lineare.
 
-> [!note] Osservazione
+> [!note] Osservazione (non presente negli appunti)
 > Sulla slide la conclusione è scritta con "$L$ NON è un'applicazione lineare" (la funzione si chiama $f$). Qui $f(\underline{0})=0$ è soddisfatta ma la funzione non è comunque lineare: la condizione $L(\underline{0})=\underline{0}$ non basta.
 
 ## Esempi positivi
@@ -35,6 +35,6 @@ $\Rightarrow$ $f$ **NON** è un'applicazione lineare.
 ## Note collegate
 - [[136_Applicazioni_Lineari_Definizione_17_1]]
 - [[139_Proprieta_delle_Applicazioni_Lineari]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/controesempi

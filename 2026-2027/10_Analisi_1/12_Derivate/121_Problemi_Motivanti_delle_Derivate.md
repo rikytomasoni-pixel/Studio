@@ -27,7 +27,7 @@ Data $f:(a,b)\to\mathbb{R}$, $x_0\in(a,b)$, come **definire** la retta tangente 
 $$f(x)=\begin{cases}x^2\sin\frac1x&x\neq0\\0&x=0\end{cases}\qquad P_0=(0,0)$$
 Esiste retta tangente in $P_0$?
 
-![[graphxsecondasin.png]]
+![[GraficoXQuadratoSinUnoSuX.png]]
 
 (Le risposte arrivano in [[123_Esempi_di_Derivata_e_Retta_Tangente]].)
 

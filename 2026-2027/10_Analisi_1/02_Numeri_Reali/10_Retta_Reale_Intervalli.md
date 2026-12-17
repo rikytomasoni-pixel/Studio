@@ -18,23 +18,29 @@ $\mathbb{R}$ può essere rappresentato geometricamente mettendo i suoi elementi 
 - si fissa un secondo punto, distinto dal primo, cui si associa $1$;
 - il segmento $\overline{01}$ è l'unità di misura;
 - ad ogni $a\in\mathbb{R}$ si associa il punto sulla retta che è secondo estremo di un segmento avente primo estremo in $0$ e lunghezza $|a|$. Il punto è dallo stesso lato di $1$ se $a>0$, dal lato opposto se $a<0$.
-![[Lunghezza absA.png]]
+![[ValoreAssolutoDistanzaDallOrigine.png]]
 Geometricamente $|a|$ è la lunghezza del segmento di estremi $0$ e $a$. Più in generale, $|b-a|$ è la **distanza** di $a$ da $b$, cioè la lunghezza del segmento di estremi $a,b$, $\ \forall\, a,b\in\mathbb{R}$.
 
 ## Esistono punti della retta a cui non corrisponde alcun razionale
 
 **Osservazione.** Esistono punti sulla retta cui non corrispondono numeri $r\in\mathbb{Q}$.
 ![[Rcomeretta.png]]
-$\overline{OB}$ è la diagonale del quadrato di lato $1$, e $H$ è il punto sulla retta tale che $|\overline{OH}| = |\overline{OB}|$ (riportando con il compasso la lunghezza della diagonale sull'asse).
+$\overline{OB}$ è la diagonale del quadrato di lato $1$, e $H$ è il punto sulla retta tale che $|\overline{OH}| = |\overline{OB}|$.
+
+> [!note] Osservazione (non presente negli appunti)
+> $H$ si ottiene riportando con il compasso la lunghezza della diagonale sull'asse.
 
 Per il **teorema di Pitagora**:
 $$|\overline{OB}|^2 = 1^2+1^2 = 2$$
 
 Se esistesse $r\in\mathbb{Q}$ associato ad $H$, secondo la costruzione di cui sopra dovrebbe essere $r = |\overline{OH}|$, quindi
 $$r^2 = |\overline{OH}|^2 = |\overline{OB}|^2 = 2$$
-il che è **assurdo**, poiché non esiste alcun numero razionale il cui quadrato sia $2$ *(fatto già noto, dimostrabile ad esempio per assurdo con un argomento di parità)*.
+il che è **assurdo**.
 
-$$\Rightarrow \quad \nexists\, r\in\mathbb{Q} \text{ corrispondente ad } H \qquad \left(r=\sqrt{2}\in\mathbb{R},\ \text{ma } \sqrt2\notin\mathbb{Q}\right)$$
+$$\Rightarrow \quad \nexists\, r\in\mathbb{Q} \text{ corrispondente ad } H \qquad \left(r=\sqrt{2}\in\mathbb{R}\dots\right)$$
+
+> [!note] Osservazione (non presente negli appunti)
+> L'assurdo deriva dal fatto che non esiste alcun numero razionale il cui quadrato sia $2$ (vedi [[04_Dimostrazione_per_Assurdo]]): $\sqrt2\in\mathbb{R}$ ma $\sqrt2\notin\mathbb{Q}$.
 
 ## Intervalli della retta reale
 

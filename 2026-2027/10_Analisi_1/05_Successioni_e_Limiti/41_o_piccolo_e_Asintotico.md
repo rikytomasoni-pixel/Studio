@@ -51,8 +51,10 @@ $$n! = o(n^n)$$
 
 **Esempio.** $a_n = 7n^{47} + \log n + \log\log n + (\log n)^{18} + \sin n + n^{18} - 1 + \arctan n^2$
 
-Il termine dominante è $7n^{47}$: tutti gli altri addendi sono $o(n^{47})$ per $n\to\infty$. Quindi
 $$a_n = 7n^{47} + o(n^{47}) \ \sim\ 7n^{47}$$
+
+> [!note] Osservazione (non presente negli appunti)
+> Il termine dominante è $7n^{47}$: tutti gli altri addendi sono $o(n^{47})$ per $n\to\infty$.
 
 ### Note collegate
 - [[106_Asintotico_e_o_piccolo_per_Funzioni]] (versione per funzioni, L15)

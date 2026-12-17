@@ -7,7 +7,7 @@ tags:
   - teorema
 data: 2026-11-04
 lezione: 15
-fonte: "AM1 L15 26-27.pdf (pag. 21-25)"
+fonte: "AM1 L15 26-27.pdf (pag. 21-26)"
 ---
 
 # Teorema degli zeri

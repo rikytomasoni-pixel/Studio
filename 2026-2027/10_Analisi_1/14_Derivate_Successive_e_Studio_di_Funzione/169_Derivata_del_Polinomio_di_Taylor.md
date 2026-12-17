@@ -25,12 +25,12 @@ $$P_n'(x)=\sum_{j=0}^{n-1}\frac{f^{(j+1)}(x_0)}{j!}(x-x_0)^j=\sum_{j=0}^{n-1}\fr
 che è il polinomio di Taylor di ordine $n-1$ di $f'$ in $x_0$.
 
 > [!info] A cosa serve
-> È il passaggio chiave della [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano|dimostrazione per induzione]] del teorema di Taylor con resto di Peano.
+> È il passaggio chiave della [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione|dimostrazione per induzione]] del teorema di Taylor con resto di Peano.
 
 ## Note collegate
 - [[167_Polinomio_di_Taylor]]
 - [[168_Teorema_di_Taylor_con_Resto_di_Peano]]
-- [[170_Dimostrazione_del_Teorema_di_Taylor_con_Resto_di_Peano]]
+- [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione|Dimostrazione del teorema di Taylor con resto di Peano (D24)]]
 - [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]]
 - [[00_MOC_Analisi_1]]
 

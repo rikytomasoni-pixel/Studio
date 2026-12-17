@@ -30,6 +30,6 @@ $$=\begin{bmatrix}\underline{w}_1\,\Big|\,\dots\,\Big|\,\underline{w}_n\end{bmat
 - [[141_Composizione_e_Inversione_di_Applicazioni_Lineari]]
 - [[121_Basi_Canoniche]]
 - [[30_Matrici_come_Rappresentazione_di_Funzioni]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/matrice-associata

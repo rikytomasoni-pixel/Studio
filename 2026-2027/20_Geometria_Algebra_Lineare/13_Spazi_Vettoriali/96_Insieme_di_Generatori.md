@@ -31,7 +31,7 @@ che è una combinazione lineare. Dunque $\ker(A)=\operatorname{Span}(\underline{
 
 In generale $\ker(A)\subsetneq\mathbb{K}^n$, quindi $\{\underline{v}_1,\dots,\underline{v}_{n-r}\}$ **non** sono generatori di $\mathbb{K}^n$.
 
-![[Kernell.png]]
+![[KerAInSpazioKn.png]]
 
 ### Retta per l'origine in $\mathbb{R}^3$
 Sia $n=3$, $\mathbb{R}^3$ spazio euclideo, $r$ una retta passante per l'origine:
@@ -48,6 +48,6 @@ $\underline{v}$ è un generatore della retta ma **non** è un generatore di $\ma
 - [[84_Nucleo_e_Sistema_Omogeneo_Associato]]
 - [[82_Teorema_di_Rouche_Capelli]]
 - Successiva: [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple]]
-- Indice: [[14_Indice_Lezione_13]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 13 · 19-10-2026|Lezione 13]] · [[00_MOC_GAL]]
 
 #GAL/spazi-vettoriali/generatori

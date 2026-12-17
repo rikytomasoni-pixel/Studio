@@ -69,7 +69,7 @@ $$\dfrac{z}{w} = \dfrac{z\cdot\overline{w}}{|w|^2} = \cdots$$
 ![[moltiplicazioneNumComplessi.png]]
 
 Moltiplicare $z$ per $w$ corrisponde a ruotare $z$ nel piano complesso di un angolo pari a $\varphi=\arg w$ ($+$ in senso antiorario, $-$ in senso orario) e a dilatare $z$ di un fattore pari a $R=|w|$
-(rotazione - omotetia)
+(roto-omotetia)
 
 ### Note collegate
 - [[00_MOC_Analisi_1]]

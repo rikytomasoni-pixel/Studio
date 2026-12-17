@@ -18,7 +18,8 @@ $$a_n=\frac{\log(1+e^n)\,\log\left(\cos\frac1n\right)}{\arctan n\ \sin\frac2n}$$
 > [!abstract] Regola (annotazione in rosso)
 > Se $a_n\to\ell$, $\ell\neq1$ e $a_n\sim a_n'$ $\Rightarrow$ $\log a_n\sim\log a_n'$
 
-(Confronta con l'avvertimento di [[42_Confronti_Asintotici_Proprieta_e_Notevoli]]: in generale $\log a_n\sim\log a_n'$ non è garantito; la condizione è $\ell\neq1$.)
+> [!note] Osservazione (non presente negli appunti)
+> Confronta con l'avvertimento di [[42_Confronti_Asintotici_Proprieta_e_Notevoli]]: in generale $\log a_n\sim\log a_n'$ non è garantito; la condizione è $\ell\neq1$.
 
 ## Sviluppo dei singoli fattori
 - $\log(1+e^n)=\log\left(e^n(1+e^{-n})\right)=\log e^n+\log(1+e^{-n})=n+e^{-n}+o(e^{-n})\sim n$
@@ -33,7 +34,6 @@ $$a_n=\frac{\log(1+e^n)\,\log\left(\cos\frac1n\right)}{\arctan n\ \sin\frac2n}$$
 ## Conclusione
 $$\Rightarrow a_n\sim\frac{\not n\cdot\left(-\frac1{2n^{\not2}}\right)}{\frac\pi2\cdot\frac{\not2}{\not n}}=-\frac1{2\pi}\ \Rightarrow\ \lim_{n\to\infty}a_n=-\frac1{2\pi}$$
 
-Più precisamente: $a_n\sim\dfrac{n\cdot\left(-\frac1{2n^2}\right)}{\frac\pi2\cdot\frac2n}=-\dfrac{1}{2\pi}$.
 
 ## Note collegate
 - [[43_Asintotici_con_Funzioni_Composte]]

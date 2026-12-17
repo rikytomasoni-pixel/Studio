@@ -33,6 +33,6 @@ $$m>n\ \Rightarrow\ L_A\ \text{NON suriettivo}\ \Rightarrow\ L_A\ \text{NON inve
 - [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]]
 - [[102_Dimensione_di_uno_Spazio_Vettoriale]]
 - [[88_Teorema_sull_Invertibilita_della_Matrice]]
-- Indice: [[20_Indice_Lezione_19]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 19 · 11-11-2026|Lezione 19]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni-lineari/suriettivita-dimensione

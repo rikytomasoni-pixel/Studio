@@ -12,7 +12,7 @@ fonte: Linguaggio C
 
 C → Denis Ritchie anni '60 (ANSI 89)
 
-![[Struttura codice C.png]]
+![[StrutturaCodiceC.png]]
 
 ## Dichiarazioni variabili
 

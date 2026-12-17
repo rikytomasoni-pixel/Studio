@@ -52,6 +52,7 @@ $$\operatorname{tr}:M_{\mathbb{K}}(n,n)\to\mathbb{K},\qquad\operatorname{tr}(A)=
 - [[141_Composizione_e_Inversione_di_Applicazioni_Lineari]]
 - [[35_Somma_tra_Matrici]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
-- Indice: [[18_Indice_Lezione_17]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 17 · 05-11-2026|Lezione 17]] · [[00_MOC_GAL]]
+- [[193_Prodotto_Scalare_tra_Matrici_e_Traccia]]
 
 #GAL/applicazioni-lineari/esempi

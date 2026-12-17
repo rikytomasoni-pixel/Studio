@@ -27,7 +27,8 @@ $$a_n=n^3\left[\log(n^2+7)-2\log n\right]\frac{\log\left(1+\arctan\frac1{n^2}\ri
 
 $$\Rightarrow a_n\sim n^{\not3}\cdot\frac7{\not n^{2}}\cdot\frac{\frac1{\not n^{2}}}{\frac1{3\not n}}=21\ \Rightarrow\ \lim_{n\to\infty}a_n=21$$
 
-Verifica del conto: $n^3\cdot\frac7{n^2}\cdot\frac{1/n^2}{1/(3n)}=7n\cdot\frac{3n}{n^2}=21$.
+> [!note] Osservazione (non presente negli appunti)
+> Verifica del conto: $n^3\cdot\frac7{n^2}\cdot\frac{1/n^2}{1/(3n)}=7n\cdot\frac{3n}{n^2}=21$.
 
 ## Note collegate
 - [[43_Asintotici_con_Funzioni_Composte]]

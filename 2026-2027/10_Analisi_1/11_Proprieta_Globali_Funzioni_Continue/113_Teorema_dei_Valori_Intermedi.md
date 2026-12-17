@@ -40,5 +40,6 @@ In particolare abbiamo quindi $[y_1,y_2]\subseteq\operatorname{Im}f$ $\forall y_
 - [[116_Continuita_e_Invertibilita]]
 - [[10_Retta_Reale_Intervalli]]
 - [[00_MOC_Analisi_1]]
+- [[206_Teorema_della_Media_Integrale]]
 
 #AM1/proprieta-globali/valori-intermedi

@@ -49,6 +49,6 @@ Questa è la costruzione di $A$ che nella [[160_Paradigma_Rappresentare_una_Appl
 - [[160_Paradigma_Rappresentare_una_Applicazione_Lineare_con_una_Matrice]]
 - [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6]]
 - [[144_Applicazioni_Lineari_da_Kn_a_Km_e_Matrice_Associata]]
-- Indice: [[23_Indice_Lezione_22]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 22 · 18-11-2026|Lezione 22]] · [[00_MOC_GAL]]
 
 #GAL/matrice-rappresentativa/obiettivo

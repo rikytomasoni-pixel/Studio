@@ -15,7 +15,8 @@ fonte: "AM1 L18 26-27.pdf (pag. 10-12)"
 > [!abstract] Definizione (punto critico o stazionario)
 > Se $f$ è derivabile in $x_0\in(a,b)$ e se $f'(x_0)=0$, diremo che $x_0$ è punto **critico** o **stazionario** per $f$.
 
-Per il [[137_Teorema_di_Fermat]], un punto di estremo in cui $f$ è derivabile è stazionario. Il viceversa è falso.
+> [!note] Osservazione (non presente negli appunti)
+> Per il [[137_Teorema_di_Fermat]], un punto di estremo in cui $f$ è derivabile è stazionario. Il viceversa è falso.
 
 > [!note] Osservazione
 > Esistono funzioni derivabili con $f'(x_0)=0$ in un punto $x_0$ che **non** è punto di estremo per $f$.

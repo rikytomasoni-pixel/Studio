@@ -38,10 +38,13 @@ $$a_n=\frac{b_n^{\,\alpha}}{c_n}\sim\left(\frac{\log n}{n}\right)^{\alpha}\cdot\
 
 Poiché la serie di Bertrand ([[61_Serie_di_Bertrand_Generalizzata]])
 $$\sum_{n=2}^\infty\frac{1}{n^\alpha(\log n)^\beta}$$
-**converge** se $\alpha>1$, $\forall\beta\in\mathbb{R}$, oppure se $\alpha=1$, $\beta>1$, mentre **diverge** se $\alpha<1$, $\forall\beta\in\mathbb{R}$, oppure se $\alpha=1$, $\beta\leq1$, per il criterio del confronto asintotico (con $\beta=2-\alpha$) $\displaystyle\sum_{n=2}^\infty a_n$
+**converge** se $\alpha>1$, $\forall\beta\in\mathbb{R}$, oppure se $\alpha=1$, $\beta>1$, mentre **diverge** se $\alpha<1$, $\forall\beta\in\mathbb{R}$, oppure se $\alpha=1$, $\beta\leq1$, per il criterio del confronto asintotico $\displaystyle\sum_{n=2}^\infty a_n$
 
 - **converge** se $\alpha>1$;
 - **diverge** se $\alpha\leq1$.
+
+> [!note] Osservazione (non presente negli appunti)
+> Qui il ruolo di $\beta$ è svolto da $2-\alpha$.
 
 > [!note] Fine degli argomenti della I prova in itinere
 > Con questo esempio terminano gli argomenti della prima prova in itinere.

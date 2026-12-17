@@ -37,6 +37,6 @@ La risposta si trova nelle slide di L26: [[183_Esempio_2_Rotazione_senza_Autoval
 - [[174_Matrici_Diagonalizzabili_Definizione_23_3]]
 - [[171_Endomorfismi_e_Matrici_Rappresentative]]
 - [[167_Simmetria_Assiale_Base_Adattata_e_Matrice_Diagonale]]
-- Indice: [[26_Indice_Lezione_25]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 25 · 25-11-2026|Lezione 25]] · [[00_MOC_GAL]]
 
 #GAL/diagonalizzabilita/campo

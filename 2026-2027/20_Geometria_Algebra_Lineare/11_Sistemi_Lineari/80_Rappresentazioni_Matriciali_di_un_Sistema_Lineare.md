@@ -60,6 +60,6 @@ Un esempio con parametri e la risoluzione per riduzione: [[81_Risoluzione_di_un_
 - [[82_Teorema_di_Rouche_Capelli]]
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
 - [[68_Metodo_di_Eliminazione_di_Gauss]]
-- Indice: [[10_Indice_Lezione_9]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 9 · 12-10-2026|Lezione 9]] · [[00_MOC_GAL]]
 
 #GAL/sistemi-lineari/rappresentazioni-matriciali

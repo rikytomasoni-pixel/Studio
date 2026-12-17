@@ -1,8 +1,8 @@
 ---
 tags: [GAL, vettori, geometria, prodotto-esterno, lezione-2]
-data: 2026-09-17
+data: 2026-09-18
 lezione: 2
-fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_2.pdf (p. 6)"
+fonte: "GAL_2026-2027_-_20260918_-_LEZIONE_2.pdf (p. 6)"
 ---
 
 # Prodotto esterno
@@ -22,6 +22,6 @@ Il prodotto esterno si calcola in coordinate con i determinanti: [[28_Determinan
 - [[25_Prodotto_Interno_e_Ortogonalita]]
 - [[26_Prodotto_Interno_in_Coordinate]]
 - [[28_Determinanti_2x2_e_3x3]]
-- Indice: [[03_Indice_Lezione_2]] · [[00_MOC_GAL]]
+- Lezione: [[00_MOC_GAL#Lezione 2 · 18-09-2026|Lezione 2]] · [[00_MOC_GAL]]
 
 #GAL/vettori-geometrici/prodotto-esterno
