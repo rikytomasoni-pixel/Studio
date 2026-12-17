@@ -25,6 +25,7 @@ La matrice è simmetrica, in $M_{\mathbb{R}}(3,3)$.
 ## Note collegate
 - [[224_Condizioni_su_A_per_un_Prodotto_Scalare_Bilinearita_Simmetria_Positivita]]
 - [[226_Definizione_32_2_Forme_Quadratiche_Definite_Positive_e_Negative]]
+- [[238_Equazione_Generale_di_Secondo_Grado_e_Forma_Matriciale]] (coniche, L34)
 - [[00_MOC_GAL]]
 
 #GAL/forme-quadratiche/definizione

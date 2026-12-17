@@ -43,6 +43,7 @@ Conseguenza: [[205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche]].
 - [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale]]
 - [[205_Matrici_Ortogonalmente_Diagonalizzabili_sono_Simmetriche]]
 - [[206_Teorema_29_6_Teorema_Spettrale]]
+- [[240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale]] (coniche, L34)
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei/diagonalizzazione

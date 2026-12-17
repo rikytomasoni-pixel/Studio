@@ -1,6 +1,6 @@
 # Geometria e Algebra Lineare (GAL) - indice del corso per lezione
 
-Ogni file contiene le note di una lezione (appunti trascritti dalle slide), con formule in LaTeX. Le dimostrazioni sono nella stessa sezione del teorema. Le lezioni 5, 8, 12, 14, 18, 21, 24, 27 e 30 non esistono nel corso/vault. Revisione completa sui PDF: 2026-12-10.
+Ogni file contiene le note di una lezione (appunti trascritti dalle slide), con formule in LaTeX. Le dimostrazioni sono nella stessa sezione del teorema. Le lezioni 5, 8, 12, 14, 18, 21, 24, 27, 30 e 33 non esistono nel corso/vault. Revisione completa sui PDF: 2026-12-10.
 
 ## Lezione 0 (2026-09-16) - file GAL_L00_2026-09-16.md
 Argomenti: Introduzione al corso; prodotto cartesiano; relazione binaria; relazione di equivalenza.
@@ -270,6 +270,20 @@ Argomenti: matrice della proiezione ortogonale (esempio); prodotto scalare non s
 - Classificazione delle forme quadratiche tramite gli autovalori
 - Definizione 32.3: segnatura
 - Tabella di classificazione delle forme quadratiche
+
+## Lezione 34 (2026-12-17) - file GAL_L34_2026-12-17.md
+Argomenti: cambio degli assi del sistema di riferimento; traslazione dell'origine; coniche come luoghi di punti del piano; coniche come intersezioni di cono e piano; interpretazione dell'equazione in termini matriciali; classificazione delle coniche reali.
+- Coniche e quadriche: definizione di conica
+- Ellisse come luogo geometrico
+- Equazione canonica dell'ellisse
+- Iperbole come luogo geometrico
+- Parabola come luogo geometrico
+- Equazione generale di secondo grado e forma matriciale
+- Esempio 1: riconoscimento di una conica senza termine misto
+- Esempio 2: eliminazione del termine misto con una base ortonormale
+- Classificazione delle coniche reali
+- Classificazione: casi di rango 2 (ellissi e iperboli)
+- Classificazione: casi di rango 1 (parabole e rette)
 
 ## Extra - file GAL_Extra_Esercizi_e_Organizzazione.md
 - Esercizio 5.4: sistemi con parametro

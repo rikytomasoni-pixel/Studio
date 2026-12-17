@@ -19,6 +19,7 @@ fonte: "GAL 2026-2027 - 20261210 - LEZIONE 32.pdf (slide 256)"
 - [[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori]]
 - [[232_Tabella_di_Classificazione_delle_Forme_Quadratiche]]
 - [[206_Teorema_29_6_Teorema_Spettrale]]
+- [[241_Classificazione_delle_Coniche_Reali]] (coniche, L34)
 - [[00_MOC_GAL]]
 
 #GAL/forme-quadratiche/segnatura

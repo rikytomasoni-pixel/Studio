@@ -35,6 +35,7 @@ $$\mathcal{B}=\mathcal{B}_{V_{\lambda_1}}\cup\mathcal{B}_{V_{\lambda_2}}\cup\dot
 - [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita]]
 - [[220_La_Proiezione_Ortogonale_e_Ortogonalmente_Diagonalizzabile]]
 - [[228_Forma_Quadratica_in_Base_di_Autovettori]]
+- [[240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale]] (coniche, L34)
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei/diagonalizzazione

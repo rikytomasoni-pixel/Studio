@@ -26,6 +26,7 @@ Altre proprietà: [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz]] e [[196_
 ## Note collegate
 - [[191_Definizione_28_1_Spazio_Euclideo]]
 - [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz]]
+- [[235_Equazione_Canonica_dell_Ellisse]] (coniche, L34)
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei

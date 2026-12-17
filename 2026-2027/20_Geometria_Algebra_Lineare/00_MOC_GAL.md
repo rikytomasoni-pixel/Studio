@@ -1,8 +1,8 @@
 ---
 tags: [GAL, MOC, indice-generale, guida-studio]
-data: 2026-12-10
-lezione: 0-32
-fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22-26, 28-29, 31-32)"
+data: 2026-12-17
+lezione: 0-34
+fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22-26, 28-29, 31-32, 34)"
 ---
 
 # Geometria e Algebra Lineare — MOC e guida allo studio
@@ -19,7 +19,7 @@ Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Mappa de
 > - Le note segnate *(esercizio)* sono esercizi svolti: provali prima da solo, poi confronta.
 
 > [!info] Stato del corso
-> Ultima lezione integrata: **L32** (10-12-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21, 24, 27 e 30 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L26 termina a 214 e L28 inizia a 215; L29 termina a 235 e L31 inizia a 236). Il corso è ora su **forme quadratiche** (dopo spazi euclidei, proiezione ortogonale e teorema spettrale).
+> Ultima lezione integrata: **L34** (17-12-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21, 24, 27, 30 e 33 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L26 termina a 214 e L28 inizia a 215; L29 termina a 235 e L31 inizia a 236; L32 termina a 257 e L34 inizia a 258). Il corso è ora sulle **coniche** (dopo forme quadratiche, spazi euclidei e teorema spettrale).
 
 > [!note] Revisione del 10-12-2026
 > Tutte le note sono state riconfrontate pagina per pagina con i PDF delle lezioni (aggiunti i passaggi mancanti; il contenuto non presente negli appunti è ora sempre in un callout *Osservazione (non presente negli appunti)*). Le dimostrazioni non hanno più una nota separata: sono nella sezione **Dimostrazione** della nota del teorema (i link puntano direttamente a quella sezione).
@@ -74,6 +74,7 @@ flowchart TD
     G15 --> G16["16 · Autovalori, autovettori e criteri di diagonalizzabilità"]
     G16 --> G17["17 · Spazi euclidei e teorema spettrale"]
     G17 --> G18["18 · Forme quadratiche"]
+    G18 --> G19["19 · Coniche"]
 
     classDef fatto fill:#c8e6c9,stroke:#2e7d32,color:#000
     classDef corso fill:#fff3cd,stroke:#b8860b,color:#000
@@ -107,6 +108,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 | 16 · Autovalori, autovettori e criteri di diagonalizzabilità | [[#Lezione 25 · 25-11-2026\|L25]] · [[#Lezione 26 · 26-11-2026\|L26]] |
 | 17 · Spazi euclidei e teorema spettrale | [[#Lezione 28 · 02-12-2026\|L28]] · [[#Lezione 29 · 03-12-2026\|L29]] · [[#Lezione 31 · 09-12-2026\|L31]] · [[#Lezione 32 · 10-12-2026\|L32]] |
 | 18 · Forme quadratiche | [[#Lezione 32 · 10-12-2026\|L32]] |
+| 19 · Coniche | [[#Lezione 34 · 17-12-2026\|L34]] |
 
 ---
 
@@ -744,6 +746,36 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [ ] [[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori]] — classificazione *(L32)*
 - [ ] [[231_Definizione_32_3_Segnatura]] — Def. 32.3 *(L32)*
 - [ ] [[232_Tabella_di_Classificazione_delle_Forme_Quadratiche]] — tabella riassuntiva *(L32)*
+
+---
+
+## Lezione 34 · 17-12-2026
+
+*Coniche come sezioni del cono e come luoghi geometrici; equazione in forma matriciale; traslazione dell'origine e cambio degli assi; classificazione delle coniche reali* · Indice: [[35_Indice_Lezione_34]]
+
+> [!abstract]- Stai per affrontare — 19 · Coniche
+> Le **coniche** (ellisse, parabola, iperbole) nascono come sezioni di un cono e si descrivono come **luoghi geometrici** (fuochi, direttrice). Un'equazione di secondo grado in $x,y$ si scrive come $\underline x^TA\underline x+\underline b^T\underline x+c=0$: la parte quadratica è una forma quadratica, e con il **teorema spettrale** (base ortonormale di autovettori) più una **traslazione** si porta in forma canonica. Rango e segnatura di $A$ classificano le coniche.
+
+> [!important]- Da imparare — 19 · Coniche
+> - Definizioni di ellisse, iperbole e parabola come luoghi geometrici e loro equazioni canoniche (con il calcolo per l'ellisse).
+> - Forma matriciale $\begin{bmatrix}x&y\end{bmatrix}A\begin{bmatrix}x\\y\end{bmatrix}+\underline b^T\begin{bmatrix}x\\y\end{bmatrix}+c=0$ con $A=A^T$.
+> - Senza termine misto: completamento dei quadrati e traslazione. Con termine misto: $\begin{bmatrix}x\\y\end{bmatrix}=P\begin{bmatrix}X\\Y\end{bmatrix}$ con $P$ ortogonale, $P^TAP$ diagonale, parte lineare $\underline b^TP$.
+> - Classificazione: rango 2 ($\det A\neq0$) con segnatura $(2,0)/(0,2)$ o $(1,1)$; rango 1 ($\det A=0$); casi degeneri al variare di $c$ e $p$.
+
+> [!question]- Checkpoint — 19 · Coniche
+> Data $x^2-2xy+y^2-8x-8y=0$ sai eliminare il termine misto con una base ortonormale di autovettori e riconoscere la conica? Data un'equazione senza termine misto, sai trovare centro e semiassi?
+
+- [ ] [[233_Definizione_di_Conica_come_Sezione_di_un_Cono]] — conica come sezione di un cono, strategia *(L34)*
+- [ ] [[234_Ellisse_come_Luogo_Geometrico]] — somma delle distanze dai fuochi *(L34)*
+- [ ] [[235_Equazione_Canonica_dell_Ellisse]] — calcolo di $\frac{x^2}{a^2}+\frac{y^2}{b^2}=1$ *(L34)*
+- [ ] [[236_Iperbole_come_Luogo_Geometrico]] — differenza delle distanze, $\frac{x^2}{a^2}-\frac{y^2}{b^2}=\pm1$ *(L34)*
+- [ ] [[237_Parabola_come_Luogo_Geometrico]] — fuoco e direttrice, $y=ax^2$, $x=by^2$ *(L34)*
+- [ ] [[238_Equazione_Generale_di_Secondo_Grado_e_Forma_Matriciale]] — $\underline x^TA\underline x+\underline b^T\underline x+c=0$ *(L34)*
+- [ ] [[239_Esempio_1_Riconoscimento_di_una_Conica_senza_Termine_Misto]] — *(esempio)* traslazione, ellisse *(L34)*
+- [ ] [[240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale]] — *(esempio)* $P^TAP$, parabola *(L34)*
+- [ ] [[241_Classificazione_delle_Coniche_Reali]] — schema rango/segnatura *(L34)*
+- [ ] [[242_Classificazione_Casi_di_Rango_2_Ellissi_e_Iperboli]] — ellisse, punto, iperbole, rette incidenti *(L34)*
+- [ ] [[243_Classificazione_Casi_di_Rango_1_Parabole_e_Rette]] — parabola, rette parallele, retta doppia *(L34)*
 ---
 
 ## Organizzazione del corso
@@ -766,12 +798,13 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 | 11 · Indipendenza, basi, dimensione | `20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione` | 19 | include il fac-simile 28-10 |
 | 12 · Somma, intersezione, Grassmann | `20_Geometria_Algebra_Lineare/15_Somma_Intersezione_e_Grassmann` | 3 |  |
 | 13 · Applicazioni lineari | `20_Geometria_Algebra_Lineare/16_Applicazioni_Lineari` | 25 | include nullità + rango (164) |
-| Indici delle lezioni | `20_Geometria_Algebra_Lineare/90_Indici_Lezioni` | 24 |  |
+| Indici delle lezioni | `20_Geometria_Algebra_Lineare/90_Indici_Lezioni` | 25 |  |
 | Organizzazione del corso | `20_Geometria_Algebra_Lineare/99_Organizzazione` | 1 |  |
 | 14 · Matrice rappresentativa e cambio di base | `20_Geometria_Algebra_Lineare/17_Matrice_Rappresentativa_e_Cambio_di_Base` | 9 | 164 è in `16_Applicazioni_Lineari` |
 | 15 · Endomorfismi, simili, diagonalizzabilità | `20_Geometria_Algebra_Lineare/18_Endomorfismi_Similitudine_e_Diagonalizzazione` | 4 |  |
 | 16 · Autovalori, autovettori, criteri di diagonalizzabilità | `20_Geometria_Algebra_Lineare/19_Autovalori_Autovettori_e_Criteri_di_Diagonalizzabilita` | 15 |  |
 | 17 · Spazi euclidei e teorema spettrale | `20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale` | 30 | 191-222 (L28-L32) |
 | 18 · Forme quadratiche | `20_Geometria_Algebra_Lineare/21_Forme_Quadratiche` | 10 | 223-232 (L32) |
+| 19 · Coniche | `20_Geometria_Algebra_Lineare/22_Coniche` | 11 | 233-243 (L34) |
 
 #GAL/moc

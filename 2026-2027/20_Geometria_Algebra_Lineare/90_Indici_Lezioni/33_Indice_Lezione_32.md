@@ -28,5 +28,6 @@ PDF: slide 246 (copertina) - 257 (12 pagine). Copia in `90_Lezioni_pdf/GAL/`.
 ## Note collegate
 - [[00_MOC_GAL]]
 - [[32_Indice_Lezione_31]] (lezione precedente)
+- [[35_Indice_Lezione_34]] (lezione successiva)
 
 #GAL/indici-lezioni/indice-lezione-32

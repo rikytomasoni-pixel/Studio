@@ -499,5 +499,39 @@ $$M_{\mathcal B}^{\mathcal B}(L_A)=\operatorname{diag}(\lambda_1,\dots,\lambda_n
   {s:"Indefinita: 0 interno all'intervallo",
    f:String.raw`Indefinita $\iff\lambda_{\min}<0$ e $\lambda_{\max}>0$. $\blacksquare$`}
  ]
+},
+{
+ id:"gal-ellisse", mat:"GAL", code:"Calcolo", titolo:"Equazione canonica dell'ellisse", nota:"235_Equazione_Canonica_dell_Ellisse", lez:"L34",
+ deps:[],
+ enun:String.raw`Sia $\mathcal{E}=\{P\in\mathbb{R}^2\mid\|\overrightarrow{F_1P}\|+\|\overrightarrow{F_2P}\|=2a\}$ con $d(F_1,F_2)<2a$. Scegliendo l'origine nel punto medio dei fuochi e l'asse $x$ sulla retta dei fuochi ($F_1=(-p,0)$, $F_2=(p,0)$) e ponendo $b^2=a^2-p^2$, si ha $\mathcal{E}=\left\{\frac{x^2}{a^2}+\frac{y^2}{b^2}=1\right\}$.`,
+ trap:String.raw`Si eleva al quadrato due volte: prima si isola una radice, poi si semplifica e si divide per $4$. $b^2=a^2-p^2>0$ perché $p<a$.`,
+ passi:[
+  {s:"Sistema di riferimento adatto: F₁=(−p,0), F₂=(p,0)",
+   f:String.raw`Origine nel punto medio di $F_1F_2$, asse $x$ sulla retta dei fuochi: $\|\overrightarrow{F_1P}\|=\sqrt{(x+p)^2+y^2}$, $\|\overrightarrow{F_2P}\|=\sqrt{(x-p)^2+y^2}$.`},
+  {s:"Isolo una radice ed elevo al quadrato",
+   f:String.raw`$\sqrt{(x+p)^2+y^2}=2a-\sqrt{(x-p)^2+y^2}\Rightarrow(x+p)^2+y^2=4a^2+(x-p)^2+y^2-4a\sqrt{(x-p)^2+y^2}$.`},
+  {s:"Semplifico e divido per 4: a√((x−p)²+y²) = a² − px",
+   f:String.raw`Si cancellano $x^2,p^2,y^2$: $4a\sqrt{(x-p)^2+y^2}=4a^2-4px$, cioè $a\sqrt{(x-p)^2+y^2}=a^2-px$.`},
+  {s:"Elevo di nuovo al quadrato e semplifico −2a²px",
+   f:String.raw`$a^2(x^2+p^2-2px+y^2)=a^4+p^2x^2-2a^2px\Rightarrow(a^2-p^2)x^2+a^2y^2=a^2(a^2-p^2)$.`},
+  {s:"Pongo b²=a²−p² e divido per a²b²",
+   f:String.raw`$b^2x^2+a^2y^2=a^2b^2\Rightarrow\dfrac{x^2}{a^2}+\dfrac{y^2}{b^2}=1$. $\blacksquare$`}
+ ]
+},
+{
+ id:"gal-termmisto", mat:"GAL", code:"Metodo", titolo:"Eliminazione del termine misto di una conica", nota:"240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale", lez:"L34",
+ deps:["gal-spettrale"],
+ enun:String.raw`Data la conica $\begin{bmatrix}x&y\end{bmatrix}A\begin{bmatrix}x\\y\end{bmatrix}+\underline b^T\begin{bmatrix}x\\y\end{bmatrix}+c=0$ con $A=A^T$, se $P$ è la matrice di una base ortonormale di autovettori di $A$ e $\begin{bmatrix}x\\y\end{bmatrix}=P\begin{bmatrix}X\\Y\end{bmatrix}$, l'equazione diventa $\lambda_1X^2+\lambda_2Y^2+(\underline b^TP)\begin{bmatrix}X\\Y\end{bmatrix}+c=0$: senza termine misto.`,
+ trap:String.raw`Serve una base **ortonormale** ($P^{-1}=P^T$): così $P^TAP=P^{-1}AP$ è diagonale. La parte lineare non resta uguale: diventa $\underline b^TP$. L'ordine degli autovalori segue le colonne di $P$.`,
+ passi:[
+  {s:"A simmetrica ⇒ base ortonormale di autovettori, P ortogonale (teorema spettrale)",
+   f:String.raw`Esiste $P$ con $P^TP=\mathrm{Id}$ e $P^TAP=\mathrm{diag}(\lambda_1,\lambda_2)$.`},
+  {s:"Cambio di coordinate (x,y)ᵀ = P(X,Y)ᵀ",
+   f:String.raw`$\left(P\begin{bmatrix}X\\Y\end{bmatrix}\right)^TA\left(P\begin{bmatrix}X\\Y\end{bmatrix}\right)+\underline b^T\left(P\begin{bmatrix}X\\Y\end{bmatrix}\right)+c=0$.`},
+  {s:"Raccolgo: [X Y](PᵀAP)(X,Y)ᵀ + (bᵀP)(X,Y)ᵀ + c = 0",
+   f:String.raw`$(P\underline X)^T=\underline X^TP^T$, quindi $\begin{bmatrix}X&Y\end{bmatrix}(P^TAP)\begin{bmatrix}X\\Y\end{bmatrix}+(\underline b^TP)\begin{bmatrix}X\\Y\end{bmatrix}+c=0$.`},
+  {s:"PᵀAP diagonale ⇒ λ₁X² + λ₂Y² + parte lineare: niente XY",
+   f:String.raw`Esempio: $x^2-2xy+y^2-8x-8y=0$, $\lambda_1=0,\lambda_2=2$, $\underline b^TP=\begin{bmatrix}-\frac{16}{\sqrt2}&0\end{bmatrix}$: $2Y^2-\frac{16}{\sqrt2}X=0$, cioè $X=\frac{\sqrt2}{8}Y^2$ (parabola). $\blacksquare$`}
+ ]
 }
 ]);
