@@ -8,20 +8,6 @@
         "type": "tabs",
         "children": [
           {
-            "id": "5cf6adb065d77306",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/96_Insieme_di_Generatori.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "96_Insieme_di_Generatori"
-            }
-          },
-          {
             "id": "76c875ccee80c92b",
             "type": "leaf",
             "state": {
@@ -34,8 +20,79 @@
               "icon": "lucide-file",
               "title": "00_MOC_GAL"
             }
+          },
+          {
+            "id": "d7242a824d825ae0",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00_MOC_Analisi_1"
+            }
+          },
+          {
+            "id": "54bbff940e9e1e9a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "30_Fondamenti_Informatica/00_MOC_FdI.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "00_MOC_FdI"
+            }
+          },
+          {
+            "id": "eed3537a60a050a5",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_Piani_Studio/02_Piano_Analisi_1.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "02_Piano_Analisi_1"
+            }
+          },
+          {
+            "id": "483612d02db4132f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_Piani_Studio/03_Piano_GAL.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "03_Piano_GAL"
+            }
+          },
+          {
+            "id": "8efc4bcba483196e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_Piani_Studio/04_Piano_FdI.md",
+                "mode": "preview",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "04_Piano_FdI"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "vertical"
@@ -217,15 +274,18 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "5cf6adb065d77306",
+  "active": "8efc4bcba483196e",
   "lastOpenFiles": [
+    "00_Piani_Studio/03_Piano_GAL.md",
+    "00_Piani_Studio/02_Piano_Analisi_1.md",
+    "30_Fondamenti_Informatica/00_MOC_FdI.md",
+    "10_Analisi_1/00_MOC_Analisi_1.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/80_Rappresentazioni_Matriciali_di_un_Sistema_Lineare.md",
+    "00_Piani_Studio/04_Piano_FdI.md",
+    "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/96_Insieme_di_Generatori.md",
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/93_Proprieta_Fondamentali_degli_Spazi_Vettoriali.md",
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/94_Sottospazi_Vettoriali.md",
-    "00_Piani_Studio/02_Piano_Analisi_1.md",
-    "00_Piani_Studio/04_Piano_FdI.md",
-    "00_Piani_Studio/03_Piano_GAL.md",
-    "30_Fondamenti_Informatica/00_MOC_FdI.md",
     "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/18_Switch.md",
     "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/17_Numeri_di_Kaprekar.md",
     "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/16_Cicli_Iterativi.md",
@@ -245,9 +305,6 @@
     "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/83_Esempio_Sistema_con_Parametro_k_e_Rouche_Capelli.md",
     "00_Claude_Workspace/sedZkpc0e",
     "99_Tools/Palestra_Teoremi/sed3iNsdd",
-    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/82_Teorema_di_Rouche_Capelli.md",
-    "00_Claude_Workspace/Programma_Esame_GAL_Teoria.md",
-    "00_Claude_Workspace/Recap_2026-12-17_GAL_L34.md",
     "20_Geometria_Algebra_Lineare/22_Coniche",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261217 - LEZIONE 34.pdf",
     "90_Lezioni_pdf/A1/AM1 L1 26-27.pdf",
