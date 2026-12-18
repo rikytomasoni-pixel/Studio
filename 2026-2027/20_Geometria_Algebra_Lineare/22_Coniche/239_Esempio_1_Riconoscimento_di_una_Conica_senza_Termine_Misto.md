@@ -28,7 +28,7 @@ con $a^2=16$, $b^2=9$, cioè $a=4$, $b=3$: è un'**ellisse** ([[235_Equazione_Ca
 La nuova origine $(X,Y)=(0,0)$ corrisponde a
 $$\begin{cases}x-2=0\\y+1=0\end{cases}\qquad\Longrightarrow\qquad x=2,\quad y=-1$$
 
-![[Pasted image 20261218174144.png]]
+![[EllisseTraslataAssiXY.png]]
 
 > [!success] Morale
 > Se **non c'è** $xy$ nell'equazione, **traslo** il sistema di riferimento e trovo un'equazione in **forma canonica**!

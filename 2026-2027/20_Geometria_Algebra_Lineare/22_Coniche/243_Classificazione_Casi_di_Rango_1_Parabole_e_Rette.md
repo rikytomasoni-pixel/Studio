@@ -22,8 +22,7 @@ Per $p=0$:
 $$\{x^2=0\}=\lim_{t\to0}\{x^2=tpy\}$$
 cioè la retta $x=0$ contata due volte.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> **Slide 268, al centro.** Per $p>0$ una parabola rossa con vertice nell'origine aperta verso destra; per $p<0$ una parabola aperta verso sinistra; per $p=0$ la retta verticale $x=0$ evidenziata in rosso.
+![[ParabolaCasiRettaDoppia.png]]
 
 > [!note] Osservazione (non presente negli appunti)
 > Nei disegni le parabole hanno asse orizzontale (forma $x=by^2$), mentre l'equazione è scritta come $x^2=py$ (asse verticale, aperta verso l'alto se $p>0$, verso il basso se $p<0$): le due forme si scambiano chiamando $x$ l'asse dell'altra variabile.
@@ -40,8 +39,7 @@ $$x^2=c$$
 Per $c=0$:
 $$\{x^2=0\}=\lim_{t\to0}\left\{\frac{x^2}{a^2}-t\,\frac{y^2}{b^2}=0\right\}=\lim_{t\to0}\{x^2=tc\}$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> **Slide 268, in basso.** Per $c>0$ le due rette verticali rosse $x=-\sqrt c$ e $x=\sqrt c$. Accanto a $c=0$ cinque coni tagliati da piani passanti per il vertice che ruotano fino a diventare tangenti al cono: le due rette incidenti si avvicinano fino a coincidere (retta doppia).
+![[RetteParalleleCasiRettaDoppia.png]]
 
 > [!note] Osservazione (non presente negli appunti)
 > Le rette parallele non si ottengono tagliando un cono con un piano (si ottengono da un cilindro, che è il "cono con il vertice all'infinito"); per questo la classificazione delle equazioni di secondo grado contiene più casi delle coniche come sezioni di un cono.

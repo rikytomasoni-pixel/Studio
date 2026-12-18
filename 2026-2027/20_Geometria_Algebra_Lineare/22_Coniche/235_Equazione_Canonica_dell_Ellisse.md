@@ -16,7 +16,7 @@ Per descrivere il luogo [[234_Ellisse_come_Luogo_Geometrico|ellisse]] con delle 
 
 Così $F_1=(-p,0)$, $F_2=(p,0)$ e $P=(x,y)$ è un punto generico.
 
-![[Pasted image 20261218173953.png]]
+![[FuochiEPuntoGenericoEllisse.png]]
 
 $$\mathcal{E}=\left\{P\in\mathbb{R}^2\ \middle|\ \|\overrightarrow{F_1P}\|+\|\overrightarrow{F_2P}\|=2a\right\}$$
 

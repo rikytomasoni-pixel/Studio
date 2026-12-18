@@ -31,7 +31,7 @@ $$V_0^\perp=V_2=\mathrm{Span}\left(\begin{bmatrix}-1\\1\end{bmatrix}\right)=\mat
 ## Base ortonormale e matrice di cambio
 $$\mathcal{B}^{ON}=\left\{\frac1{\sqrt2}\begin{bmatrix}1\\1\end{bmatrix},\ \frac1{\sqrt2}\begin{bmatrix}-1\\1\end{bmatrix}\right\}\qquad P=\begin{bmatrix}\frac1{\sqrt2}&-\frac1{\sqrt2}\\[2pt]\frac1{\sqrt2}&\frac1{\sqrt2}\end{bmatrix}\qquad\begin{bmatrix}x\\y\end{bmatrix}=P\begin{bmatrix}X\\Y\end{bmatrix}$$
 
-![[Pasted image 20261218174249.png]]
+![[AssiRuotatiParabolaTermineMisto.png]]
 
 ## Sostituzione
 $$\begin{bmatrix}x&y\end{bmatrix}A\begin{bmatrix}x\\y\end{bmatrix}+\underline b^T\begin{bmatrix}x\\y\end{bmatrix}+c=0$$

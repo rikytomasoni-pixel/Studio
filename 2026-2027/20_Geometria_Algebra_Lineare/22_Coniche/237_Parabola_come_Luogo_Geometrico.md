@@ -13,7 +13,7 @@ Nel piano fissiamo un punto $F\in\mathbb{R}^2$ (il **fuoco**) e una retta $r\sub
 > $$\mathcal{P}=\left\{(x,y)\in\mathbb{R}^2\ \middle|\ d\big((x,y),F\big)=d\big((x,y),r\big)\right\}$$
 > cioè l'insieme dei punti **equidistanti dal fuoco e dalla retta**.
 
-![[Pasted image 20261218174033.png]]
+![[ParabolaFuocoDirettriceObliqua.png]]
 
 ## Scelta del sistema di riferimento
 Se scelgo io il sistema di riferimento:
@@ -23,7 +23,7 @@ Se scelgo io il sistema di riferimento:
 Si ottengono le equazioni
 $$y=ax^2\qquad\text{(direttrice orizzontale)}\qquad\qquad x=by^2\qquad\text{(direttrice verticale)}$$
 
-![[Pasted image 20261218174113.png]]
+![[ParabolaDirettriceOrizzontaleVerticale.png]]
 
 ## Note collegate
 - [[236_Iperbole_come_Luogo_Geometrico]]
