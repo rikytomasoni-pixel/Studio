@@ -19,8 +19,7 @@ Caso $r(A)=2$, cioè $\det(A)=\lambda_1\lambda_2\lambda_3=0$ ([[244_Definizione_
 **Paraboloide ellittico**
 $$\frac{x^2}{a^2}+\frac{y^2}{b^2}=\pm z$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 272, a destra di "paraboloide ellittico": paraboloide verde a forma di coppa. Da inserire a mano.
+![[Pasted image 20261218184515.png]]
 
 $$\frac{x^2}{a^2}+\frac{y^2}{b^2}=d$$
 
@@ -30,16 +29,14 @@ $$\frac{x^2}{a^2}+\frac{y^2}{b^2}=d$$
 | $d=0$ | **retta** $\{(x,y,z)\in\mathbb{R}^3\mid x=0,\ y=0\}$ |
 | $d<0$ | $\varnothing$ (cono ellittico complesso) |
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 272, accanto a "cilindro ellittico": cilindro grigio-azzurro a sezione ellittica con griglia. Da inserire a mano.
+![[Pasted image 20261218184557.png]]
 
 ## Segnatura $(1,1)$
 
 **Paraboloide iperbolico**
 $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=\pm z$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 272, accanto a "paraboloide iperbolico": superficie viola a sella. Da inserire a mano.
+![[Pasted image 20261218184623.png]]
 
 $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=d$$
 
@@ -48,8 +45,7 @@ $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=d$$
 | $d\neq0$ | **cilindro iperbolico** |
 | $d=0$ | **piani incidenti** $\left(\dfrac xa-\dfrac yb\right)\left(\dfrac xa+\dfrac yb\right)=0$ |
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 272, in basso a destra: cilindro iperbolico (due pareti grigie curve con griglia) e due piani incidenti (uno azzurro e uno arancione che si tagliano). Da inserire a mano.
+![[Pasted image 20261218184720.png]]
 
 > [!note] Osservazione (non presente negli appunti)
 > - $\frac{x^2}{a^2}-\frac{y^2}{b^2}=0$ si fattorizza come differenza di quadrati: i due piani $\frac xa=\pm\frac yb$ contengono l'asse $z$.

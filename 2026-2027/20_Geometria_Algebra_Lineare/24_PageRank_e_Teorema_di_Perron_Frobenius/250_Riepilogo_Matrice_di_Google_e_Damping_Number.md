@@ -9,8 +9,8 @@ fonte: "GAL 2026-2027 - 20261218 - LEZIONE 35.pdf (slide 277)"
 
 Riprende il [[43_PageRank_e_Matrice_di_Google|PageRank della lezione 4]]. Per le tre pagine dell'esempio si hanno due grafi di navigazione.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 277, in alto: due grafi a 3 nodi (1, 2, 3). A sinistra il grafo dei link (frecce $1\to2$, $1\to3$, $2\to1$, $3\to2$); a destra il grafo completo con un cappio su ogni nodo e frecce tra tutte le coppie. Sembra lo stesso schema di `PageRankGrafiTapKeyboard.png` (nota 43): controlla se puoi riusare quell'immagine.
+
+![[Pasted image 20261218185230.png]]
 
 $$A=\begin{bmatrix}0&1&0\\\frac12&0&1\\\frac12&0&0\end{bmatrix}\qquad B=\begin{bmatrix}\frac13&\frac13&\frac13\\\frac13&\frac13&\frac13\\\frac13&\frac13&\frac13\end{bmatrix}$$
 

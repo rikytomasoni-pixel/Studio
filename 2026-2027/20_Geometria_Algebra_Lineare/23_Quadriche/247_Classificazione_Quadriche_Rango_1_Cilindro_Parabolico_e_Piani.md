@@ -12,8 +12,7 @@ Caso $r(A)=1$, cioè $\det(A)=\lambda_1\lambda_2\lambda_3=0$ ([[244_Definizione_
 ## Cilindro parabolico
 $$\frac{x^2}{a^2}=\pm y$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 273, accanto a "cilindro parabolico": superficie grigia con griglia, generata da una parabola traslata lungo la direzione dell'asse non coinvolto. Da inserire a mano.
+![[Pasted image 20261218184837.png]]
 
 ## Caso $x^2/a^2=d$
 $$\frac{x^2}{a^2}=d$$
@@ -24,8 +23,7 @@ $$\frac{x^2}{a^2}=d$$
 | $d=0$ | **piano doppio** $x^2=0$ |
 | $d<0$ | $\varnothing$ |
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 273, accanto a "piani paralleli": due piani paralleli (uno azzurro sopra, uno blu sotto). Da inserire a mano.
+![[Pasted image 20261218184919.png]]
 
 ## Perché questi nomi
 

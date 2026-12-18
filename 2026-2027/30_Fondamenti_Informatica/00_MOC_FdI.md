@@ -223,7 +223,7 @@ flowchart LR
 
 - [x] [[15_Condizione_if_else]] — condizione if-else
 - [x] [[16_Cicli_Iterativi]] — cicli iterativi
-- [ ] [[17_Numeri_di_Kaprekar]] — esempio: numeri di Kaprekar
+- [x] [[17_Numeri_di_Kaprekar]] — esempio: numeri di Kaprekar ✅ 2026-12-18
 - [x] [[18_Switch]] — switch
 
 ---
@@ -241,8 +241,8 @@ flowchart LR
 > [!question] Checkpoint
 > Sai disegnare lo stack durante la chiamata di due funzioni annidate e dire quali variabili sono visibili in ogni punto?
 
-- [ ] [[19_Sottoprogrammi_Funzioni]] — sottoprogrammi e funzioni
-- [ ] [[21_Regole_di_Visibilità]] — regole di visibilità (scope)
+- [x] [[19_Sottoprogrammi_Funzioni]] — sottoprogrammi e funzioni ✅ 2026-12-18
+- [x] [[21_Regole_di_Visibilità]] — regole di visibilità (scope) ✅ 2026-12-18
 
 ---
 

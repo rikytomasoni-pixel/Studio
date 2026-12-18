@@ -23,8 +23,7 @@ $$\frac{x^2}{a^2}+\frac{y^2}{b^2}+\frac{z^2}{c^2}=d$$
 | $d=0$ | **punto** $(x,y,z)=(0,0,0)$ |
 | $d<0$ | $\varnothing$ (ellissoide complesso) |
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 271, a destra di "ellissoide": ellissoide azzurro (solido allungato lungo un asse, con la griglia di meridiani e paralleli). Da inserire a mano.
+![[Pasted image 20261218184338.png]]
 
 ## Segnatura $(2,1)$ o $(1,2)$
 $$\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=d$$
@@ -35,8 +34,7 @@ $$\frac{x^2}{a^2}+\frac{y^2}{b^2}-\frac{z^2}{c^2}=d$$
 | $d=0$ | **cono** |
 | $d<0$ | **iperboloide a due falde** |
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 271, in basso a destra, tre figure 3D accanto ai tre casi: iperboloide a una falda (blu, a "clessidra" con la strozzatura al centro), cono (giallo, due coni opposti al vertice), iperboloide a due falde (rosso, due "coppe" separate una sopra e una sotto). Da inserire a mano.
+![[Pasted image 20261218184416.png]]
 
 > [!note] Osservazione (non presente negli appunti)
 > Con segnatura $(0,3)$ o $(1,2)$ si moltiplica l'equazione per $-1$ e ci si riconduce a $(3,0)$ o $(2,1)$ (cambia il segno di $d$). La traccia dell'iperboloide a una falda sul piano $z=0$ è l'ellisse $\frac{x^2}{a^2}+\frac{y^2}{b^2}=d$.
