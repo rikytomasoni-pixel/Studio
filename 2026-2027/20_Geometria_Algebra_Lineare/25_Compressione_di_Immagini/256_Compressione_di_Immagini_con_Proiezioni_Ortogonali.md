@@ -7,12 +7,7 @@ fonte: "GAL 2026-2027 - 20261218 - LEZIONE 35.pdf (slide 281)"
 
 # Compressione di immagini con proiezioni ortogonali
 
-Un'immagine in bianco e nero con $2\times4$ pixel è una matrice di $M_{\mathbb{R}}(2,4)$, con base canonica
-$$\mathcal{B}=\{E_{11},E_{12},E_{13},E_{14},E_{21},E_{22},E_{23},E_{24}\}$$
-cioè $\dim M_{\mathbb{R}}(2,4)=8$ (8 pixel). L'obiettivo è passare da $M_{\mathbb{R}}(2,4)$ a $M_{\mathbb{R}}(1,2)$.
-
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> Slide 281, in alto: griglia $2\times4$ di quadrati (immagine di partenza) e, sotto, a sinistra la stessa griglia $2\times4$ e a destra una griglia $1\times2$ evidenziata in rosso, con una freccia $M_{\mathbb{R}}(2,4)\leadsto M_{\mathbb{R}}(1,2)$. Da inserire a mano.
+![[GriglieCompressioneImmagine.png]]
 
 ## Il sottospazio $H$
 $$H=\mathrm{Span}\left(\begin{bmatrix}1&1&0&0\\1&1&0&0\end{bmatrix},\begin{bmatrix}0&0&1&1\\0&0&1&1\end{bmatrix}\right)=\mathrm{Span}\left(\frac12\begin{bmatrix}1&1&0&0\\1&1&0&0\end{bmatrix},\frac12\begin{bmatrix}0&0&1&1\\0&0&1&1\end{bmatrix}\right)$$

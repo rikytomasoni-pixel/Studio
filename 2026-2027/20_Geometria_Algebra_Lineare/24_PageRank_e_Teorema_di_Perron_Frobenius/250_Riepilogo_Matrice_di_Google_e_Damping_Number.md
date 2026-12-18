@@ -10,7 +10,7 @@ fonte: "GAL 2026-2027 - 20261218 - LEZIONE 35.pdf (slide 277)"
 Riprende il [[43_PageRank_e_Matrice_di_Google|PageRank della lezione 4]]. Per le tre pagine dell'esempio si hanno due grafi di navigazione.
 
 
-![[Pasted image 20261218185230.png]]
+![[GrafiLinkEGrafoCompletoPageRank.png]]
 
 $$A=\begin{bmatrix}0&1&0\\\frac12&0&1\\\frac12&0&0\end{bmatrix}\qquad B=\begin{bmatrix}\frac13&\frac13&\frac13\\\frac13&\frac13&\frac13\\\frac13&\frac13&\frac13\end{bmatrix}$$
 

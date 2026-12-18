@@ -4,37 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "ba732bb5a34d4d2f",
+        "id": "6fceea449495a34b",
         "type": "tabs",
         "children": [
           {
-            "id": "5201854ae7da1e87",
+            "id": "1f8788706182e0ce",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/25_Compressione_di_Immagini/256_Compressione_di_Immagini_con_Proiezioni_Ortogonali.md",
-                "mode": "source",
+                "file": "00_Claude_Workspace/Migrazione_Progetto_Obsidian_Vault.md",
+                "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "256_Compressione_di_Immagini_con_Proiezioni_Ortogonali"
-            }
-          },
-          {
-            "id": "9a227518f90200eb",
-            "type": "leaf",
-            "state": {
-              "type": "pdf",
-              "state": {
-                "file": "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261218 - LEZIONE 35.pdf"
-              },
-              "icon": "lucide-file-text",
-              "title": "GAL 2026-2027 - 20261218 - LEZIONE 35"
+              "title": "Migrazione_Progetto_Obsidian_Vault"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -112,7 +99,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261218 - LEZIONE 35.pdf",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -160,7 +146,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261218 - LEZIONE 35.pdf",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -215,27 +200,32 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "9a227518f90200eb",
+  "active": "1f8788706182e0ce",
   "lastOpenFiles": [
-    "20_Geometria_Algebra_Lineare/25_Compressione_di_Immagini/256_Compressione_di_Immagini_con_Proiezioni_Ortogonali.md",
-    "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261218 - LEZIONE 35.pdf",
+    "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
+    "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius",
+    "99_Tools/Screenshots/GAL/23_Quadriche/AutovettoriOrtonormaliEsempioQuadrica.png",
+    "99_Tools/Screenshots/GAL/23_Quadriche/PianiParalleliEPianoDoppio.png",
+    "99_Tools/Screenshots/GAL/23_Quadriche/CilindroParabolicoRango1.png",
+    "99_Tools/Screenshots/GAL/23_Quadriche/CilindroIperbolicoEPianiIncidenti.png",
+    "99_Tools/Screenshots/GAL/23_Quadriche/ParaboloideIperbolicoRango2.png",
+    "99_Tools/Screenshots/GAL/23_Quadriche/CilindroEllitticoERettaRango2.png",
+    "99_Tools/Screenshots/GAL/23_Quadriche/ParaboloideEllitticoRango2.png",
+    "99_Tools/Screenshots/GAL/23_Quadriche/IperboloidiEConoRango3.png",
+    "99_Tools/Screenshots/GAL/23_Quadriche/EllissoideRango3.png",
+    "99_Tools/Screenshots/GAL/23_Quadriche",
     "00_Claude_Workspace/Recap_2026-12-18_GAL_L35.md",
-    "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius/250_Riepilogo_Matrice_di_Google_e_Damping_Number.md",
-    "Pasted image 20261218185230.png",
-    "20_Geometria_Algebra_Lineare/08_Applicazioni/43_PageRank_e_Matrice_di_Google.md",
-    "20_Geometria_Algebra_Lineare/23_Quadriche/248_Esempio_Riconoscimento_di_una_Quadrica_Segnatura_e_Autospazi.md",
-    "Pasted image 20261218185041.png",
     "20_Geometria_Algebra_Lineare/23_Quadriche/247_Classificazione_Quadriche_Rango_1_Cilindro_Parabolico_e_Piani.md",
-    "Pasted image 20261218184919.png",
-    "Pasted image 20261218184837.png",
+    "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261218 - LEZIONE 35.pdf",
+    "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius/254_Convergenza_di_A_alla_k_per_v0_all_Autovettore_di_1.md",
+    "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius/255_Stima_del_PageRank_con_Cammini_Aleatori.md",
+    "20_Geometria_Algebra_Lineare/23_Quadriche/248_Esempio_Riconoscimento_di_una_Quadrica_Segnatura_e_Autospazi.md",
+    "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius/250_Riepilogo_Matrice_di_Google_e_Damping_Number.md",
+    "20_Geometria_Algebra_Lineare/25_Compressione_di_Immagini/256_Compressione_di_Immagini_con_Proiezioni_Ortogonali.md",
+    "Pasted image 20261218185425.png",
+    "20_Geometria_Algebra_Lineare/08_Applicazioni/43_PageRank_e_Matrice_di_Google.md",
     "20_Geometria_Algebra_Lineare/23_Quadriche/246_Classificazione_Quadriche_Rango_2_Paraboloidi_e_Cilindri.md",
-    "Pasted image 20261218184720.png",
-    "Pasted image 20261218184623.png",
-    "Pasted image 20261218184557.png",
-    "Pasted image 20261218184515.png",
     "20_Geometria_Algebra_Lineare/23_Quadriche/245_Classificazione_Quadriche_Rango_3_Ellissoide_e_Iperboloidi.md",
-    "Pasted image 20261218184416.png",
-    "Pasted image 20261218184338.png",
     "30_Fondamenti_Informatica/00_MOC_FdI.md",
     "00_Piani_Studio/04_Piano_FdI.md",
     "30_Fondamenti_Informatica/02_Linguaggio_C/05_Funzioni_e_Ricorsione/21_Regole_di_Visibilità.md",
@@ -244,8 +234,6 @@
     "00_Claude_Workspace/NotebookLM/GAL/GAL_L35_2026-12-18.md",
     "00_Piani_Studio/sedpzy9Xx",
     "20_Geometria_Algebra_Lineare/25_Compressione_di_Immagini/257_Esempio_Proiezione_Ortogonale_di_una_Matrice_2x4_su_H.md",
-    "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius/255_Stima_del_PageRank_con_Cammini_Aleatori.md",
-    "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius/254_Convergenza_di_A_alla_k_per_v0_all_Autovettore_di_1.md",
     "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius/253_Vettore_di_Probabilita_nell_Autospazio_di_1_e_Ranking_delle_Pagine.md",
     "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius/252_Perche_1_e_Autovalore_di_una_Matrice_a_Colonne_Somma_1.md",
     "20_Geometria_Algebra_Lineare/25_Compressione_di_Immagini",
@@ -260,8 +248,6 @@
     "99_Tools/Screenshots/GAL/22_Coniche",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261217 - LEZIONE 34.pdf",
     "99_Tools/Palestra_Teoremi/sedLnjND5",
-    "99_Tools/Palestra_Teoremi/sedAuymih",
-    "00_Claude_Workspace/sedZkpc0e",
     "Senza nome.canvas"
   ]
 }

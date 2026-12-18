@@ -20,7 +20,6 @@ $$\underline a=\begin{bmatrix}a_1\\\vdots\\a_n\end{bmatrix},\qquad a_i=\#\text{ 
 $$p_i\approx\frac{a_i}N\qquad\text{per }N\text{ sufficientemente grande}$$
 
 > [!note] Osservazione (non presente negli appunti)
-> - L'esponente di $10^{e}$ nel PDF non è leggibile con certezza (slide 280): è un numero molto grande di pagine, non un valore specifico.
 > - Il metodo è un **metodo Monte Carlo**: invece di moltiplicare per una matrice enorme si simula la navigazione (si parte da un nodo, si sceglie il link successivo con le probabilità delle colonne di $G$, si segna dove ci si ferma). La legge dei grandi numeri dà $\frac{a_i}N\to p_i$.
 
 ## Note collegate

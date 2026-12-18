@@ -42,7 +42,7 @@ $$V_{-2}=\mathrm{Span}\left(\begin{bmatrix}0\\1\\0\end{bmatrix}\right)$$
 $$A=\begin{bmatrix}1&0&1\\0&-2&0\\1&0&1\end{bmatrix}\quad(\text{la terza riga è ridondante})\qquad v_1=-v_3,\ v_2=0$$
 $$V_0=\mathrm{Span}\left(\begin{bmatrix}-1\\0\\1\end{bmatrix}\right)=\mathrm{Span}\left(\frac1{\sqrt2}\begin{bmatrix}-1\\0\\1\end{bmatrix}\right)$$
 
-![[Pasted image 20261218185041.png]]
+![[AutovettoriOrtonormaliEsempioQuadrica.png]]
 
 ## Matrice di cambio di base
 $$P=\begin{bmatrix}\frac1{\sqrt2}&0&-\frac1{\sqrt2}\\[2pt]0&1&0\\[2pt]\frac1{\sqrt2}&0&\frac1{\sqrt2}\end{bmatrix},\qquad\begin{bmatrix}x\\y\\z\end{bmatrix}=P\begin{bmatrix}u\\v\\w\end{bmatrix}$$

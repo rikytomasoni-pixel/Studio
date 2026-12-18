@@ -19,7 +19,7 @@ Caso $r(A)=2$, cioè $\det(A)=\lambda_1\lambda_2\lambda_3=0$ ([[244_Definizione_
 **Paraboloide ellittico**
 $$\frac{x^2}{a^2}+\frac{y^2}{b^2}=\pm z$$
 
-![[Pasted image 20261218184515.png]]
+![[ParaboloideEllitticoRango2.png]]
 
 $$\frac{x^2}{a^2}+\frac{y^2}{b^2}=d$$
 
@@ -29,14 +29,14 @@ $$\frac{x^2}{a^2}+\frac{y^2}{b^2}=d$$
 | $d=0$ | **retta** $\{(x,y,z)\in\mathbb{R}^3\mid x=0,\ y=0\}$ |
 | $d<0$ | $\varnothing$ (cono ellittico complesso) |
 
-![[Pasted image 20261218184557.png]]
+![[CilindroEllitticoERettaRango2.png]]
 
 ## Segnatura $(1,1)$
 
 **Paraboloide iperbolico**
 $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=\pm z$$
 
-![[Pasted image 20261218184623.png]]
+![[ParaboloideIperbolicoRango2.png]]
 
 $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=d$$
 
@@ -45,7 +45,7 @@ $$\frac{x^2}{a^2}-\frac{y^2}{b^2}=d$$
 | $d\neq0$ | **cilindro iperbolico** |
 | $d=0$ | **piani incidenti** $\left(\dfrac xa-\dfrac yb\right)\left(\dfrac xa+\dfrac yb\right)=0$ |
 
-![[Pasted image 20261218184720.png]]
+![[CilindroIperbolicoEPianiIncidenti.png]]
 
 > [!note] Osservazione (non presente negli appunti)
 > - $\frac{x^2}{a^2}-\frac{y^2}{b^2}=0$ si fattorizza come differenza di quadrati: i due piani $\frac xa=\pm\frac yb$ contengono l'asse $z$.

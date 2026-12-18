@@ -12,7 +12,7 @@ Caso $r(A)=1$, cioè $\det(A)=\lambda_1\lambda_2\lambda_3=0$ ([[244_Definizione_
 ## Cilindro parabolico
 $$\frac{x^2}{a^2}=\pm y$$
 
-![[Pasted image 20261218184837.png]]
+![[CilindroParabolicoRango1.png]]
 
 ## Caso $x^2/a^2=d$
 $$\frac{x^2}{a^2}=d$$
@@ -23,7 +23,7 @@ $$\frac{x^2}{a^2}=d$$
 | $d=0$ | **piano doppio** $x^2=0$ |
 | $d<0$ | $\varnothing$ |
 
-![[Pasted image 20261218184919.png]]
+![[PianiParalleliEPianoDoppio.png]]
 
 ## Perché questi nomi
 
