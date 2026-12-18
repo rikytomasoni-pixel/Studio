@@ -6,7 +6,7 @@ data: 2026-12-10
 materia: Fondamenti di Informatica
 esame: 2027-01-29
 tipo: primo appello
-ore_pianificate: 73.5
+ore_pianificate: 72.9
 ore_recupero: 48 h (09–16/02)
 ---
 
@@ -14,7 +14,7 @@ ore_recupero: 48 h (09–16/02)
 
 > [!info] In sintesi
 > **Prova:** primo appello del **29/01/2027**; secondo appello 17/02 (solo se serve).
-> **Tempo:** **73,5 h** pianificate dal 13/12 al 28/01. Riequilibrio del 15/12: parte del margine di dicembre (17–26/12) è stata usata per anticipare le note 13–27, così fino al 20/01 sono 23,5 h e dal 21/01 FdI (unica materia) scende a 6 h al giorno invece di 7.
+> **Tempo:** **72,9 h** pianificate dal 13/12 al 28/01. Riequilibrio del 15/12: parte del margine di dicembre (17–26/12) è stata usata per anticipare le note 13–27, così fino al 20/01 sono 22,9 h e dal 21/01 FdI (unica materia) scende a 6 h al giorno invece di 7.
 > **Da fare:** [[00_MOC_FdI]]: blocchi 1–5 (fino agli array) segnati come fatti, restano le note 13–30, pratica di scrittura di codice su carta e conversioni di base.
 
 > [!warning] Da verificare
@@ -31,7 +31,7 @@ ore_recupero: 48 h (09–16/02)
 ## Fasi
 | Fase | Periodo | Ore | Obiettivo |
 |---|---|---|---|
-| Fase 1 — Struct, controllo del flusso, funzioni, puntatori, ricorsione, file, memoria dinamica | 13/12 – 26/12 | 11 h | Blocchi 1–5 già fatti: da qui blocchi 6–10 a piccole dosi, con esercizi su carta |
+| Fase 1 — Struct, controllo del flusso, funzioni, puntatori, ricorsione, file, memoria dinamica | 13/12 – 26/12 | 10,4 h | Blocchi 1–5 già fatti: da qui blocchi 6–10 a piccole dosi, con esercizi su carta |
 | Fase 2 — File, memoria dinamica, liste, modularità | 03/01 – 10/01 | 6,5 h | Blocchi 11–16 con un esercizio su carta per ogni argomento, più conversioni di base |
 | Fase 3 — Un'ora di codice al giorno | 14/01 – 20/01 | 6 h | Mantenere la pratica mentre il tempo va a GAL |
 | Fase 4 — Esercizi da compito e simulazioni | 21/01 – 29/01 | 50 h | Una giornata per gruppo di argomenti, simulazione il 27/01 |
@@ -40,7 +40,7 @@ ore_recupero: 48 h (09–16/02)
 
 ### Fase 1 — Struct, controllo del flusso, funzioni, puntatori
 
-*13/12 – 26/12 · 11 h pianificate · Blocchi 1–5 già fatti: da qui blocchi 6–10 a piccole dosi, con esercizi su carta*
+*13/12 – 26/12 · 10,4 h pianificate · Blocchi 1–5 già fatti: da qui blocchi 6–10 a piccole dosi, con esercizi su carta*
 
 - [x] **Dom 13/12** · 1 h · Esercizi 📅 2026-12-13 ✅ 2026-12-13
   - ⏰ *Orari (sveglia tardi):* 20:30–21:30; se sei troppo stanco spostala a sabato 19/12

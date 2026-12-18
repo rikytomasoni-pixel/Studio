@@ -6,7 +6,7 @@ data: 2026-12-10
 materia: Geometria e Algebra Lineare
 esame: 2027-01-20
 tipo: primo appello
-ore_pianificate: 76
+ore_pianificate: 79.9
 ore_recupero: 35 h (03–07/02)
 ---
 
@@ -14,7 +14,7 @@ ore_recupero: 35 h (03–07/02)
 
 > [!info] In sintesi
 > **Prova:** primo appello del **20/01/2027**; secondo appello 08/02 (solo se serve).
-> **Tempo:** **76 h** pianificate dal 10/12 al 19/01. Prima del 13/01 sono 38 h: tutto in prima lettura; lo studio profondo viene dopo il parziale di Analisi 1 (14–19/01, 6 h al giorno).
+> **Tempo:** **79,9 h** pianificate dal 10/12 al 19/01. Prima del 13/01 sono 40,9 h: tutto in prima lettura; lo studio profondo viene dopo il parziale di Analisi 1 (14–19/01, 6 h al giorno).
 > **Da fare:** tutto il [[00_MOC_GAL]] è segnato come non fatto: 227 note dal blocco 1 al 22 (coniche L34; quadriche, PageRank e compressione di immagini L35), più esercizi (le dimostrazioni sono ora dentro le note dei teoremi).
 
 > [!warning] Da verificare
@@ -42,8 +42,8 @@ ore_recupero: 35 h (03–07/02)
 ## Fasi
 | Fase | Periodo | Ore | Obiettivo |
 |---|---|---|---|
-| Fase 1 — Lezioni L0–L11: fondamenti, vettori, matrici, determinante, sistemi | 12/12 – 18/12 | 16 h | Prima lettura rapida con esercizi su MEG, rango, determinante, sistemi |
-| Fase 2 — Lezioni L13–L20: spazi vettoriali, basi, applicazioni lineari | 19/12 – 04/01 | 12 h | Basi, dimensione, Grassmann, nucleo, immagine, nullità più rango |
+| Fase 1 — Lezioni L0–L11: fondamenti, vettori, matrici, determinante, sistemi | 12/12 – 18/12 | 17,2 h | Prima lettura rapida con esercizi su MEG, rango, determinante, sistemi |
+| Fase 2 — Lezioni L13–L20: spazi vettoriali, basi, applicazioni lineari | 19/12 – 04/01 | 12,7 h | Basi, dimensione, Grassmann, nucleo, immagine, nullità più rango |
 | Fase 3 — Lezioni L22–L35: matrice rappresentativa, autovalori, spazi euclidei, forme quadratiche, coniche, quadriche | 05/01 – 11/01 | 11 h | Prima lettura mentre Analisi 1 resta la priorità |
 | Fase 4 — Studio approfondito, esercizi, simulazione | 13/01 – 20/01 | 39 h | Un blocco al giorno con dimostrazioni ed esercizi, simulazione completa il 19/01 |
 
@@ -51,7 +51,7 @@ ore_recupero: 35 h (03–07/02)
 
 ### Fase 1 — Lezioni L0–L11: fondamenti, vettori, matrici, determinante, sistemi
 
-*12/12 – 18/12 · 16 h pianificate · Prima lettura rapida con esercizi su MEG, rango, determinante, sistemi*
+*12/12 – 18/12 · 17,2 h pianificate · Prima lettura rapida con esercizi su MEG, rango, determinante, sistemi*
 
 - [x] **Sab 12/12** · 4 h · L0, L1, L2, L3, L4 · parte 1/2, Esercizi 📅 2026-12-12 ✅ 2026-12-12
   - **Teoria** (0,5 h): **L0** — `GAL 2026-2027 - 20260916 - LEZIONE 0.pdf` · slide 6–10 — [[11_Prodotto_Cartesiano|11 Prodotto Cartesiano]] · [[12_Relazione_Binaria|12 Relazione Binaria]] · [[13_Proprieta_Riflessiva_Simmetrica_Transitiva|13 Proprieta Riflessiva Simmetrica Transitiva]] · [[14_Relazione_di_Equivalenza|14 Relazione di Equivalenza]]
@@ -91,10 +91,11 @@ ore_recupero: 35 h (03–07/02)
   - **Teoria** (0,7 h): **Esercizi svolti (Es. 5.4)** — `Esercizio 5.4.pdf` — [[112_Esercizio_5_4_Sistemi_con_Parametro|112 Esercizio 5 4 Sistemi con]] · [[113_Esercizio_5_4_i_Determinante_Sempre_Nullo|113 Esercizio 5 4 i Determinante]] · [[114_Esercizio_5_4_ii_Cramer_e_Caso_Singolare|114 Esercizio 5 4 ii Cramer]] · [[115_Esercizio_5_4_iii_Quattro_Equazioni_Tre_Incognite|115 Esercizio 5 4 iii Quattro]] · [[116_Strategia_Determinante_per_Sistemi_con_Parametro|116 Strategia Determinante per Sistemi con]]
   - **Esercizi** (2 h, ampliati su tua richiesta: prima 0,7 h; da fare per primi): **L9** (0,7 h): rappresentazioni matriciali di un sistema, Teorema di Rouché–Capelli, risoluzione con il MEG · **L10** (0,8 h): sistemi con parametro $k$, nucleo e sistema omogeneo associato, struttura delle soluzioni, Cramer, ricerca dell'inversa · **L11 parte 1/2** (0,3 h): interpretazione geometrica dei sistemi lineari, sistemi omogenei · ripasso degli errori (0,2 h)
   - *Rinviati: esercizi serali (0,7 h) al 19/12; nuova nota di GAL (0,5 h) da inserire quando il prof carica la lezione.*
+  - *Es. 5.4: svolte solo le parti comprensibili; le parti che richiedono l'indipendenza lineare restano da fare dopo L13 (nel tempo degli esercizi del 19/12 o dei giorni successivi).*
 
 ### Fase 2 — Lezioni L13–L20: spazi vettoriali, basi, applicazioni lineari
 
-*19/12 – 04/01 · 12 h pianificate · Basi, dimensione, Grassmann, nucleo, immagine, nullità più rango*
+*19/12 – 04/01 · 12,7 h pianificate · Basi, dimensione, Grassmann, nucleo, immagine, nullità più rango*
 
 - [ ] **Sab 19/12** · 2,7 h · L13, Esercizi (compresi quelli spostati dal 18/12) 📅 2026-12-19
   - **Teoria** (1,4 h): **L13** — `GAL 2026-2027 - 20261019 - LEZIONE 13.pdf` · slide 109–118 — [[95_Combinazioni_Lineari_e_Span|95 Combinazioni Lineari e Span]] · [[96_Insieme_di_Generatori|96 Insieme di Generatori]] · [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple|97 Esempio Generatori di R3 e]] · [[98_Vettori_Linearmente_Indipendenti|98 Vettori Linearmente Indipendenti]] · [[99_Dipendenza_Lineare_e_Vettori_Ridondanti|99 Dipendenza Lineare e Vettori Ridondanti]] · [[100_Base_di_uno_Spazio_Vettoriale|100 Base di uno Spazio Vettoriale]] · [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base|101 Teorema di Unicita della Rappresentazione]] · [[102_Dimensione_di_uno_Spazio_Vettoriale|102 Dimensione di uno Spazio Vettoriale]]

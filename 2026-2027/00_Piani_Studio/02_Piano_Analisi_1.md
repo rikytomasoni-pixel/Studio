@@ -6,7 +6,7 @@ data: 2026-12-10
 materia: Analisi 1
 esame: 2027-01-13
 tipo: secondo parziale (1 h)
-ore_pianificate: 81.5
+ore_pianificate: 80.65
 ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 ---
 
@@ -14,7 +14,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 
 > [!info] In sintesi
 > **Prova:** secondo parziale del **13/01/2027** (1 h, 32 punti: test 14 + teoria 10 + esercizi 8). Hai già superato il primo parziale (23).
-> **Tempo:** dal 10/12 al 12/01 sono pianificate **81,5 h**, in 24 giornate di studio. Dimostrazioni da sapere: D15–D28. I blocchi 9–12 sono segnati **non fatti** nel MOC: sono stati reinseriti nel piano.
+> **Tempo:** dal 10/12 al 13/01 sono pianificate **80,65 h**, in 24 giornate di studio. Dimostrazioni da sapere: D15–D28. I blocchi 9–12 sono segnati **non fatti** nel MOC: sono stati reinseriti nel piano.
 > **Soglie:** media dei due parziali ≥ 18, almeno 15 in ciascuna prova, ≥ 7/14 nel test e ≥ 5/10 nella teoria.
 > **Se non passa:** appello completo del **02/02** su tutto il programma, vedi [[#Piano B — appello completo del 02/02]].
 
@@ -35,8 +35,8 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 ## Fasi
 | Fase | Periodo | Ore | Obiettivo |
 |---|---|---|---|
-| Fase 1 — Lezioni L14–L17: limiti di funzioni, continuità, derivate | 10/12 – 17/12 | 22 h | Limiti, teoremi sui limiti, continuità, Weierstrass, derivate (D15–D19) |
-| Fase 2 — Lezioni L18–L21: teoremi del calcolo differenziale, de l'Hôpital, convessità, Taylor | 18/12 – 03/01 | 18 h | Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24) |
+| Fase 1 — Lezioni L14–L17: limiti di funzioni, continuità, derivate | 10/12 – 17/12 | 20,35 h | Limiti, teoremi sui limiti, continuità, Weierstrass, derivate (D15–D19) |
+| Fase 2 — Lezioni L18–L21: teoremi del calcolo differenziale, de l'Hôpital, convessità, Taylor | 18/12 – 03/01 | 18,8 h | Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24) |
 | Fase 3 — Lezioni L22–L25: integrali | 04/01 – 09/01 | 23 h | Integrali indefiniti, Riemann, TFC, impropri, funzione integrale (D25–D28) |
 | Fase 4 — Ripasso, dimostrazioni, simulazioni | 10/01 – 13/01 | 18,5 h | D15–D28 senza appunti, blocchi 9–12, due simulazioni da 1 ora |
 
@@ -44,7 +44,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 
 ### Fase 1 — Lezioni L14–L17: limiti di funzioni, continuità, derivate
 
-*10/12 – 17/12 · 22 h pianificate · Limiti, teoremi sui limiti, continuità, Weierstrass, derivate (D15–D19)*
+*10/12 – 17/12 · 20,35 h pianificate · Limiti, teoremi sui limiti, continuità, Weierstrass, derivate (D15–D19)*
 
 - [x] **Gio 10/12** · 2,2 h · L13 📅 2026-12-10 ✅ 2026-12-10
   - **Teoria** (2,2 h): **L13** — `AM1 L13 26-27.pdf` · pag. 2–16 — [[82_Intorni_di_un_Punto_e_di_Infinito|82 Intorni di un Punto e]] · [[83_Punti_di_Accumulazione|83 Punti di Accumulazione]] · [[84_Definizione_Successionale_di_Limite|84 Definizione Successionale di Limite]] · [[85_Teorema_di_Unicita_del_Limite|85 Teorema di Unicita del Limite]] · [[86_Definizione_Topologica_di_Limite|86 Definizione Topologica di Limite]] · [[87_Definizioni_Metriche_di_Limite_all_Infinito|87 Definizioni Metriche di Limite all]] · [[88_Asintoto_Orizzontale_e_Limiti_per_Eccesso_e_per_Difetto|88 Asintoto Orizzontale e Limiti per]] · [[89_Asintoto_Obliquo|89 Asintoto Obliquo]]
@@ -85,7 +85,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 
 ### Fase 2 — Lezioni L18–L21: teoremi del calcolo differenziale, de l'Hôpital, convessità, Taylor
 
-*18/12 – 03/01 · 18 h pianificate · Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24)*
+*18/12 – 03/01 · 18,8 h pianificate · Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24)*
 
 - [x] **Ven 18/12** · 2,6 h · L18 · parte 2/3 e 3/3 (anticipata), Dimostrazioni (Esercizi spostati al 19/12) 📅 2026-12-18 ✅ 2026-12-18
   - ⏰ *Aggiornato alle 17:35:* teoria L18 (parte 2/3 e 3/3) e D20 già fatte; gli esercizi serali (0,8 h) non sono stati fatti e passano al 19/12

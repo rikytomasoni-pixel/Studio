@@ -5,7 +5,7 @@ data: 2026-12-10
 materia: Analisi 1, GAL, FdI
 esame: 13/01, 20/01, 29/01
 tipo: panoramica
-ore_pianificate: 229
+ore_pianificate: 233.45
 ---
 
 # Piani di studio — sessione gennaio-febbraio 2027
@@ -24,9 +24,9 @@ ore_pianificate: 229
 
 | Esame | Data | Ore pianificate fino all'esame | Come si distribuisce |
 |---|---|---|---|
-| [[02_Piano_Analisi_1\|Analisi 1]] — secondo parziale | 13/01 | 81,5 h | Teoria fino al 09/01, ripasso e simulazioni dal 10/01 |
-| [[03_Piano_GAL\|GAL]] — primo appello | 20/01 | 76 h | 25 h a dicembre (blocchi 1–13), prima lettura a gennaio, studio profondo 14–19/01 |
-| [[04_Piano_FdI\|FdI]] — primo appello | 29/01 | 72,5 h | Blocchi 1–5 già fatti: piccole dosi fino al 20/01, poi 7 h al giorno dal 21/01 |
+| [[02_Piano_Analisi_1\|Analisi 1]] — secondo parziale | 13/01 | 80,65 h | Teoria fino al 09/01, ripasso e simulazioni dal 10/01 |
+| [[03_Piano_GAL\|GAL]] — primo appello | 20/01 | 79,9 h | 26,9 h a dicembre (blocchi 1–13), prima lettura a gennaio, studio profondo 14–19/01 |
+| [[04_Piano_FdI\|FdI]] — primo appello | 29/01 | 72,9 h | Blocchi 1–5 già fatti: piccole dosi fino al 20/01, poi 7 h al giorno dal 21/01 |
 
 > [!note] Perché questo ordine
 > Analisi 1 è la prima scadenza e ha il materiale più pesante da fare (integrali), quindi prende la maggior parte delle ore fino al 12/01. GAL ha 118 note e molti esercizi, ma ha 7 giorni pieni dopo il parziale (14–19/01). FdI è la scadenza più lontana e quella che si prepara meglio con pratica quotidiana: tiene una dose piccola a dicembre e poi riceve 8 giorni interi (21–28/01).
