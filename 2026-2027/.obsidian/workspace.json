@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/142_Teorema_di_Lagrange.md",
+                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/141_Teorema_di_Rolle.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "142_Teorema_di_Lagrange"
+              "title": "141_Teorema_di_Rolle"
             }
           }
         ],
@@ -218,7 +218,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/142_Teorema_di_Lagrange.md",
+                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/141_Teorema_di_Rolle.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -256,7 +256,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 313.72711181640625
+    "width": 313.72711181640625,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -276,6 +277,7 @@
   "active": "5a13d02a5a990d7e",
   "lastOpenFiles": [
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/142_Teorema_di_Lagrange.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/140_Test_di_Monotonia_e_Funzioni_Costanti.md",
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/94_Sottospazi_Vettoriali.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
