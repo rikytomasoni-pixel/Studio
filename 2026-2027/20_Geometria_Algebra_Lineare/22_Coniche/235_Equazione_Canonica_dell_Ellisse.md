@@ -16,8 +16,7 @@ Per descrivere il luogo [[234_Ellisse_come_Luogo_Geometrico|ellisse]] con delle 
 
 Così $F_1=(-p,0)$, $F_2=(p,0)$ e $P=(x,y)$ è un punto generico.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> **Slide 260, al centro.** Piano cartesiano con origine $O$, i fuochi $F_1=(-p,0)$ e $F_2=(p,0)$ sull'asse $x$ (in blu) e un punto $P=(x,y)$ (in rosso) nel primo quadrante, collegato a $F_1$ e a $F_2$ da due segmenti viola.
+![[Pasted image 20261218173953.png]]
 
 $$\mathcal{E}=\left\{P\in\mathbb{R}^2\ \middle|\ \|\overrightarrow{F_1P}\|+\|\overrightarrow{F_2P}\|=2a\right\}$$
 

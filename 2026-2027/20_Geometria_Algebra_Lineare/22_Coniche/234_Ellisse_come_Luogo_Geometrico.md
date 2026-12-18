@@ -23,8 +23,7 @@ Serve $d(F_1,F_2)<2a$: altrimenti non ci sono punti in $\mathcal{E}$.
 > [!tip] N.B.
 > Questa definizione **non richiede un sistema di riferimento**: usa solo le distanze tra punti.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> **Slide 259, in basso.** La "costruzione del giardiniere": due chiodi nei fuochi $F_1,F_2$ (punti blu), un filo (rosso) di lunghezza $2a$ fissato ai chiodi e tenuto teso da una matita che, girando, traccia l'ellisse (viola) attorno ai due fuochi.
+![[Pasted image 20261218173905.png]]
 
 Per scriverne l'equazione si fissa un sistema di riferimento adatto: [[235_Equazione_Canonica_dell_Ellisse]].
 

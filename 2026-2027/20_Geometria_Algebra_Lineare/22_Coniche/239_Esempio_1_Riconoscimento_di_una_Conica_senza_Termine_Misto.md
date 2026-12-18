@@ -28,8 +28,7 @@ con $a^2=16$, $b^2=9$, cioè $a=4$, $b=3$: è un'**ellisse** ([[235_Equazione_Ca
 La nuova origine $(X,Y)=(0,0)$ corrisponde a
 $$\begin{cases}x-2=0\\y+1=0\end{cases}\qquad\Longrightarrow\qquad x=2,\quad y=-1$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> **Slide 264, in alto.** Gli assi originali $x,y$ (neri) e gli assi traslati $X,Y$ (blu) con origine nel punto $(2,-1)$; l'ellisse viola centrata in $(2,-1)$ con semiassi $a=4$ (orizzontale) e $b=3$ (verticale) segnati con parentesi graffe; sugli assi neri sono indicati i valori $-1$ e $2$.
+![[Pasted image 20261218174144.png]]
 
 > [!success] Morale
 > Se **non c'è** $xy$ nell'equazione, **traslo** il sistema di riferimento e trovo un'equazione in **forma canonica**!

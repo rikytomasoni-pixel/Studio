@@ -87,15 +87,15 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 
 *18/12 – 03/01 · 18 h pianificate · Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24)*
 
-- [ ] **Ven 18/12** · 2,8 h · L18 · parte 2/3, Dimostrazioni, Esercizi 📅 2026-12-18
-  - ⏰ *Orari (lezione AM1 annullata; pranzo 13:00–14:30):* 11:00–12:42 teoria L18 parte 2/3 · 12:42–13:00 D20 · 17:18–18:06 esercizi (nel margine della sera)
+- [ ] **Ven 18/12** · 2,6 h · L18 · parte 2/3 e 3/3 (anticipata), Dimostrazioni (Esercizi spostati al 19/12) 📅 2026-12-18
+  - ⏰ *Aggiornato alle 17:35:* teoria L18 (parte 2/3 e 3/3) e D20 già fatte; gli esercizi serali (0,8 h) non sono stati fatti e passano al 19/12
   - **Teoria** (1,7 h): **L18 · parte 2/3** — `AM1 L18 26-27.pdf` · pag. 8–16 — [[137_Teorema_di_Fermat|137 Teorema di Fermat]] · [[138_Punti_Stazionari_e_Punti_Critici|138 Punti Stazionari e Punti Critici]] · [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso|139 Ricerca di Massimi e Minimi]] · [[140_Test_di_Monotonia_e_Funzioni_Costanti|140 Test di Monotonia e Funzioni Costanti]]
   - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D20
-  - **Esercizi** (0,8 h, nel margine della sera): derivate con valore assoluto e segno, derivata della funzione inversa, derivate di arctan, log e arcsin; estremi locali e globali, Fermat e punti stazionari, massimi e minimi assoluti su $[a,b]$, test di monotonia e funzioni costanti (non ancora Rolle e Lagrange: sono di domani)
-- [ ] **Sab 19/12** · 3 h · L18 · parte 3/3, L19 · parte 1/3, Dimostrazioni 📅 2026-12-19
-  - **Teoria** (0,6 h): **L18 · parte 3/3** — `AM1 L18 26-27.pdf` · pag. 17–20 — [[141_Teorema_di_Rolle|141 Teorema di Rolle]] · [[142_Teorema_di_Lagrange|142 Teorema di Lagrange]]
+  - **Teoria** (0,6 h, anticipata dal 19/12, già fatta il 18/12): **L18 · parte 3/3** — `AM1 L18 26-27.pdf` · pag. 17–20 — [[141_Teorema_di_Rolle|141 Teorema di Rolle]] · [[142_Teorema_di_Lagrange|142 Teorema di Lagrange]]
+- [ ] **Sab 19/12** · 3,2 h · L19 · parte 1/3, Dimostrazioni, Esercizi (compresi quelli spostati dal 18/12) 📅 2026-12-19
   - **Teoria** (1,9 h): **L19 · parte 1/3** — `AM1 L19 26-27.pdf` · pag. 2–16 — [[145_Test_di_Monotonia_Controesempi_e_Osservazioni|145 Test di Monotonia Controesempi e]] · [[146_Test_di_Monotonia_e_Estremi_Locali|146 Test di Monotonia e Estremi]] · [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili|147 Monotonia di Successioni tramite Funzioni]] · [[157_Studio_del_Grafico_di_una_Funzione|157 Studio del Grafico di una]] · [[152_Teorema_di_de_l_Hopital|152 Teorema di de l Hopital]] · [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente|153 Controesempio de l Hopital Limite]]
   - **Dimostrazioni** (0,5 h): scrivi a mano senza appunti: D21, D22, D23 (la dimostrazione del test di monotonia è della L19, pag. 5–8, e usa Lagrange)
+  - **Esercizi** (0,8 h, spostati dal 18/12; da fare per primi): derivate con valore assoluto e segno, derivata della funzione inversa, derivate di arctan, log e arcsin; estremi locali e globali, Fermat e punti stazionari, massimi e minimi assoluti su $[a,b]$, Rolle e Lagrange, test di monotonia e funzioni costanti
 - [ ] **Lun 21/12** · 2 h · L19 · parte 2/3, Esercizi 📅 2026-12-21
   - ⏰ *Orari (lezione AM1 16:30–19:30):* 9:00–10:40 teoria L19 parte 2/3 · 10:40–11:05 esercizi
   - **Teoria** (1,6 h): **L19 · parte 2/3** — `AM1 L19 26-27.pdf` · pag. 17–25 — [[154_Esempi_di_Applicazione_de_l_Hopital|154 Esempi di Applicazione de l]] · [[148_Teorema_di_Prolungamento_della_Derivata_Prima|148 Teorema di Prolungamento della Derivata]] · [[150_Osservazioni_sul_Prolungamento_della_Derivata|150 Osservazioni sul Prolungamento della Derivata]] · [[151_Discontinuita_della_Funzione_Derivata|151 Discontinuita della Funzione Derivata]]

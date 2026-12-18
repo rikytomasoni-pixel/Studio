@@ -15,8 +15,7 @@ A seconda di come il piano taglia il cono si ottiene:
 - una **parabola** (il piano taglia una sola falda e la curva è aperta);
 - un'**iperbole** (il piano taglia entrambe le falde: due rami).
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> **Slide 259, in alto.** Tre coni a due falde (grigi) tagliati da un piano (beige), con la curva di intersezione in rosso: a sinistra il piano inclinato taglia una falda in una curva chiusa (**ELLISSE**), al centro il piano parallelo a una generatrice dà una curva aperta (**PARABOLA**), a destra il piano quasi verticale taglia entrambe le falde in due rami (**IPERBOLE**).
+![[Pasted image 20261218173618.png]]
 
 ## Obiettivo
 Capire le **equazioni delle coniche nel piano** (il piano che taglia il cono).

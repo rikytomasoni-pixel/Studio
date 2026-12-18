@@ -13,8 +13,7 @@ Nel piano fissiamo un punto $F\in\mathbb{R}^2$ (il **fuoco**) e una retta $r\sub
 > $$\mathcal{P}=\left\{(x,y)\in\mathbb{R}^2\ \middle|\ d\big((x,y),F\big)=d\big((x,y),r\big)\right\}$$
 > cioè l'insieme dei punti **equidistanti dal fuoco e dalla retta**.
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> **Slide 261, in basso.** Una retta obliqua viola (la direttrice $r$), il fuoco $F$ (blu) e la parabola rossa che lo avvolge; da un punto della parabola partono due segmenti tratteggiati, uno verso $F$ e uno perpendicolare a $r$ (con il simbolo dell'angolo retto), di uguale lunghezza.
+![[Pasted image 20261218174033.png]]
 
 ## Scelta del sistema di riferimento
 Se scelgo io il sistema di riferimento:
@@ -24,8 +23,7 @@ Se scelgo io il sistema di riferimento:
 Si ottengono le equazioni
 $$y=ax^2\qquad\text{(direttrice orizzontale)}\qquad\qquad x=by^2\qquad\text{(direttrice verticale)}$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> **Slide 262, in alto.** A sinistra: una retta orizzontale viola (direttrice), sopra di essa il fuoco $F$ e una parabola rossa aperta verso l'alto, con l'equazione $y=ax^2$. A destra: una retta verticale viola, a destra di essa il fuoco $F$ e una parabola rossa aperta verso destra, con l'equazione $x=by^2$.
+![[Pasted image 20261218174113.png]]
 
 ## Note collegate
 - [[236_Iperbole_come_Luogo_Geometrico]]

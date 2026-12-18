@@ -31,8 +31,7 @@ $$V_0^\perp=V_2=\mathrm{Span}\left(\begin{bmatrix}-1\\1\end{bmatrix}\right)=\mat
 ## Base ortonormale e matrice di cambio
 $$\mathcal{B}^{ON}=\left\{\frac1{\sqrt2}\begin{bmatrix}1\\1\end{bmatrix},\ \frac1{\sqrt2}\begin{bmatrix}-1\\1\end{bmatrix}\right\}\qquad P=\begin{bmatrix}\frac1{\sqrt2}&-\frac1{\sqrt2}\\[2pt]\frac1{\sqrt2}&\frac1{\sqrt2}\end{bmatrix}\qquad\begin{bmatrix}x\\y\end{bmatrix}=P\begin{bmatrix}X\\Y\end{bmatrix}$$
 
-> [!warning] DISEGNO NON RAPPRESENTABILE
-> **Slide 265, al centro.** Gli assi $x,y$ (neri) e i nuovi assi $X,Y$ (blu) ruotati di $45^\circ$: $X$ lungo la bisettrice $y=x$, $Y$ lungo $y=-x$; i due versori della base ortonormale sono segnati in rosso/viola sugli assi blu. In arancione la **parabola**, con vertice nell'origine e asse lungo $X$, aperta verso il primo quadrante; una retta viola parallela all'asse $Y$, sotto l'origine.
+![[Pasted image 20261218174249.png]]
 
 ## Sostituzione
 $$\begin{bmatrix}x&y\end{bmatrix}A\begin{bmatrix}x\\y\end{bmatrix}+\underline b^T\begin{bmatrix}x\\y\end{bmatrix}+c=0$$
