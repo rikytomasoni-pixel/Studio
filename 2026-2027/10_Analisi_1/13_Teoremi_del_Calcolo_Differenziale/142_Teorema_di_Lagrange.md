@@ -40,11 +40,11 @@ $$0=g'(c)=f'(c)-\frac{f(b)-f(a)}{b-a}\ \Rightarrow\ f'(c)=\frac{f(b)-f(a)}{b-a}\
 ## Note collegate
 - [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]]
 - [[141_Teorema_di_Rolle]]
-- [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
-- [[140_Test_di_Monotonia]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti#Caratterizzazione delle funzioni costanti su un intervallo|Caratterizzazione delle funzioni costanti su un intervallo]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti]]
 - [[131_Algebra_delle_Derivate]]
 - [[00_MOC_Analisi_1]]
-- [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|Dimostrazione del test di monotonia]]
 - [[148_Teorema_di_Prolungamento_della_Derivata_Prima#Dimostrazione|Dimostrazione del teorema di prolungamento della derivata prima]]
 
 #AM1/derivate/lagrange

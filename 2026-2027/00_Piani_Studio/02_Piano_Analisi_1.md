@@ -89,7 +89,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 
 - [ ] **Ven 18/12** · 2,8 h · L18 · parte 2/3, Dimostrazioni, Esercizi 📅 2026-12-18
   - ⏰ *Orari (lezione AM1 annullata; pranzo 13:00–14:30):* 11:00–12:42 teoria L18 parte 2/3 · 12:42–13:00 D20 · 17:18–18:06 esercizi (nel margine della sera)
-  - **Teoria** (1,7 h): **L18 · parte 2/3** — `AM1 L18 26-27.pdf` · pag. 8–16 — [[137_Teorema_di_Fermat|137 Teorema di Fermat]] · [[138_Punti_Stazionari_e_Punti_Critici|138 Punti Stazionari e Punti Critici]] · [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso|139 Ricerca di Massimi e Minimi]] · [[140_Test_di_Monotonia|140 Test di Monotonia]] · [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|143 Caratterizzazione delle Funzioni Costanti su]]
+  - **Teoria** (1,7 h): **L18 · parte 2/3** — `AM1 L18 26-27.pdf` · pag. 8–16 — [[137_Teorema_di_Fermat|137 Teorema di Fermat]] · [[138_Punti_Stazionari_e_Punti_Critici|138 Punti Stazionari e Punti Critici]] · [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso|139 Ricerca di Massimi e Minimi]] · [[140_Test_di_Monotonia_e_Funzioni_Costanti|140 Test di Monotonia e Funzioni Costanti]]
   - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D20
   - **Esercizi** (0,8 h, nel margine della sera): derivate con valore assoluto e segno, derivata della funzione inversa, derivate di arctan, log e arcsin; estremi locali e globali, Fermat e punti stazionari, massimi e minimi assoluti su $[a,b]$, test di monotonia e funzioni costanti (non ancora Rolle e Lagrange: sono di domani)
 - [ ] **Sab 19/12** · 3 h · L18 · parte 3/3, L19 · parte 1/3, Dimostrazioni 📅 2026-12-19
@@ -180,7 +180,7 @@ Riscrivile a mano senza appunti: il giorno dello studio (ordine delle lezioni), 
 | D20 | Fermat | [[137_Teorema_di_Fermat|137 Teorema di Fermat]] | 18/12 | 10/01 |
 | D21 | Rolle | [[141_Teorema_di_Rolle|141 Teorema di Rolle]] | 19/12 | 10/01 |
 | D22 | Lagrange | [[142_Teorema_di_Lagrange|142 Teorema di Lagrange]] | 19/12 | 10/01 |
-| D23 | Test di monotonia e funzioni costanti | [[140_Test_di_Monotonia#Dimostrazione\|140 · dimostrazione]] · [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|143 Caratterizzazione delle Funzioni Costanti su]] | 19/12 | 10/01 |
+| D23 | Test di monotonia e funzioni costanti | [[140_Test_di_Monotonia_e_Funzioni_Costanti\|140 Test di monotonia e funzioni costanti]] · [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione\|dimostrazione test di monotonia]] · [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione della caratterizzazione delle funzioni costanti\|dimostrazione funzioni costanti]] | 19/12 | 10/01 |
 | D24 | Taylor con resto di Peano | [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione\|168 · dimostrazione]] | 26/12 | 10/01 |
 | D25 | Struttura dell'integrale indefinito | [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo#Dimostrazione\|184 · dimostrazione]] | 03/01 | 10/01 |
 | D26 | Media integrale | [[206_Teorema_della_Media_Integrale|206 Teorema della Media Integrale]] | 05/01 | 10/01 |

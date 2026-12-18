@@ -29,7 +29,7 @@ fonte: "AM1 L19 26-27.pdf (pag. 26)"
 ## Note collegate
 - [[157_Studio_del_Grafico_di_una_Funzione]]
 - [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]]
-- [[140_Test_di_Monotonia]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti]]
 - [[158_Segmento_e_Retta_per_due_Punti]]
 - [[159_Interpretazione_Geometrica_della_Convessita]]
 - [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse]]

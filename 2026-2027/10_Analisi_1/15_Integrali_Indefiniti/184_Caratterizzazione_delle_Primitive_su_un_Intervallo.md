@@ -26,7 +26,7 @@ Quindi, se $f$ ammette una primitiva in un intervallo $I$, ne ammette **infinite
 > Data $f:I\subseteq\mathbb{R}\to\mathbb{R}$, $I$ intervallo, $f$ può **non ammettere primitive** in $I$ (vedere l'esempio in [[182_Funzione_a_Salto_senza_Primitive]]).
 
 > [!info] L'ipotesi "intervallo" non si può togliere
-> Nel punto 2 l'ipotesi che $I$ sia un intervallo non può essere rimossa: si veda l'osservazione su $\frac1x$ in [[186_Primitive_delle_Funzioni_Elementari]] e il controesempio in [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]].
+> Nel punto 2 l'ipotesi che $I$ sia un intervallo non può essere rimossa: si veda l'osservazione su $\frac1x$ in [[186_Primitive_delle_Funzioni_Elementari]] e il controesempio in [[140_Test_di_Monotonia_e_Funzioni_Costanti#Caratterizzazione delle funzioni costanti su un intervallo|Caratterizzazione delle funzioni costanti su un intervallo]].
 
 ## Dimostrazione
 
@@ -42,18 +42,18 @@ Per definizione, $F+c:I\subseteq\mathbb{R}\to\mathbb{R}$ è una primitiva di $f$
 $$G(x)=F_1(x)-F_2(x)\qquad\forall x\in I$$
 Allora $G$ è derivabile in $I$ e per ogni $x\in I$ vale (linearità della derivata)
 $$G'(x)=(F_1-F_2)'(x)=F_1'(x)-F_2'(x)=f(x)-f(x)=0$$
-Poiché $G$ è definita su un **intervallo** e ha derivata nulla, per il [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|teorema di caratterizzazione delle funzioni costanti su un intervallo]] deve essere
+Poiché $G$ è definita su un **intervallo** e ha derivata nulla, per il [[140_Test_di_Monotonia_e_Funzioni_Costanti#Caratterizzazione delle funzioni costanti su un intervallo|teorema di caratterizzazione delle funzioni costanti su un intervallo]] deve essere
 $$G(x)=c=\text{costante}\quad\forall x\in I$$
 cioè $F_1(x)-F_2(x)=c$ per ogni $x\in I$, ovvero
 $$F_1(x)=F_2(x)+c\qquad\forall x\in I\qquad\square$$
 
 > [!info] Osservazione
-> L'ipotesi che $I$ sia un intervallo nel punto 2) **non può essere rimossa**: il teorema di caratterizzazione delle costanti la richiede (controesempio in [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]).
+> L'ipotesi che $I$ sia un intervallo nel punto 2) **non può essere rimossa**: il teorema di caratterizzazione delle costanti la richiede (controesempio in [[140_Test_di_Monotonia_e_Funzioni_Costanti#Caratterizzazione delle funzioni costanti su un intervallo|Caratterizzazione delle funzioni costanti su un intervallo]]).
 
 ## Note collegate
 - [[181_Primitiva_di_una_Funzione]]
 - [[187_Integrale_Indefinito]]
-- [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti#Caratterizzazione delle funzioni costanti su un intervallo|Caratterizzazione delle funzioni costanti su un intervallo]]
 - [[234_Corollario_Primitive_delle_Funzioni_Continue_e_Formula_Fondamentale]]
 - [[00_MOC_Analisi_1]]
 

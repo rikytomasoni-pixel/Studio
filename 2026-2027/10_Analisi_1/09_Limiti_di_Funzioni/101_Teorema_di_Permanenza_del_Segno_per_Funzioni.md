@@ -29,6 +29,6 @@ fonte: "AM1 L14 26-27.pdf (pag. 22-23)"
 - [[100_Teorema_del_Confronto_per_Limiti_di_Funzioni]]
 - [[223_Teorema_del_Confronto_per_Integrali_Impropri#Dimostrazione|Dimostrazione del teorema del confronto per integrali impropri (D28)]]
 - [[00_MOC_Analisi_1]]
-- [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|Dimostrazione del test di monotonia]]
 
 #AM1/limiti-di-funzioni/permanenza-del-segno

@@ -23,7 +23,7 @@ fonte: "AM1 L19 26-27.pdf (pag. 9-12)"
 Infatti, se $f$ cresce/decresce, essendo $n<n+1$,
 $$a_n=f(n)\le f(n+1)=a_{n+1}\quad(\text{crescente})\qquad a_n=f(n)\ge f(n+1)=a_{n+1}\quad(\text{decrescente})$$
 
-Per dimostrare che $f$ sia crescente/decrescente è sufficiente che $f$ sia derivabile e $f'(x)\ge0\ /\ f'(x)\le0$ per ogni $x\in[0,\infty)$, grazie al [[140_Test_di_Monotonia|test di monotonia]].
+Per dimostrare che $f$ sia crescente/decrescente è sufficiente che $f$ sia derivabile e $f'(x)\ge0\ /\ f'(x)\le0$ per ogni $x\in[0,\infty)$, grazie al [[140_Test_di_Monotonia_e_Funzioni_Costanti|test di monotonia]].
 
 ![[corrispondenzaFunzioneSuccessione.png]]
 
@@ -60,7 +60,7 @@ Lo stesso esempio è già trattato in [[79_Esempio_Serie_Alternata_log_n_su_n]] 
 
 ## Note collegate
 - [[31_Successioni_Monotone]]
-- [[140_Test_di_Monotonia]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti]]
 - [[79_Esempio_Serie_Alternata_log_n_su_n]]
 - [[76_Serie_a_Segno_Alterno_e_Criterio_di_Leibniz]]
 - [[78_Osservazioni_sul_Criterio_di_Leibniz]]

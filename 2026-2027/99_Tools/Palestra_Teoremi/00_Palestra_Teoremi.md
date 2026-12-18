@@ -11,7 +11,7 @@ collocazione: 99_Tools/Palestra_Teoremi
 > - **Versione online (anche da telefono):** [Palestra dei Teoremi](https://claude.ai/artifact/HyzMQrJEG88tNKoP9a9FaK)
 > - Obsidian non mostra `index.html` e i file `.js` nell'elenco dei file perché non sono note: sono nella cartella ma nascosti. Per vederli: Impostazioni, File e link, attiva "Rileva tutte le estensioni dei file".
 
-App interattiva per studiare le dimostrazioni d'esame: **50 voci** in ordine di lezione. **AM1**: le 28 dimostrazioni dell'elenco ufficiale per lo scritto (D1-D28; D27 comprende anche il TFC I, solo enunciato). **GAL**: i 13 teoremi del programma con enunciato e dimostrazione, più i 6 da sapere solo come enunciato (struttura delle soluzioni, Cramer, nullità più rango, primo e secondo criterio di diagonalizzabilità, teorema spettrale), segnati "solo enunciato". Elenco GAL: `Programma_Esame_GAL_Teoria`.
+App interattiva per studiare le dimostrazioni d'esame: **49 voci** in ordine di lezione. **AM1**: le 28 dimostrazioni dell'elenco ufficiale per lo scritto (D1-D28; D27 comprende anche il TFC I, solo enunciato). **GAL**: i 13 teoremi del programma con enunciato e dimostrazione, più i 6 da sapere solo come enunciato (struttura delle soluzioni, Cramer, nullità più rango, primo e secondo criterio di diagonalizzabilità, teorema spettrale), segnati "solo enunciato". Elenco GAL: `Programma_Esame_GAL_Teoria`.
 
 ## Come si usa
 - **Leggi**: i passi della dimostrazione, con un interruttore Schema / Completa e la possibilità di coprire i passi per provare a ricordarli.

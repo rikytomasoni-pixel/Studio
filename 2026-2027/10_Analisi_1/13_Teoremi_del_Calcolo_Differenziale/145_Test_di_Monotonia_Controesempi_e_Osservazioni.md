@@ -11,7 +11,7 @@ fonte: "AM1 L19 26-27.pdf (pag. 2-4)"
 
 # Test di monotonia: controesempi e osservazioni
 
-Teorema: [[140_Test_di_Monotonia]]. Dimostrazione: [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]].
+Teorema: [[140_Test_di_Monotonia_e_Funzioni_Costanti]]. Dimostrazione: [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|Dimostrazione del test di monotonia]].
 
 ## Nei punti (3) e (4) non vale "se e solo se"
 
@@ -37,13 +37,13 @@ $$f'(x)=-\frac1{x^2}<0\qquad\forall x\in\mathcal{D}(f)$$
 $f$ è strettamente decrescente in $(-\infty,0)$ e in $(0,\infty)$ (la sua restrizione agli intervalli $(-\infty,0)$ e $(0,\infty)$ è decrescente), ma **non è decrescente** in $\mathcal{D}(f)=(-\infty,0)\cup(0,\infty)$.
 
 > [!note] Osservazione (non presente negli appunti)
-> Infatti $-1<1$ ma $f(-1)=-1<1=f(1)$: nella definizione di funzione decrescente si richiede $x_1<x_2\Rightarrow f(x_1)\ge f(x_2)$ per **ogni** coppia di punti del dominio, anche presi da due intervalli diversi. Stesso fenomeno dell'esempio in [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]].
+> Infatti $-1<1$ ma $f(-1)=-1<1=f(1)$: nella definizione di funzione decrescente si richiede $x_1<x_2\Rightarrow f(x_1)\ge f(x_2)$ per **ogni** coppia di punti del dominio, anche presi da due intervalli diversi. Stesso fenomeno dell'esempio in [[140_Test_di_Monotonia_e_Funzioni_Costanti#Caratterizzazione delle funzioni costanti su un intervallo|Caratterizzazione delle funzioni costanti su un intervallo]].
 
 ## Note collegate
-- [[140_Test_di_Monotonia]]
-- [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|Dimostrazione del test di monotonia]]
 - [[146_Test_di_Monotonia_e_Estremi_Locali]]
-- [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti#Caratterizzazione delle funzioni costanti su un intervallo|Caratterizzazione delle funzioni costanti su un intervallo]]
 - [[23_Monotonia]]
 - [[00_MOC_Analisi_1]]
 

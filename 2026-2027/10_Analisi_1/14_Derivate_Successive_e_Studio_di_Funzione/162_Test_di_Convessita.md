@@ -19,7 +19,7 @@ fonte: "AM1 L20 26-27.pdf (pag. 9-10)"
 > $$f''(x)\ge0\quad\forall x\in I\qquad\big(f''(x)\le0\quad\forall x\in I\big)$$
 
 > [!note] Osservazione
-> (2) segue immediatamente da (1) e dal [[140_Test_di_Monotonia|test di monotonia]] applicato a $f'$.
+> (2) segue immediatamente da (1) e dal [[140_Test_di_Monotonia_e_Funzioni_Costanti|test di monotonia]] applicato a $f'$.
 
 ## Esempio: $f(x)=\log_a x$, $a>0$, $a\ne1$, $x>0$
 
@@ -34,7 +34,7 @@ $$f'(x)=\frac{1}{x\log a}\quad(x>0)\qquad f''(x)=-\frac{1}{x^2\log a}\quad(x>0)$
 - [[161_Convessita_e_Rette_Tangenti]]
 - [[163_Punti_di_Flesso]]
 - [[165_Flessi_e_Derivata_Seconda]]
-- [[140_Test_di_Monotonia]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti]]
 - [[124_Funzione_Derivata_e_Derivate_di_Ordine_Superiore]]
 - [[157_Studio_del_Grafico_di_una_Funzione]]
 - [[12_Logaritmi]]

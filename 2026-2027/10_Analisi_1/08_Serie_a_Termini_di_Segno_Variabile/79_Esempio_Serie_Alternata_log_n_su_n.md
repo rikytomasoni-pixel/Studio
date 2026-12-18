@@ -46,6 +46,6 @@ Pertanto, per Leibniz ([[76_Serie_a_Segno_Alterno_e_Criterio_di_Leibniz]]), $\di
 - [[78_Osservazioni_sul_Criterio_di_Leibniz]]
 - [[00_MOC_Analisi_1]]
 - [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili]]
-- [[140_Test_di_Monotonia]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti]]
 
 #AM1/serie/esempio-serie-alternata-log-n-su-n

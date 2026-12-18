@@ -576,10 +576,9 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[137_Teorema_di_Fermat]] — Fermat (D20) *(L18)* ✅ 2026-12-18
 - [x] [[138_Punti_Stazionari_e_Punti_Critici]] — punti stazionari *(L18)* ✅ 2026-12-18
 - [x] [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso]] — max/min assoluti su $[a,b]$ *(L18)* ✅ 2026-12-18
-- [ ] [[140_Test_di_Monotonia]] — test di monotonia (D23, enunciato) *(L18)*
+- [ ] [[140_Test_di_Monotonia_e_Funzioni_Costanti]] — test di monotonia e funzioni costanti (D23, enunciati e dimostrazioni) *(L18-L19)*
 - [ ] [[141_Teorema_di_Rolle]] — Rolle (D21) *(L18)*
 - [ ] [[142_Teorema_di_Lagrange]] — Lagrange (D22) *(L18)*
-- [ ] [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]] — funzioni costanti (D23) *(L18)*
 
 ---
 
@@ -599,7 +598,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > - **Studio completo del grafico** di una funzione.
 
 - [ ] [[109_Gerarchia_degli_Infiniti_per_Funzioni#Dimostrazione (con de l Hopital)|Dimostrazione della gerarchia degli infiniti per funzioni (con de l'Hôpital)]] — gerarchia degli infiniti per funzioni *(L19)*
-- [ ] [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]] — dimostrazione del test (D23) *(L19)*
+- [ ] [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|Dimostrazione del test di monotonia]] — dimostrazione del test (D23) *(L19)*
 - [ ] [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]] — $x^3$, $\frac1x$, invertibilità *(L19)*
 - [ ] [[146_Test_di_Monotonia_e_Estremi_Locali]] — estremi locali dal cambio di monotonia *(L19)*
 - [ ] [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili]] — successioni via $f$ interpolante, $\frac{\log n}{n}$ *(L19)*
@@ -772,7 +771,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [ ] **D20** Teorema di Fermat → [[137_Teorema_di_Fermat]]
 - [ ] **D21** Teorema di Rolle → [[141_Teorema_di_Rolle]]
 - [ ] **D22** Teorema di Lagrange → [[142_Teorema_di_Lagrange]]
-- [ ] **D23** Test di monotonia e caratterizzazione delle costanti → [[140_Test_di_Monotonia#Dimostrazione|Dimostrazione del test di monotonia]], [[140_Test_di_Monotonia]], [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
+- [ ] **D23** Test di monotonia e caratterizzazione delle costanti → [[140_Test_di_Monotonia_e_Funzioni_Costanti]] (dimostrazioni: [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione della caratterizzazione delle funzioni costanti|funzioni costanti]], [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|test di monotonia]])
 - [ ] **D24** Formula di Taylor con resto di Peano → [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione|Dimostrazione del teorema di Taylor con resto di Peano (D24)]], [[168_Teorema_di_Taylor_con_Resto_di_Peano]]
 - [ ] **D25** Struttura dell'integrale indefinito → [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo#Dimostrazione|Dimostrazione: struttura dell'insieme delle primitive (D25)]], [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]]
 - [ ] **D26** Teorema della media integrale → [[206_Teorema_della_Media_Integrale]]

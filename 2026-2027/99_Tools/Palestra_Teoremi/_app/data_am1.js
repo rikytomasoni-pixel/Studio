@@ -363,34 +363,26 @@ $$f(x)=f(x_0)+f'(x_0)(x-x_0)+o(x-x_0).$$ Quindi $f$ è differenziabile con $m=f'
  ]
 },
 {
- id:"am-costanti", mat:"AM1", code:"D23", titolo:"Caratterizzazione delle funzioni costanti", nota:"143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo", lez:"L18", data:"2026-11-13", ord:34,
- deps:["am-lagrange"],
- enun:String.raw`Sia $f:I\to\mathbb{R}$, $I$ intervallo. Allora $f$ è costante in $I$ se e solo se $f$ è derivabile in $I$ con $f'(x)=0$ per ogni $x\in I$.`,
- trap:String.raw`L'ipotesi "intervallo" è necessaria: $f=1$ su $(0,\infty)$ e $f=-1$ su $(-\infty,0)$ ha $f'\equiv0$ ma non è costante.`,
- passi:[
-  {s:"(⇒) f costante ⇒ rapporto incrementale 0 ⇒ f′≡0",
-   f:String.raw`Se $f\equiv\lambda$, $f'(x)=\lim_{h\to0}\frac{\lambda-\lambda}{h}=0$ per ogni $x\in I$.`},
-  {s:"(⇐) Prendo x₁<x₂ in I: f è continua e derivabile su [x₁,x₂]",
-   f:String.raw`Voglio $f(x_1)=f(x_2)$ per ogni $x_1<x_2$ in $I$. Poiché $[x_1,x_2]\subseteq I$ ($I$ intervallo) e $f$ è derivabile, quindi continua, su $[x_1,x_2]$, posso applicare Lagrange.`},
-  {s:"Lagrange: f(x₂)−f(x₁)=f′(c)(x₂−x₁)",
-   f:String.raw`Esiste $c\in(x_1,x_2)$ con $f(x_2)-f(x_1)=f'(c)(x_2-x_1)$.`},
-  {s:"f′(c)=0 ⇒ f(x₁)=f(x₂): f è costante",
-   f:String.raw`Poiché $f'\equiv0$, $f(x_2)-f(x_1)=0$. Quindi $f$ è costante. $\square$`}
- ]
-},
-{
- id:"am-monot", mat:"AM1", code:"D23", titolo:"Test di monotonia", nota:"140_Test_di_Monotonia", lez:"L18-L19", data:"2026-11-13", ord:35,
+ id:"am-monot", mat:"AM1", code:"D23", titolo:"Funzioni costanti e test di monotonia", nota:"140_Test_di_Monotonia_e_Funzioni_Costanti", lez:"L18-L19", data:"2026-11-13", ord:34,
  deps:["am-lagrange","am-derivcont"],
- enun:String.raw`Sia $f:(a,b)\to\mathbb{R}$ derivabile. Allora $f$ è crescente $\iff f'(x)\ge0$ per ogni $x$. Inoltre $f'(x)>0$ per ogni $x\Rightarrow f$ strettamente crescente.`,
- trap:String.raw`L'ultima implicazione non si inverte: $x^3$ è strettamente crescente ma $f'(0)=0$.`,
+ enun:String.raw`<b>Funzioni costanti.</b> Sia $f:I\to\mathbb{R}$, $I$ intervallo. Allora $f$ è costante in $I$ se e solo se $f$ è derivabile in $I$ con $f'(x)=0$ per ogni $x\in I$.<br><b>Test di monotonia.</b> Sia $f:(a,b)\to\mathbb{R}$ derivabile. Allora $f$ è crescente $\iff f'(x)\ge0$ per ogni $x$. Inoltre $f'(x)>0$ per ogni $x\Rightarrow f$ strettamente crescente.`,
+ trap:String.raw`L'ipotesi "intervallo" è necessaria: $f=1$ su $(0,\infty)$ e $f=-1$ su $(-\infty,0)$ ha $f'\equiv0$ ma non è costante.<br>L'ultima implicazione non si inverte: $x^3$ è strettamente crescente ma $f'(0)=0$.`,
  passi:[
-  {s:"Passo 1: f crescente ⇒ f′≥0 (segno del rapporto incrementale)",
+  {s:"Costanti – (⇒) f costante ⇒ rapporto incrementale 0 ⇒ f′≡0",
+   f:String.raw`Se $f\equiv\lambda$, $f'(x)=\lim_{h\to0}\frac{\lambda-\lambda}{h}=0$ per ogni $x\in I$.`},
+  {s:"Costanti – (⇐) Prendo x₁<x₂ in I: f è continua e derivabile su [x₁,x₂]",
+   f:String.raw`Voglio $f(x_1)=f(x_2)$ per ogni $x_1<x_2$ in $I$. Poiché $[x_1,x_2]\subseteq I$ ($I$ intervallo) e $f$ è derivabile, quindi continua, su $[x_1,x_2]$, posso applicare Lagrange.`},
+  {s:"Costanti – Lagrange: f(x₂)−f(x₁)=f′(c)(x₂−x₁)",
+   f:String.raw`Esiste $c\in(x_1,x_2)$ con $f(x_2)-f(x_1)=f'(c)(x_2-x_1)$.`},
+  {s:"Costanti – f′(c)=0 ⇒ f(x₁)=f(x₂): f è costante",
+   f:String.raw`Poiché $f'\equiv0$, $f(x_2)-f(x_1)=0$. Quindi $f$ è costante. $\square$`},
+  {s:"Monotonia – Passo 1: f crescente ⇒ f′≥0 (segno del rapporto incrementale)",
    f:String.raw`Per $h>0$, $f(x+h)\ge f(x)$; per $h<0$, $f(x+h)\le f(x)$. In entrambi i casi $\frac{f(x+h)-f(x)}{h}\ge0$. Per permanenza del segno $f'(x)\ge0$.`},
-  {s:"Passo 2: f′≥0 ⇒ Lagrange su [x₁,x₂]",
+  {s:"Monotonia – Passo 2: f′≥0 ⇒ Lagrange su [x₁,x₂]",
    f:String.raw`Siano $x_1<x_2$ in $(a,b)$. $f$ è derivabile, quindi continua, su $[x_1,x_2]$: per Lagrange $\exists c\in(x_1,x_2)$ con $f(x_2)-f(x_1)=f'(c)(x_2-x_1)$.`},
-  {s:"f′(c)≥0 e x₂−x₁>0 ⇒ f(x₂)≥f(x₁): f crescente",
+  {s:"Monotonia – f′(c)≥0 e x₂−x₁>0 ⇒ f(x₂)≥f(x₁): f crescente",
    f:String.raw`$f(x_2)-f(x_1)=\underbrace{f'(c)}_{\ge0}\underbrace{(x_2-x_1)}_{>0}\ge0$, quindi $f$ è crescente.`},
-  {s:"Passo 3: f′>0 ⇒ stessa catena con disuguaglianza stretta",
+  {s:"Monotonia – Passo 3: f′>0 ⇒ stessa catena con disuguaglianza stretta",
    f:String.raw`Se $f'>0$ ovunque, nella stessa relazione $f'(c)>0$ e quindi $f(x_2)-f(x_1)>0$: $f$ è strettamente crescente. $\square$`}
  ]
 },
@@ -415,7 +407,7 @@ $$f(x)=\sum_{k=0}^n\frac{f^{(k)}(x_0)}{k!}(x-x_0)^k+o\big((x-x_0)^n\big).$$`,
 },
 {
  id:"am-primitive", mat:"AM1", code:"D25", titolo:"Struttura dell'integrale indefinito", nota:"184_Caratterizzazione_delle_Primitive_su_un_Intervallo", lez:"L22", data:"2026-11-27", ord:40,
- deps:["am-costanti"],
+ deps:["am-monot"],
  enun:String.raw`Sia $f:I\to\mathbb{R}$, $I$ intervallo. (1) Se $F$ è una primitiva di $f$ allora $F+c$ lo è, per ogni $c\in\mathbb{R}$. (2) Se $F_1,F_2$ sono primitive di $f$ in $I$, esiste $c\in\mathbb{R}$ con $F_1=F_2+c$ su $I$.`,
  trap:String.raw`Su un dominio che <b>non</b> è un intervallo (es. $1/x$ su $\mathbb{R}\setminus\{0\}$) le costanti possono essere diverse sulle due semirette.`,
  passi:[

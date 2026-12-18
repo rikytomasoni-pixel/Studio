@@ -17,7 +17,7 @@ fonte: "AM1 L25 26-27.pdf (pag. 26-27)"
 - $F$ definita $\forall x\in\mathbb{R}$
 - $F$ derivabile $\forall x\in\mathbb{R}$
 - $F'(x)=(\sin x)^2\ge0\quad\forall x\in\mathbb{R}$
-- $F$ crescente in $\mathbb{R}$ ([[140_Test_di_Monotonia]])
+- $F$ crescente in $\mathbb{R}$ ([[140_Test_di_Monotonia_e_Funzioni_Costanti]])
 - dove $\sin x=0$, cioè $x=k\pi$ per $k\in\mathbb{Z}$, $F$ ha flessi a tangente orizzontale.
 
 ## Esempio 2: $F(x)=\int_{-3}^{x^3}e^t(\cos t)^5\,dt$
@@ -45,7 +45,7 @@ Inoltre $F'(0)=0$ con $F'(x)\ge0$ in $\big[-(\frac\pi2)^{1/3},(\frac\pi2)^{1/3}\
 ## Note collegate
 - [[236_Derivata_di_una_Funzione_Integrale_con_Estremi_Variabili]]
 - [[232_Funzione_Integrale]]
-- [[140_Test_di_Monotonia]]
+- [[140_Test_di_Monotonia_e_Funzioni_Costanti]]
 - [[146_Test_di_Monotonia_e_Estremi_Locali]]
 - [[163_Punti_di_Flesso]]
 - [[00_MOC_Analisi_1]]

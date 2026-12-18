@@ -3,14 +3,42 @@ tags:
   - AM1
   - derivate
   - monotonia
+  - funzioni-costanti
   - teorema
   - dimostrazione
 data: 2026-11-13
 lezione: 18
-fonte: "AM1 L18 26-27.pdf (pag. 16); dimostrazione: AM1 L19 26-27.pdf (pag. 5-8)"
+fonte: "AM1 L18 26-27.pdf (pag. 16, 20-22); dimostrazione del test di monotonia: AM1 L19 26-27.pdf (pag. 5-8)"
 ---
 
-# Test di monotonia
+# Test di monotonia e funzioni costanti
+
+Per dimostrare questi due teoremi (**D23**) servono i teoremi di [[141_Teorema_di_Rolle|Rolle]] e di [[142_Teorema_di_Lagrange|Lagrange]]. Entrambi dicono che il segno (o l'annullarsi) della derivata su un intervallo determina il comportamento di $f$: prima il caso $f'=0$ (funzioni costanti), poi $f'\ge0$, $f'>0$ (monotonia).
+
+## Caratterizzazione delle funzioni costanti su un intervallo
+
+> [!abstract] Teorema (caratterizzazione delle funzioni costanti su un intervallo)
+> Sia $f:I\subseteq\mathbb{R}\to\mathbb{R}$, $I$ intervallo. Allora $f$ è costante in $I$ se e solo se $f$ è derivabile in $I$ con $f'(x)=0$ per ogni $x\in I$.
+
+### Dimostrazione della caratterizzazione delle funzioni costanti
+
+($\Rightarrow$) Se $f$ è costante in $I$, $f(x)=\lambda$ per ogni $x\in I$, con $\lambda\in\mathbb{R}$ fissato. Segue che
+$$f'(x)=\lim_{h\to0}\frac{f(x+h)-f(x)}h=\lim_{h\to0}\frac{\lambda-\lambda}h=\lim_{h\to0}\frac0h=0$$
+cioè $f$ è derivabile in $I$ e $f'(x)=0$ per ogni $x\in I$.
+
+($\Leftarrow$) Vogliamo mostrare che $f$ è costante in $I$, cioè che per ogni $x_1,x_2\in I$ vale $f(x_1)=f(x_2)$. Siano $x_1,x_2\in I$ con $x_1<x_2$. Allora $f:[x_1,x_2]\to\mathbb{R}$ è derivabile e quindi anche continua in $[x_1,x_2]\subseteq I$. Per il [[142_Teorema_di_Lagrange|teorema di Lagrange]] esiste $c\in(x_1,x_2)\subseteq I$ tale che
+$$f(x_2)-f(x_1)=f'(c)(x_2-x_1)$$
+Poiché $f'(x)=0$ per ogni $x\in I$, avremo $f'(c)=0$ e
+$$f(x_2)-f(x_1)=f'(c)(x_2-x_1)=0\ \Rightarrow\ f(x_2)=f(x_1)\ \Rightarrow\ f\text{ è costante}\qquad\square$$
+
+### Osservazione: l'ipotesi "intervallo" è necessaria
+Se $f:\mathcal{D}(f)\subseteq\mathbb{R}\to\mathbb{R}$ e $\mathcal{D}(f)$ **non** è un intervallo, può accadere che $f'(x)=0$ per ogni $x\in\mathcal{D}(f)$ ma che $f$ non sia costante in $\mathcal{D}(f)$.
+
+**Esempio.**
+$$f(x)=\begin{cases}1&\text{se }x>0\\-1&\text{se }x<0\end{cases}\qquad f:\underbrace{(-\infty,0)\cup(0,\infty)}_{\mathcal{D}(f)}\to\mathbb{R}$$
+$f'(x)=0$ per ogni $x\in\mathcal{D}(f)$, $\mathcal{D}(f)$ non è un intervallo e $f$ non è costante.
+
+## Test di monotonia
 
 > [!abstract] Teorema (test di monotonia)
 > Sia $f:(a,b)\to\mathbb{R}$ derivabile in $(a,b)$. Allora
@@ -19,7 +47,7 @@ fonte: "AM1 L18 26-27.pdf (pag. 16); dimostrazione: AM1 L19 26-27.pdf (pag. 5-8)
 > 3. se $f'(x)>0\ \ \forall x\in(a,b)\ \Rightarrow\ f$ strettamente crescente in $(a,b)$
 > 4. se $f'(x)<0\ \ \forall x\in(a,b)\ \Rightarrow\ f$ strettamente decrescente in $(a,b)$
 
-Per dimostrare questo teorema (e quello sulle [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|funzioni costanti]]) servono i teoremi di [[141_Teorema_di_Rolle|Rolle]] e di [[142_Teorema_di_Lagrange|Lagrange]]. La dimostrazione è stata data a L19: [[#Dimostrazione|Dimostrazione del test di monotonia]]; controesempi e osservazioni in [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]].
+La dimostrazione è stata data a L19: [[#Dimostrazione|Dimostrazione del test di monotonia]]; controesempi e osservazioni in [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]].
 
 > [!note] Osservazione (non presente negli appunti)
 > Le implicazioni 3 e 4 non si invertono: $f(x)=x^3$ è strettamente crescente in $\mathbb{R}$ ma $f'(0)=0$ (vedi [[138_Punti_Stazionari_e_Punti_Critici]]).
@@ -28,7 +56,7 @@ Per dimostrare questo teorema (e quello sulle [[143_Caratterizzazione_delle_Funz
 
 *Fonte: AM1 L19 26-27.pdf (pag. 5-8).*
 
-Dimostrazione del teorema (test di monotonia) (**D23**, insieme alla [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|caratterizzazione delle funzioni costanti]]).
+Dimostrazione del teorema (test di monotonia) (**D23**, insieme alla [[#Dimostrazione della caratterizzazione delle funzioni costanti|caratterizzazione delle funzioni costanti]]).
 
 > [!info] Solo il caso crescente
 > Per semplicità si considerano solo i casi in cui $f$ è crescente (se $f$ è decrescente la dimostrazione è analoga).
@@ -75,7 +103,6 @@ Poiché ciò è vero per ogni $x_1,x_2\in(a,b)$ con $x_1<x_2$, per definizione $
 > L'ultima implicazione è il teorema sulle [[27_Teorema_Monotone_Invertibili|funzioni strettamente monotone]].
 
 ## Note collegate
-- [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo]]
 - [[141_Teorema_di_Rolle]]
 - [[142_Teorema_di_Lagrange]]
 - [[23_Monotonia]]
@@ -90,4 +117,4 @@ Poiché ciò è vero per ogni $x_1,x_2\in(a,b)$ con $x_1<x_2$, per definizione $
 - [[129_Derivabilita_e_Continuita]]
 - [[27_Teorema_Monotone_Invertibili]]
 
-#AM1/derivate/monotonia #AM1/derivate/test-monotonia-dimostrazione
+#AM1/derivate/monotonia #AM1/derivate/test-monotonia-dimostrazione #AM1/derivate/funzioni-costanti
