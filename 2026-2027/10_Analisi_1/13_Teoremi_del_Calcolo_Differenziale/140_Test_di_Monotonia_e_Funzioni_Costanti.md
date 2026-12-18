@@ -99,7 +99,7 @@ Poiché ciò è vero per ogni $x_1,x_2\in(a,b)$ con $x_1<x_2$, per definizione $
 
 > [!note] Osservazione
 > Se $f:(a,b)\to\mathbb{R}$ è derivabile in $(a,b)$ allora
-> $$f'(x)>0\ \text{in }(a,b)\ \ \big(f'(x)<0\ \text{in }(a,b)\big)\ \Rightarrow\ f\text{ è strettamente crescente (decrescente) in }(a,b)\ \Rightarrow\ f\text{ è invertibile in }(a,b)$$
+> $$\begin{aligned}f'(x)>0\ \text{in }(a,b)\ \ \big(f'(x)<0\ \text{in }(a,b)\big)\ &\Rightarrow\ f\text{ è strettamente crescente (decrescente) in }(a,b)\\&\Rightarrow\ f\text{ è invertibile in }(a,b)\end{aligned}$$
 > L'ultima implicazione è il teorema sulle [[27_Teorema_Monotone_Invertibili|funzioni strettamente monotone]].
 
 ## Note collegate
