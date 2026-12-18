@@ -69,12 +69,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/94_Sottospazi_Vettoriali.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "94_Sottospazi_Vettoriali"
+              "title": "00_MOC_GAL"
             }
           }
         ],
@@ -156,7 +156,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "30_Fondamenti_Informatica/00_MOC_FdI.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -204,7 +204,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/94_Sottospazi_Vettoriali.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -237,8 +237,7 @@
               "title": "Collegamenti in uscita"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -262,12 +261,17 @@
   },
   "active": "5f1dd873c79c1a3b",
   "lastOpenFiles": [
+    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/113_Esercizio_5_4_i_Determinante_Sempre_Nullo.md",
+    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/114_Esercizio_5_4_ii_Cramer_e_Caso_Singolare.md",
+    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/115_Esercizio_5_4_iii_Quattro_Equazioni_Tre_Incognite.md",
+    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/116_Strategia_Determinante_per_Sistemi_con_Parametro.md",
+    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/112_Esercizio_5_4_Sistemi_con_Parametro.md",
+    "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/94_Sottospazi_Vettoriali.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/140_Test_di_Monotonia_e_Funzioni_Costanti.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/142_Teorema_di_Lagrange.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/141_Teorema_di_Rolle.md",
-    "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/94_Sottospazi_Vettoriali.md",
-    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/93_Proprieta_Fondamentali_degli_Spazi_Vettoriali.md",
     "30_Fondamenti_Informatica/00_MOC_FdI.md",
     "00_Piani_Studio/04_Piano_FdI.md",
@@ -284,11 +288,6 @@
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/96_Insieme_di_Generatori.md",
     "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/18_Switch.md",
     "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/17_Numeri_di_Kaprekar.md",
-    "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/16_Cicli_Iterativi.md",
-    "30_Fondamenti_Informatica/02_Linguaggio_C/04_Controllo_del_Flusso/15_Condizione_if_else.md",
-    "30_Fondamenti_Informatica/02_Linguaggio_C/03_Array_Stringhe_e_Strutture/14_Struct.md",
-    "30_Fondamenti_Informatica/02_Linguaggio_C/03_Array_Stringhe_e_Strutture/13_Typedef.md",
-    "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/92_Esempi_di_Spazi_Vettoriali.md",
     "99_Tools/Palestra_Teoremi/sedAuymih",
     "00_Claude_Workspace/sedZkpc0e",
     "99_Tools/Palestra_Teoremi/sed3iNsdd",

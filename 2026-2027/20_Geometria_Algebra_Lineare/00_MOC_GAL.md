@@ -383,7 +383,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[91_Spazio_Vettoriale_Definizione]] — definizione *(L11)* ✅ 2026-12-17
 - [x] [[92_Esempi_di_Spazi_Vettoriali]] — esempi *(L11)* ✅ 2026-12-17
 - [x] [[93_Proprieta_Fondamentali_degli_Spazi_Vettoriali]] — proprietà *(L11)* ✅ 2026-12-18
-- [ ] [[94_Sottospazi_Vettoriali]] — sottospazi *(L11)*
+- [x] [[94_Sottospazi_Vettoriali]] — sottospazi *(L11)* ✅ 2026-12-18
 
 ---
 
@@ -423,8 +423,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [ ] [[112_Esercizio_5_4_Sistemi_con_Parametro]] — *(esercizio)* Es. 5.4
 - [ ] [[113_Esercizio_5_4_i_Determinante_Sempre_Nullo]] — *(esercizio)* (i)
 - [ ] [[114_Esercizio_5_4_ii_Cramer_e_Caso_Singolare]] — *(esercizio)* (ii)
-- [ ] [[115_Esercizio_5_4_iii_Quattro_Equazioni_Tre_Incognite]] — *(esercizio)* (iii)
-- [ ] [[116_Strategia_Determinante_per_Sistemi_con_Parametro]] — strategia *(osservazione)*
+- [x] [[115_Esercizio_5_4_iii_Quattro_Equazioni_Tre_Incognite]] — *(esercizio)* (iii) ✅ 2026-12-18
+- [x] [[116_Strategia_Determinante_per_Sistemi_con_Parametro]] — strategia *(osservazione)* ✅ 2026-12-18
 
 ---
 
