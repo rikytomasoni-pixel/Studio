@@ -87,10 +87,11 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 
 *18/12 – 03/01 · 18 h pianificate · Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24)*
 
-- [ ] **Ven 18/12** · 2 h · L18 · parte 2/3, Dimostrazioni 📅 2026-12-18
-  - ⏰ *Orari (lezione AM1 annullata; pranzo 13:00–14:30):* 11:00–12:42 teoria L18 parte 2/3 · 12:42–13:00 D20
+- [ ] **Ven 18/12** · 2,8 h · L18 · parte 2/3, Dimostrazioni, Esercizi 📅 2026-12-18
+  - ⏰ *Orari (lezione AM1 annullata; pranzo 13:00–14:30):* 11:00–12:42 teoria L18 parte 2/3 · 12:42–13:00 D20 · 17:18–18:06 esercizi (nel margine della sera)
   - **Teoria** (1,7 h): **L18 · parte 2/3** — `AM1 L18 26-27.pdf` · pag. 8–16 — [[137_Teorema_di_Fermat|137 Teorema di Fermat]] · [[138_Punti_Stazionari_e_Punti_Critici|138 Punti Stazionari e Punti Critici]] · [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso|139 Ricerca di Massimi e Minimi]] · [[140_Test_di_Monotonia|140 Test di Monotonia]] · [[143_Caratterizzazione_delle_Funzioni_Costanti_su_un_Intervallo|143 Caratterizzazione delle Funzioni Costanti su]]
   - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D20
+  - **Esercizi** (0,8 h, nel margine della sera): derivate con valore assoluto e segno, derivata della funzione inversa, derivate di arctan, log e arcsin; estremi locali e globali, Fermat e punti stazionari, massimi e minimi assoluti su $[a,b]$, test di monotonia e funzioni costanti (non ancora Rolle e Lagrange: sono di domani)
 - [ ] **Sab 19/12** · 3 h · L18 · parte 3/3, L19 · parte 1/3, Dimostrazioni 📅 2026-12-19
   - **Teoria** (0,6 h): **L18 · parte 3/3** — `AM1 L18 26-27.pdf` · pag. 17–20 — [[141_Teorema_di_Rolle|141 Teorema di Rolle]] · [[142_Teorema_di_Lagrange|142 Teorema di Lagrange]]
   - **Teoria** (1,9 h): **L19 · parte 1/3** — `AM1 L19 26-27.pdf` · pag. 2–16 — [[145_Test_di_Monotonia_Controesempi_e_Osservazioni|145 Test di Monotonia Controesempi e]] · [[146_Test_di_Monotonia_e_Estremi_Locali|146 Test di Monotonia e Estremi]] · [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili|147 Monotonia di Successioni tramite Funzioni]] · [[157_Studio_del_Grafico_di_una_Funzione|157 Studio del Grafico di una]] · [[152_Teorema_di_de_l_Hopital|152 Teorema di de l Hopital]] · [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente|153 Controesempio de l Hopital Limite]]
