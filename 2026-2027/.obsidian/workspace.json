@@ -83,12 +83,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/141_Teorema_di_Rolle.md",
+                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/142_Teorema_di_Lagrange.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "141_Teorema_di_Rolle"
+              "title": "142_Teorema_di_Lagrange"
             }
           }
         ],
@@ -218,7 +218,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/141_Teorema_di_Rolle.md",
+                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/142_Teorema_di_Lagrange.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
