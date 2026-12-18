@@ -577,8 +577,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[138_Punti_Stazionari_e_Punti_Critici]] — punti stazionari *(L18)* ✅ 2026-12-18
 - [x] [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso]] — max/min assoluti su $[a,b]$ *(L18)* ✅ 2026-12-18
 - [x] [[140_Test_di_Monotonia_e_Funzioni_Costanti]] — test di monotonia e funzioni costanti (D23, enunciati e dimostrazioni) *(L18-L19)* ✅ 2026-12-18
-- [ ] [[141_Teorema_di_Rolle]] — Rolle (D21) *(L18)*
-- [ ] [[142_Teorema_di_Lagrange]] — Lagrange (D22) *(L18)*
+- [x] [[141_Teorema_di_Rolle]] — Rolle (D21) *(L18)* ✅ 2026-12-18
+- [x] [[142_Teorema_di_Lagrange]] — Lagrange (D22) *(L18)* ✅ 2026-12-18
 
 ---
 
