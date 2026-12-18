@@ -87,7 +87,7 @@ ore_piano_b: 16 h (21–28/01) + 22 h (30/01–01/02)
 
 *18/12 – 03/01 · 18 h pianificate · Fermat, Rolle, Lagrange, monotonia, de l'Hôpital, flessi, Taylor–Peano (D20–D24)*
 
-- [ ] **Ven 18/12** · 2,6 h · L18 · parte 2/3 e 3/3 (anticipata), Dimostrazioni (Esercizi spostati al 19/12) 📅 2026-12-18
+- [x] **Ven 18/12** · 2,6 h · L18 · parte 2/3 e 3/3 (anticipata), Dimostrazioni (Esercizi spostati al 19/12) 📅 2026-12-18 ✅ 2026-12-18
   - ⏰ *Aggiornato alle 17:35:* teoria L18 (parte 2/3 e 3/3) e D20 già fatte; gli esercizi serali (0,8 h) non sono stati fatti e passano al 19/12
   - **Teoria** (1,7 h): **L18 · parte 2/3** — `AM1 L18 26-27.pdf` · pag. 8–16 — [[137_Teorema_di_Fermat|137 Teorema di Fermat]] · [[138_Punti_Stazionari_e_Punti_Critici|138 Punti Stazionari e Punti Critici]] · [[139_Ricerca_di_Massimi_e_Minimi_Assoluti_su_Intervallo_Chiuso|139 Ricerca di Massimi e Minimi]] · [[140_Test_di_Monotonia_e_Funzioni_Costanti|140 Test di Monotonia e Funzioni Costanti]]
   - **Dimostrazioni** (0,3 h): scrivi a mano senza appunti: D20

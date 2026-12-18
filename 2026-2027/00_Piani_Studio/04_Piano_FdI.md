@@ -49,7 +49,7 @@ ore_recupero: 48 h (09–16/02)
   - ⏰ *Orari:* 20:30–21:30 (dopo la lezione FdI del mattino)
   - **Teoria** (0,5 h): [[13_Typedef|13 Typedef]] · [[14_Struct|14 Struct]] — `typedef` e `struct`
   - **Esercizi** (0,5 h): definisci una struct e scrivi a mano una funzione che la usa (es. studente con nome, matricola e voti)
-- [ ] **Ven 18/12** · 0,7 h · Teoria 📅 2026-12-18
+- [x] **Ven 18/12** · 0,7 h · Teoria 📅 2026-12-18 ✅ 2026-12-18
   - ⏰ *Orari (pranzo 13:00–14:30):* 15:36–16:18
   - *Già fatte in anticipo (dal MOC): 15 e 16 (previste il 18/12) e 18 Switch (previsto il 19/12).*
   - **Teoria** (0,2 h): [[17_Numeri_di_Kaprekar|17 Numeri di Kaprekar]] — numeri di Kaprekar
