@@ -1,8 +1,8 @@
 ---
 tags: [GAL, MOC, indice-generale, guida-studio]
-data: 2026-12-17
-lezione: 0-34
-fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22-26, 28-29, 31-32, 34)"
+data: 2026-12-18
+lezione: 0-35
+fonte: "Tutti i PDF GAL 2026-2027 (Lezioni 0-4, 6-7, 9-11, 13, 15-17, 19-20 e 22-26, 28-29, 31-32, 34-35)"
 ---
 
 # Geometria e Algebra Lineare — MOC e guida allo studio
@@ -19,7 +19,7 @@ Salto rapido: [[#Dashboard]] · [[#Flowchart della progressione]] · [[#Mappa de
 > - Le note segnate *(esercizio)* sono esercizi svolti: provali prima da solo, poi confronta.
 
 > [!info] Stato del corso
-> Ultima lezione integrata: **L34** (17-12-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21, 24, 27, 30 e 33 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L26 termina a 214 e L28 inizia a 215; L29 termina a 235 e L31 inizia a 236; L32 termina a 257 e L34 inizia a 258). Il corso è ora sulle **coniche** (dopo forme quadratiche, spazi euclidei e teorema spettrale).
+> Ultima lezione integrata: **L35** (18-12-2026). Nel vault non esistono le lezioni 5, 8, 12, 14, 18, 21, 24, 27, 30 e 33 (nessun PDF: la numerazione delle slide prosegue senza interruzione; L26 termina a 214 e L28 inizia a 215; L29 termina a 235 e L31 inizia a 236; L32 termina a 257 e L34 inizia a 258; L34 termina a 268 e L35 inizia a 269). Il corso ha raggiunto le **quadriche** (classificazione in $\mathbb{R}^3$), con due applicazioni finali: **PageRank di Google** (teorema di Perron-Frobenius) e **compressione di immagini** con proiezioni ortogonali.
 
 > [!note] Revisione del 10-12-2026
 > Tutte le note sono state riconfrontate pagina per pagina con i PDF delle lezioni (aggiunti i passaggi mancanti; il contenuto non presente negli appunti è ora sempre in un callout *Osservazione (non presente negli appunti)*). Le dimostrazioni non hanno più una nota separata: sono nella sezione **Dimostrazione** della nota del teorema (i link puntano direttamente a quella sezione).
@@ -75,6 +75,9 @@ flowchart TD
     G16 --> G17["17 · Spazi euclidei e teorema spettrale"]
     G17 --> G18["18 · Forme quadratiche"]
     G18 --> G19["19 · Coniche"]
+    G19 --> G20["20 · Quadriche"]
+    G16 --> G21["21 · PageRank e Perron-Frobenius"]
+    G17 --> G22["22 · Compressione di immagini"]
 
     classDef fatto fill:#c8e6c9,stroke:#2e7d32,color:#000
     classDef corso fill:#fff3cd,stroke:#b8860b,color:#000
@@ -109,6 +112,9 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 | 17 · Spazi euclidei e teorema spettrale | [[#Lezione 28 · 02-12-2026\|L28]] · [[#Lezione 29 · 03-12-2026\|L29]] · [[#Lezione 31 · 09-12-2026\|L31]] · [[#Lezione 32 · 10-12-2026\|L32]] |
 | 18 · Forme quadratiche | [[#Lezione 32 · 10-12-2026\|L32]] |
 | 19 · Coniche | [[#Lezione 34 · 17-12-2026\|L34]] |
+| 20 · Quadriche | [[#Lezione 35 · 18-12-2026\|L35]] |
+| 21 · PageRank e teorema di Perron-Frobenius | [[#Lezione 35 · 18-12-2026\|L35]] |
+| 22 · Compressione di immagini | [[#Lezione 35 · 18-12-2026\|L35]] |
 
 ---
 
@@ -776,6 +782,62 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [ ] [[241_Classificazione_delle_Coniche_Reali]] — schema rango/segnatura *(L34)*
 - [ ] [[242_Classificazione_Casi_di_Rango_2_Ellissi_e_Iperboli]] — ellisse, punto, iperbole, rette incidenti *(L34)*
 - [ ] [[243_Classificazione_Casi_di_Rango_1_Parabole_e_Rette]] — parabola, rette parallele, retta doppia *(L34)*
+
+---
+
+## Lezione 35 · 18-12-2026
+
+*Classificazione delle quadriche; esempio di riconoscimento; teorema di Perron-Frobenius e PageRank; compressione di un'immagine con proiezioni ortogonali*
+
+> [!abstract]- Stai per affrontare — 20 · Quadriche
+> Le **quadriche** sono il caso di $\mathbb{R}^3$ delle coniche: $\underline x^TA\underline x+\underline b^T\underline x+c=0$ con $A=A^T\in M_{\mathbb{R}}(3,3)$. Il **rango** e la **segnatura** di $A$ (teorema spettrale + traslazione) danno le forme ridotte: ellissoide, iperboloidi, paraboloidi, cilindri, coni, piani.
+
+> [!important]- Da imparare — 20 · Quadriche
+> - Schema rango/segnatura: rango 3 (segnature $(3,0),(0,3),(2,1),(1,2)$), rango 2 ($(2,0),(0,2),(1,1)$), rango 1 ($(1,0),(0,1)$).
+> - Le forme ridotte e i casi al variare di $d$ (punto, vuoto, cono, retta, piani incidenti, paralleli, doppio).
+> - Procedura dell'esempio: $r(A)$ e segnatura da traccia/determinante, autospazi ortonormali, $P$, sostituzione, completamento dei quadrati.
+
+> [!question]- Checkpoint — 20 · Quadriche
+> Data $x^2-2y^2+2xz+z^2-4x-4y+1=0$ sai trovare rango, segnatura, $P$ e la forma ridotta, e riconoscere la quadrica?
+
+- [ ] [[244_Definizione_di_Quadrica_e_Schema_di_Classificazione]] — definizione e schema rango/segnatura *(L35)*
+- [ ] [[245_Classificazione_Quadriche_Rango_3_Ellissoide_e_Iperboloidi]] — ellissoide, iperboloidi, cono *(L35)*
+- [ ] [[246_Classificazione_Quadriche_Rango_2_Paraboloidi_e_Cilindri]] — paraboloidi, cilindri, piani incidenti *(L35)*
+- [ ] [[247_Classificazione_Quadriche_Rango_1_Cilindro_Parabolico_e_Piani]] — cilindro parabolico, piani *(L35)*
+- [ ] [[248_Esempio_Riconoscimento_di_una_Quadrica_Segnatura_e_Autospazi]] — *(esempio)* segnatura, autospazi, $P$ *(L35)*
+- [ ] [[249_Esempio_Riconoscimento_di_una_Quadrica_Cambio_di_Coordinate_e_Forma_Canonica]] — *(esempio)* forma ridotta, paraboloide iperbolico *(L35)*
+
+> [!abstract]- Stai per affrontare — 21 · PageRank e teorema di Perron-Frobenius
+> Si riprende il PageRank (lezione 4): la matrice di Google $G$ ha entrate positive e colonne di somma $1$. Il **teorema di Perron-Frobenius** dice che $1$ è autovalore semplice, tutti gli autovalori hanno modulo $\le1$ e l'autovettore di $1$ ha coordinate concordi: normalizzato dà il ranking delle pagine.
+
+> [!important]- Da imparare — 21 · PageRank e teorema di Perron-Frobenius
+> - Enunciato del Teo. 35.1 (TH1, TH2, TH3).
+> - Perché $1$ è autovalore ($\chi_A=\chi_{A^T}$, $A^T\underline 1=\underline 1$).
+> - $A^k\underline v_0\to x_1\underline w_1$ se $A$ è diagonalizzabile; stima di $p_i$ con cammini aleatori.
+
+> [!question]- Checkpoint — 21 · PageRank e teorema di Perron-Frobenius
+> Sai spiegare perché $1$ è autovalore di una matrice a colonne di somma $1$ e perché $A^k\underline v_0$ converge al ranking?
+
+- [ ] [[250_Riepilogo_Matrice_di_Google_e_Damping_Number]] — $G=\alpha A+(1-\alpha)B$ *(L35)*
+- [ ] [[251_Teorema_35_1_Teorema_di_Perron_Frobenius]] — Teo. 35.1 (enunciato) *(L35)*
+- [ ] [[252_Perche_1_e_Autovalore_di_una_Matrice_a_Colonne_Somma_1]] — $\chi_A=\chi_{A^T}$, $A^T\underline 1=\underline 1$ *(L35)*
+- [ ] [[253_Vettore_di_Probabilita_nell_Autospazio_di_1_e_Ranking_delle_Pagine]] — $V_1$, vettore di probabilità, ranking *(L35)*
+- [ ] [[254_Convergenza_di_A_alla_k_per_v0_all_Autovettore_di_1]] — $\lim A^k\underline v_0$ *(L35)*
+- [ ] [[255_Stima_del_PageRank_con_Cammini_Aleatori]] — $p_i\approx a_i/N$ *(L35)*
+
+> [!abstract]- Stai per affrontare — 22 · Compressione di immagini
+> Un'immagine è una matrice; proiettandola ortogonalmente su un sottospazio $H$ di dimensione piccola si memorizzano poche coordinate. Con una base ortogonale di $H$ la formula $P_H(A)=\sum\frac{\langle A,E_i\rangle}{\|E_i\|^2}E_i$ sostituisce ogni blocco di pixel con la sua media.
+
+> [!important]- Da imparare — 22 · Compressione di immagini
+> - $H\subset M_{\mathbb{R}}(2,4)$ con base ortonormale di due matrici a blocchi; $8$ pixel $\to$ $2$ pixel.
+> - Prodotto di Frobenius $\langle A,B\rangle_F=\mathrm{tr}(B^TA)$ e proiezione su base ortogonale.
+
+> [!question]- Checkpoint — 22 · Compressione di immagini
+> Sai calcolare $P_H(A)$ per una matrice $2\times4$ qualunque e interpretare il risultato?
+
+- [ ] [[256_Compressione_di_Immagini_con_Proiezioni_Ortogonali]] — idea e sottospazio $H$ *(L35)*
+- [ ] [[257_Esempio_Proiezione_Ortogonale_di_una_Matrice_2x4_su_H]] — *(esempio)* $P_H(A)$ = medie dei blocchi *(L35)*
+
 ---
 
 ## Organizzazione del corso
@@ -805,5 +867,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 | 17 · Spazi euclidei e teorema spettrale | `20_Geometria_Algebra_Lineare/20_Spazi_Euclidei_e_Teorema_Spettrale` | 30 | 191-222 (L28-L32) |
 | 18 · Forme quadratiche | `20_Geometria_Algebra_Lineare/21_Forme_Quadratiche` | 10 | 223-232 (L32) |
 | 19 · Coniche | `20_Geometria_Algebra_Lineare/22_Coniche` | 11 | 233-243 (L34) |
+| 20 · Quadriche | `20_Geometria_Algebra_Lineare/23_Quadriche` | 6 | 244-249 (L35) |
+| 21 · PageRank e teorema di Perron-Frobenius | `20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius` | 6 | 250-255 (L35); introduzione: 43 in `08_Applicazioni` |
+| 22 · Compressione di immagini | `20_Geometria_Algebra_Lineare/25_Compressione_di_Immagini` | 2 | 256-257 (L35) |
 
 #GAL/moc

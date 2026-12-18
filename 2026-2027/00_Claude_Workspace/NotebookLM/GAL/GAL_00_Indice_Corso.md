@@ -285,6 +285,23 @@ Argomenti: cambio degli assi del sistema di riferimento; traslazione dell'origin
 - Classificazione: casi di rango 2 (ellissi e iperboli)
 - Classificazione: casi di rango 1 (parabole e rette)
 
+## Lezione 35 (2026-12-18) - file GAL_L35_2026-12-18.md
+Argomenti: classificazione delle quadriche in $\mathbb{R}^3$ (ellissoide, iperboloidi, paraboloidi, cilindri, coni, piani); esempio di riconoscimento di una quadrica; teorema di Perron-Frobenius e PageRank di Google (autovettore del ranking, stima con cammini aleatori); compressione di un'immagine con proiezioni ortogonali.
+- Definizione di quadrica e schema di classificazione
+- Classificazione delle quadriche: rango 3 (ellissoide e iperboloidi)
+- Classificazione delle quadriche: rango 2 (paraboloidi e cilindri)
+- Classificazione delle quadriche: rango 1 (cilindro parabolico e piani)
+- Esempio: riconoscimento di una quadrica (segnatura e autospazi)
+- Esempio: riconoscimento di una quadrica (cambio di coordinate e forma canonica)
+- Riepilogo: matrice di Google e damping number
+- Teorema 35.1 (Teorema di Perron-Frobenius)
+- Perché $\lambda=1$ è un autovalore
+- Il vettore di probabilità nell'autospazio di $1$ e il ranking delle pagine
+- Convergenza di $A^k\underline v_0$ all'autovettore di $1$
+- Stima del PageRank con cammini aleatori
+- Compressione di immagini con proiezioni ortogonali
+- Esempio: proiezione ortogonale di una matrice $2\times4$ su $H$
+
 ## Extra - file GAL_Extra_Esercizi_e_Organizzazione.md
 - Esercizio 5.4: sistemi con parametro
 - Esercizio 5.4 (i): determinante sempre nullo

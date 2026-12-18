@@ -30,6 +30,7 @@ Studio di $P_H$: [[218_Nucleo_e_Immagine_della_Proiezione_Ortogonale]], [[219_Au
 - [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale]]
 - [[171_Endomorfismi_e_Matrici_Rappresentative]]
 - [[218_Nucleo_e_Immagine_della_Proiezione_Ortogonale]]
+- [[256_Compressione_di_Immagini_con_Proiezioni_Ortogonali]] (L35)
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei/proiezione-ortogonale

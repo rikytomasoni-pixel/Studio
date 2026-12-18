@@ -54,6 +54,7 @@ $$T = \begin{bmatrix} 0 & 1 & 0 \\ \tfrac12 & 0 & 1 \\ \tfrac12 & 0 & 0 \end{bma
 - [[41_Prodotto_Matriciale_Righe_per_Colonne]]
 - [[30_Matrici_come_Rappresentazione_di_Funzioni]]
 - [[44_Proprieta_del_Prodotto_Matriciale]]
+- [[250_Riepilogo_Matrice_di_Google_e_Damping_Number]] · [[251_Teorema_35_1_Teorema_di_Perron_Frobenius]] (continuazione, L35)
 - Lezione: [[00_MOC_GAL#Lezione 4 · 01-10-2026|Lezione 4]] · [[00_MOC_GAL]]
 
 #GAL/applicazioni/pagerank-e-matrice-di-google

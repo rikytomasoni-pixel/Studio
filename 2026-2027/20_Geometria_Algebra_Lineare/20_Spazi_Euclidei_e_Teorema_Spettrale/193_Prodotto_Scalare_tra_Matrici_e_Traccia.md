@@ -27,6 +27,7 @@ $$\langle A,A\rangle=\mathrm{tr}(A^TA)=\mathrm{tr}\begin{bmatrix}a^2+c^2&\cdot\\
 - [[191_Definizione_28_1_Spazio_Euclideo]]
 - [[192_Esempi_di_Spazi_Euclidei_R_n_e_Funzioni_Continue]]
 - [[198_Definizione_28_5_Vettori_Ortogonali]]
+- [[257_Esempio_Proiezione_Ortogonale_di_una_Matrice_2x4_su_H]] (L35)
 - [[00_MOC_GAL]]
 
 #GAL/spazi-euclidei

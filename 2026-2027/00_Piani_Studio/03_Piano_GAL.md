@@ -6,7 +6,7 @@ data: 2026-12-10
 materia: Geometria e Algebra Lineare
 esame: 2027-01-20
 tipo: primo appello
-ore_pianificate: 75.5
+ore_pianificate: 76
 ore_recupero: 35 h (03–07/02)
 ---
 
@@ -14,12 +14,12 @@ ore_recupero: 35 h (03–07/02)
 
 > [!info] In sintesi
 > **Prova:** primo appello del **20/01/2027**; secondo appello 08/02 (solo se serve).
-> **Tempo:** **75,5 h** pianificate dal 10/12 al 19/01. Prima del 13/01 sono 38 h: tutto in prima lettura; lo studio profondo viene dopo il parziale di Analisi 1 (14–19/01, 6 h al giorno).
-> **Da fare:** tutto il [[00_MOC_GAL]] è segnato come non fatto: 213 note dal blocco 1 al 19 (coniche, L34), più esercizi (le dimostrazioni sono ora dentro le note dei teoremi).
+> **Tempo:** **76 h** pianificate dal 10/12 al 19/01. Prima del 13/01 sono 38 h: tutto in prima lettura; lo studio profondo viene dopo il parziale di Analisi 1 (14–19/01, 6 h al giorno).
+> **Da fare:** tutto il [[00_MOC_GAL]] è segnato come non fatto: 227 note dal blocco 1 al 22 (coniche L34; quadriche, PageRank e compressione di immagini L35), più esercizi (le dimostrazioni sono ora dentro le note dei teoremi).
 
 > [!warning] Da verificare
 > - Dal 03/01 i blocchi 15–17 sono in **prima lettura veloce** (circa 10 min a nota): serve per arrivare al 14/01 con tutto visto almeno una volta. Il vero studio è dal 14 al 18/01.
-> - Aggiornato con la L32 (forme quadratiche, blocco 18) il 10/12 e con la L34 (coniche, blocco 19) il 17/12: prima lettura l'11/01, studio con esercizi il 18/01. Se le lezioni proseguono, le note nuove vanno aggiunte: dimmelo e le inserisco.
+> - Aggiornato con la L32 (forme quadratiche, blocco 18) il 10/12, con la L34 (coniche, blocco 19) il 17/12 e con la L35 (quadriche, PageRank, compressione di immagini, blocchi 20–22) il 18/12: prima lettura l'11/01, studio con esercizi il 18/01. Se le lezioni proseguono, le note nuove vanno aggiunte: dimmelo e le inserisco.
 > - Il formato dello scritto non lo so ancora: ho assunto metà teoria e metà esercizi. La teoria ora segue il [[Programma_Esame_GAL_Teoria|programma di teoria]] ufficiale. L'esame è alle 15:00: la mattina del 20/01 è di ripasso leggero.
 
 > [!info] Ordine delle lezioni (aggiornato 11/12)
@@ -44,7 +44,7 @@ ore_recupero: 35 h (03–07/02)
 |---|---|---|---|
 | Fase 1 — Lezioni L0–L11: fondamenti, vettori, matrici, determinante, sistemi | 12/12 – 18/12 | 16 h | Prima lettura rapida con esercizi su MEG, rango, determinante, sistemi |
 | Fase 2 — Lezioni L13–L20: spazi vettoriali, basi, applicazioni lineari | 19/12 – 04/01 | 12 h | Basi, dimensione, Grassmann, nucleo, immagine, nullità più rango |
-| Fase 3 — Lezioni L22–L34: matrice rappresentativa, autovalori, spazi euclidei, forme quadratiche, coniche | 05/01 – 11/01 | 10,5 h | Prima lettura mentre Analisi 1 resta la priorità |
+| Fase 3 — Lezioni L22–L35: matrice rappresentativa, autovalori, spazi euclidei, forme quadratiche, coniche, quadriche | 05/01 – 11/01 | 11 h | Prima lettura mentre Analisi 1 resta la priorità |
 | Fase 4 — Studio approfondito, esercizi, simulazione | 13/01 – 20/01 | 39 h | Un blocco al giorno con dimostrazioni ed esercizi, simulazione completa il 19/01 |
 
 ## Programma giorno per giorno
@@ -123,9 +123,9 @@ ore_recupero: 35 h (03–07/02)
   - **Teoria** (0,4 h): **L20 · parte 2/2** — `GAL 2026-2027 - 20261112 - LEZIONE 20.pdf` · slide 173–174 — [[158_Mappa_delle_Coordinate_e_Mappa_di_Parametrizzazione_Definizione_20_6|158 Mappa delle Coordinate e Mappa]] · [[159_Esempio_Mappa_di_Parametrizzazione_Polinomi_di_Grado_al_piu_2|159 Esempio Mappa di Parametrizzazione Polinomi]] · [[160_Paradigma_Rappresentare_una_Applicazione_Lineare_con_una_Matrice|160 Paradigma Rappresentare una Applicazione Lineare]]
   - **Teoria** (1,1 h): **L22** — `GAL 2026-2027 - 20261118 - LEZIONE 22.pdf` · slide 176–184 — [[161_Obiettivo_Costruire_la_Matrice_del_Paradigma|161 Obiettivo Costruire la Matrice del]] · [[162_Matrice_Rappresentativa_Definizione_22_1|162 Matrice Rappresentativa Definizione 22 1]] · [[163_Esempio_Matrice_Rappresentativa_del_Prodotto_a_Sinistra_per_una_Matrice|163 Esempio Matrice Rappresentativa del Prodotto]] · [[164_Teorema_22_2_Teorema_di_Nullita_piu_Rango|164 Teorema 22 2 Teorema di]] · [[165_Dipendenza_della_Matrice_Rappresentativa_dalle_Basi|165 Dipendenza della Matrice Rappresentativa dalle]] · [[166_Esempio_Simmetria_Assiale_Matrice_nella_Base_Canonica|166 Esempio Simmetria Assiale Matrice nella]]
 
-### Fase 3 — Lezioni L22–L34: matrice rappresentativa, autovalori, spazi euclidei, forme quadratiche, coniche
+### Fase 3 — Lezioni L22–L35: matrice rappresentativa, autovalori, spazi euclidei, forme quadratiche, coniche, quadriche
 
-*05/01 – 11/01 · 10,5 h pianificate · Prima lettura mentre Analisi 1 resta la priorità*
+*05/01 – 11/01 · 11 h pianificate · Prima lettura mentre Analisi 1 resta la priorità*
 
 - [ ] **Mar 05/01** · 1,5 h · L23, L25 · parte 1/2 📅 2027-01-05
   - **Teoria** (1,1 h): **L23** — `GAL 2026-2027 - 20261119 - LEZIONE 23.pdf` · slide 186–194 — [[167_Simmetria_Assiale_Base_Adattata_e_Matrice_Diagonale|167 Simmetria Assiale Base Adattata e]] · [[168_Matrice_del_Cambio_di_Base_Definizione_23_1|168 Matrice del Cambio di Base]] · [[169_Esempio_Cambio_di_Base_per_la_Simmetria_Assiale|169 Esempio Cambio di Base per]] · [[170_Determinante_e_Matrici_Rappresentative_della_Stessa_Applicazione_Lineare|170 Determinante e Matrici Rappresentative della]] · [[171_Endomorfismi_e_Matrici_Rappresentative|171 Endomorfismi e Matrici Rappresentative]] · [[172_Matrici_Simili_Definizione_23_2|172 Matrici Simili Definizione 23 2]] · [[173_La_Similitudine_tra_Matrici_e_una_Relazione_di_Equivalenza|173 La Similitudine tra Matrici e]] · [[174_Matrici_Diagonalizzabili_Definizione_23_3|174 Matrici Diagonalizzabili Definizione 23 3]]
@@ -146,9 +146,10 @@ ore_recupero: 35 h (03–07/02)
 - [ ] **Dom 10/01** · 1,5 h · L31 · parte 2/2, L32 · parte 1/2 📅 2027-01-10
   - **Teoria** (1 h): **L31 · parte 2/2** — `GAL 2026-2027 - 20261209 - LEZIONE 31.pdf` · slide 242–245 — [[216_Algoritmo_di_Gram_Schmidt|216 Algoritmo di Gram Schmidt]] · [[217_Proiezione_Ortogonale_come_Endomorfismo|217 Proiezione Ortogonale come Endomorfismo]] · [[218_Nucleo_e_Immagine_della_Proiezione_Ortogonale|218 Nucleo e Immagine della Proiezione]] · [[219_Autovalori_e_Autovettori_della_Proiezione_Ortogonale|219 Autovalori e Autovettori della Proiezione]] · [[220_La_Proiezione_Ortogonale_e_Ortogonalmente_Diagonalizzabile|220 La Proiezione Ortogonale e Ortogonalmente]] · [[221_Matrici_Rappresentative_della_Proiezione_Ortogonale|221 Matrici Rappresentative della Proiezione Ortogonale]]
   - **Teoria** (0,5 h): **L32 · parte 1/2** — `GAL 2026-2027 - 20261210 - LEZIONE 32.pdf` · slide 247–250 — [[222_Esempio_Matrice_della_Proiezione_Ortogonale_ed_Esercizio_per_Casa|222 Esempio matrice della proiezione]] · [[223_Prodotto_Scalare_Non_Standard_su_R_n|223 Prodotto scalare non standard]] · [[224_Condizioni_su_A_per_un_Prodotto_Scalare_Bilinearita_Simmetria_Positivita|224 Condizioni su A]]
-- [ ] **Lun 11/01** · 1,5 h · L32 · parte 2/2, L34 📅 2027-01-11
+- [ ] **Lun 11/01** · 2 h · L32 · parte 2/2, L34, L35 📅 2027-01-11
   - **Teoria** (1 h): **L32 · parte 2/2** — `GAL 2026-2027 - 20261210 - LEZIONE 32.pdf` · slide 251–257 — [[225_Definizione_32_1_Forma_Quadratica|225 Forma quadratica]] · [[226_Definizione_32_2_Forme_Quadratiche_Definite_Positive_e_Negative|226 Definite positive e negative]] · [[227_Definizione_32_2_Forme_Quadratiche_Semidefinite_e_Indefinite|227 Semidefinite e indefinite]] · [[228_Forma_Quadratica_in_Base_di_Autovettori|228 Base di autovettori]] · [[229_Disuguaglianza_tra_la_Forma_Quadratica_e_la_Norma_con_Autovalori_Estremi|229 Stima con autovalori estremi]] · [[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori|230 Classificazione]] · [[231_Definizione_32_3_Segnatura|231 Segnatura]] · [[232_Tabella_di_Classificazione_delle_Forme_Quadratiche|232 Tabella]]
   - **Teoria** (0,5 h): **L34** (prima lettura) — `GAL 2026-2027 - 20261217 - LEZIONE 34.pdf` · slide 259–268 — [[233_Definizione_di_Conica_come_Sezione_di_un_Cono|233 Conica come sezione di un cono]] · [[234_Ellisse_come_Luogo_Geometrico|234 Ellisse]] · [[235_Equazione_Canonica_dell_Ellisse|235 Equazione canonica dell'ellisse]] · [[236_Iperbole_come_Luogo_Geometrico|236 Iperbole]] · [[237_Parabola_come_Luogo_Geometrico|237 Parabola]] · [[238_Equazione_Generale_di_Secondo_Grado_e_Forma_Matriciale|238 Forma matriciale]] · [[239_Esempio_1_Riconoscimento_di_una_Conica_senza_Termine_Misto|239 Esempio 1 (traslazione)]] · [[240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale|240 Esempio 2 (termine misto)]] · [[241_Classificazione_delle_Coniche_Reali|241 Classificazione]] · [[242_Classificazione_Casi_di_Rango_2_Ellissi_e_Iperboli|242 Rango 2]] · [[243_Classificazione_Casi_di_Rango_1_Parabole_e_Rette|243 Rango 1]]
+  - **Teoria** (0,5 h): **L35** (prima lettura) — `GAL 2026-2027 - 20261218 - LEZIONE 35.pdf` · slide 269–282 — [[244_Definizione_di_Quadrica_e_Schema_di_Classificazione|244 Quadrica e schema]] · [[245_Classificazione_Quadriche_Rango_3_Ellissoide_e_Iperboloidi|245 Rango 3]] · [[246_Classificazione_Quadriche_Rango_2_Paraboloidi_e_Cilindri|246 Rango 2]] · [[247_Classificazione_Quadriche_Rango_1_Cilindro_Parabolico_e_Piani|247 Rango 1]] · [[248_Esempio_Riconoscimento_di_una_Quadrica_Segnatura_e_Autospazi|248 Esempio (autospazi)]] · [[249_Esempio_Riconoscimento_di_una_Quadrica_Cambio_di_Coordinate_e_Forma_Canonica|249 Esempio (forma ridotta)]] · [[250_Riepilogo_Matrice_di_Google_e_Damping_Number|250 Matrice di Google]] · [[251_Teorema_35_1_Teorema_di_Perron_Frobenius|251 Perron-Frobenius]] · [[252_Perche_1_e_Autovalore_di_una_Matrice_a_Colonne_Somma_1|252 Perché 1 è autovalore]] · [[253_Vettore_di_Probabilita_nell_Autospazio_di_1_e_Ranking_delle_Pagine|253 Ranking]] · [[254_Convergenza_di_A_alla_k_per_v0_all_Autovettore_di_1|254 Convergenza]] · [[255_Stima_del_PageRank_con_Cammini_Aleatori|255 Cammini aleatori]] · [[256_Compressione_di_Immagini_con_Proiezioni_Ortogonali|256 Compressione]] · [[257_Esempio_Proiezione_Ortogonale_di_una_Matrice_2x4_su_H|257 Esempio P_H(A)]]
 
 ### Fase 4 — Studio approfondito, esercizi, simulazione
 
@@ -184,7 +185,7 @@ ore_recupero: 35 h (03–07/02)
     - *Definizioni:* [[191_Definizione_28_1_Spazio_Euclideo|28.1 spazio euclideo]] · [[194_Definizione_28_2_Norma|28.2 norma]] · [[197_Definizione_28_4_Angolo_tra_Vettori|28.4 angolo]] · [[198_Definizione_28_5_Vettori_Ortogonali|28.5 vettori ortogonali]] · [[201_Definizione_29_2_Base_Ortogonale_e_Ortonormale|29.2 base ortogonale/ortonormale]] · [[204_Definizione_29_5_Matrice_Ortogonalmente_Diagonalizzabile|29.5 ortogonalmente diagonalizzabile]] · [[209_Definizione_31_1_Complemento_Ortogonale|31.1 complemento ortogonale]] · [[225_Definizione_32_1_Forma_Quadratica|32.1 forma quadratica]] · [[226_Definizione_32_2_Forme_Quadratiche_Definite_Positive_e_Negative|32.2 definite]] · [[227_Definizione_32_2_Forme_Quadratiche_Semidefinite_e_Indefinite|32.2 semidefinite/indefinite]] · [[231_Definizione_32_3_Segnatura|32.3 segnatura]]
     - *Dimostrazioni:* [[195_Teorema_28_3_Disuguaglianza_di_Cauchy_Schwarz|28.3 Cauchy–Schwarz]] · [[199_Teorema_29_1_Teorema_di_Pitagora_Generalizzato|29.1 Pitagora generalizzato]] · [[202_Teorema_29_3_Decomposizione_rispetto_a_una_Base_Ortogonale|29.3 decomposizione rispetto a una base ortogonale]] · [[212_Teorema_31_2_Teorema_della_Proiezione_Ortogonale|31.2 proiezione ortogonale]]
     - *Solo enunciato:* [[206_Teorema_29_6_Teorema_Spettrale|33.2 teorema spettrale (29.6 negli appunti)]]
-  - **Esercizi** (3,5 h): diagonalizzazione completa (autovalori, autospazi, $P$ e $D$), Gram–Schmidt, proiezione ortogonale, teorema spettrale, classificazione delle forme quadratiche ([[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori|230]]), riconoscimento delle coniche con traslazione e rotazione ([[239_Esempio_1_Riconoscimento_di_una_Conica_senza_Termine_Misto|239]], [[240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale|240]])
+  - **Esercizi** (3,5 h): diagonalizzazione completa (autovalori, autospazi, $P$ e $D$), Gram–Schmidt, proiezione ortogonale, teorema spettrale, classificazione delle forme quadratiche ([[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori|230]]), riconoscimento delle coniche e delle quadriche con traslazione e rotazione ([[248_Esempio_Riconoscimento_di_una_Quadrica_Segnatura_e_Autospazi|248]], [[239_Esempio_1_Riconoscimento_di_una_Conica_senza_Termine_Misto|239]], [[240_Esempio_2_Eliminazione_del_Termine_Misto_con_una_Base_Ortonormale|240]])
 - [ ] **Mar 19/01** · 6 h · Simulazione, Correzione, Ripasso, Esercizi 📅 2027-01-19
   - **Simulazione** (2,5 h): Scritto completo cronometrato, in stile compito
   - **Correzione** (1 h): correggi la simulazione e annota gli errori ricorrenti

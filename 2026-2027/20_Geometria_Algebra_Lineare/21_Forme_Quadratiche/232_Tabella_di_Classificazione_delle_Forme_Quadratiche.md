@@ -21,6 +21,7 @@ Dettagli: [[226_Definizione_32_2_Forme_Quadratiche_Definite_Positive_e_Negative]
 - [[231_Definizione_32_3_Segnatura]]
 - [[230_Classificazione_delle_Forme_Quadratiche_tramite_gli_Autovalori]]
 - [[241_Classificazione_delle_Coniche_Reali]] (coniche, L34)
+- [[244_Definizione_di_Quadrica_e_Schema_di_Classificazione]] (quadriche, L35)
 - [[00_MOC_GAL]]
 
 #GAL/forme-quadratiche/classificazione
