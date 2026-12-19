@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "10_Analisi_1/12_Derivate/129_Derivabilita_e_Continuita.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_MOC_Analisi_1"
+              "title": "129_Derivabilita_e_Continuita"
             }
           }
         ]
@@ -147,7 +147,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
+                "file": "10_Analisi_1/12_Derivate/129_Derivabilita_e_Continuita.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -202,8 +202,9 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "903cc5b8707f6db9",
+  "active": "1f8788706182e0ce",
   "lastOpenFiles": [
+    "10_Analisi_1/00_MOC_Analisi_1.md",
     "00_Claude_Workspace/Migrazione_Progetto_Obsidian_Vault.md",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius",
@@ -246,7 +247,6 @@
     "20_Geometria_Algebra_Lineare/23_Quadriche",
     "00_Piani_Studio/03_Piano_GAL.md",
     "00_Piani_Studio/02_Piano_Analisi_1.md",
-    "00_Claude_Workspace/Programma_Esame_GAL_Teoria.md",
     "99_Tools/Screenshots/GAL/22_Coniche",
     "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261217 - LEZIONE 34.pdf",
     "99_Tools/Palestra_Teoremi/sedLnjND5",
