@@ -53,12 +53,14 @@
             "id": "46274a90ad04015d",
             "type": "leaf",
             "state": {
-              "type": "excalidraw",
+              "type": "markdown",
               "state": {
-                "file": "30_Fondamenti_Informatica/01_Introduzione_e_Codifica/Codifica dell'informazione.md"
+                "file": "00_Claude_Workspace/Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione.md",
+                "mode": "preview",
+                "source": false
               },
-              "icon": "excalidraw-icon",
-              "title": "Codifica dell'informazione"
+              "icon": "lucide-file",
+              "title": "Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione"
             }
           }
         ],
@@ -188,7 +190,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "30_Fondamenti_Informatica/01_Introduzione_e_Codifica/Codifica dell'informazione.md",
+                "file": "00_Claude_Workspace/Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -245,8 +247,8 @@
   },
   "active": "46274a90ad04015d",
   "lastOpenFiles": [
-    "00_Claude_Workspace/Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione.md",
     "30_Fondamenti_Informatica/01_Introduzione_e_Codifica/Codifica dell'informazione.md",
+    "00_Claude_Workspace/Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione.md",
     "00_Piani_Studio/04_Piano_FdI.md",
     "00_Piani_Studio/03_Piano_GAL.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
