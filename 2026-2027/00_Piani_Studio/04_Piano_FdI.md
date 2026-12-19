@@ -54,7 +54,7 @@ ore_recupero: 48 h (09–16/02)
   - *Già fatte in anticipo (dal MOC): 15 e 16 (previste il 18/12) e 18 Switch (previsto il 19/12).*
   - **Teoria** (0,2 h): [[17_Numeri_di_Kaprekar|17 Numeri di Kaprekar]] — numeri di Kaprekar
   - **Teoria** (0,5 h): [[19_Sottoprogrammi_Funzioni|19 Sottoprogrammi Funzioni]] · [[21_Regole_di_Visibilità|21 Regole di Visibilità]] — funzioni e regole di visibilità
-- [ ] **Sab 19/12** · 2,7 h · Teoria, Esercizi 📅 2026-12-19
+- [x] **Sab 19/12** · 2,7 h · Teoria, Esercizi 📅 2026-12-19 ✅ 2026-12-19
   - **Teoria** (0,5 h, anticipata dal 21/12): [[20_Puntatori|20 Puntatori]] — puntatori
   - **Esercizi** (0,5 h, anticipati dal 21/12): scambio di due variabili con i puntatori e passaggio per riferimento, a mano
   - **Esercizi** (0,3 h): scrivi a mano un programma con cicli annidati (es. cifre di un numero, numeri primi)
