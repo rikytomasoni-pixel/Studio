@@ -607,10 +607,10 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[150_Osservazioni_sul_Prolungamento_della_Derivata]] — controesempi e versioni *(L19)* ✅ 2026-12-20
 - [x] [[151_Discontinuita_della_Funzione_Derivata]] — $f'$ solo discontinuità di II specie *(L19)* ✅ 2026-12-20
 - [x] [[152_Teorema_di_de_l_Hopital]] — de l'Hôpital *(L19)* ✅ 2026-12-20
-- [ ] [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]] — quando $\nexists\lim\frac{f'}{g'}$ *(L19)*
-- [ ] [[154_Esempi_di_Applicazione_de_l_Hopital]] — esempi *(L19)*
+- [x] [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]] — quando $\nexists\lim\frac{f'}{g'}$ *(L19)* ✅ 2026-12-20
+- [x] [[154_Esempi_di_Applicazione_de_l_Hopital]] — esempi *(L19)* ✅ 2026-12-20
 - [ ] [[156_Funzioni_Convesse_e_Concave]] — definizione di convessa/concava *(L19)*
-- [ ] [[157_Studio_del_Grafico_di_una_Funzione]] — schema in 10 punti *(L19)*
+- [x] [[157_Studio_del_Grafico_di_una_Funzione]] — schema in 10 punti *(L19)* ✅ 2026-12-20
 
 ---
 
