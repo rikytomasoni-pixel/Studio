@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili"
+              "title": "00_MOC_Analisi_1"
             }
           },
           {
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -218,9 +218,11 @@
   },
   "active": "7907abf72ea145ae",
   "lastOpenFiles": [
-    "10_Analisi_1/00_MOC_Analisi_1.md",
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/146_Test_di_Monotonia_e_Estremi_Locali.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/140_Test_di_Monotonia_e_Funzioni_Costanti.md",
+    "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili.md",
+    "10_Analisi_1/08_Serie_a_Termini_di_Segno_Variabile/76_Serie_a_Segno_Alterno_e_Criterio_di_Leibniz.md",
+    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/146_Test_di_Monotonia_e_Estremi_Locali.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/145_Test_di_Monotonia_Controesempi_e_Osservazioni.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
     "00_Piani_Studio/04_Piano_FdI.md",
@@ -255,8 +257,6 @@
     "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius/250_Riepilogo_Matrice_di_Google_e_Damping_Number.md",
     "20_Geometria_Algebra_Lineare/25_Compressione_di_Immagini/256_Compressione_di_Immagini_con_Proiezioni_Ortogonali.md",
     "20_Geometria_Algebra_Lineare/08_Applicazioni/43_PageRank_e_Matrice_di_Google.md",
-    "20_Geometria_Algebra_Lineare/23_Quadriche/246_Classificazione_Quadriche_Rango_2_Paraboloidi_e_Cilindri.md",
-    "20_Geometria_Algebra_Lineare/23_Quadriche/245_Classificazione_Quadriche_Rango_3_Ellissoide_e_Iperboloidi.md",
     "00_Piani_Studio/sedpzy9Xx",
     "20_Geometria_Algebra_Lineare/25_Compressione_di_Immagini",
     "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius",

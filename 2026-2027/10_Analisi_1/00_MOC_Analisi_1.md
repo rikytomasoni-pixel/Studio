@@ -598,10 +598,10 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > - **Studio completo del grafico** di una funzione.
 
 - [ ] [[109_Gerarchia_degli_Infiniti_per_Funzioni#Dimostrazione (con de l Hopital)|Dimostrazione della gerarchia degli infiniti per funzioni (con de l'Hôpital)]] — gerarchia degli infiniti per funzioni *(L19)*
-- [ ] [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|Dimostrazione del test di monotonia]] — dimostrazione del test (D23) *(L19)*
+- [x] [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|Dimostrazione del test di monotonia]] — dimostrazione del test (D23) *(L19)* ✅ 2026-12-20
 - [x] [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]] — $x^3$, $\frac1x$, invertibilità *(L19)* ✅ 2026-12-20
 - [x] [[146_Test_di_Monotonia_e_Estremi_Locali]] — estremi locali dal cambio di monotonia *(L19)* ✅ 2026-12-20
-- [ ] [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili]] — successioni via $f$ interpolante, $\frac{\log n}{n}$ *(L19)*
+- [x] [[147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili]] — successioni via $f$ interpolante, $\frac{\log n}{n}$ *(L19)* ✅ 2026-12-20
 - [ ] [[148_Teorema_di_Prolungamento_della_Derivata_Prima]] — prolungamento della derivata prima *(L19)*
 - [ ] [[148_Teorema_di_Prolungamento_della_Derivata_Prima#Dimostrazione|Dimostrazione del teorema di prolungamento della derivata prima]] — dimostrazione (via Lagrange) *(L19)*
 - [ ] [[150_Osservazioni_sul_Prolungamento_della_Derivata]] — controesempi e versioni *(L19)*
