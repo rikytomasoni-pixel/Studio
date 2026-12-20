@@ -605,8 +605,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[148_Teorema_di_Prolungamento_della_Derivata_Prima]] — prolungamento della derivata prima *(L19)* ✅ 2026-12-20
 - [x] [[148_Teorema_di_Prolungamento_della_Derivata_Prima#Dimostrazione|Dimostrazione del teorema di prolungamento della derivata prima]] — dimostrazione (via Lagrange) *(L19)* ✅ 2026-12-20
 - [x] [[150_Osservazioni_sul_Prolungamento_della_Derivata]] — controesempi e versioni *(L19)* ✅ 2026-12-20
-- [ ] [[151_Discontinuita_della_Funzione_Derivata]] — $f'$ solo discontinuità di II specie *(L19)*
-- [ ] [[152_Teorema_di_de_l_Hopital]] — de l'Hôpital *(L19)*
+- [x] [[151_Discontinuita_della_Funzione_Derivata]] — $f'$ solo discontinuità di II specie *(L19)* ✅ 2026-12-20
+- [x] [[152_Teorema_di_de_l_Hopital]] — de l'Hôpital *(L19)* ✅ 2026-12-20
 - [ ] [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]] — quando $\nexists\lim\frac{f'}{g'}$ *(L19)*
 - [ ] [[154_Esempi_di_Applicazione_de_l_Hopital]] — esempi *(L19)*
 - [ ] [[156_Funzioni_Convesse_e_Concave]] — definizione di convessa/concava *(L19)*

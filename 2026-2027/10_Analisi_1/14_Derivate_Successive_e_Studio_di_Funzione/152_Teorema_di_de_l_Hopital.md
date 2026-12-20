@@ -25,7 +25,7 @@ fonte: "AM1 L19 26-27.pdf (pag. 15-16)"
 *— no dimostrazione —*
 
 ## Osservazioni
-- Vale sia nel caso $a\in\mathbb{R}$ che nel caso $a=-\infty$.
+- Vale sia nel caso $a\in\mathbb{R}$ che nel caso $a=\infty$.
 - Vale anche se si considerano i casi $\displaystyle\lim_{x\to b^-}(\dots)$ o $\displaystyle\lim_{x\to x_0}(\dots)$, con $b\in\mathbb{R}\cup\{+\infty\}$ e $x_0\in\mathbb{R}$.
 - Copre **solo** le forme di indeterminazione $\dfrac00$ e $\dfrac\infty\infty$.
 
