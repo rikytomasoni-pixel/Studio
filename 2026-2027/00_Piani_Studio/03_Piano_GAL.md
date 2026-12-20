@@ -97,7 +97,7 @@ ore_recupero: 35 h (03–07/02)
 
 *19/12 – 04/01 · 12,7 h pianificate · Basi, dimensione, Grassmann, nucleo, immagine, nullità più rango*
 
-- [ ] **Sab 19/12** · 2,7 h · L13, Esercizi (compresi quelli spostati dal 18/12) 📅 2026-12-19
+- [x] **Sab 19/12** · 2,7 h · L13, Esercizi (compresi quelli spostati dal 18/12) 📅 2026-12-19 ✅ 2026-12-20
   - **Teoria** (1,4 h): **L13** — `GAL 2026-2027 - 20261019 - LEZIONE 13.pdf` · slide 109–118 — [[95_Combinazioni_Lineari_e_Span|95 Combinazioni Lineari e Span]] · [[96_Insieme_di_Generatori|96 Insieme di Generatori]] · [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple|97 Esempio Generatori di R3 e]] · [[98_Vettori_Linearmente_Indipendenti|98 Vettori Linearmente Indipendenti]] · [[99_Dipendenza_Lineare_e_Vettori_Ridondanti|99 Dipendenza Lineare e Vettori Ridondanti]] · [[100_Base_di_uno_Spazio_Vettoriale|100 Base di uno Spazio Vettoriale]] · [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base|101 Teorema di Unicita della Rappresentazione]] · [[102_Dimensione_di_uno_Spazio_Vettoriale|102 Dimensione di uno Spazio Vettoriale]]
   - **Esercizi** (0,6 h): esercizi sugli argomenti di oggi: Esempio Generatori di R3 e Rappresentazioni; Dipendenza Lineare e Vettori Ridondanti; Teorema di Unicita della Rappresentazione rispetto
   - **Esercizi** (0,7 h, spostati dal 18/12; da fare per primi): sistemi con parametro in stile Es. 5.4 (determinante, Cramer e caso singolare, quattro equazioni e tre incognite); spazi vettoriali e sottospazi: verifica se un sottoinsieme è un sottospazio (note 91–94)
