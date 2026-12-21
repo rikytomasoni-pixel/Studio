@@ -618,7 +618,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 *Argomenti: 14 · Derivate successive: de l'Hôpital, convessità, Taylor e studio di funzione*
 
-- [ ] [[158_Segmento_e_Retta_per_due_Punti]] — preliminare: segmento e retta per due punti *(L20)*
+- [x] [[158_Segmento_e_Retta_per_due_Punti]] — preliminare: segmento e retta per due punti *(L20)* ✅ 2026-12-21
 - [ ] [[159_Interpretazione_Geometrica_della_Convessita]] — corde sopra il grafico *(L20)*
 - [ ] [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse]] — continuità e derivate laterali *(L20)*
 - [ ] [[161_Convessita_e_Rette_Tangenti]] — grafico sopra le tangenti *(L20)*
