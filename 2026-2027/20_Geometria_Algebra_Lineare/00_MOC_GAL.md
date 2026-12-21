@@ -411,7 +411,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > [!question]- Checkpoint — 11 · Indipendenza lineare, basi e dimensione
 > Dati dei vettori di $\mathbb{R}^4$, sai estrarne una base e completarla a base di $\mathbb{R}^4$?
 
-- [ ] [[95_Combinazioni_Lineari_e_Span]] — combinazioni e span *(L13)*
+- [x] [[95_Combinazioni_Lineari_e_Span]] — combinazioni e span *(L13)* ✅ 2026-12-21
 - [ ] [[96_Insieme_di_Generatori]] — generatori *(L13)*
 - [ ] [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple]] — esempio *(L13)*
 - [ ] [[98_Vettori_Linearmente_Indipendenti]] — indipendenza *(L13)*
