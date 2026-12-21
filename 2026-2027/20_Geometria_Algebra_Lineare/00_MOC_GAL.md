@@ -412,8 +412,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > Dati dei vettori di $\mathbb{R}^4$, sai estrarne una base e completarla a base di $\mathbb{R}^4$?
 
 - [x] [[95_Combinazioni_Lineari_e_Span]] — combinazioni e span *(L13)* ✅ 2026-12-21
-- [ ] [[96_Insieme_di_Generatori]] — generatori *(L13)*
-- [ ] [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple]] — esempio *(L13)*
+- [x] [[96_Insieme_di_Generatori]] — generatori *(L13)* ✅ 2026-12-21
+- [x] [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple]] — esempio *(L13)* ✅ 2026-12-21
 - [ ] [[98_Vettori_Linearmente_Indipendenti]] — indipendenza *(L13)*
 - [ ] [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]] — dipendenza *(L13)*
 - [ ] [[100_Base_di_uno_Spazio_Vettoriale]] — base *(L13)*
