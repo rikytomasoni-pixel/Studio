@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261007_-_LEZIONE_6.pdf (slide 51-54)"
 
 # Determinante: sviluppo di Laplace
 
+**Definizione 6.4** · teoria d'esame GAL
+
 Determinante... (vedi anche i casi $2 \times 2$ e $3 \times 3$ in [[28_Determinanti_2x2_e_3x3]]).
 
 > [!warning] Def. 6.4 Determinante (sviluppo di Laplace del determinante)

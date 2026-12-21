@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261019_-_LEZIONE_13.pdf (slide 118)"
 
 # Dimensione di uno spazio vettoriale
 
+**Definizione 13.6** · teoria d'esame GAL
+
 > [!abstract] Definizione 13.6
 > Sia $(V,+,\cdot)$ uno spazio vettoriale su un campo $\mathbb{K}$ dotato di una [[100_Base_di_uno_Spazio_Vettoriale|base]]. Il numero di elementi della base si dice **dimensione** di $V$.
 

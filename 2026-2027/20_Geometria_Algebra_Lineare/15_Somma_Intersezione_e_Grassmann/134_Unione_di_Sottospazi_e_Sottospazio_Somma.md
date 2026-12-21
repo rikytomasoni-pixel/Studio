@@ -7,6 +7,8 @@ fonte: "GAL 2026-2027 - 20261104 - LEZIONE 16.pdf (slide 140-141)"
 
 # Unione di sottospazi e sottospazio somma
 
+**Definizione 16.2** · teoria d'esame GAL
+
 ## L'unione non è un sottospazio
 In $\mathbb{R}^2$ siano $H=\operatorname{Span}(\underline{v})$ e $K=\operatorname{Span}(\underline{w})$ (due rette per l'origine).
 

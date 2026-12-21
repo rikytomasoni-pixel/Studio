@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261007_-_LEZIONE_6.pdf (slide 48-49)"
 
 # Rango di una matrice
 
+**Definizione 6.3** · teoria d'esame GAL
+
 > [!warning] Def. 6.3 Rango
 > Sia $A \in M_{\mathbb{K}}(m,n)$. Il **rango** di $A$ è
 > $$r(A) = \min\left\{\, r \in \mathbb{N} \ \Big|\ A = \sum_{i=1}^{r} C_i R_i \,\right\}$$

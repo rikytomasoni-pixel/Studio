@@ -7,6 +7,8 @@ fonte: "GAL 2026-2027 - 20261104 - LEZIONE 16.pdf (slide 135-137)"
 
 # Spazio delle righe e spazio delle colonne
 
+**Definizione 16.1** · teoria d'esame GAL
+
 > [!abstract] Definizione 16.1
 > Data una matrice $A\in M_{\mathbb{K}}(m,n)$, chiamiamo
 > - **spazio delle righe** di $A$ il sottospazio vettoriale

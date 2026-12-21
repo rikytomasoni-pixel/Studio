@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_1.pdf (slide 17-18)"
 
 # Iniettività, suriettività e biettività
 
+**Definizione 1.2** · teoria d'esame GAL
+
 Siano $F \subseteq A \times B$ funzioni ([[16_Funzioni]]).
 
 ![[diagrammiIniettivaSuriettiva.png]]

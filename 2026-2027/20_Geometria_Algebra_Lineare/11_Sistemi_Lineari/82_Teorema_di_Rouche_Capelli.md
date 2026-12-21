@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261012_-_LEZIONE_9.pdf (slide 78-81)"
 
 # Teorema di Rouché-Capelli
 
+**Teorema 9.1** · teoria d'esame GAL
+
 > [!abstract] Teorema 9.1 (Teorema di Rouché-Capelli)
 > **HP:** sia $A\underline{x}=\underline{b}$ un sistema lineare, $A\in M_{\mathbb{K}}(m,n)$.
 >

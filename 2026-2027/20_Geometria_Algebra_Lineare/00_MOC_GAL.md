@@ -414,9 +414,9 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[95_Combinazioni_Lineari_e_Span]] — combinazioni e span *(L13)* ✅ 2026-12-21
 - [x] [[96_Insieme_di_Generatori]] — generatori *(L13)* ✅ 2026-12-21
 - [x] [[97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple]] — esempio *(L13)* ✅ 2026-12-21
-- [ ] [[98_Vettori_Linearmente_Indipendenti]] — indipendenza *(L13)*
-- [ ] [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]] — dipendenza *(L13)*
-- [ ] [[100_Base_di_uno_Spazio_Vettoriale]] — base *(L13)*
+- [x] [[98_Vettori_Linearmente_Indipendenti]] — indipendenza *(L13)* ✅ 2026-12-21
+- [x] [[99_Dipendenza_Lineare_e_Vettori_Ridondanti]] — dipendenza *(L13)* ✅ 2026-12-21
+- [x] [[100_Base_di_uno_Spazio_Vettoriale]] — base *(L13)* ✅ 2026-12-21
 - [ ] [[101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base]] — unicità della rappresentazione *(L13)*
 - [ ] [[102_Dimensione_di_uno_Spazio_Vettoriale]] — dimensione *(L13)*
 

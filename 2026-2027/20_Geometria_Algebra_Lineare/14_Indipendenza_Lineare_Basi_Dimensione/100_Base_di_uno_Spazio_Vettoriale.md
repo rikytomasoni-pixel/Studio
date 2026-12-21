@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261019_-_LEZIONE_13.pdf (slide 117)"
 
 # Base di uno spazio vettoriale
 
+**Definizione 13.4** · teoria d'esame GAL
+
 > [!abstract] Definizione 13.4
 > Sia $(V,+,\cdot)$ uno spazio vettoriale su un campo $\mathbb{K}$. Un insieme di vettori $\{\underline{v}_1,\dots,\underline{v}_n\}$ si dice **base** di $V$ se $\{\underline{v}_1,\dots,\underline{v}_n\}$ è un insieme di **generatori linearmente indipendenti**.
 

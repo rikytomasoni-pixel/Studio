@@ -6,6 +6,8 @@ fonte: "GAL_2026-2027_-_20260917_-_LEZIONE_1.pdf (slide 13-17)"
 ---
 # Funzioni
 
+**Definizione 1.1** · teoria d'esame GAL
+
 > [!warning] Def. 1.1 Funzione
 > Una **funzione** è una [[12_Relazione_Binaria]] $F$ tra due insiemi $A$ e $B$ ($F \subseteq A \times B$) tale che per ogni ($\forall$) $a \in A$ esiste uno ed un solo elemento $b \in B$ tale che $(a,b) \in F$.
 > Il primo insieme $A$ si dice **dominio**; il secondo insieme $B$ si dice **codominio**.

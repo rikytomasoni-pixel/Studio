@@ -2,7 +2,7 @@
 tags: [GAL, programma-esame, teoria, organizzazione, claude-workspace]
 data: 2026-12-17
 materia: Geometria e Algebra Lineare
-fonte: "Elenco della teoria d'esame fornito dall'utente (2026-12-17)"
+fonte: "Elenco della teoria d'esame fornito dall'utente (2026-12-17, aggiornato 2026-12-21 con Perron-Frobenius)"
 ---
 
 # Programma d'esame GAL: teoria
@@ -12,7 +12,7 @@ La teoria da sapere per l'esame di GAL. Ogni voce porta il numero del docente tr
 > [!info] Come è organizzato
 > - **Definizioni** (40): da saper enunciare con precisione, con un esempio.
 > - **Teoremi con dimostrazione** (13): enunciato + dimostrazione. Si possono allenare tutti nella [[00_Palestra_Teoremi|Palestra dei Teoremi]].
-> - **Teoremi solo enunciato** (6): enunciato preciso, ipotesi comprese.
+> - **Teoremi solo enunciato** (7): enunciato preciso, ipotesi comprese.
 
 ## Definizioni
 
@@ -86,6 +86,7 @@ La teoria da sapere per l'esame di GAL. Ogni voce porta il numero del docente tr
 - [ ] Primo criterio di diagonalizzabilità (25.2) → [[178_Teorema_25_2_Primo_Criterio_di_Diagonalizzabilita]]
 - [ ] Secondo criterio di diagonalizzabilità (26.3) → [[188_Teorema_26_3_Secondo_Criterio_di_Diagonalizzabilita]]
 - [ ] Teorema spettrale (33.2) → [[206_Teorema_29_6_Teorema_Spettrale]]
+- [ ] Teorema di Perron-Frobenius (35.1) → [[251_Teorema_35_1_Teorema_di_Perron_Frobenius]] (contesto: [[250_Riepilogo_Matrice_di_Google_e_Damping_Number]])
 
 > [!warning] Numerazione diversa nel vault
 > Nel programma il teorema spettrale è il **33.2**. Negli appunti (lezione 29) era numerato **29.6**: è lo stesso teorema.

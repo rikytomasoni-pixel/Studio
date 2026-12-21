@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20260930_-_LEZIONE_3.pdf (slide 25, 27)"
 
 # Definizione di matrice
 
+**Definizione 3.1** · teoria d'esame GAL
+
 **Caratteristiche comuni**
 - Abbiamo studiato funzioni con dominio un prodotto cartesiano di insiemi finiti ([[30_Matrici_come_Rappresentazione_di_Funzioni]]).
 - Il codominio delle funzioni è sempre stato un insieme di numeri (campo: vedi [[31_Il_Campo_F2]]).

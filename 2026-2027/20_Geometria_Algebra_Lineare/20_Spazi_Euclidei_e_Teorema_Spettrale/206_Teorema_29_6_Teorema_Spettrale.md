@@ -7,6 +7,8 @@ fonte: "GAL 2026-2027 - 20261203 - LEZIONE 29.pdf (slide 233-234)"
 
 # Teorema 29.6: teorema spettrale
 
+**Teorema 33.2** (numerazione del programma d'esame; negli appunti: Teorema 29.6) · teoria d'esame GAL
+
 > [!abstract] Teorema 29.6 (teorema spettrale)
 > Data una matrice $A\in M_{\mathbb{R}}(n,n)$, le seguenti affermazioni sono equivalenti:
 > - **(I)** $A$ è ortogonalmente diagonalizzabile;

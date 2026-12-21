@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20260916_-_LEZIONE_0.pdf (slide 8-9)"
 
 # Relazione binaria
 
+**Definizione 0.2** · teoria d'esame GAL
+
 > [!warning] Def. 0.2 Relazione (binaria)
 > Una **relazione (binaria)** tra l'insieme $A$ e l'insieme $B$ è un sottoinsieme del [[11_Prodotto_Cartesiano]] $A \times B$.
 

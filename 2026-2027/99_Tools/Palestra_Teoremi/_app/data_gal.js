@@ -266,5 +266,12 @@ $$\dim(H_1+H_2)=\dim H_1+\dim H_2-\dim(H_1\cap H_2).$$`,
  enun:String.raw`Sia $A\underline x=\underline b$ un sistema di $n$ equazioni in $n$ incognite con $r(A)=n$. Allora per ogni $\underline b\in\mathbb{K}^n$ esiste un'unica soluzione.`,
  trap:String.raw`In Rouché-Capelli $r=n$ significa $n-r=0$ parametri liberi.`,
  passi:[]
+},
+{
+ id:"gal-perron", mat:"GAL", code:"Teo 35.1", titolo:"Teorema di Perron-Frobenius", nota:"251_Teorema_35_1_Teorema_di_Perron_Frobenius", lez:"L35", data:"2026-12-18", ord:51,
+ deps:[], noProof:true, soloEnun:true,
+ enun:String.raw`Sia $A\in M_{\mathbb{R}}(n,n)$ con entrate strettamente positive e colonne di somma $1$. Allora: (1) $\lambda=1$ è un autovalore semplice; (2) per ogni autovalore $\lambda$ vale $|\lambda|\le1$; (3) le coordinate di un qualsiasi autovettore di autovalore $1$ sono concordi (tutte $\ge0$ o tutte $\le0$).`,
+ trap:String.raw`Servono entrate strettamente positive e colonne di somma $1$. Semplice significa molteplicità algebrica $1$: l'autospazio $V_1$ ha dimensione $1$.`,
+ passi:[]
 }
 ]);

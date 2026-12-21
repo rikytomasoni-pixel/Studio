@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261019_-_LEZIONE_13.pdf (slide 114)"
 
 # Vettori linearmente indipendenti
 
+**Definizione 13.3** · teoria d'esame GAL
+
 > [!abstract] Definizione 13.3
 > Sia $(V,+,\cdot)$ uno spazio vettoriale su un campo $\mathbb{K}$. Un insieme di vettori $\{\underline{v}_1,\dots,\underline{v}_n\}$ si dice **insieme di vettori linearmente indipendenti** se
 > $$\lambda_1\underline{v}_1+\dots+\lambda_n\underline{v}_n=\underline{0}\ \Longrightarrow\ \lambda_1=\dots=\lambda_n=0$$

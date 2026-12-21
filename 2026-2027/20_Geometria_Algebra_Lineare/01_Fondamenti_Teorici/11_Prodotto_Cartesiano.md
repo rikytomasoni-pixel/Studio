@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20260916_-_LEZIONE_0.pdf (slide 6-8)"
 
 # Prodotto cartesiano
 
+**Definizione 0.1** · teoria d'esame GAL
+
 > [!warning] Def. 0.1 Prodotto cartesiano
 > Dati due insiemi $A$ e $B$ qualsiasi, il **prodotto cartesiano** $A \times B$ è l'insieme delle coppie **ordinate** $(a,b)$ con $a \in A$ e $b \in B$.
 > $$A \times B = \{\, (a,b) \mid a \in A,\ b \in B \,\}$$

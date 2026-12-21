@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261014_-_LEZIONE_10.pdf (slide 86)"
 
 # Teorema di struttura delle soluzioni di un sistema lineare
 
+**Teorema 10.1** · teoria d'esame GAL
+
 > [!abstract] Teorema 10.1 (Teorema di struttura delle soluzioni di un sistema lineare)
 > **HP:**
 > - $A\underline{x}=\underline{b}$ sistema lineare **risolubile**;

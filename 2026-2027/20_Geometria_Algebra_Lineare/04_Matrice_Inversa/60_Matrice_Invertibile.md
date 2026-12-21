@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261007_-_LEZIONE_6.pdf (slide 46)"
 
 # Matrice invertibile
 
+**Definizione 6.1** · teoria d'esame GAL
+
 Sulle matrici: abbiamo visto che c'è un elemento neutro per il prodotto matriciale ([[45_Matrice_Identita_e_Matrici_Diagonali]]).
 
 > [!note] Osservazione (Domanda)

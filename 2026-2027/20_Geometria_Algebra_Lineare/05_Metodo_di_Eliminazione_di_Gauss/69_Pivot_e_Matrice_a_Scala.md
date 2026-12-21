@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261007_-_LEZIONE_6.pdf (slide 60-61)"
 
 # Pivot e matrice a scala
 
+**Definizione 6.6** · teoria d'esame GAL
+
 > [!warning] Def. 6.6 Pivot e matrice a scala
 > Consideriamo una matrice $U \in M_{\mathbb{K}}(m,n)$ e siano $U_1, U_2, \dots, U_m$ le sue righe ($U_i \in M_{\mathbb{K}}(1,n)$):
 > $$U = \begin{bmatrix} U_1 \\ U_2 \\ \vdots \\ U_m \end{bmatrix}$$

@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261015_-_LEZIONE_11.pdf (slide 106-107)"
 
 # Sottospazi vettoriali
 
+**Definizione 11.3** · teoria d'esame GAL
+
 ## Osservazione: spazi contenuti in altri spazi
 Tra gli esempi visti ([[92_Esempi_di_Spazi_Vettoriali]]) alcuni spazi vettoriali sono contenuti in altri:
 - $\{\text{vettori geometrici di }\mathbb{R}^2\}\subseteq\{\text{vettori geometrici in }\mathbb{R}^3\}$

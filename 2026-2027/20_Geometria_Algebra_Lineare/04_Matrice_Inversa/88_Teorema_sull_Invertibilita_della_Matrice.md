@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261014_-_LEZIONE_10.pdf (slide 93-95)"
 
 # Teorema sull'invertibilità della matrice
 
+**Teorema 10.3** · teoria d'esame GAL
+
 > [!abstract] Teorema 10.3 (Teorema sull'invertibilità della matrice)
 > Per una matrice $A\in M_{\mathbb{K}}(n,n)$ le seguenti affermazioni sono **equivalenti**:
 > - (I) $A$ invertibile

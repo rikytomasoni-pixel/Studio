@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261015_-_LEZIONE_11.pdf (slide 97-99)"
 
 # Interpretazione geometrica dei sistemi lineari: spazi affini
 
+**Definizione 11.1** · teoria d'esame GAL
+
 Lavoro su $\mathbb{K}=\mathbb{R}$.
 
 | Sistema lineare                                                                              |                                           | Soluzioni                                                                           |

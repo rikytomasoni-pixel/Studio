@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261007_-_LEZIONE_6.pdf (slide 54-55)"
 
 # Matrici triangolari e loro determinante
 
+**Definizione 6.5** · teoria d'esame GAL
+
 > [!example] Esempio (II)
 > (vedi l'obiettivo e l'esempio (I) in [[65_Determinante_Sviluppo_di_Laplace]])
 

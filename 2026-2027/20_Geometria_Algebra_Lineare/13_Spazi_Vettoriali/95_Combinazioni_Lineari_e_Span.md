@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261019_-_LEZIONE_13.pdf (slide 109-110)"
 
 # Combinazioni lineari e span
 
+**Definizione 13.1** · teoria d'esame GAL
+
 > [!question] Domanda guida
 > Come si descrivono e si manipolano gli elementi di uno spazio vettoriale?
 

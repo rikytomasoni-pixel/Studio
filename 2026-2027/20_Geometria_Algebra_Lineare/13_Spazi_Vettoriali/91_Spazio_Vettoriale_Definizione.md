@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261015_-_LEZIONE_11.pdf (slide 102)"
 
 # Spazio vettoriale: definizione
 
+**Definizione 11.2** · teoria d'esame GAL
+
 > [!abstract] Definizione 11.2
 > Uno **spazio vettoriale** su un campo $\mathbb{K}$ è un insieme $V$ dotato di due operazioni:
 > - (operazione **interna**) $+:\ V\times V\to V$

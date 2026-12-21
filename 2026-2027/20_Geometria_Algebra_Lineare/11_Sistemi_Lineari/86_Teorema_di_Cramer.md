@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261014_-_LEZIONE_10.pdf (slide 86)"
 
 # Teorema di Cramer
 
+**Teorema 10.2** · teoria d'esame GAL
+
 > [!abstract] Teorema 10.2 (Teorema di Cramer)
 > **HP:**
 > - sia $A\underline{x}=\underline{b}$ un sistema lineare con $n$ equazioni e $n$ incognite;

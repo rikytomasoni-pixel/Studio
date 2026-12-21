@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/98_Vettori_Linearmente_Indipendenti.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "98_Vettori_Linearmente_Indipendenti"
+              "title": "00_MOC_GAL"
             }
           }
         ]
@@ -147,7 +147,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/98_Vettori_Linearmente_Indipendenti.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,8 +204,12 @@
   },
   "active": "a01ea5e47f873a9d",
   "lastOpenFiles": [
+    "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/100_Base_di_uno_Spazio_Vettoriale.md",
+    "99_Tools/Palestra_Teoremi/sedvKHcZH",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/99_Dipendenza_Lineare_e_Vettori_Ridondanti.md",
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple.md",
+    "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/98_Vettori_Linearmente_Indipendenti.md",
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/96_Insieme_di_Generatori.md",
     "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/84_Nucleo_e_Sistema_Omogeneo_Associato.md",
     "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/85_Teorema_di_Struttura_delle_Soluzioni.md",
@@ -228,9 +232,6 @@
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/140_Test_di_Monotonia_e_Funzioni_Costanti.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili.md",
     "10_Analisi_1/08_Serie_a_Termini_di_Segno_Variabile/76_Serie_a_Segno_Alterno_e_Criterio_di_Leibniz.md",
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/146_Test_di_Monotonia_e_Estremi_Locali.md",
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/145_Test_di_Monotonia_Controesempi_e_Osservazioni.md",
-    "00_Piani_Studio/04_Piano_FdI.md",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius",
     "99_Tools/Screenshots/GAL/23_Quadriche/AutovettoriOrtonormaliEsempioQuadrica.png",
@@ -249,7 +250,6 @@
     "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius",
     "20_Geometria_Algebra_Lineare/23_Quadriche",
     "99_Tools/Screenshots/GAL/22_Coniche",
-    "90_Lezioni_pdf/GAL/GAL 2026-2027 - 20261217 - LEZIONE 34.pdf",
     "Senza nome.canvas"
   ]
 }

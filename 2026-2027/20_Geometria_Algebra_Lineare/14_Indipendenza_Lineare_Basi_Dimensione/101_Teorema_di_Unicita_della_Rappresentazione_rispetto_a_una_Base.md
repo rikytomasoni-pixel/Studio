@@ -7,6 +7,8 @@ fonte: "GAL_2026-2027_-_20261019_-_LEZIONE_13.pdf (slide 117-118)"
 
 # Teorema di unicità della rappresentazione rispetto a una base
 
+**Teorema 13.5** · teoria d'esame GAL
+
 > [!abstract] Teorema 13.5 (unicità della rappresentazione rispetto a una base)
 > **Ipotesi:** $B=\{\underline{v}_1,\dots,\underline{v}_n\}$ è una [[100_Base_di_uno_Spazio_Vettoriale|base]] di $V$.
 >
