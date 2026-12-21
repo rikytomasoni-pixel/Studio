@@ -426,9 +426,9 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 *Esercizio 5.4: sistemi lineari con parametro (determinante, Cramer, caso singolare)*
 
-- [ ] [[112_Esercizio_5_4_Sistemi_con_Parametro]] — *(esercizio)* Es. 5.4
-- [ ] [[113_Esercizio_5_4_i_Determinante_Sempre_Nullo]] — *(esercizio)* (i)
-- [ ] [[114_Esercizio_5_4_ii_Cramer_e_Caso_Singolare]] — *(esercizio)* (ii)
+- [x] [[112_Esercizio_5_4_Sistemi_con_Parametro]] — *(esercizio)* Es. 5.4 ✅ 2026-12-21
+- [x] [[113_Esercizio_5_4_i_Determinante_Sempre_Nullo]] — *(esercizio)* (i) ✅ 2026-12-21
+- [x] [[114_Esercizio_5_4_ii_Cramer_e_Caso_Singolare]] — *(esercizio)* (ii) ✅ 2026-12-21
 - [x] [[115_Esercizio_5_4_iii_Quattro_Equazioni_Tre_Incognite]] — *(esercizio)* (iii) ✅ 2026-12-18
 - [x] [[116_Strategia_Determinante_per_Sistemi_con_Parametro]] — strategia *(osservazione)* ✅ 2026-12-18
 

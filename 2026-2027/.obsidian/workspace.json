@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/113_Esercizio_5_4_i_Determinante_Sempre_Nullo.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "113_Esercizio_5_4_i_Determinante_Sempre_Nullo"
+              "title": "00_MOC_GAL"
             }
           }
         ]
@@ -147,7 +147,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/113_Esercizio_5_4_i_Determinante_Sempre_Nullo.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,7 +204,9 @@
   },
   "active": "a01ea5e47f873a9d",
   "lastOpenFiles": [
+    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/114_Esercizio_5_4_ii_Cramer_e_Caso_Singolare.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/113_Esercizio_5_4_i_Determinante_Sempre_Nullo.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/102_Dimensione_di_uno_Spazio_Vettoriale.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base.md",
     "20_Geometria_Algebra_Lineare/Programma_Esame_GAL_Teoria.md",
@@ -230,8 +232,6 @@
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/152_Teorema_di_de_l_Hopital.md",
     "90_Lezioni_pdf/A1/AM1 L19 26-27.pdf",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/151_Discontinuita_della_Funzione_Derivata.md",
-    "10_Analisi_1/10_Continuita/96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita.md",
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/148_Teorema_di_Prolungamento_della_Derivata_Prima.md",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius",
     "99_Tools/Screenshots/GAL/23_Quadriche/AutovettoriOrtonormaliEsempioQuadrica.png",
