@@ -261,8 +261,8 @@ flowchart LR
 > Sai prevedere l'output di un programma con puntatori e scrivere una funzione `swap` che funzioni davvero?
 
 - [x] [[20_Puntatori]] — puntatori ✅ 2026-12-21
-- [ ] [[22_Puntatori_a_Array]] — puntatori a array
-- [ ] [[23_Puntatori_a_Strutture]] — puntatori a strutture
+- [x] [[22_Puntatori_a_Array]] — puntatori a array ✅ 2026-12-21
+- [x] [[23_Puntatori_a_Strutture]] — puntatori a strutture ✅ 2026-12-21
 
 ---
 

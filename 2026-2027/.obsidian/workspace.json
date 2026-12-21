@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "30_Fondamenti_Informatica/02_Linguaggio_C/06_Puntatori_e_Memoria_Dinamica/22_Puntatori_a_Array.md",
+                "file": "30_Fondamenti_Informatica/00_MOC_FdI.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "22_Puntatori_a_Array"
+              "title": "00_MOC_FdI"
             }
           }
         ],
@@ -162,7 +162,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "30_Fondamenti_Informatica/02_Linguaggio_C/06_Puntatori_e_Memoria_Dinamica/22_Puntatori_a_Array.md",
+                "file": "30_Fondamenti_Informatica/00_MOC_FdI.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -219,7 +219,9 @@
   },
   "active": "358bc2a5a4629070",
   "lastOpenFiles": [
+    "30_Fondamenti_Informatica/02_Linguaggio_C/06_Puntatori_e_Memoria_Dinamica/23_Puntatori_a_Strutture.md",
     "30_Fondamenti_Informatica/00_MOC_FdI.md",
+    "30_Fondamenti_Informatica/02_Linguaggio_C/06_Puntatori_e_Memoria_Dinamica/22_Puntatori_a_Array.md",
     "30_Fondamenti_Informatica/02_Linguaggio_C/06_Puntatori_e_Memoria_Dinamica/20_Puntatori.md",
     "00_Piani_Studio/04_Piano_FdI.md",
     "00_Piani_Studio/03_Piano_GAL.md",
@@ -244,8 +246,6 @@
     "10_Analisi_1/09_Limiti_di_Funzioni/109_Gerarchia_degli_Infiniti_per_Funzioni.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/156_Funzioni_Convesse_e_Concave.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/157_Studio_del_Grafico_di_una_Funzione.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/154_Esempi_di_Applicazione_de_l_Hopital.md",
     "90_Lezioni_pdf/A1/AM1 L19 26-27.pdf",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius",
