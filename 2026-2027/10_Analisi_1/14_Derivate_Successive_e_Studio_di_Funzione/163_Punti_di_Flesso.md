@@ -13,7 +13,7 @@ fonte: "AM1 L20 26-27.pdf (pag. 10-11)"
 
 > [!abstract] Definizione (punto di flesso)
 > Data $f:(a,b)\to\mathbb{R}$, $x_0\in(a,b)$, $f$ **derivabile** in $x_0$. Allora $x_0$ è **punto di flesso** per $f$ se esiste $\delta>0$ tale che
-> $$f(x)\ge f(x_0)+f'(x_0)(x-x_0)\ \text{ in }[x_0,x_0+\delta)\qquad\text{e}\qquad f(x)\le f(x_0)+f'(x_0)(x-x_0)\ \text{ in }(x_0-\delta,x_0]$$
+> $$\begin{aligned}f(x)&\ge f(x_0)+f'(x_0)(x-x_0)\ \text{ in }[x_0,x_0+\delta)\\ \text{e}\quad f(x)&\le f(x_0)+f'(x_0)(x-x_0)\ \text{ in }(x_0-\delta,x_0]\end{aligned}$$
 > oppure con le disuguaglianze invertite ($\le$ a destra di $x_0$, $\ge$ a sinistra).
 
 > [!note] Osservazione (non presente negli appunti)

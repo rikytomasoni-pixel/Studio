@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/162_Test_di_Convessita.md",
+                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/164_Punti_di_Cambio_di_Concavita.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "162_Test_di_Convessita"
+              "title": "164_Punti_di_Cambio_di_Concavita"
             }
           }
         ],
@@ -176,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/162_Test_di_Convessita.md",
+                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/164_Punti_di_Cambio_di_Concavita.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -234,6 +234,8 @@
   "active": "732bf9df9283ffc9",
   "lastOpenFiles": [
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/163_Punti_di_Flesso.md",
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/162_Test_di_Convessita.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/161_Convessita_e_Rette_Tangenti.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/160_Teorema_di_Regolarita_delle_Funzioni_Convesse.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/159_Interpretazione_Geometrica_della_Convessita.md",
@@ -258,8 +260,6 @@
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/100_Base_di_uno_Spazio_Vettoriale.md",
     "99_Tools/Palestra_Teoremi/sedvKHcZH",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/99_Dipendenza_Lineare_e_Vettori_Ridondanti.md",
-    "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple.md",
-    "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/98_Vettori_Linearmente_Indipendenti.md",
     "90_Lezioni_pdf/A1/AM1 L19 26-27.pdf",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius",

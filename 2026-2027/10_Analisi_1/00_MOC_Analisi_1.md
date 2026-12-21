@@ -622,8 +622,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[159_Interpretazione_Geometrica_della_Convessita]] — corde sopra il grafico *(L20)* ✅ 2026-12-21
 - [x] [[160_Teorema_di_Regolarita_delle_Funzioni_Convesse]] — continuità e derivate laterali *(L20)* ✅ 2026-12-21
 - [x] [[161_Convessita_e_Rette_Tangenti]] — grafico sopra le tangenti *(L20)* ✅ 2026-12-21
-- [ ] [[162_Test_di_Convessita]] — $f'$ monotona, segno di $f''$, $\log_a x$ *(L20)*
-- [ ] [[163_Punti_di_Flesso]] — definizione di flesso *(L20)*
+- [x] [[162_Test_di_Convessita]] — $f'$ monotona, segno di $f''$, $\log_a x$ *(L20)* ✅ 2026-12-21
+- [x] [[163_Punti_di_Flesso]] — definizione di flesso *(L20)* ✅ 2026-12-21
 - [ ] [[164_Punti_di_Cambio_di_Concavita]] — cambio di concavità vs flesso *(L20)*
 - [ ] [[165_Flessi_e_Derivata_Seconda]] — $f''(x_0)=0$, $x^4$, $x^{5/3}$ *(L20)*
 - [ ] [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]] — da $\sin x=x+o(x)$ a $x-\frac{x^3}{6}+o(x^3)$ *(L20)*
