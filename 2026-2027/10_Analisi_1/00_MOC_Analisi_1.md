@@ -597,7 +597,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > - **Serie di Taylor** (non sempre converge, non sempre a $f$); $e^z$ in $\mathbb{C}$ e formula di Eulero.
 > - **Studio completo del grafico** di una funzione.
 
-- [ ] [[109_Gerarchia_degli_Infiniti_per_Funzioni#Dimostrazione (con de l Hopital)|Dimostrazione della gerarchia degli infiniti per funzioni (con de l'Hôpital)]] — gerarchia degli infiniti per funzioni *(L19)*
+- [x] [[109_Gerarchia_degli_Infiniti_per_Funzioni#Dimostrazione (con de l Hopital)|Dimostrazione della gerarchia degli infiniti per funzioni (con de l'Hôpital)]] — gerarchia degli infiniti per funzioni *(L19)* ✅ 2026-12-20
 - [x] [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|Dimostrazione del test di monotonia]] — dimostrazione del test (D23) *(L19)* ✅ 2026-12-20
 - [x] [[145_Test_di_Monotonia_Controesempi_e_Osservazioni]] — $x^3$, $\frac1x$, invertibilità *(L19)* ✅ 2026-12-20
 - [x] [[146_Test_di_Monotonia_e_Estremi_Locali]] — estremi locali dal cambio di monotonia *(L19)* ✅ 2026-12-20
@@ -609,7 +609,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[152_Teorema_di_de_l_Hopital]] — de l'Hôpital *(L19)* ✅ 2026-12-20
 - [x] [[153_Controesempio_de_l_Hopital_Limite_delle_Derivate_Inesistente]] — quando $\nexists\lim\frac{f'}{g'}$ *(L19)* ✅ 2026-12-20
 - [x] [[154_Esempi_di_Applicazione_de_l_Hopital]] — esempi *(L19)* ✅ 2026-12-20
-- [ ] [[156_Funzioni_Convesse_e_Concave]] — definizione di convessa/concava *(L19)*
+- [x] [[156_Funzioni_Convesse_e_Concave]] — definizione di convessa/concava *(L19)* ✅ 2026-12-20
 - [x] [[157_Studio_del_Grafico_di_una_Funzione]] — schema in 10 punti *(L19)* ✅ 2026-12-20
 
 ---
