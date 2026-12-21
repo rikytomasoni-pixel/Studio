@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+                "file": "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "00_MOC_GAL"
+              "title": "101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base"
             }
           }
         ]
@@ -147,7 +147,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+                "file": "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -204,9 +204,13 @@
   },
   "active": "a01ea5e47f873a9d",
   "lastOpenFiles": [
+    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/101_Teorema_di_Unicita_della_Rappresentazione_rispetto_a_una_Base.md",
+    "20_Geometria_Algebra_Lineare/Programma_Esame_GAL_Teoria.md",
+    "00_Claude_Workspace/Istruzioni.md",
+    "00_Claude_Workspace/Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/100_Base_di_uno_Spazio_Vettoriale.md",
     "99_Tools/Palestra_Teoremi/sedvKHcZH",
-    "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/99_Dipendenza_Lineare_e_Vettori_Ridondanti.md",
     "20_Geometria_Algebra_Lineare/13_Spazi_Vettoriali/97_Esempio_Generatori_di_R3_e_Rappresentazioni_Multiple.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/98_Vettori_Linearmente_Indipendenti.md",
@@ -228,10 +232,6 @@
     "10_Analisi_1/10_Continuita/96_Discontinuita_Eliminabile_e_Prolungamento_per_Continuita.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/148_Teorema_di_Prolungamento_della_Derivata_Prima.md",
     "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/150_Osservazioni_sul_Prolungamento_della_Derivata.md",
-    "10_Analisi_1/12_Derivate/133_Derivate_con_Valore_Assoluto_e_Segno.md",
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/140_Test_di_Monotonia_e_Funzioni_Costanti.md",
-    "10_Analisi_1/13_Teoremi_del_Calcolo_Differenziale/147_Monotonia_di_Successioni_tramite_Funzioni_Derivabili.md",
-    "10_Analisi_1/08_Serie_a_Termini_di_Segno_Variabile/76_Serie_a_Segno_Alterno_e_Criterio_di_Leibniz.md",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius",
     "99_Tools/Screenshots/GAL/23_Quadriche/AutovettoriOrtonormaliEsempioQuadrica.png",
