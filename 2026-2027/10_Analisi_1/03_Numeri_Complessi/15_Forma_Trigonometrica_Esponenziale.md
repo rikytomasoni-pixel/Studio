@@ -87,7 +87,7 @@ $\rho=|z|$, $\theta=\arg(z)$
 > $$z = x+iy \quad \text{forma algebrica}$$
 > $$= \rho(\cos\theta+i\sin\theta) \quad \text{forma trigonometrica}$$
 > si dice rappresentazione di $z$ in forma trigonometrica.
-> $$x=\operatorname{Re}z\ (\in\mathbb{R}), \quad y=\operatorname{Im}z\ (\in\mathbb{R}), \quad \rho=|z|\ (\in[0,\infty)), \quad \theta=\arg z\ (\in\mathbb{R})$$
+> $$\begin{gathered}x=\operatorname{Re}z\ (\in\mathbb{R}), \quad y=\operatorname{Im}z\ (\in\mathbb{R}),\\ \rho=|z|\ (\in[0,\infty)), \quad \theta=\arg z\ (\in\mathbb{R})\end{gathered}$$
 
 **Es:**
 $$z=-1=-1+i0$$

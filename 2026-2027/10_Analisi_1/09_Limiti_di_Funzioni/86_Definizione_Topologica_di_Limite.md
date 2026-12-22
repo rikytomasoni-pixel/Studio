@@ -34,7 +34,7 @@ Il caso $f:\mathbb{N}\subseteq\mathbb{R}\to\mathbb{R}$ delle successioni è **in
 
 > [!note] Osservazione — esiste il limite
 > Esiste $\displaystyle\lim_{x\to x_0}f(x)$ in $\overline{\mathbb{R}}$ se e solo se
-> $$\exists\,\ell\in\overline{\mathbb{R}}:\ \forall\,\mathcal{U}(\ell)\ \exists\,\mathcal{U}(x_0)\text{ tale che }\forall x\in\big(\mathcal{U}(x_0)\cap I\big)\setminus\{x_0\}\quad f(x)\in\mathcal{U}(\ell)$$
+> $$\begin{gathered}\exists\,\ell\in\overline{\mathbb{R}}:\ \forall\,\mathcal{U}(\ell)\ \exists\,\mathcal{U}(x_0)\text{ tale che }\forall x\in\big(\mathcal{U}(x_0)\cap I\big)\setminus\{x_0\}\\ f(x)\in\mathcal{U}(\ell)\end{gathered}$$
 
 > [!note] Osservazione — non esiste il limite
 > **Non** esiste $\displaystyle\lim_{x\to x_0}f(x)$ in $\overline{\mathbb{R}}$ se e solo se

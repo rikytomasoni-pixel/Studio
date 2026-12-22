@@ -25,7 +25,7 @@ V&\xrightarrow{\ \ L\ \ }&W\\
 
 > [!abstract] Obiettivo
 > Determinare una matrice $A\in M_{\mathbb{K}}(m,n)$ tale che
-> $$\forall\,\underline{v}\in V\qquad L(\underline{v})=\mathcal{P}_{\mathcal{C}}\big(L_A(\mathcal{X}_{\mathcal{B}}(\underline{v}))\big),\qquad\text{cioè}\qquad L=\mathcal{P}_{\mathcal{C}}\circ L_A\circ\mathcal{X}_{\mathcal{B}}.$$
+> $$\begin{gathered}\forall\,\underline{v}\in V\qquad L(\underline{v})=\mathcal{P}_{\mathcal{C}}\big(L_A(\mathcal{X}_{\mathcal{B}}(\underline{v}))\big),\\ \text{cioè}\qquad L=\mathcal{P}_{\mathcal{C}}\circ L_A\circ\mathcal{X}_{\mathcal{B}}.\end{gathered}$$
 
 ## Come raggiungiamo l'obiettivo
 Ricordo che $\mathcal{P}_{\mathcal{C}}$ è l'applicazione inversa di $\mathcal{X}_{\mathcal{C}}$. Quindi

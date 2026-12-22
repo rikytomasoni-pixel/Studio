@@ -38,7 +38,7 @@ $$f'(x)=\begin{cases}2x\sin\frac1x-\cos\frac1x&x\ne0\\0&x=0\end{cases}$$
 > [!note] Osservazione
 > Vale un simile risultato di prolungamento anche per la derivata sinistra $f'_-(b)$ e per $f'(x_0)$:
 > $$\exists\lim_{x\to b^-}f'(x)=m\in\overline{\mathbb{R}}\ \Rightarrow\ f'_-(b)=m\qquad(f:(a,b]\to\mathbb{R}\text{ continua, derivabile in }(a,b))$$
-> $$\exists\lim_{x\to x_0}f'(x)=m\in\overline{\mathbb{R}}\ \Rightarrow\ f'(x_0)=m\qquad(f:(a,b)\to\mathbb{R}\text{ continua},\ x_0\in(a,b),\ f\text{ derivabile in }(a,x_0)\cup(x_0,b))$$
+> $$\begin{gathered}\exists\lim_{x\to x_0}f'(x)=m\in\overline{\mathbb{R}}\ \Rightarrow\ f'(x_0)=m\\ (f:(a,b)\to\mathbb{R}\text{ continua},\ x_0\in(a,b),\ f\text{ derivabile in }(a,x_0)\cup(x_0,b))\end{gathered}$$
 
 ## La continuità in $x_0$ serve
 

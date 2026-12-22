@@ -12,7 +12,7 @@ fonte: "GAL 2026-2027 - 20261126 - LEZIONE 26.pdf (slide 210)"
 > - La **molteplicità algebrica** di $\lambda$ è
 >   $$a_\lambda=\max\{k\mid(x-\lambda)^k\text{ divide }\chi_A(x)\}$$
 > - L'**autospazio** di $A$ associato a $\lambda$ è il sottospazio vettoriale
->   $$V_\lambda=\ker(A-\lambda\mathrm{Id})=\{\underline v\in\mathbb{K}^n\mid A\underline v=\lambda\underline v\}=\{\underline 0\}\cup\{\text{autovettori di }A\text{ con autovalore }\lambda\}$$
+>   $$\begin{gathered}V_\lambda=\ker(A-\lambda\mathrm{Id})=\{\underline v\in\mathbb{K}^n\mid A\underline v=\lambda\underline v\}\\ =\{\underline 0\}\cup\{\text{autovettori di }A\text{ con autovalore }\lambda\}\end{gathered}$$
 >   ($V_\lambda$ è lo spazio vettoriale degli autovettori con autovalore $\lambda$.)
 > - La **molteplicità geometrica** di $\lambda$ è
 >   $$g_\lambda=\dim V_\lambda=\dim\ker(A-\lambda\mathrm{Id})=n-r(A-\lambda\mathrm{Id})$$

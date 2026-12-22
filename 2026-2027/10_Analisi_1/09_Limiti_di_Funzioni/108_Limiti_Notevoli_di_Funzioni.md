@@ -37,9 +37,9 @@ $\dots$
 > Dalle formule precedenti e dal [[104_Cambio_di_Variabile_nei_Limiti|teorema di cambio di variabile nei limiti]] segue che se $\varepsilon(x)$ è una funzione tale che
 > $$\lim_{x\to x_0}\varepsilon(x)=0\qquad x_0\in\overline{\mathbb{R}}\quad(\text{con }\varepsilon(x)\neq0\text{ definitivamente per }x\to x_0)$$
 > allora per $x\to x_0$
-> $$\lim\frac{\sin\varepsilon(x)}{\varepsilon(x)}\overset{t=\varepsilon(x)}{=}\lim_{t\to0}\frac{\sin t}{t}=1\ \Rightarrow\ \sin\varepsilon(x)\sim\varepsilon(x),\quad\sin\varepsilon(x)=\varepsilon(x)+o(\varepsilon(x))$$
+> $$\begin{gathered}\lim\frac{\sin\varepsilon(x)}{\varepsilon(x)}\overset{t=\varepsilon(x)}{=}\lim_{t\to0}\frac{\sin t}{t}=1\ \Rightarrow\\ \ \sin\varepsilon(x)\sim\varepsilon(x),\quad\sin\varepsilon(x)=\varepsilon(x)+o(\varepsilon(x))\end{gathered}$$
 > Similmente per gli altri limiti notevoli:
-> $$1-\cos\varepsilon(x)\sim\tfrac12\varepsilon(x)^2,\quad\log(1+\varepsilon(x))\sim\varepsilon(x),\quad e^{\varepsilon(x)}-1\sim\varepsilon(x),\quad(1+\varepsilon(x))^\alpha-1\sim\alpha\varepsilon(x)\ (\alpha\neq0)$$
+> $$\begin{gathered}1-\cos\varepsilon(x)\sim\tfrac12\varepsilon(x)^2,\quad\log(1+\varepsilon(x))\sim\varepsilon(x),\\ e^{\varepsilon(x)}-1\sim\varepsilon(x),\quad(1+\varepsilon(x))^\alpha-1\sim\alpha\varepsilon(x)\ (\alpha\neq0)\end{gathered}$$
 
 In particolare se $\varepsilon_n$ è una **successione infinitesima**, cioè $\displaystyle\lim_{n\to\infty}\varepsilon_n=0$ (con $\varepsilon_n\neq0$ definitivamente in $n\in\mathbb{N}$), si ritrovano gli asintotici notevoli per successioni già visti ([[46_Asintotici_Notevoli_e_Limiti_Notevoli]]):
 $$\sin\varepsilon_n\sim\varepsilon_n,\quad1-\cos\varepsilon_n\sim\tfrac12\varepsilon_n^2,\quad\log(1+\varepsilon_n)\sim\varepsilon_n,\quad e^{\varepsilon_n}-1\sim\varepsilon_n,\quad(1+\varepsilon_n)^\alpha-1\sim\alpha\varepsilon_n\ (\alpha\neq0)\qquad\dots\quad\text{per }n\to\infty$$

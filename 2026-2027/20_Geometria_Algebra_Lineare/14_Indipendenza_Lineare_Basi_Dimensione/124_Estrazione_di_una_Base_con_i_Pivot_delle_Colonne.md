@@ -14,7 +14,7 @@ Per **estrarre** una base conservando i vettori dati, li scrivo come **colonne**
 > Se $A\overset{\text{MEG}}{\leadsto}U$:
 > - in generale $\operatorname{Span}(C_1(A),\dots,C_n(A))\neq\operatorname{Span}(C_1(U),\dots,C_n(U))$ (gli span delle colonne **cambiano**);
 > - ma $\ker(A)=\ker(U)$, dove
-> $$\ker(A)=\{\underline{x}\in\mathbb{R}^n\mid A\underline{x}=\underline{0}\}=\{\underline{x}\in\mathbb{R}^n\mid x_1C_1(A)+x_2C_2(A)+\dots+x_nC_n(A)=\underline{0}\}$$
+> $$\begin{gathered}\ker(A)=\{\underline{x}\in\mathbb{R}^n\mid A\underline{x}=\underline{0}\}\\ =\{\underline{x}\in\mathbb{R}^n\mid x_1C_1(A)+x_2C_2(A)+\dots+x_nC_n(A)=\underline{0}\}\end{gathered}$$
 > $$\ker(U)=\{\underline{x}\in\mathbb{R}^n\mid x_1C_1(U)+x_2C_2(U)+\dots+x_nC_n(U)=\underline{0}\}$$
 >
 > Le **relazioni di dipendenza lineare** tra le colonne di $A$ e tra le colonne di $U$ sono le stesse ([[84_Nucleo_e_Sistema_Omogeneo_Associato]]).

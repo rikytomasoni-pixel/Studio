@@ -15,7 +15,7 @@ fonte: "GAL 2026-2027 - 20261202 - LEZIONE 28.pdf (slide 216)"
 > **(1) Commutatività.** $\forall\underline v,\underline w\in V\quad\langle\underline v,\underline w\rangle=\langle\underline w,\underline v\rangle$
 >
 > **(2) Bilinearità.** $\forall\underline v,\underline w,\underline u\in V$
-> $$\langle\underline v+\underline w,\underline u\rangle=\langle\underline v,\underline u\rangle+\langle\underline w,\underline u\rangle\qquad\langle\underline v,\underline w+\underline u\rangle=\langle\underline v,\underline w\rangle+\langle\underline v,\underline u\rangle$$
+> $$\begin{gathered}\langle\underline v+\underline w,\underline u\rangle=\langle\underline v,\underline u\rangle+\langle\underline w,\underline u\rangle\\ \langle\underline v,\underline w+\underline u\rangle=\langle\underline v,\underline w\rangle+\langle\underline v,\underline u\rangle\end{gathered}$$
 > e $\forall\lambda\in\mathbb{R}$, $\forall\underline v,\underline w\in V$
 > $$\langle\lambda\underline v,\underline w\rangle=\lambda\langle\underline v,\underline w\rangle=\langle\underline v,\lambda\underline w\rangle$$
 >

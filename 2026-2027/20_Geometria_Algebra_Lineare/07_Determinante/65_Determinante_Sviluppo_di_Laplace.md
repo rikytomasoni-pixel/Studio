@@ -40,7 +40,7 @@ Determinante... (vedi anche i casi $2 \times 2$ e $3 \times 3$ in [[28_Determina
 
 > [!example] Esempio (sviluppo lungo la riga $i=1$)
 > $$B = \begin{bmatrix} 9 & 2 & -2 \\ 2 & 2 & 0 \\ -2 & 0 & 2 \end{bmatrix}$$
-> $$\det(B) \overset{i=1}{=} \sum_{j=1}^{3} (-1)^{1+j}\, b_{1j} \det \hat{B}_{1j} = (-1)^{1+1} b_{11} \det \hat{B}_{11} + (-1)^{1+2} b_{12} \det \hat{B}_{12} + (-1)^{1+3} b_{13} \det \hat{B}_{13}$$
+> $$\begin{gathered}\det(B) \overset{i=1}{=} \sum_{j=1}^{3} (-1)^{1+j}\, b_{1j} \det \hat{B}_{1j}\\ = (-1)^{1+1} b_{11} \det \hat{B}_{11} + (-1)^{1+2} b_{12} \det \hat{B}_{12} + (-1)^{1+3} b_{13} \det \hat{B}_{13}\end{gathered}$$
 > $$= +9 \det\left(\begin{bmatrix} 2 & 0 \\ 0 & 2 \end{bmatrix}\right) - 2 \det\left(\begin{bmatrix} 2 & 0 \\ -2 & 2 \end{bmatrix}\right) + (-2) \det\left(\begin{bmatrix} 2 & 2 \\ -2 & 0 \end{bmatrix}\right)$$
 > $$= 9(2\cdot2 - 0\cdot0) - 2(2\cdot2 - (-2)\cdot0) - 2(2\cdot0 - (-2)\cdot2) = 9\cdot4 - 2\cdot4 - 2\cdot4 = (9-4)\cdot4 = 20.$$
 
@@ -55,7 +55,7 @@ Determinante... (vedi anche i casi $2 \times 2$ e $3 \times 3$ in [[28_Determina
 > **IDEA** sfruttare a nostro vantaggio la libertà di scegliere righe / colonne nel calcolo del determinante.
 
 > [!example] Esempio (sviluppo lungo la colonna $j=3$)
-> $$\det B \overset{j=3}{=} \sum_{i=1}^{3} (-1)^{i+3}\, b_{i3} \det \hat{B}_{i3} = (-1)^{1+3} b_{13} \det \hat{B}_{13} + (-1)^{2+3} b_{23} \det \hat{B}_{23} + (-1)^{3+3} b_{33} \det \hat{B}_{33}$$
+> $$\begin{gathered}\det B \overset{j=3}{=} \sum_{i=1}^{3} (-1)^{i+3}\, b_{i3} \det \hat{B}_{i3}\\ = (-1)^{1+3} b_{13} \det \hat{B}_{13} + (-1)^{2+3} b_{23} \det \hat{B}_{23} + (-1)^{3+3} b_{33} \det \hat{B}_{33}\end{gathered}$$
 > $$= +(-2) \det \hat{B}_{13} - 0 \cdot \det \hat{B}_{23} + 2 \det \hat{B}_{33}$$
 > $$= -2 \det\left(\begin{bmatrix} 2 & 2 \\ -2 & 0 \end{bmatrix}\right) + 2 \det\left(\begin{bmatrix} 9 & 2 \\ 2 & 2 \end{bmatrix}\right) = -2\,(2\cdot0 - (-2)\cdot2) + 2\,(9\cdot2 - 2\cdot2) = -2\cdot4 + 2\cdot14 = 2(-4+14) = 20$$
 
