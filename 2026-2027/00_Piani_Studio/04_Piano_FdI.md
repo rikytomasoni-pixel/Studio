@@ -61,11 +61,11 @@ ore_recupero: 48 h (09–16/02)
   - **Esercizi** (0,4 h): una funzione con parametri e valore di ritorno, e un esempio sulle regole di visibilità (variabili locali e globali)
   - **Teoria** (0,5 h, recupero codifica): numeri con la virgola in binario: conversione della parte frazionaria (base 10 ↔ base 2) e virgola mobile, float/double, standard IEEE 754 — sezione «Virgola mobile» di `Codifica dell'informazione`
   - **Esercizi** (0,5 h, recupero codifica): le parti **C** (addizioni in C2, carry e overflow) e **D** (teoria) di [[Esercizi_FdI_Codifica_e_Sistemi_di_Numerazione]]; poi 2–3 conversioni di numeri frazionari in base 2
-- [ ] **Lun 21/12** · 1,2 h · Teoria, Esercizi 📅 2026-12-21
+- [x] **Lun 21/12** · 1,2 h · Teoria, Esercizi 📅 2026-12-21 ✅ 2026-12-22
   - ⏰ *Orari:* nella fascia libera del giorno (14:00–15:15 o sera 20:30–21:30)
   - **Teoria** (0,6 h, anticipata dal 22/12): [[22_Puntatori_a_Array|22 Puntatori a Array]] · [[23_Puntatori_a_Strutture|23 Puntatori a Strutture]] — puntatori e array, puntatori a strutture
   - **Esercizi** (0,6 h, anticipati dal 22/12): scorri un array con i puntatori; accedi a una struct tramite puntatore (`->`)
-- [ ] **Mar 22/12** · 0,8 h · Teoria, Esercizi 📅 2026-12-22
+- [x] **Mar 22/12** · 0,8 h · Teoria, Esercizi 📅 2026-12-22 ✅ 2026-12-22
   - ⏰ *Orari (tutoraggio 16:30–18:00):* 9:00–12:00 e 14:00–16:15
   - **Teoria** (0,5 h, anticipata dal 26/12): [[24_Ricorsione|24 Ricorsione]] — ricorsione
   - **Esercizi** (0,3 h, anticipati dal 26/12): una funzione ricorsiva scritta a mano (fattoriale)

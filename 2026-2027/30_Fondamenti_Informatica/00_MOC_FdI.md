@@ -279,7 +279,7 @@ flowchart LR
 > [!question] Checkpoint
 > Sai scrivere in forma ricorsiva fattoriale, somma degli elementi di un array e inversione di una stringa?
 
-- [ ] [[24_Ricorsione]] — ricorsione
+- [x] [[24_Ricorsione]] — ricorsione ✅ 2026-12-22
 
 ---
 
