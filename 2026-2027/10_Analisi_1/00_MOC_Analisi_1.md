@@ -628,7 +628,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[165_Flessi_e_Derivata_Seconda]] — $f''(x_0)=0$, $x^4$, $x^{5/3}$ *(L20)* ✅ 2026-12-21
 - [x] [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]] — da $\sin x=x+o(x)$ a $x-\frac{x^3}{6}+o(x^3)$ *(L20)* ✅ 2026-12-22
 - [x] [[167_Polinomio_di_Taylor]] — definizione, Maclaurin *(L20)* ✅ 2026-12-22
-- [ ] [[168_Teorema_di_Taylor_con_Resto_di_Peano]] — resto di Peano, enunciato (D24) *(L20)*
+- [x] [[168_Teorema_di_Taylor_con_Resto_di_Peano]] — resto di Peano, enunciato (D24) *(L20)* ✅ 2026-12-22
 
 ---
 
@@ -646,7 +646,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > - **Integrali impropri**, criteri del confronto (D28) e confronto asintotico, assoluta integrabilità.
 
 - [ ] [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione|Dimostrazione del teorema di Taylor con resto di Peano (D24)]] — dimostrazione (D24) *(L21)*
-- [ ] [[169_Derivata_del_Polinomio_di_Taylor]] — $P_n'$ è il polinomio di Taylor di $f'$ *(L21)*
+- [x] [[169_Derivata_del_Polinomio_di_Taylor]] — $P_n'$ è il polinomio di Taylor di $f'$ *(L21)* ✅ 2026-12-22
 - [ ] [[171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore]] — flessi e estremi con le derivate successive *(L21)*
 - [ ] [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos]] — sviluppi di $e^x,\sin x,\cos x$ *(L21)*
 - [ ] [[173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive]] — unicità e controesempio $x^2+x^3\sin\frac1x$ *(L21)*

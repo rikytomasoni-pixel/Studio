@@ -48,7 +48,7 @@ ore_pianificate: 233.45
 | 20/12 | Dom | — | · | · | · | · | Babbo Run 8:30–12 e kart 15–17; solo 17:30–19:00 (opzionale, non pianificato) |
 | 21/12 | Lun | 5 h | 4,7 h | 2 h | 1,5 h | 1,2 h | lezione AM1 16:30–19:30; FdI: puntatori a array e strutture anticipati dal 22/12 |
 | 22/12 | Mar | 7 h | 6,3 h | 3 h | 2,5 h | 0,8 h | tutoraggio 16:30–18:00; FdI: ricorsione anticipata dal 26/12 |
-| 23/12 | Mer | — | · | · | · | · | occupato |
+| 23/12 | Mer | fuori casa | check teoria | 1,5 h | 1,2 h | 0,5 h | fuori casa, solo teoria, nessun esercizio: check a memoria (AM1 D20–D23, definizioni GAL L13–L15, FdI puntatori/ricorsione/codifica); esercizi spostati al 24/12 |
 | 24/12 | Gio | 4 h | 3,5 h | 1,5 h | 1 h | 1 h |  |
 | 25/12 | Ven | — | · | · | · | · | occupato |
 | 26/12 | Sab | 9 h | 7 h | 3 h | 2 h | 2 h | ricorsione FdI anticipata al 22/12 |
@@ -91,6 +91,7 @@ Le ore libere (comprese le sere 20:30–21:30) sono la stima sulle finestre di [
 
 ### Altre attività (non di studio)
 
+- [ ] **Mar 22/12** · Erasmus 18:00–19:00 (dopo tutoraggio AM1 16:30–18:00); Stella 21:00 📅 2026-12-22
 - [ ] **Ven 18/12** · 0,5 h · Sistemare le immagini degli appunti 📅 2026-12-18
   - ⏰ *Orari:* in corso dalle 17:35 (immagini della lezione)
 
