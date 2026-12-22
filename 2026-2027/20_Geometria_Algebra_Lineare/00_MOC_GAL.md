@@ -439,7 +439,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 *Lemma fondamentale; teorema della dimensione; significato della dimensione; spazi finitamente generati; basi canoniche; estrazione e completamento di una base; fac-simile d'esame*
 
 - [x] [[117_Lemma_Fondamentale_Teorema_15_1]] — lemma fondamentale *(L15)* ✅ 2026-12-21
-- [ ] [[118_Teorema_della_Dimensione_Teorema_15_2]] — teorema della dimensione *(L15)*
+- [x] [[118_Teorema_della_Dimensione_Teorema_15_2]] — teorema della dimensione *(L15)* ✅ 2026-12-22
 - [ ] [[119_Significato_della_Dimensione_Massimo_Indipendenti_e_Minimo_Generatori]] — significato *(L15)*
 - [ ] [[120_Spazi_Vettoriali_Finitamente_Generati_e_Non]] — finitamente generati *(L15)*
 - [ ] [[121_Basi_Canoniche]] — basi canoniche *(L15)*
