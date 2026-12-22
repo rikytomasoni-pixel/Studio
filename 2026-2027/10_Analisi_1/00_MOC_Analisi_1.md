@@ -626,8 +626,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[163_Punti_di_Flesso]] — definizione di flesso *(L20)* ✅ 2026-12-21
 - [x] [[164_Punti_di_Cambio_di_Concavita]] — cambio di concavità vs flesso *(L20)* ✅ 2026-12-21
 - [x] [[165_Flessi_e_Derivata_Seconda]] — $f''(x_0)=0$, $x^4$, $x^{5/3}$ *(L20)* ✅ 2026-12-21
-- [ ] [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]] — da $\sin x=x+o(x)$ a $x-\frac{x^3}{6}+o(x^3)$ *(L20)*
-- [ ] [[167_Polinomio_di_Taylor]] — definizione, Maclaurin *(L20)*
+- [x] [[166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno]] — da $\sin x=x+o(x)$ a $x-\frac{x^3}{6}+o(x^3)$ *(L20)* ✅ 2026-12-22
+- [x] [[167_Polinomio_di_Taylor]] — definizione, Maclaurin *(L20)* ✅ 2026-12-22
 - [ ] [[168_Teorema_di_Taylor_con_Resto_di_Peano]] — resto di Peano, enunciato (D24) *(L20)*
 
 ---
