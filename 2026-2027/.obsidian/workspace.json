@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/168_Teorema_di_Taylor_con_Resto_di_Peano.md",
+                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/169_Derivata_del_Polinomio_di_Taylor.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "168_Teorema_di_Taylor_con_Resto_di_Peano"
+              "title": "169_Derivata_del_Polinomio_di_Taylor"
             }
           }
         ],
@@ -176,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/168_Teorema_di_Taylor_con_Resto_di_Peano.md",
+                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/169_Derivata_del_Polinomio_di_Taylor.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -233,6 +233,8 @@
   },
   "active": "732bf9df9283ffc9",
   "lastOpenFiles": [
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/168_Teorema_di_Taylor_con_Resto_di_Peano.md",
+    "90_Lezioni_pdf/A1/AM1 L21 26-27.pdf",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/167_Polinomio_di_Taylor.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno.md",
@@ -257,8 +259,6 @@
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/161_Convessita_e_Rette_Tangenti.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/160_Teorema_di_Regolarita_delle_Funzioni_Convesse.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/159_Interpretazione_Geometrica_della_Convessita.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/158_Segmento_e_Retta_per_due_Punti.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/156_Funzioni_Convesse_e_Concave.md",
     "99_Tools/Palestra_Teoremi/sedvKHcZH",
     "90_Lezioni_pdf/A1/AM1 L19 26-27.pdf",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
@@ -278,7 +278,6 @@
     "20_Geometria_Algebra_Lineare/25_Compressione_di_Immagini",
     "20_Geometria_Algebra_Lineare/24_PageRank_e_Teorema_di_Perron_Frobenius",
     "20_Geometria_Algebra_Lineare/23_Quadriche",
-    "99_Tools/Screenshots/GAL/22_Coniche",
     "Senza nome.canvas"
   ]
 }
