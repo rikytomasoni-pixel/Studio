@@ -440,12 +440,12 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 
 - [x] [[117_Lemma_Fondamentale_Teorema_15_1]] — lemma fondamentale *(L15)* ✅ 2026-12-21
 - [x] [[118_Teorema_della_Dimensione_Teorema_15_2]] — teorema della dimensione *(L15)* ✅ 2026-12-22
-- [ ] [[119_Significato_della_Dimensione_Massimo_Indipendenti_e_Minimo_Generatori]] — significato *(L15)*
-- [ ] [[120_Spazi_Vettoriali_Finitamente_Generati_e_Non]] — finitamente generati *(L15)*
-- [ ] [[121_Basi_Canoniche]] — basi canoniche *(L15)*
-- [ ] [[122_Estrazione_e_Completamento_Due_Problemi_Classici]] — estrazione e completamento *(L15)*
-- [ ] [[123_Base_per_Costruzione_Libera_con_il_MEG_sulle_Righe]] — MEG sulle righe *(L15)*
-- [ ] [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]] — pivot delle colonne *(L15)*
+- [x] [[119_Significato_della_Dimensione_Massimo_Indipendenti_e_Minimo_Generatori]] — significato *(L15)* ✅ 2026-12-22
+- [x] [[120_Spazi_Vettoriali_Finitamente_Generati_e_Non]] — finitamente generati *(L15)* ✅ 2026-12-22
+- [x] [[121_Basi_Canoniche]] — basi canoniche *(L15)* ✅ 2026-12-22
+- [x] [[122_Estrazione_e_Completamento_Due_Problemi_Classici]] — estrazione e completamento *(L15)* ✅ 2026-12-22
+- [x] [[123_Base_per_Costruzione_Libera_con_il_MEG_sulle_Righe]] — MEG sulle righe *(L15)* ✅ 2026-12-22
+- [x] [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]] — pivot delle colonne *(L15)* ✅ 2026-12-22
 - [ ] [[125_Completamento_ad_una_Base]] — completamento *(L15)*
 - [ ] [[126_Fac_simile_28_10_Esercizio_su_Sottospazi_Dimensione_e_Basi]] — *(esercizio)* fac-simile
 - [ ] [[127_Fac_simile_i_V_e_un_Sottospazio_Due_Strategie]] — *(esercizio)* (i)
