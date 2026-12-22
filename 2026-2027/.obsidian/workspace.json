@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/129_Fac_simile_iii_Identita_come_Somma_di_un_Elemento_di_V_e_di_W.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "129_Fac_simile_iii_Identita_come_Somma_di_un_Elemento_di_V_e_di_W"
+              "title": "00_MOC_GAL"
             }
           },
           {
@@ -176,7 +176,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/129_Fac_simile_iii_Identita_come_Somma_di_un_Elemento_di_V_e_di_W.md",
+                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -234,6 +234,7 @@
   "active": "a01ea5e47f873a9d",
   "lastOpenFiles": [
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/126_Fac_simile_28_10_Esercizio_su_Sottospazi_Dimensione_e_Basi.md",
+    "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/129_Fac_simile_iii_Identita_come_Somma_di_un_Elemento_di_V_e_di_W.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/128_Fac_simile_ii_Dimensione_e_Basi_di_V_e_W.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/127_Fac_simile_i_V_e_un_Sottospazio_Due_Strategie.md",
     "20_Geometria_Algebra_Lineare/12_Spazi_Affini/90_Sistemi_Omogenei_e_Chiusura_della_Somma.md",
@@ -259,7 +260,6 @@
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/117_Lemma_Fondamentale_Teorema_15_1.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/165_Flessi_e_Derivata_Seconda.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/164_Punti_di_Cambio_di_Concavita.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/163_Punti_di_Flesso.md",
     "99_Tools/Palestra_Teoremi/sedvKHcZH",
     "90_Lezioni_pdf/A1/AM1 L19 26-27.pdf",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
