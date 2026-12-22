@@ -446,7 +446,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[122_Estrazione_e_Completamento_Due_Problemi_Classici]] — estrazione e completamento *(L15)* ✅ 2026-12-22
 - [x] [[123_Base_per_Costruzione_Libera_con_il_MEG_sulle_Righe]] — MEG sulle righe *(L15)* ✅ 2026-12-22
 - [x] [[124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne]] — pivot delle colonne *(L15)* ✅ 2026-12-22
-- [ ] [[125_Completamento_ad_una_Base]] — completamento *(L15)*
+- [x] [[125_Completamento_ad_una_Base]] — completamento *(L15)* ✅ 2026-12-22
 - [ ] [[126_Fac_simile_28_10_Esercizio_su_Sottospazi_Dimensione_e_Basi]] — *(esercizio)* fac-simile
 - [ ] [[127_Fac_simile_i_V_e_un_Sottospazio_Due_Strategie]] — *(esercizio)* (i)
 - [ ] [[128_Fac_simile_ii_Dimensione_e_Basi_di_V_e_W]] — *(esercizio)* (ii)
