@@ -36,18 +36,6 @@
             }
           },
           {
-            "id": "539f06ced2497771",
-            "type": "leaf",
-            "state": {
-              "type": "excalidraw",
-              "state": {
-                "file": "Drawing 2026-12-22 18.15.30.excalidraw.md"
-              },
-              "icon": "excalidraw-icon",
-              "title": "Drawing 2026-12-22 18.15.30.excalidraw"
-            }
-          },
-          {
             "id": "732bf9df9283ffc9",
             "type": "leaf",
             "state": {
@@ -243,7 +231,7 @@
       "mathlive:MathLive": false
     }
   },
-  "active": "539f06ced2497771",
+  "active": "0ba7c57d61bd7477",
   "lastOpenFiles": [
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
     "Drawing 2026-12-22 18.15.30.excalidraw.md",
