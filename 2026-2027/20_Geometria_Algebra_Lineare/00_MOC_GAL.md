@@ -470,8 +470,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > Sai calcolare base e dimensione di $U\cap W$ e di $U+W$ per due sottospazi di $\mathbb{R}^4$?
 
 - [x] [[130_Riepilogo_sulle_Definizioni_di_Rango]] — riepilogo *(L16)* ✅ 2026-12-23
-- [ ] [[131_Spazio_delle_Righe_e_delle_Colonne]] — spazio righe/colonne *(L16)*
-- [ ] [[132_Significato_della_Dimensione_Seconda_Parte]] — la dimensione come misura *(L16)*
+- [x] [[131_Spazio_delle_Righe_e_delle_Colonne]] — spazio righe/colonne *(L16)* ✅ 2026-12-23
+- [x] [[132_Significato_della_Dimensione_Seconda_Parte]] — la dimensione come misura *(L16)* ✅ 2026-12-23
 - [ ] [[133_Intersezione_di_Sottospazi_Vettoriali]] — intersezione *(L16)*
 - [ ] [[134_Unione_di_Sottospazi_e_Sottospazio_Somma]] — unione e somma *(L16)*
 - [ ] [[135_Formula_di_Grassmann_Teorema_16_3]] — Grassmann *(L16)*

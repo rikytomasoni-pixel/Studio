@@ -8,7 +8,7 @@ fonte: "GAL 2026-2027 - 20261104 - LEZIONE 16.pdf (slide 138)"
 # Significato della dimensione (seconda parte): la dimensione è una misura
 
 Sia $V$ uno spazio vettoriale finitamente generato. Allora
-$$\dim V=\#\text{ elementi di una base di }V=\text{gradi di libertà per muoversi in }V=\#\text{ parametri liberi per descrivere un elemento di }V$$
+$$\begin{aligned}\dim V&=\#\text{ elementi di una base di }V\\ &=\text{gradi di libertà per muoversi in }V\\ &=\#\text{ parametri liberi per descrivere un elemento di }V\end{aligned}$$
 
 > **"La dimensione è una misura!"**
 
