@@ -469,7 +469,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > [!question]- Checkpoint — 12 · Somma, intersezione e formula di Grassmann
 > Sai calcolare base e dimensione di $U\cap W$ e di $U+W$ per due sottospazi di $\mathbb{R}^4$?
 
-- [ ] [[130_Riepilogo_sulle_Definizioni_di_Rango]] — riepilogo *(L16)*
+- [x] [[130_Riepilogo_sulle_Definizioni_di_Rango]] — riepilogo *(L16)* ✅ 2026-12-23
 - [ ] [[131_Spazio_delle_Righe_e_delle_Colonne]] — spazio righe/colonne *(L16)*
 - [ ] [[132_Significato_della_Dimensione_Seconda_Parte]] — la dimensione come misura *(L16)*
 - [ ] [[133_Intersezione_di_Sottospazi_Vettoriali]] — intersezione *(L16)*
