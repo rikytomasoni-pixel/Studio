@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore"
+              "title": "00_MOC_Analisi_1"
             }
           }
         ]
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -207,7 +207,11 @@
   },
   "active": "ce80112e7fdd309f",
   "lastOpenFiles": [
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/174_Teorema_di_Taylor_con_Resto_di_Lagrange.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive.md",
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos.md",
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/171_Corollario_Taylor_Punti_Stazionari_di_Ordine_Superiore.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
     "20_Geometria_Algebra_Lineare/12_Spazi_Affini/89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/132_Significato_della_Dimensione_Seconda_Parte.md",
@@ -230,10 +234,6 @@
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/125_Completamento_ad_una_Base.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/124_Estrazione_di_una_Base_con_i_Pivot_delle_Colonne.md",
     "20_Geometria_Algebra_Lineare/11_Sistemi_Lineari/84_Nucleo_e_Sistema_Omogeneo_Associato.md",
-    "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/123_Base_per_Costruzione_Libera_con_il_MEG_sulle_Righe.md",
-    "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/122_Estrazione_e_Completamento_Due_Problemi_Classici.md",
-    "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/121_Basi_Canoniche.md",
-    "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/120_Spazi_Vettoriali_Finitamente_Generati_e_Non.md",
     "99_Tools/Palestra_Teoremi/sedvKHcZH",
     "90_Lezioni_pdf/A1/AM1 L19 26-27.pdf",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
