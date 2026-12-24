@@ -15,7 +15,10 @@
               "state": {
                 "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
               "title": "00_MOC_GAL"
