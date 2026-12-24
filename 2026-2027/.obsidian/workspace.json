@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "00_MOC_GAL"
+              "title": "00_MOC_Analisi_1"
             }
           }
         ]
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -188,8 +188,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 313.72711181640625,
-    "collapsed": true
+    "width": 313.72711181640625
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -208,8 +207,8 @@
   },
   "active": "ce80112e7fdd309f",
   "lastOpenFiles": [
-    "20_Geometria_Algebra_Lineare/12_Spazi_Affini/89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini.md",
     "20_Geometria_Algebra_Lineare/00_MOC_GAL.md",
+    "20_Geometria_Algebra_Lineare/12_Spazi_Affini/89_Interpretazione_Geometrica_dei_Sistemi_Lineari_Spazi_Affini.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/132_Significato_della_Dimensione_Seconda_Parte.md",
     "20_Geometria_Algebra_Lineare/06_Rango/131_Spazio_delle_Righe_e_delle_Colonne.md",

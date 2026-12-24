@@ -13,7 +13,8 @@ ore_pianificate: 233.45
 > [!warning] Regole del riequilibrio (15/12)
 >
 > - **Esercizi prima della teoria nuova.** L'ora di esercizi del giorno si fa per prima o in una fascia fissa. Se il tempo manca, si accorcia la teoria (lettura veloce), non gli esercizi. Un esercizio non fatto può slittare al massimo di un giorno.
-> - **Checkpoint a memoria** (20 min, nel buffer serale non contato nelle ore), sabato 19/12, 26/12, 03/01 e 10/01: scrivi a mano senza appunti 2 dimostrazioni già spuntate e 1 esercizio. Se non riesci, la voce torna da rifare.
+> - **Checkpoint a memoria** (20 min, nel buffer serale non contato nelle ore), sabato 19/12, 03/01 e 10/01: scrivi a mano senza appunti 2 dimostrazioni già spuntate e 1 esercizio. Se non riesci, la voce torna da rifare. *(Aggiornato 24/12: il checkpoint del 26/12 è tolto.)*
+> - **Dimostrazioni a mano vicino all'esame (24/12):** il giorno dello studio si **legge** la dimostrazione per capire il ragionamento; la riscrittura a memoria si concentra nel blocco di ripasso 03–12/01 (D20–D24 a intervalli crescenti: 03/01, 07/01, 10/01 e simulazioni), per non dimenticarle prima del 13/01. Le ore liberate vanno agli esercizi.
 > - **FdI anticipato:** note 13–27 entro il 26/12 usando il margine di dicembre; dal 21/01 FdI scende a 6 h al giorno (prima 7).
 
 
