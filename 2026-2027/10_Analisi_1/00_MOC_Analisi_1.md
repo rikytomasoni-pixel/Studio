@@ -651,8 +651,8 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[172_Sviluppi_di_Maclaurin_di_e_alla_x_sin_cos]] — sviluppi di $e^x,\sin x,\cos x$ *(L21)* ✅ 2026-12-24
 - [x] [[173_Taylor_Peano_Unicita_e_Controesempio_senza_Derivate_Successive]] — unicità e controesempio $x^2+x^3\sin\frac1x$ *(L21)* ✅ 2026-12-24
 - [x] [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]] — resto di Lagrange, $n=0$ *(L21)* ✅ 2026-12-24
-- [ ] [[175_Esempio_Stima_del_Resto_di_e_alla_x]] — stima dell'errore per $e^x$ *(L21)*
-- [ ] [[176_Esempio_Limite_con_Sviluppi_di_Taylor]] — limite $\frac00$ risolto con Taylor ($-\frac{80}{3\pi}$) *(L21)*
+- [x] [[175_Esempio_Stima_del_Resto_di_e_alla_x]] — stima dell'errore per $e^x$ *(L21)* ✅ 2026-12-26
+- [x] [[176_Esempio_Limite_con_Sviluppi_di_Taylor]] — limite $\frac00$ risolto con Taylor ($-\frac{80}{3\pi}$) *(L21)* ✅ 2026-12-26
 - [ ] [[177_Esempio_Sviluppo_di_e_alla_x_quadro]] — sviluppo composto di $e^{x^2}$ *(L21)*
 - [ ] [[178_Algebra_degli_o_piccoli]] — richiamo sulle proprietà *(L21)*
 - [ ] [[179_Serie_di_Taylor]] — definizione e osservazioni *(L21)*
