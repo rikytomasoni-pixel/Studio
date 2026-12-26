@@ -297,7 +297,7 @@ flowchart LR
 > [!question] Checkpoint
 > Sai scrivere un programma che salva su file i numeri da 0 a 10 e li rilegge fino a `EOF`, controllando che `fopen` sia riuscita?
 
-- [ ] [[25_Gestione_File]] — file di testo e binari, `fopen`, `fprintf`, `fscanf`, `fread`, `fwrite`
+- [x] [[25_Gestione_File]] — file di testo e binari, `fopen`, `fprintf`, `fscanf`, `fread`, `fwrite` ✅ 2026-12-24
 
 ---
 
