@@ -74,6 +74,7 @@ ore_recupero: 48 h (09–16/02)
   - **Teoria** (0,6 h): [[25_Gestione_File|25 Gestione File]] — file di testo e binari
   - **Esercizi** (0,4 h): leggi e scrivi un file di testo: programma completo a mano
 - [ ] **Sab 26/12** · 2 h · Teoria, Esercizi 📅 2026-12-26
+  - ⏰ *Aggiunto 26/12 (teoria ridotta, più esercizi):* note 26 e 27 solo in lettura veloce (0,3 h + 0,2 h = 0,5 h invece di 1,1 h); +0,6 h di esercizi: array e matrice dinamici, `argc`/`argv`.
   - **Teoria** (0,6 h): [[26_Allocazione_Dinamica_della_Memoria|26 Allocazione Dinamica della Memoria]] — `malloc`, `calloc`, `realloc`, `free`
   - **Teoria** (0,5 h): [[27_Argomenti_da_Riga_di_Comando|27 Argomenti da Riga di Comando]] — `argc`, `argv`
   - **Esercizi** (0,5 h): array dinamico e matrice dinamica
@@ -84,9 +85,11 @@ ore_recupero: 48 h (09–16/02)
 *03/01 – 10/01 · 6,5 h pianificate · Blocchi 11–16 con un esercizio su carta per ogni argomento, più conversioni di base*
 
 - [ ] **Dom 03/01** · 1 h · Teoria, Esercizi 📅 2027-01-03
+  - ⏰ *Aggiunto 26/12:* nota 28 Liste in 0,3 h (schema del nodo, inserimento, ricerca) invece di 0,6 h; +0,3 h di esercizi: inserimento e cancellazione a mano.
   - **Teoria** (0,6 h): [[28_Liste|28 Liste]] — liste: inserimento, ricerca, cancellazione
   - **Esercizi** (0,4 h): inserimento in testa e in coda scritto a mano
 - [ ] **Lun 04/01** · 1 h · Teoria 📅 2027-01-04
+  - ⏰ *Aggiunto 26/12:* note 29 e 30 in 0,4 h in totale (modulare 0,2 h, strutture 0,2 h) invece di 1 h; +0,6 h di esercizi: programma su più file con una lista.
   - **Teoria** (0,5 h): [[29_Programmazione_Modulare|29 Programmazione Modulare]] — programmazione modulare
   - **Teoria** (0,5 h): [[30_Altre_Strutture_Dinamiche|30 Altre Strutture Dinamiche]] — liste doppie, circolari, alberi, grafi
 - [ ] **Mar 05/01** · 1 h · Esercizi 📅 2027-01-05
