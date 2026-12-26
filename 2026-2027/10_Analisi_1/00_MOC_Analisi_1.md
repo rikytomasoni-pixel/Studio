@@ -659,7 +659,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[180_Esponenziale_Complesso_e_Formula_di_Eulero]] — $e^z$ e $e^{i\theta}$ *(L21)* ✅ 2026-12-26
 - [x] [[181_Primitiva_di_una_Funzione]] — definizione di primitiva *(L21)* ✅ 2026-12-26
 - [x] [[182_Funzione_a_Salto_senza_Primitive]] — controesempio con salto *(L21)* ✅ 2026-12-26
-- [ ] [[183_Funzione_Discontinua_con_Primitiva]] — $x^2\sin\frac1x$ *(L21)*
+- [x] [[183_Funzione_Discontinua_con_Primitiva]] — $x^2\sin\frac1x$ *(L21)* ✅ 2026-12-26
 
 ---
 
@@ -763,15 +763,15 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] **D12** Criterio del confronto asintotico → [[62_Criterio_del_Confronto_Asintotico_per_Serie]] ✅ 2026-12-04
 - [x] **D13** Criterio del rapporto per le serie → [[64_Criterio_del_Rapporto_per_Serie#Dimostrazione|Dimostrazione del criterio del rapporto per serie]] ✅ 2026-12-04
 - [x] **D14** Convergenza assoluta ⇒ semplice → [[74_Criterio_di_Convergenza_Assoluta]] ✅ 2026-12-04
-- [x] **D15** Teorema di esistenza degli zeri → [[111_Teorema_degli_Zeri]] ✅ 2026-12-18
-- [x] **D16** Teorema dei valori intermedi → [[113_Teorema_dei_Valori_Intermedi]] ✅ 2026-12-18
-- [x] **D17** Teorema di Weierstrass → [[112_Teorema_di_Weierstrass]] ✅ 2026-12-18
-- [x] **D18** Derivabilità ⇒ continuità → [[129_Derivabilita_e_Continuita]] ✅ 2026-12-18
-- [x] **D19** Derivabilità ⇔ differenziabilità → [[127_Differenziabilita_e_Approssimazione_Lineare]] ✅ 2026-12-18
-- [x] **D20** Teorema di Fermat → [[137_Teorema_di_Fermat]] ✅ 2026-12-18
-- [x] **D21** Teorema di Rolle → [[141_Teorema_di_Rolle]] ✅ 2026-12-18
-- [x] **D22** Teorema di Lagrange → [[142_Teorema_di_Lagrange]] ✅ 2026-12-18
-- [x] **D23** Test di monotonia e caratterizzazione delle costanti → [[140_Test_di_Monotonia_e_Funzioni_Costanti]] (dimostrazioni: [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione della caratterizzazione delle funzioni costanti|funzioni costanti]], [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|test di monotonia]]) ✅ 2026-12-18
+- [ ] **D15** Teorema di esistenza degli zeri → [[111_Teorema_degli_Zeri]]
+- [ ] **D16** Teorema dei valori intermedi → [[113_Teorema_dei_Valori_Intermedi]]
+- [ ] **D17** Teorema di Weierstrass → [[112_Teorema_di_Weierstrass]]
+- [ ] **D18** Derivabilità ⇒ continuità → [[129_Derivabilita_e_Continuita]]
+- [ ] **D19** Derivabilità ⇔ differenziabilità → [[127_Differenziabilita_e_Approssimazione_Lineare]]
+- [ ] **D20** Teorema di Fermat → [[137_Teorema_di_Fermat]]
+- [ ] **D21** Teorema di Rolle → [[141_Teorema_di_Rolle]]
+- [ ] **D22** Teorema di Lagrange → [[142_Teorema_di_Lagrange]]
+- [ ] **D23** Test di monotonia e caratterizzazione delle costanti → [[140_Test_di_Monotonia_e_Funzioni_Costanti]] (dimostrazioni: [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione della caratterizzazione delle funzioni costanti|funzioni costanti]], [[140_Test_di_Monotonia_e_Funzioni_Costanti#Dimostrazione|test di monotonia]])
 - [ ] **D24** Formula di Taylor con resto di Peano → [[168_Teorema_di_Taylor_con_Resto_di_Peano#Dimostrazione|Dimostrazione del teorema di Taylor con resto di Peano (D24)]], [[168_Teorema_di_Taylor_con_Resto_di_Peano]]
 - [ ] **D25** Struttura dell'integrale indefinito → [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo#Dimostrazione|Dimostrazione: struttura dell'insieme delle primitive (D25)]], [[184_Caratterizzazione_delle_Primitive_su_un_Intervallo]]
 - [ ] **D26** Teorema della media integrale → [[206_Teorema_della_Media_Integrale]]

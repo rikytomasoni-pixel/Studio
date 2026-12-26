@@ -74,6 +74,7 @@ ore_recupero: 48 h (09–16/02)
   - **Teoria** (0,6 h): [[25_Gestione_File|25 Gestione File]] — file di testo e binari
   - **Esercizi** (0,4 h): leggi e scrivi un file di testo: programma completo a mano
 - [ ] **Sab 26/12** · 2 h · Teoria, Esercizi 📅 2026-12-26
+  - ⏰ *Aggiornato 26/12 sera (dai MOC):* note 26 e 27 spuntate; mancano solo gli esercizi di oggi (array e matrice dinamici, `argc`/`argv`, funzioni ricorsive su array), che fai in serata. «Codifica dell'informazione» è ancora senza spunta nel MOC.
   - ⏰ *Aggiunto 26/12 (teoria ridotta, più esercizi):* note 26 e 27 solo in lettura veloce (0,3 h + 0,2 h = 0,5 h invece di 1,1 h); +0,6 h di esercizi: array e matrice dinamici, `argc`/`argv`.
   - **Teoria** (0,6 h): [[26_Allocazione_Dinamica_della_Memoria|26 Allocazione Dinamica della Memoria]] — `malloc`, `calloc`, `realloc`, `free`
   - **Teoria** (0,5 h): [[27_Argomenti_da_Riga_di_Comando|27 Argomenti da Riga di Comando]] — `argc`, `argv`

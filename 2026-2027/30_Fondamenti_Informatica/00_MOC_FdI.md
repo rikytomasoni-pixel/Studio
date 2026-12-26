@@ -314,7 +314,7 @@ flowchart LR
 > [!question] Checkpoint
 > Sai allocare una matrice $r \times c$ letta da tastiera, usarla e liberarla senza perdite di memoria?
 
-- [ ] [[26_Allocazione_Dinamica_della_Memoria]] — `malloc`, `calloc`, `realloc`, `free`, matrici dinamiche
+- [x] [[26_Allocazione_Dinamica_della_Memoria]] — `malloc`, `calloc`, `realloc`, `free`, matrici dinamiche ✅ 2026-12-26
 
 ---
 
@@ -330,7 +330,7 @@ flowchart LR
 > [!question] Checkpoint
 > Sai scrivere un programma che somma due numeri passati da riga di comando?
 
-- [ ] [[27_Argomenti_da_Riga_di_Comando]] — `argc`, `argv`, `atoi`, `atof`
+- [x] [[27_Argomenti_da_Riga_di_Comando]] — `argc`, `argv`, `atoi`, `atof` ✅ 2026-12-26
 
 ---
 
