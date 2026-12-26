@@ -653,9 +653,9 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[174_Teorema_di_Taylor_con_Resto_di_Lagrange]] — resto di Lagrange, $n=0$ *(L21)* ✅ 2026-12-24
 - [x] [[175_Esempio_Stima_del_Resto_di_e_alla_x]] — stima dell'errore per $e^x$ *(L21)* ✅ 2026-12-26
 - [x] [[176_Esempio_Limite_con_Sviluppi_di_Taylor]] — limite $\frac00$ risolto con Taylor ($-\frac{80}{3\pi}$) *(L21)* ✅ 2026-12-26
-- [ ] [[177_Esempio_Sviluppo_di_e_alla_x_quadro]] — sviluppo composto di $e^{x^2}$ *(L21)*
-- [ ] [[178_Algebra_degli_o_piccoli]] — richiamo sulle proprietà *(L21)*
-- [ ] [[179_Serie_di_Taylor]] — definizione e osservazioni *(L21)*
+- [x] [[177_Esempio_Sviluppo_di_e_alla_x_quadro]] — sviluppo composto di $e^{x^2}$ *(L21)* ✅ 2026-12-26
+- [x] [[178_Algebra_degli_o_piccoli]] — richiamo sulle proprietà *(L21)* ✅ 2026-12-26
+- [x] [[179_Serie_di_Taylor]] — definizione e osservazioni *(L21)* ✅ 2026-12-26
 - [ ] [[180_Esponenziale_Complesso_e_Formula_di_Eulero]] — $e^z$ e $e^{i\theta}$ *(L21)*
 - [ ] [[181_Primitiva_di_una_Funzione]] — definizione di primitiva *(L21)*
 - [ ] [[182_Funzione_a_Salto_senza_Primitive]] — controesempio con salto *(L21)*

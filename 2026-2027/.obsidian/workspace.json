@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/177_Esempio_Sviluppo_di_e_alla_x_quadro.md",
+                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/180_Esponenziale_Complesso_e_Formula_di_Eulero.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "177_Esempio_Sviluppo_di_e_alla_x_quadro"
+              "title": "180_Esponenziale_Complesso_e_Formula_di_Eulero"
             }
           }
         ]
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/177_Esempio_Sviluppo_di_e_alla_x_quadro.md",
+                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/180_Esponenziale_Complesso_e_Formula_di_Eulero.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -209,6 +209,10 @@
   "active": "6cf8437255e57899",
   "lastOpenFiles": [
     "10_Analisi_1/00_MOC_Analisi_1.md",
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/179_Serie_di_Taylor.md",
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/180_Esponenziale_Complesso_e_Formula_di_Eulero.md",
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/178_Algebra_degli_o_piccoli.md",
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/177_Esempio_Sviluppo_di_e_alla_x_quadro.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/176_Esempio_Limite_con_Sviluppi_di_Taylor.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/175_Esempio_Stima_del_Resto_di_e_alla_x.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/174_Teorema_di_Taylor_con_Resto_di_Lagrange.md",
@@ -230,11 +234,7 @@
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/129_Fac_simile_iii_Identita_come_Somma_di_un_Elemento_di_V_e_di_W.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/128_Fac_simile_ii_Dimensione_e_Basi_di_V_e_W.md",
     "20_Geometria_Algebra_Lineare/14_Indipendenza_Lineare_Basi_Dimensione/127_Fac_simile_i_V_e_un_Sottospazio_Due_Strategie.md",
-    "20_Geometria_Algebra_Lineare/12_Spazi_Affini/90_Sistemi_Omogenei_e_Chiusura_della_Somma.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/169_Derivata_del_Polinomio_di_Taylor.md",
     "90_Lezioni_pdf/A1/AM1 L21 26-27.pdf",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/167_Polinomio_di_Taylor.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/166_Approssimazioni_Polinomiali_e_Sviluppo_del_Seno.md",
     "99_Tools/Palestra_Teoremi/sedvKHcZH",
     "90_Lezioni_pdf/A1/AM1 L19 26-27.pdf",
     "99_Tools/Screenshots/GAL/24_PageRank_e_Teorema_di_Perron_Frobenius/GrafiLinkEGrafoCompletoPageRank.png",
