@@ -31,8 +31,6 @@ Voglio, per $H,K$ sottospazi: $H\text{ "}\cup\text{" }K$ = **il più piccolo sot
 > Definiamo **sottospazio somma** di $H_1$ e $H_2$ il sottospazio vettoriale generato dall'unione dei generatori:
 > $$H_1+H_2=\operatorname{Span}\big(\underline{w}_1,\dots,\underline{w}_h,\underline{u}_1,\dots,\underline{u}_k\big)$$
 
-> [!note] Osservazione (non presente negli appunti)
-> Sulla slide le lettere degli indici dei due insiemi di generatori sono di lettura poco chiara; qui sono indicati con $h$ e $k$. Il sottospazio somma coincide con $\{\underline{a}+\underline{b}\ |\ \underline{a}\in H_1,\ \underline{b}\in H_2\}$ ed è il più piccolo sottospazio che contiene $H_1$ e $H_2$, cioè proprio il "$\cup$" cercato.
 
 ## Verso la formula di Grassmann
 Possiamo sfruttare l'additività della misura: per regioni limitate del piano $A,B$
