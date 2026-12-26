@@ -492,10 +492,10 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 > - Una applicazione lineare è determinata dai valori sulla base (**Prop. 17.2**).
 > - Applicazioni $\mathbb{K}^n\to\mathbb{K}^m$ e matrice associata.
 
-- [ ] [[136_Applicazioni_Lineari_Definizione_17_1]] — definizione *(L17)*
-- [ ] [[137_Esempi_di_Applicazioni_Lineari_Matrici_Trasposizione_Traccia]] — esempi *(L17)*
-- [ ] [[138_Derivata_come_Applicazione_Lineare]] — derivata *(L17)*
-- [ ] [[139_Proprieta_delle_Applicazioni_Lineari]] — proprietà *(L17)*
+- [x] [[136_Applicazioni_Lineari_Definizione_17_1]] — definizione *(L17)* ✅ 2026-12-26
+- [x] [[137_Esempi_di_Applicazioni_Lineari_Matrici_Trasposizione_Traccia]] — esempi *(L17)* ✅ 2026-12-26
+- [x] [[138_Derivata_come_Applicazione_Lineare]] — derivata *(L17)* ✅ 2026-12-26
+- [x] [[139_Proprieta_delle_Applicazioni_Lineari]] — proprietà *(L17)* ✅ 2026-12-26
 - [ ] [[140_Esempi_e_Controesempi_di_Applicazioni_Lineari]] — controesempi *(L17)*
 - [ ] [[141_Composizione_e_Inversione_di_Applicazioni_Lineari]] — composizione e inversione *(L17)*
 - [ ] [[142_Come_Definire_una_Applicazione_Lineare_Proposizione_17_2]] — Prop. 17.2 *(L17)*
