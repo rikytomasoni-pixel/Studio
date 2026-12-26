@@ -656,7 +656,7 @@ In quali lezioni si sviluppa ciascun argomento (clic sulla lezione per andare al
 - [x] [[177_Esempio_Sviluppo_di_e_alla_x_quadro]] — sviluppo composto di $e^{x^2}$ *(L21)* ✅ 2026-12-26
 - [x] [[178_Algebra_degli_o_piccoli]] — richiamo sulle proprietà *(L21)* ✅ 2026-12-26
 - [x] [[179_Serie_di_Taylor]] — definizione e osservazioni *(L21)* ✅ 2026-12-26
-- [ ] [[180_Esponenziale_Complesso_e_Formula_di_Eulero]] — $e^z$ e $e^{i\theta}$ *(L21)*
+- [x] [[180_Esponenziale_Complesso_e_Formula_di_Eulero]] — $e^z$ e $e^{i\theta}$ *(L21)* ✅ 2026-12-26
 - [ ] [[181_Primitiva_di_una_Funzione]] — definizione di primitiva *(L21)*
 - [ ] [[182_Funzione_a_Salto_senza_Primitive]] — controesempio con salto *(L21)*
 - [ ] [[183_Funzione_Discontinua_con_Primitiva]] — $x^2\sin\frac1x$ *(L21)*

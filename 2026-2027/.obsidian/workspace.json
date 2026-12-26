@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/180_Esponenziale_Complesso_e_Formula_di_Eulero.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "mode": "preview",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "180_Esponenziale_Complesso_e_Formula_di_Eulero"
+              "title": "00_MOC_Analisi_1"
             }
           }
         ]
@@ -150,7 +150,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/180_Esponenziale_Complesso_e_Formula_di_Eulero.md",
+                "file": "10_Analisi_1/00_MOC_Analisi_1.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -208,9 +208,9 @@
   },
   "active": "6cf8437255e57899",
   "lastOpenFiles": [
+    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/180_Esponenziale_Complesso_e_Formula_di_Eulero.md",
     "10_Analisi_1/00_MOC_Analisi_1.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/179_Serie_di_Taylor.md",
-    "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/180_Esponenziale_Complesso_e_Formula_di_Eulero.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/178_Algebra_degli_o_piccoli.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/177_Esempio_Sviluppo_di_e_alla_x_quadro.md",
     "10_Analisi_1/14_Derivate_Successive_e_Studio_di_Funzione/176_Esempio_Limite_con_Sviluppi_di_Taylor.md",
